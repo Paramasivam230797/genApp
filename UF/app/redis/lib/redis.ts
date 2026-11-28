@@ -1,0 +1,11 @@
+"use server";
+const Redis = require("ioredis");
+
+const redis = new Redis({
+  host: process.env.REDIS_HOST,
+  port: process.env.REDIS_PORT,
+  username: process.env.REDISUSER,
+  password: process.env.REDISPASSWORD,
+});
+
+module.exports = redis;

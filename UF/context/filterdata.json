@@ -1,0 +1,167 @@
+
+[
+  {
+    "total_count_valued4a0e": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true
+    }
+  },
+  {
+    "total_amount_value94b4e": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true,
+      "transaction_type_comboboxe7b4c": true
+    }
+  },
+  {
+    "successful_count_value40cb6": {
+      "date_range_combobox94fcf": false,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true
+    }
+  },
+  {
+    "successful_amount_value4bf25": {
+      "date_range_combobox94fcf": false,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "failed_count_valuedea61": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true
+    }
+  },
+  {
+    "failed_amont_value45f34": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "pending_count_valuea92c7": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true
+    }
+  },
+  {
+    "pending_amount_value39f7d": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true
+    }
+  },
+  {
+    "returned_count_value44200": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true,
+      "date_range_combobox8bf80": true
+    }
+  },
+  {
+    "returned_amount_value0715d": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true,
+      "transaction_type_comboboxe7b4c": true
+    }
+  },
+  {
+    "piecharted4f6": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true
+    }
+  },
+  {
+    "transaction_barchartd2b5f": {
+      "date_range_combobox94fcf": true,
+      "transaction_type_combobox3ea1b": true,
+      "status_combobox46647": true
+    }
+  },
+  {
+    "total_count_value774b0": {
+      "date_range_combobox8bf80": true,
+      "transaction_type_comboboxe7b4c": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "total_amount_value009aa": {
+      "date_range_combobox8bf80": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "successful_count_value53b96": {
+      "date_range_combobox8bf80": true,
+      "transaction_type_comboboxe7b4c": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "successful_amount_value5721e": {
+      "date_range_combobox8bf80": true,
+      "transaction_type_comboboxe7b4c": true
+    }
+  },
+  {
+    "failed_count_valued27be": {
+      "date_range_combobox8bf80": true,
+      "transaction_type_comboboxe7b4c": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "pending_count_value12136": {
+      "date_range_combobox8bf80": true,
+      "transaction_type_comboboxe7b4c": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "pending_amount_valuec24a3": {
+      "date_range_combobox8bf80": true,
+      "transaction_type_comboboxe7b4c": true,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "returned_amount_value45c0e": {
+      "date_range_combobox8bf80": false,
+      "status_combobox58de9": true
+    }
+  },
+  {
+    "failed_amont_value33197": {
+      "date_range_combobox8bf80": true,
+      "transaction_type_comboboxe7b4c": true
+    }
+  },
+  {
+    "transaction_barchartf5611": {
+      "date_range_combobox8bf80": true
+    }
+  },
+  {
+    "piechart25408": {
+      "date_range_combobox8bf80": false
+    }
+  },
+  {
+    "returned_count_value80eef": {
+      "transaction_type_comboboxe7b4c": true,
+      "status_combobox58de9": true
+    }
+  }
+]

@@ -1,0 +1,86 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ct005-tps-uf-generator
+  namespace: ct005-tps-uf-v1
+  labels:
+    app: ct005-tps-uf-generator
+spec:
+  replicas: 1
+  revisionHistoryLimit: 2
+  selector:
+    matchLabels:
+      app: ct005-tps-uf-generator
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: ct005-tps-uf-generator
+    spec:
+      containers:
+      - name: ct005-tps-uf-generator-frontend-container
+        image: 192.168.2.164:5000/ct005-tps-uf-v1:docker_tag
+        imagePullPolicy: IfNotPresent
+        ports:
+        - name: http
+          containerPort: 3000
+        env:
+          - name: NEXT_PUBLIC_API_BASE_URL
+            value: "https://tgaprod1910.toruslowcode.com/ct005/vpp/tps/v1/api"
+          - name: NEXT_PUBLIC_TENANT_CODE
+            value: "CT005"
+          - name: NEXT_PUBLIC_APPGROUPCODE
+            value: "VPP"
+          - name: NEXT_PUBLIC_APPCODE
+            value: "TPS"
+          - name: NEXT_PUBLIC_TORUS_API_URL
+            value: "https://tgaprod1910.toruslowcode.com/ct005/vpp/tps/v1/api/"
+          - name: REDIS_HOST
+            value: "192.168.2.192"
+          - name: REDIS_PORT
+            value: "32055"
+          - name: ENCRYPTIONKEY
+            value: "w9dH6b9t3JH9L4MvqIgFbq12H2nm8D9AoG7j0ZCxOrk="
+          - name: ENCRYPTIONIVLENGTH
+            value: "MTIzNDU2Nzg5MDEyMzQ1Ng=="
+          - name: ENCRYPTIONMODE
+            value: "aes-256-ctr"
+          - name: NEXT_PUBLIC_FTP_OUTPUT_HOST
+            value: "https://tdps3api.toruslowcode.com"
+          - name: NEXT_PUBLIC_BASE_PATH
+            value: "/ct005/vpp/tps/v1"
+          - name: NEXT_PUBLIC_DFS_BUCKETNAME
+            value: "torus9x-mobile-app-test"
+          - name: NEXT_PUBLIC_DFS_PATH
+            value: "ct005/vpp/tps/v1"
+          - name: AUTH_SECRET
+            value: "rX5q507gP4V0EbFS/HiyTQOZMSW255nVSg8cMYGWYBIb"
+          - name: NEXT_PUBLIC_APP_URL
+            value: "https://tgaprod1910.toruslowcode.com"
+          - name: INTERNAL_SERVICE_KEY
+            value: "torus_verified_server_credentials_call"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ct005-tps-uf-generator
+  namespace: ct005-tps-uf-v1
+  labels:
+    app: ct005-tps-uf-generator
+spec:
+  selector:
+    app: ct005-tps-uf-generator
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 3000
+    - name: https
+      protocol: TCP
+      port: 443
+      targetPort: 3000
+  type: ClusterIP
