@@ -1366,10 +1366,12 @@ const ForNotFound = (props: any) => {
   const stateCode = String(selected?.state_code ?? '');
   const venue = String(selected?.venue_name ?? '');
   const account: AccountInfo = useMemo(() => ({ accountNo, customerName, stateCode, venue }), [accountNo, customerName, stateCode, venue]);
-  const document: ApiDocument[] = [
-  {
-    id: 'affidavit',
-    name: 'Affidavit of debt',
+  const documentDatas = review_mani_group5c4b1?.value?.outputs?.missingDocuments;
+
+  /* One ApiDocument per entry in documentDatas: code -> id, name -> name. */
+  const document: ApiDocument[] = useMemo(() => (documentDatas ?? []).map((doc: any): ApiDocument => ({
+    id: String(doc?.code ?? ''),
+    name: String(doc?.name ?? ''),
     rejectRoute: 'Affidavit preparation',
     rejectReasons: [{ code: 'af-data', label: 'Name or account mismatch', keywords: ['name', 'account'] }],
     groups: [
@@ -1390,11 +1392,10 @@ const ForNotFound = (props: any) => {
         blocks: [
           { type: 'p', sentences: [{ segs: ['I reviewed the records for ', { t: 'fld', v: 'Robert A. Danvers', hl: 'name' }, '.'] }] }
         ],
-        foot: ['Affidavit of debt', 'Page 1 of 1']
+        foot: [String(doc?.name ?? ''), 'Page 1 of 1']
       }
     ]
-  }
-]
+  })), [documentDatas]);
 
 useEffect(() => {
     console.log("review_mani_group5c4b111111 ==> ", review_mani_group5c4b1);
@@ -1421,7 +1422,7 @@ useEffect(() => {
 
     documents: document ?? [],                        // ApiDocument[]: pages + check groups
     state: selected?.review_state ?? undefined,                  // saved ReviewState, if any
-  }), [selected]);
+  }), [selected, document]);
   /* ===================================================================== */
 
   /* Reviewer name from the login token (shown in "Confirmed by" / "Approved by"). */

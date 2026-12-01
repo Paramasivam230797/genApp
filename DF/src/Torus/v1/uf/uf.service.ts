@@ -1402,7 +1402,7 @@ getConfig(): FusionAuthConfig {
       }
     }
     
-    return {pageData, groupData, controlData};
+    return {pageData, groupData, controlData};  
   }
 
   async Orchestration(  

@@ -479,6 +479,8 @@ const Tableleap_transaction_list = ({ headerButtonsRenders=()=>{return<></>},hea
   const {action_btn17b7e, setaction_btn17b7e}= useContext(TotalContext) as TotalContextProps  
   const {doc_upload_btn2095e, setdoc_upload_btn2095e}= useContext(TotalContext) as TotalContextProps  
   const {review_v1Props, setreview_v1Props}= useContext(TotalContext) as TotalContextProps  
+  const {review_mani_group5c4b1, setreview_mani_group5c4b1}= useContext(TotalContext) as TotalContextProps  
+  const {review_mani_group5c4b1Props, setreview_mani_group5c4b1Props}= useContext(TotalContext) as TotalContextProps  
   //////////////
   const [goruleData,setGoruleData]=useState<any>({})
   function getValueByPath(obj: any, path: string): any {
@@ -836,6 +838,10 @@ const Tableleap_transaction_list = ({ headerButtonsRenders=()=>{return<></>},hea
         codeStates['setdoc_upload_btn'] = setdoc_upload_btn2095e,
         codeStates['review_v1'] = review_v1Props,
         codeStates['setreview_v1'] = setreview_v1Props,
+        codeStates['review_mani_group'] = review_mani_group5c4b1,
+        codeStates['setreview_mani_group'] = setreview_mani_group5c4b1,
+        codeStates['review_mani_group5c4b1'] = review_mani_group5c4b1Props,
+        codeStates['setreview_mani_group5c4b1'] = setreview_mani_group5c4b1Props,
       customCode = codeExecution(allCode,codeStates);
       return customCode;
     }
@@ -1758,6 +1764,69 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
                   }
                 ]
               }
+            },
+            {
+              "id": "decc493cb89b41f88b4535bfb40678d4.1.1.1.2",
+              "eventContext": "riseListen",
+              "value": "",
+              "type": "handlerNode",
+              "name": "copyFormData",
+              "label": "copyFormData",
+              "sequence": "1.1.1.2",
+              "children": [
+                {
+                  "id": "8ce043161255474e8f0341136925c4b1.1.1.1.2.1",
+                  "value": "",
+                  "type": "screen",
+                  "name": "review.v1|review_mani_group",
+                  "label": "review.v1|review_mani_group",
+                  "key": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:review:AFVK:v1|review_mani_group",
+                  "elementType": "group",
+                  "groupType": "group",
+                  "sequence": "1.1.1.2.1",
+                  "children": []
+                }
+              ],
+              "hlr": {
+                "params": [
+                  {
+                    "name": "parentTable",
+                    "_type": "text",
+                    "value": "",
+                    "enabled": true
+                  },
+                  {
+                    "name": "primaryKey",
+                    "_type": "text",
+                    "value": "",
+                    "enabled": true
+                  },
+                  {
+                    "name": "path",
+                    "_type": "text",
+                    "value": "",
+                    "enabled": true
+                  },
+                  {
+                    "name": "setValue",
+                    "_type": "array",
+                    "items": [
+                      {
+                        "source": "",
+                        "target": ""
+                      }
+                    ],
+                    "value": "",
+                    "enabled": true
+                  },
+                  {
+                    "name": "isFullDataBinding",
+                    "_type": "boolean",
+                    "value": false,
+                    "enabled": true
+                  }
+                ]
+              }
             }
           ],
           "hlr": {
@@ -1939,6 +2008,8 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
       skipUnlockRef.current = true
       routes.push(getRouteScreenDetails('CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:review:AFVK:v1', 'review_v1'));
 
+              // copyFormData for group
+    setreview_mani_group5c4b1({...te_eventEmitter?.data?.data});
   }
 
   // selectFirstRecord auto-selects the first row, but the bindtran mappings live in

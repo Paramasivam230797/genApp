@@ -5,6 +5,7 @@ import Image from 'next/image';
 import InspectIQ from '@/app/utils/InspectIQ.png';
 import { Tooltip } from '@/components';
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
+import ForNotFound from './view_customwidgetCodeFile';
 //////////
 
 
@@ -16,10 +17,8 @@ const CustomWidgetview_customwidget = ({encryptionFlagCompData,controlData}:any)
   const {view_customwidget59e45:view_customwidget, setview_customwidget59e45:setview_customwidget}= useContext(TotalContext) as TotalContextProps;
   
   return (
-    <div className="" style={{gridColumn: `1 / 3`,gridRow: `44 / 54`, gap:``, height: `100%`, overflow: 'auto'}} >
-      <div className='text-center text-2xl font-bold text-gray-900'>
-          No custom fileName Found
-      </div>
+    <div className="" style={{gridColumn: `1 / 25`,gridRow: `1 / 200`, gap:``, height: `100%`, overflow: 'auto'}} >
+      <ForNotFound />
         
     </div>
   )
