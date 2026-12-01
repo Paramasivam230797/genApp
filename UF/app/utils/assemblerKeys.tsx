@@ -4,14 +4,9 @@ import UOmapperData from '@/context/dfdmapperContolnames.json'
 export function getRouteScreenDetails(key: string, artfactName: string,other:string=''): string {
   let assemblerKeys: any = [
   {
-    "screenName": "customer portal",
-    "screensName": "customer_portal-v1",
-    "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:TPS:AFK:customerPortal:AFVK:v1"
-  },
-  {
-    "screenName": "agent portal",
-    "screensName": "agent_portal-v1",
-    "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:TPS:AFK:agentPortal:AFVK:v1"
+    "screenName": "oald",
+    "screensName": "oald-v1",
+    "ufKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1"
   }
 ]
 

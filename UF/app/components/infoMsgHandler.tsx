@@ -154,7 +154,7 @@ export const useInfoMsg = () => {
       const variantClasses = getVariantClasses(variant);
 
       const msgAlignment = (msg: string) => {
-        if (msg.includes("\n")) {
+        if (msg?.includes("\n")) {
           return msg
             .split("\n")
             .map((line) => `<div>${line}</div>`)

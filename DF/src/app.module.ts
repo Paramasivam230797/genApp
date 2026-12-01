@@ -12,28 +12,23 @@ import { UfModule } from './Torus/v1/uf/uf.module';
 import { TeModule } from './Torus/v1/te/te.module';
 import { ConfigService } from "@nestjs/config";
 import { ScheduleModule } from '@nestjs/schedule';
-import { DFavailableBalanceAmountModule } from './dfd/DFavailableBalanceAmount/v1/DFavailableBalanceAmount.module';    
-import { DFcardTotalQueryModule } from './dfd/DFcardTotalQuery/v1/DFcardTotalQuery.module';    
-import { DFcardSuccessQueryModule } from './dfd/DFcardSuccessQuery/v1/DFcardSuccessQuery.module';    
-import { DFcardFailedQueryModule } from './dfd/DFcardFailedQuery/v1/DFcardFailedQuery.module';    
-import { DFcardPendingQueryModule } from './dfd/DFcardPendingQuery/v1/DFcardPendingQuery.module';    
-import { DFcardReturnedQueryModule } from './dfd/DFcardReturnedQuery/v1/DFcardReturnedQuery.module';    
-import { DFdateRangeComboQueryModule } from './dfd/DFdateRangeComboQuery/v1/DFdateRangeComboQuery.module';    
-import { DFrecentTransactionsQueryModule } from './dfd/DFrecentTransactionsQuery/v1/DFrecentTransactionsQuery.module';    
-import { DFtransactionTypeComboQueryModule } from './dfd/DFtransactionTypeComboQuery/v1/DFtransactionTypeComboQuery.module';    
-import { DFprocessStatusComboQueryModule } from './dfd/DFprocessStatusComboQuery/v1/DFprocessStatusComboQuery.module';    
-import { DFcurrentDateTimeQueryModule } from './dfd/DFcurrentDateTimeQuery/v1/DFcurrentDateTimeQuery.module';    
-import { DFloginNameQueryModule } from './dfd/DFloginNameQuery/v1/DFloginNameQuery.module';    
-import { DFfromWalletCustQueryModule } from './dfd/DFfromWalletCustQuery/v1/DFfromWalletCustQuery.module';    
-import { DFcpTransactionPieChartModule } from './dfd/DFcpTransactionPieChart/v1/DFcpTransactionPieChart.module';    
-import { DFcashInAgentNameBindQueryModule } from './dfd/DFcashInAgentNameBindQuery/v1/DFcashInAgentNameBindQuery.module';    
-import { DFviewAllTranQueryModule } from './dfd/DFviewAllTranQuery/v1/DFviewAllTranQuery.module';    
-import { DFcustDetailGroupQueryModule } from './dfd/DFcustDetailGroupQuery/v1/DFcustDetailGroupQuery.module';    
-import { DFcpTransactionBarchartQueryModule } from './dfd/DFcpTransactionBarchartQuery/v1/DFcpTransactionBarchartQuery.module';    
-import { DFcashFromcustBindFunctionModule } from './dfd/DFcashFromcustBindFunction/v1/DFcashFromcustBindFunction.module';    
-import { DFcustMobileNoComboQueryModule } from './dfd/DFcustMobileNoComboQuery/v1/DFcustMobileNoComboQuery.module';    
-import { PFPconfirmPaymentProcessModule } from './pfd/PFPconfirmPaymentProcess/v1/PFPconfirmPaymentProcess.module';    
-import { PFPcashRecivedcustChargeDetailModule } from './pfd/PFPcashRecivedcustChargeDetail/v1/PFPcashRecivedcustChargeDetail.module';    
+import { ErdModule } from './erd/erd.module';
+import { CdcPrismaService } from './erd/cdc_prisma.service';
+import { DFstateCodeComboModule } from './dfd/DFstateCodeCombo/v1/DFstateCodeCombo.module';    
+import { DFdashboardListModule } from './dfd/DFdashboardList/v1/DFdashboardList.module';    
+import { DFValidationModule } from './dfd/DFValidation/v1/DFValidation.module';    
+import { DFcountyCodeComboModule } from './dfd/DFcountyCodeCombo/v1/DFcountyCodeCombo.module';    
+import { DFfilesComboModule } from './dfd/DFfilesCombo/v1/DFfilesCombo.module';    
+import { DForiginalBalanceComboModule } from './dfd/DForiginalBalanceCombo/v1/DForiginalBalanceCombo.module';    
+import { DFvenueNameComboModule } from './dfd/DFvenueNameCombo/v1/DFvenueNameCombo.module';    
+import { DFaccountTotalCountModule } from './dfd/DFaccountTotalCount/v1/DFaccountTotalCount.module';    
+import { PFPfileUploadModule } from './pfd/PFPfileUpload/v1/PFPfileUpload.module';    
+import { PFPcustomerInsertCustomerAccountUpdateCaseLogInsertModule } from './pfd/PFPcustomerInsertCustomerAccountUpdateCaseLogInsert/v1/PFPcustomerInsertCustomerAccountUpdateCaseLogInsert.module';    
+import { PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsertModule } from './pfd/PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsert/v1/PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsert.module';    
+import { PFPdocUploadModule } from './pfd/PFPdocUpload/v1/PFPdocUpload.module';    
+import { PFPdocumentsRequiredFlowModule } from './pfd/PFPdocumentsRequiredFlow/v1/PFPdocumentsRequiredFlow.module';    
+import { PFPruleEvaluationModule } from './pfd/PFPruleEvaluation/v1/PFPruleEvaluation.module';    
+import { PFPactionFlowModule } from './pfd/PFPactionFlow/v1/PFPactionFlow.module';    
 import { EncryptInterceptor } from './encryptInterceptor';
 import { DecryptInterceptor } from './decryptInterceptor';
 import { APP_INTERCEPTOR, APP_GUARD } from '@nestjs/core';
@@ -59,7 +54,7 @@ import { FusionAuthModule } from './Torus/v1/fusionauth/fusionauth.module';
       { name: 'default', ttl: 10_000, limit: 120 }
     ],
   }),
-  ScheduleModule.forRoot(),UfModule, FusionAuthModule, TeModule,EnvDataModule,DFavailableBalanceAmountModule,DFcardTotalQueryModule,DFcardSuccessQueryModule,DFcardFailedQueryModule,DFcardPendingQueryModule,DFcardReturnedQueryModule,DFdateRangeComboQueryModule,DFrecentTransactionsQueryModule,DFtransactionTypeComboQueryModule,DFprocessStatusComboQueryModule,DFcurrentDateTimeQueryModule,DFloginNameQueryModule,DFfromWalletCustQueryModule,DFcpTransactionPieChartModule,DFcashInAgentNameBindQueryModule,DFviewAllTranQueryModule,DFcustDetailGroupQueryModule,DFcpTransactionBarchartQueryModule,DFcashFromcustBindFunctionModule,DFcustMobileNoComboQueryModule,PFPconfirmPaymentProcessModule,PFPcashRecivedcustChargeDetailModule,], 
+  ScheduleModule.forRoot(),UfModule, FusionAuthModule, TeModule,EnvDataModule,DFstateCodeComboModule,DFdashboardListModule,DFValidationModule,DFcountyCodeComboModule,DFfilesComboModule,DForiginalBalanceComboModule,DFvenueNameComboModule,DFaccountTotalCountModule,PFPfileUploadModule,PFPcustomerInsertCustomerAccountUpdateCaseLogInsertModule,PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsertModule,PFPdocUploadModule,PFPdocumentsRequiredFlowModule,PFPruleEvaluationModule,PFPactionFlowModule,ErdModule,], 
   controllers: [AppController],
   providers: [AppService,CommonService,RuleService,CodeService,JwtService,JwtServices,RedisService,ConfigService,EnvData,PersistenceService,SwaggerGuard, {
       provide: APP_INTERCEPTOR,
@@ -68,7 +63,7 @@ import { FusionAuthModule } from './Torus/v1/fusionauth/fusionauth.module';
     { provide: APP_INTERCEPTOR, useClass: DecryptInterceptor },
     { provide: APP_GUARD, useClass: AuthGuard },
     { provide: APP_GUARD, useClass: ThrottlerGuard
-    }],
+    },CdcPrismaService],
 })
 export class AppModule implements NestModule {
   configure() {}

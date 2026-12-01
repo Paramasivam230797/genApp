@@ -1,0 +1,11 @@
+
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+   schemas   = ["ct006_leap"]
+}
+
+generator client {
+provider = "prisma-client-js"
+}

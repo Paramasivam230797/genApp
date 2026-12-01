@@ -12,6 +12,7 @@ import { BsThreeDots } from 'react-icons/bs'
 import { DropdownMenu } from '@/components/DropdownMenu'
 import { getCdnImage } from '../../utils/getAssets'
 import OPRTopNavSelector from './OPRTopNavSelector'
+import OPRTemplate from './OPRTemplate'
 import { twMerge } from 'tailwind-merge'
 import { useTheme } from '@/hooks/useTheme'
 import Popup from '@/components/Popup'
@@ -70,7 +71,8 @@ const TopNav = ({
   logo,
   appLogo,
   userDetails,
-  navBarItemsOrder: navBarItemsOrderProp
+  navBarItemsOrder: navBarItemsOrderProp,
+  productNavigationData,
 }: {
   navData: MenuStructure
   listMenuItems?: boolean
@@ -82,6 +84,7 @@ const TopNav = ({
   appLogo?: string
   userDetails: any
   navBarItemsOrder?: NavBarOrderItem[]
+  productNavigationData?: any
 }) => {
   const router = useRouter()
   const { token } = useGlobal()
@@ -101,10 +104,11 @@ const TopNav = ({
   const brandTextColor = useMemo(() => {
     return isLightColor(brandColor)
   } , [brandColor])
-  const menuBgColor =""
+  const menuBgColor ="#ffffff"
   const menuTextColor =""
   const menuSelectionBgColor =""
-  const menuSelectionTextColor =""
+  const menuSelectionTextColor =""  
+  const oprTemplate ="standard"
   // Always work with the 24 grid version of the saved order
   const navBarItemsOrder = useMemo(
     () => normalizeNavBarItems(navBarItemsOrderProp),
@@ -727,10 +731,16 @@ const TopNav = ({
       })}
       style={getGridStyle('opr matrix')}
     >
-      <OPRTopNavSelector
-        selectedAccessProfile={selectedAccessProfile}
-        fullView
-      />
+      {oprTemplate == "wallet" ?
+        <OPRTemplate
+            fullView
+            productNavigationData={productNavigationData}
+          /> :
+          <OPRTopNavSelector
+            selectedAccessProfile={selectedAccessProfile}
+            fullView
+          /> 
+      }
     </div>
   )
 

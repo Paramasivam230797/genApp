@@ -34,14 +34,14 @@ const ContextSelector = () => {
   const [selectedAccessProfile, setSelectedAccessProfile] = useState<string[]>(
     []
   )
-  const [navigationStyles] = useState<'vertical' | 'horizontal'>("horizontal");
+  const [navigationStyles] = useState<'vertical' | 'horizontal'>("vertical");
   const { userDetails, setUserDetails , setMatchedAccessProfileData, setLockedData } = useContext(
     TotalContext
   ) as TotalContextProps
   const tp_ps: any = getCookie('tp_ps')
   const toast = useInfoMsg()
   const basePath = getPublicEnv('NEXT_PUBLIC_BASE_PATH');
-  const appName = 'Transaction Processing Service'
+  const appName = 'LEAP'
   const [accessProfiles, setAccessProfiles] = useState<any[]>([])
   const router = useRouter()
   const [loading, setLoading] = useState(false)
@@ -57,18 +57,13 @@ const ContextSelector = () => {
   const [selectedRole, setSelectedRole] = useState<Record<string, string>>({})
   const [orgGrpData, setOrgGrpData] = useState<any>([])
   const [isPending, startTransition] = useTransition();  
-  let landingScreen:string = 'CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:TPS:AFK:customerPortal:AFVK:v1';
+  let landingScreen:string = 'CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1';
   let screenDetails: any = {
            keys:[
   {
-    "screenName": "customer portal",
-    "screensName": "customer_portal-v1",
-    "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:TPS:AFK:customerPortal:AFVK:v1"
-  },
-  {
-    "screenName": "agent portal",
-    "screensName": "agent_portal-v1",
-    "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:TPS:AFK:agentPortal:AFVK:v1"
+    "screenName": "oald",
+    "screensName": "oald-v1",
+    "ufKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1"
   }
 ]
   }
@@ -327,20 +322,15 @@ const ContextSelector = () => {
     'gridRow'?: string
   }[] = [
   {
-    "name": "app logo",
-    "gridColumn": "1/5",
+    "name": "opr matrix",
+    "gridColumn": "19/23",
+    "gridRow": "17/23",
     "gridSize": 24
   },
   {
     "name": "menu items",
-    "gridColumn": "5/15",
-    "gridRow": "1/11",
-    "gridSize": 24
-  },
-  {
-    "name": "opr matrix",
-    "gridColumn": "17/23",
-    "gridRow": "11/17",
+    "gridColumn": "2/17",
+    "gridRow": "3/17",
     "gridSize": 24
   },
   {
@@ -348,6 +338,11 @@ const ContextSelector = () => {
     "gridColumn": "23/25",
     "gridRow": "23/25",
     "gridSize": 24
+  },
+  {
+    "name": "app logo",
+    "gridSize": 24,
+    "gridRow": "1/3"
   }
 ]
 

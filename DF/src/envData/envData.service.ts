@@ -7,9 +7,9 @@ export class EnvData {
 
   private config: any = null;
   private isLoaded: boolean = false;
-  private readonly TENANT_NAME: string = 'ct005';
-  private readonly APP_GROUP_NAME: string = 'vpp';
-  private readonly APP_NAME: string = 'tps';
+  private readonly TENANT_NAME: string = 'ct006';
+  private readonly APP_GROUP_NAME: string = 'lap';
+  private readonly APP_NAME: string = 'leap';
   private readonly VERSION: string = 'v1';
 
   constructor() {

@@ -28,7 +28,7 @@ const Page = () => {
   return (
     <ForgotPassword
       logo=""  
-      appName="Transaction Processing Service"
+      appName="LEAP"
       appTenantList={appTenantList}
     />
   )

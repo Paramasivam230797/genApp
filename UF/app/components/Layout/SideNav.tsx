@@ -1,3 +1,4 @@
+
 import { usePathname, useRouter } from 'next/navigation'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { deleteAllCookies, getCookie } from '@/app/components/cookieMgment'
@@ -26,6 +27,7 @@ import { Logo } from '../Logo'
 import { AxiosService } from '@/app/components/axiosService'
 import { useGlobal } from '@/context/GlobalContext'
 import { logout } from "@/app/components/utils";
+import OPRTemplate from './OPRTemplate'
 
 /*
  * GRID CONFIG
@@ -76,7 +78,8 @@ const SideNav = ({
   navBarItemsOrder: navBarItemsOrderProp,
   logo,
   appLogo,
-  appName
+  appName,
+  productNavigationData
 }: {
   navData: MenuStructure
   mode?: 'fluid' | 'closed' | 'detached'
@@ -96,6 +99,7 @@ const SideNav = ({
   logo?: string
   appLogo?: string
   appName: string
+  productNavigationData?: any
 }) => {
   const router = useRouter()
   const tp_ps = getCookie('tp_ps')
@@ -110,7 +114,7 @@ const SideNav = ({
   const handleLogout = useCallback(() => {
     logout(token)
   }, [token])
-
+  const oprTemplate ="standard"
   // Always work with the 24 grid version of the saved order
   const navBarItemsOrder = useMemo(
     () => normalizeNavBarItems(navBarItemsOrderProp),
@@ -520,12 +524,20 @@ const SideNav = ({
       })}
       style={getGridStyle('opr matrix')}
     >
-      <OPRTopNavSelector
-        selectedAccessProfile={selectedAccessProfile}
-        className='flex-col justify-start content-start gap-2 pb-2 px-[unset] 2xl:px-4 [&>*]:h-auto [&>*]:flex-none'
-        popupPlacement='right-end'
-        fullView={fullView && !isCompact}
-      />
+      {oprTemplate == 'wallet' ?
+        <OPRTemplate
+            fullView={fullView && !isCompact}
+            productNavigationData={productNavigationData}
+            popupPlacement='bottom-start'
+            className='flex-col justify-start content-start gap-2 pb-2 px-[unset] 2xl:px-4 [&>*]:h-auto [&>*]:flex-none'
+        /> :
+        <OPRTopNavSelector
+          selectedAccessProfile={selectedAccessProfile}
+          className='flex-col justify-start content-start gap-2 pb-2 px-[unset] 2xl:px-4 [&>*]:h-auto [&>*]:flex-none'
+          popupPlacement='right-end'
+          fullView={fullView && !isCompact}
+        />
+      }
     </div>
   )
 

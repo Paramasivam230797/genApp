@@ -44,16 +44,16 @@ const LayoutDecider = ({
   const { borderColor, bgColor } : { borderColor: string; bgColor: string } = useTheme()
   const { brandColor, hoverColor, selectionColor } : { brandColor: string; hoverColor: string; selectionColor: string } = branding;
   const encryptionFlagApp: boolean = false;    
-  const encryptionDpd: string = "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:VPP:AFGK:TPS:AFK:DPD_TPS:AFVK:v1";
+  const encryptionDpd: string = "CK:CT006:FNGK:AF:FNK:CDF-DPD:CATK:LAP:AFGK:LEAP:AFK:leapDPD:AFVK:v1";
   const encryptionMethod: string = "";
   const { encAppFalg, setEncAppFalg }  = useContext(TotalContext) as TotalContextProps;
   const logo: string = ""
   const appLogo: string = ""
-  const appName: string = "Transaction Processing Service"
+  const appName: string = "LEAP"
   const toast: Function = useInfoMsg()
   const [loading, setLoading] = useState<boolean>(true)
   const [updatedNavData, setUpdatedNavData] = useState<MenuItem[]>([])
-  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT005:AFGK:VPP:AFK:TPS:AFVK:v1:bldc"
+  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT006:AFGK:LAP:AFK:LEAP:AFVK:v1:bldc"
   const [rawNavData, setRawNavData] = useState<MenuItem[] | null>(null);
   const navData: MenuItem[] = [
   {
@@ -81,25 +81,11 @@ const LayoutDecider = ({
     "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "Customer Portal",
+    "menuGroupLabel": "OALD",
     "screenDetails": [
       {
-        "name": "customer portal",
-        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:TPS:AFK:customerPortal:AFVK:v1",
-        "restrictedAccessProfile": [
-          "Agent Operator"
-        ],
-        "static": false
-      }
-    ],
-    "items": []
-  },
-  {
-    "menuGroupLabel": "Agent Portal",
-    "screenDetails": [
-      {
-        "name": "agent portal",
-        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:TPS:AFK:agentPortal:AFVK:v1",
+        "name": "oald",
+        "key": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }
@@ -390,20 +376,15 @@ const LayoutDecider = ({
     'gridSize'?: number
   }[] =[
   {
-    "name": "app logo",
-    "gridColumn": "1/5",
+    "name": "opr matrix",
+    "gridColumn": "19/23",
+    "gridRow": "17/23",
     "gridSize": 24
   },
   {
     "name": "menu items",
-    "gridColumn": "5/15",
-    "gridRow": "1/11",
-    "gridSize": 24
-  },
-  {
-    "name": "opr matrix",
-    "gridColumn": "17/23",
-    "gridRow": "11/17",
+    "gridColumn": "2/17",
+    "gridRow": "3/17",
     "gridSize": 24
   },
   {
@@ -411,6 +392,11 @@ const LayoutDecider = ({
     "gridColumn": "23/25",
     "gridRow": "23/25",
     "gridSize": 24
+  },
+  {
+    "name": "app logo",
+    "gridSize": 24,
+    "gridRow": "1/3"
   }
 ]
 
@@ -433,6 +419,7 @@ const LayoutDecider = ({
           navigationStyles={navigationStyles}
           userDetails={userDetails}
           navBarItemsOrder={navBarItemsOrder}
+          productNavigationData={navData}
         />
       </div>
       <div className='flex h-[90%] 2xl:h-[95%] flex-1'>
@@ -452,6 +439,7 @@ const LayoutDecider = ({
             appName={appName}
             logo={logo}
             appLogo={appLogo}
+            productNavigationData={navData}
           />
         </div>
         <div
