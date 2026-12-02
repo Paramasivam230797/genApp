@@ -969,7 +969,7 @@ getConfig(): FusionAuthConfig {
         }
           
         let event_response = await this.commonService.postCall(
-          'http://192.168.2.94:3010' + '/te/eventEmitter',
+          'http://192.168.2.94:3010' + '/te/eventEmitter', 
           //this.envData.getBeUrl() + '/te/eventEmitter',          
           payload,
           requestConfig,

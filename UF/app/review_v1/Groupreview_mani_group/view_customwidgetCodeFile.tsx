@@ -1,6 +1,4 @@
 
-    
-​
 'use client'
 /* =============================================================================
    OALD Review section (ported from Attorney-v7.011.html, Review view).
@@ -85,6 +83,114 @@ export interface ReviewData {
   state?: Partial<ReviewState>;                                 // saved review state from the server
 }
 export interface AccountInfo { accountNo: string; customerName: string; stateCode: string; venue: string }
+
+/* ------------------------------------------------- document checks API ---- */
+/* The Document checks panel is filled from the Document Checks API. Done for
+   the Bill of Sale only, for now; every other document keeps its own checks.
+
+   Response: { review_steps: [ { step, title, status, description,
+   transfer | bill_of_sale | source + target | entities + documentation |
+   comparison, system_suggestion } ] } — one step becomes one check. */
+
+/** Pagination key the Document Checks API is read with. */
+const DOC_CHECKS_KEY = 'CK:CT006:FNGK:AFP:FNK:DF-DST:CATK:LAP:AFGK:LEAP:AFK:activityCheckListItem:AFVK:v1:';
+
+export interface ReviewStepParty {
+  label?: string; from_entity?: string; to_entity?: string; date?: string;
+  sale_id?: string | number; account_number?: string | number; masked_account_number?: string | number;
+}
+export interface ReviewStep {
+  step?: number | string;
+  title?: string;
+  status?: string;
+  description?: string;
+  transfer?: ReviewStepParty;
+  bill_of_sale?: ReviewStepParty;
+  source?: ReviewStepParty;
+  target?: ReviewStepParty;
+  entities?: (string | { name?: string; label?: string })[];
+  documentation?: { label?: string; completed?: number | string; total?: number | string; display?: string };
+  comparison?: { source?: ReviewStepParty; target?: ReviewStepParty; match?: boolean };
+  system_suggestion?: { title?: string; message?: string };
+}
+
+/** The document the API checks are for. Only the Bill of Sale, for now. */
+const isBillOfSaleDoc = (d?: { id?: string; name?: string } | null) =>
+  !!d && (/bill\s*[-_ ]?of\s*[-_ ]?sale/i.test(String(d.name || '')) || /^(bos|bill_of_sale|billofsale)$/i.test(String(d.id || '')));
+
+const safeJson = (s: any) => { try { return JSON.parse(String(s)); } catch (e) { return null; } };
+/** review_steps can sit on the response itself or inside a pagination record. */
+function pickReviewSteps(payload: any): ReviewStep[] {
+  const seen = new Set<any>();
+  const walk = (node: any, depth: number): ReviewStep[] | null => {
+    if (!node || typeof node !== 'object' || depth > 6 || seen.has(node)) return null;
+    seen.add(node);
+    const raw = (node as any).review_steps ?? (node as any).reviewSteps ?? (node as any).document_checks ?? (node as any).documentChecks;
+    const found = typeof raw === 'string' ? safeJson(raw) : raw;
+    if (Array.isArray(found)) return found as ReviewStep[];
+    if (found && Array.isArray(found.review_steps)) return found.review_steps as ReviewStep[];
+    for (const v of Object.values(node)) {
+      const next = typeof v === 'string' && /^\s*[[{]/.test(v) ? safeJson(v) : v;
+      const hit = walk(next, depth + 1);
+      if (hit) return hit;
+    }
+    return null;
+  };
+  return walk(payload, 0) || [];
+}
+
+const txt = (v: any) => (v === null || v === undefined ? '' : String(v).trim());
+const sentence = (s: string) => s.replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/^./, c => c.toUpperCase());
+const stepEntities = (s: ReviewStep) => (Array.isArray(s?.entities) ? s.entities : [])
+  .map(e => (typeof e === 'string' ? e : txt(e?.name ?? e?.label))).filter(Boolean);
+const partyValue = (p?: ReviewStepParty) => txt(p?.masked_account_number ?? p?.account_number ?? p?.sale_id);
+
+/** One review step becomes one check in the Document checks panel. */
+function stepToCheck(step: ReviewStep, docName: string): ApiCheck {
+  const suggestion = step?.system_suggestion || {};
+  const transfer = step?.transfer, bos = step?.bill_of_sale;
+  const src = step?.comparison?.source || step?.source, tgt = step?.comparison?.target || step?.target;
+  const tone: 'ok' | 'fail' = step?.comparison && step.comparison.match === false ? 'fail' : 'ok';
+  let sys: [string, string] | undefined, dv: [string, string] | undefined, evidence: [string, string] | undefined;
+
+  if (transfer || bos) {
+    /* A transfer and the bill of sale that covers it. */
+    const chain = [txt(transfer?.from_entity), txt(transfer?.to_entity)].filter(Boolean).join(' → ');
+    sys = [txt(transfer?.label) || 'TRANSFER', [chain, txt(transfer?.date)].filter(Boolean).join(' · ') || '—'];
+    dv = [txt(bos?.label) || 'BILL OF SALE', txt(bos?.sale_id) || '—'];
+    evidence = [docName + (txt(bos?.sale_id) ? ' · ' + txt(bos?.sale_id) : ''), chain ? 'Transfer ' + chain : 'Transfer on file'];
+  } else if (step?.entities || step?.documentation) {
+    /* Every entity in the chain of title, and how many of them are documented. */
+    const names = stepEntities(step), d = step?.documentation;
+    const display = txt(d?.display) || [txt(d?.completed), txt(d?.total)].filter(Boolean).join(' of ');
+    sys = ['CHAIN OF TITLE', names.join(' → ') || '—'];
+    dv = [txt(d?.label) || 'DOCUMENTED', display || '—'];
+    evidence = ['Chain of title', names.length ? names.length + (names.length === 1 ? ' entity' : ' entities') + ' before the plaintiff' : 'Entities before the plaintiff'];
+  } else if (src || tgt) {
+    /* Two values side by side: account number, sale id, ... */
+    sys = [txt(src?.label) || 'SYSTEM', partyValue(src) || '—'];
+    dv = [txt(tgt?.label) || docName.toUpperCase(), partyValue(tgt) || '—'];
+    const both = [partyValue(src), partyValue(tgt)].filter(Boolean);
+    evidence = [sentence(txt(src?.label)) || docName, both.length === 2 ? both[0] + ' compared with ' + both[1] : 'Values compared'];
+  }
+
+  return {
+    title: txt(step?.title) || 'Document check',
+    sys, dv,
+    verdict: [tone, txt(suggestion.message) || txt(suggestion.title) || (tone === 'fail' ? 'Values do not match' : 'Checked against the document')],
+    evidence: evidence || [docName, 'Checked on the document'],
+    hint: txt(step?.description),
+    page: 1
+  };
+}
+/** The API's review_steps, in step order, as the groups of one document. */
+function stepsToGroups(steps: ReviewStep[], docName: string): ApiDocument['groups'] {
+  const checks = (Array.isArray(steps) ? steps : [])
+    .slice()
+    .sort((a, b) => (Number(a?.step) || 0) - (Number(b?.step) || 0))
+    .map(s => stepToCheck(s, docName));
+  return checks.length ? [{ group: 'Document checks', description: '', checks }] : [];
+}
 
 /* --------------------------------------------------------------- model ---- */
 interface Item {
@@ -1475,13 +1581,54 @@ const ForNotFound = (props: any) => {
   const account: AccountInfo = useMemo(() => ({ accountNo, customerName, stateCode, venue }), [accountNo, customerName, stateCode, venue]);
   const documentDatas = review_mani_group5c4b1?.value?.outputs?.missingDocuments;
 
+  /* ---- Document checks ----
+     The checks listed in the Document checks panel come from the Document
+     Checks API, read per document name and account the same way the document
+     file is. Only the Bill of Sale is wired up for now; any other document
+     keeps the checks set below. */
+  const [checkGroups, setCheckGroups] = useState<Record<string, ApiDocument['groups']>>({});
+  const reqChecks = useRef<string>('');     // the document the in-flight request is for
+  const fetchDocumentChecks = useCallback(async (docId: string, docName: string) => {
+    if (!docId || !docName || !accountNo) return;
+    const tag = docId + '|' + accountNo;
+    reqChecks.current = tag;
+    try {
+      let res: any = await AxiosService.post(
+        '/UF/pagination',
+        {
+          key: DOC_CHECKS_KEY,
+          page: 1,
+          count: 10,
+          searchFilter: { type: docName, account_no: accountNo }
+        },
+        {
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${token}`
+          }
+        }
+      );
+      if (reqChecks.current !== tag) return;          // another account was opened meanwhile
+      const groups = stepsToGroups(pickReviewSteps(res.data?.records[0]?.additional_info), docName);
+      if (groups.length) setCheckGroups(prev => ({ ...prev, [docId]: groups }));
+    } catch (err) {
+      console.error('document checks failed', docId, err);
+    }
+  }, [token, accountNo]);
+
+  useEffect(() => {
+    const bill = (documentDatas ?? []).filter((d: any) => isBillOfSaleDoc({ id: String(d?.code ?? ''), name: String(d?.name ?? '') }))[0];
+    if (bill) fetchDocumentChecks(String(bill?.code ?? ''), String(bill?.name ?? ''));
+  }, [documentDatas, fetchDocumentChecks]);
+
   /* One ApiDocument per entry in documentDatas: code -> id, name -> name. */
   const document: ApiDocument[] = useMemo(() => (documentDatas ?? []).map((doc: any): ApiDocument => ({
     id: String(doc?.code ?? ''),
     name: String(doc?.name ?? ''),
     rejectRoute: 'Affidavit preparation',
     rejectReasons: [{ code: 'af-data', label: 'Name or account mismatch', keywords: ['name', 'account'] }],
-    groups: [
+    /* The API's review steps, once they are in; the fallback until then. */
+    groups: checkGroups[String(doc?.code ?? '')] ?? [
       {
         group: 'Data points match',
         description: 'Confirm the consumer name matches.',
@@ -1502,7 +1649,7 @@ const ForNotFound = (props: any) => {
         foot: [String(doc?.name ?? ''), 'Page 1 of 1']
       }
     ]
-  })), [documentDatas]);
+  })), [documentDatas, checkGroups]);
 
 useEffect(() => {
     console.log("review_mani_group5c4b111111 ==> ", review_mani_group5c4b1);
@@ -1548,4 +1695,3 @@ useEffect(() => {
   return <ReviewView key={accountNo} data={data} account={account} reviewer={reviewer} onAction={onAction} onReload={onReload} />;
 }
 export default ForNotFound
- 
