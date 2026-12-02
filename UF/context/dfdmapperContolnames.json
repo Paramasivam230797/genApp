@@ -374,56 +374,6 @@
   "review_mani_group5c4b1": [
     "doc_url"
   ],
-  "d99d66508ce041e8874861aa2225b1a1": {
-    "source": "account_text",
-    "target": "account_text",
-    "controlName": "account_text"
-  },
-  "24f9b1dc5ba943298530a3eb4d1df7f1": {
-    "source": "account_no",
-    "target": "account_no",
-    "controlName": "account_no"
-  },
-  "0eb81f9437724277b59ed49cded6acd2": {
-    "source": "cust_name",
-    "target": "cust_name",
-    "controlName": "cust_name"
-  },
-  "0926c012466e478ba59a454866142bd0": {
-    "source": "divider",
-    "target": "divider",
-    "controlName": "divider"
-  },
-  "68a7c111672a4992b79f0e614360774d": {
-    "source": "state_code",
-    "target": "state_code",
-    "controlName": "state_code"
-  },
-  "dcadbddb7ab84a4f996b3c1d44aa8b91": {
-    "source": "venue_name",
-    "target": "venue_name",
-    "controlName": "venue_name"
-  },
-  "4c6fcda961064bd79ebf055bddb645d2": {
-    "source": "status_checks_customwidget",
-    "target": "status_checks_customwidget",
-    "controlName": "status_checks_customwidget"
-  },
-  "7d982aefabf04126a73a50496a09b85d": {
-    "source": "ready_for_attorney_review_text",
-    "target": "ready_for_attorney_review_text",
-    "controlName": "ready_for_attorney_review_text"
-  },
-  "account_detail_group5d91d": [
-    "account_text",
-    "account_no",
-    "cust_name",
-    "divider",
-    "state_code",
-    "venue_name",
-    "status_checks_customwidget",
-    "ready_for_attorney_review_text"
-  ],
   "1df9b6485a7c46b4893cb379f1adab38": {
     "source": "divider_top",
     "target": "divider_top",

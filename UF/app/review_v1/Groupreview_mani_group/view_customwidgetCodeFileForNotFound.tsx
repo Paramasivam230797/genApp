@@ -1,4 +1,3 @@
-
 'use client'
 /* =============================================================================
    OALD Review section (ported from Attorney-v7.011.html, Review view).
@@ -1560,7 +1559,7 @@ function EmptyState({ text, onRetry, danger }: { text: string; onRetry?: () => v
 }
 
 /* ---------------------------------------------------------- container ---- */
-const ForNotFound = (props: any) => {
+const CodeFileForNotFound = (props: any) => {
   const { token } = useGlobal();
   const { leap_transaction_list678d4Props } = useContext(TotalContext) as TotalContextProps;
   const {review_mani_group5c4b1, setreview_mani_group5c4b1}= useContext(TotalContext) as TotalContextProps;
@@ -1694,4 +1693,5 @@ useEffect(() => {
   if (!accountNo || !data.documents?.length) return <ReviewSkeleton />;
   return <ReviewView key={accountNo} data={data} account={account} reviewer={reviewer} onAction={onAction} onReload={onReload} />;
 }
-export default ForNotFound
+export default CodeFileForNotFound
+ 

@@ -38,10 +38,6 @@ export interface TotalContextProps {
   setreview_mani_group5c4b1: React.Dispatch<React.SetStateAction<any>>
   review_mani_group5c4b1Props: any 
   setreview_mani_group5c4b1Props: React.Dispatch<React.SetStateAction<any>>
-  account_detail_group5d91d: any 
-  setaccount_detail_group5d91d: React.Dispatch<React.SetStateAction<any>>
-  account_detail_group5d91dProps: any 
-  setaccount_detail_group5d91dProps: React.Dispatch<React.SetStateAction<any>>
   view_account_details_maingroupee853: any 
   setview_account_details_maingroupee853: React.Dispatch<React.SetStateAction<any>>
   view_account_details_maingroupee853Props: any 
@@ -202,38 +198,6 @@ export interface TotalContextProps {
   setsubmit_btnedd0d:React.Dispatch<React.SetStateAction<any>>
   submit_btnedd0dProps: any 
   setsubmit_btnedd0dProps: React.Dispatch<React.SetStateAction<any>>
-  account_text5b1a1: any,
-  setaccount_text5b1a1:React.Dispatch<React.SetStateAction<any>>
-  account_text5b1a1Props: any 
-  setaccount_text5b1a1Props: React.Dispatch<React.SetStateAction<any>>
-  account_nodf7f1: any,
-  setaccount_nodf7f1:React.Dispatch<React.SetStateAction<any>>
-  account_nodf7f1Props: any 
-  setaccount_nodf7f1Props: React.Dispatch<React.SetStateAction<any>>
-  cust_name6acd2: any,
-  setcust_name6acd2:React.Dispatch<React.SetStateAction<any>>
-  cust_name6acd2Props: any 
-  setcust_name6acd2Props: React.Dispatch<React.SetStateAction<any>>
-  divider42bd0: any,
-  setdivider42bd0:React.Dispatch<React.SetStateAction<any>>
-  divider42bd0Props: any 
-  setdivider42bd0Props: React.Dispatch<React.SetStateAction<any>>
-  state_code0774d: any,
-  setstate_code0774d:React.Dispatch<React.SetStateAction<any>>
-  state_code0774dProps: any 
-  setstate_code0774dProps: React.Dispatch<React.SetStateAction<any>>
-  venue_namea8b91: any,
-  setvenue_namea8b91:React.Dispatch<React.SetStateAction<any>>
-  venue_namea8b91Props: any 
-  setvenue_namea8b91Props: React.Dispatch<React.SetStateAction<any>>
-  status_checks_customwidget645d2: any,
-  setstatus_checks_customwidget645d2:React.Dispatch<React.SetStateAction<any>>
-  status_checks_customwidget645d2Props: any 
-  setstatus_checks_customwidget645d2Props: React.Dispatch<React.SetStateAction<any>>
-  ready_for_attorney_review_text9b85d: any,
-  setready_for_attorney_review_text9b85d:React.Dispatch<React.SetStateAction<any>>
-  ready_for_attorney_review_text9b85dProps: any 
-  setready_for_attorney_review_text9b85dProps: React.Dispatch<React.SetStateAction<any>>
   view_customwidget59e45: any,
   setview_customwidget59e45:React.Dispatch<React.SetStateAction<any>>
   view_customwidget59e45Props: any 
@@ -579,27 +543,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "doc_url",
-      ]
-      }) 
-        const [account_detail_group5d91d, setaccount_detail_group5d91d ] = React.useState<any>({}) 
-    const [account_detail_group5d91dProps, setaccount_detail_group5d91dProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "account_text",
-            "account_no",
-            "cust_name",
-            "divider",
-            "state_code",
-            "venue_name",
-            "status_checks_customwidget",
-            "ready_for_attorney_review_text",
       ]
       }) 
         const [view_account_details_maingroupee853, setview_account_details_maingroupee853 ] = React.useState<any>({}) 
@@ -1099,94 +1042,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     totalFiles: 0
     }) 
    const [submit_btnedd0dProps,setsubmit_btnedd0dProps] = React.useState<any>({}) 
-   const [account_text5b1a1,setaccount_text5b1a1] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [account_text5b1a1Props,setaccount_text5b1a1Props] = React.useState<any>({}) 
-   const [account_nodf7f1,setaccount_nodf7f1] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [account_nodf7f1Props,setaccount_nodf7f1Props] = React.useState<any>({}) 
-   const [cust_name6acd2,setcust_name6acd2] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [cust_name6acd2Props,setcust_name6acd2Props] = React.useState<any>({}) 
-   const [divider42bd0,setdivider42bd0] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [divider42bd0Props,setdivider42bd0Props] = React.useState<any>({}) 
-   const [state_code0774d,setstate_code0774d] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [state_code0774dProps,setstate_code0774dProps] = React.useState<any>({}) 
-   const [venue_namea8b91,setvenue_namea8b91] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [venue_namea8b91Props,setvenue_namea8b91Props] = React.useState<any>({}) 
-   const [status_checks_customwidget645d2,setstatus_checks_customwidget645d2] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [status_checks_customwidget645d2Props,setstatus_checks_customwidget645d2Props] = React.useState<any>({}) 
-   const [ready_for_attorney_review_text9b85d,setready_for_attorney_review_text9b85d] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [ready_for_attorney_review_text9b85dProps,setready_for_attorney_review_text9b85dProps] = React.useState<any>({}) 
    const [view_customwidget59e45,setview_customwidget59e45] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
@@ -1614,14 +1469,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        dividerdivider7e940:false,
        buttoncancel_btn8f797:false,
        buttonsubmit_btnedd0d:false,
-       textaccount_text5b1a1:false,
-       textaccount_nodf7f1:false,
-       textcust_name6acd2:false,
-       dividerdivider42bd0:false,
-       textstate_code0774d:false,
-       textvenue_namea8b91:false,
-       customwidgetstatus_checks_customwidget645d2:false,
-       textready_for_attorney_review_text9b85d:false,
        customwidgetview_customwidget59e45:false,
        dividerdivider_topdab38:false,
        textaccount_batch_identification_text562c1:false,
@@ -1665,7 +1512,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        tableleap_transaction_list678d4:false,
        groupfile_upload_main_group69914:false,
        groupreview_mani_group5c4b1:false,
-       groupaccount_detail_group5d91d:false,
        groupview_account_details_maingroupee853:false,
        groupaccount_batch_identification_groupab61d:false,
        groupvalidation_group43a27:false,
@@ -2026,78 +1872,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             trigger: false
                           }) 
     setsubmit_btnedd0d(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setaccount_text5b1a1(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setaccount_nodf7f1(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setcust_name6acd2(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setdivider42bd0(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setstate_code0774d(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setvenue_namea8b91(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setstatus_checks_customwidget645d2(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setready_for_attorney_review_text9b85d(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -2546,27 +2320,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
             "doc_url",
       ]
       }) 
-        setaccount_detail_group5d91d({}) 
-    setaccount_detail_group5d91dProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "account_text",
-            "account_no",
-            "cust_name",
-            "divider",
-            "state_code",
-            "venue_name",
-            "status_checks_customwidget",
-            "ready_for_attorney_review_text",
-      ]
-      }) 
         setview_account_details_maingroupee853({}) 
     setview_account_details_maingroupee853Props({
       validation:false,
@@ -2778,10 +2531,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setreview_mani_group5c4b1,
         review_mani_group5c4b1Props, 
         setreview_mani_group5c4b1Props,
-        account_detail_group5d91d, 
-        setaccount_detail_group5d91d,
-        account_detail_group5d91dProps, 
-        setaccount_detail_group5d91dProps,
         view_account_details_maingroupee853, 
         setview_account_details_maingroupee853,
         view_account_details_maingroupee853Props, 
@@ -2942,38 +2691,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setsubmit_btnedd0d, 
         submit_btnedd0dProps,
         setsubmit_btnedd0dProps,
-        account_text5b1a1,
-        setaccount_text5b1a1, 
-        account_text5b1a1Props,
-        setaccount_text5b1a1Props,
-        account_nodf7f1,
-        setaccount_nodf7f1, 
-        account_nodf7f1Props,
-        setaccount_nodf7f1Props,
-        cust_name6acd2,
-        setcust_name6acd2, 
-        cust_name6acd2Props,
-        setcust_name6acd2Props,
-        divider42bd0,
-        setdivider42bd0, 
-        divider42bd0Props,
-        setdivider42bd0Props,
-        state_code0774d,
-        setstate_code0774d, 
-        state_code0774dProps,
-        setstate_code0774dProps,
-        venue_namea8b91,
-        setvenue_namea8b91, 
-        venue_namea8b91Props,
-        setvenue_namea8b91Props,
-        status_checks_customwidget645d2,
-        setstatus_checks_customwidget645d2, 
-        status_checks_customwidget645d2Props,
-        setstatus_checks_customwidget645d2Props,
-        ready_for_attorney_review_text9b85d,
-        setready_for_attorney_review_text9b85d, 
-        ready_for_attorney_review_text9b85dProps,
-        setready_for_attorney_review_text9b85dProps,
         view_customwidget59e45,
         setview_customwidget59e45, 
         view_customwidget59e45Props,

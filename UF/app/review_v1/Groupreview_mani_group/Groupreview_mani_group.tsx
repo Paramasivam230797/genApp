@@ -8,7 +8,6 @@ import { useRouter } from 'next/navigation';
 import { getFilterProps,getRouteScreenDetails } from '@/app/utils/assemblerKeys';
 import { useHandleGroupArrayCopyFormData } from '@/app/utils/commonfunctions'; 
 import { CommonHeaderAndTooltip } from '@/components/CommonHeaderAndTooltip';
-import Groupaccount_detail_group  from "../Groupaccount_detail_group/Groupaccount_detail_group";
 import { Button } from '@/components/Button';
 import { Text } from '@/components/Text';
 import { Icon } from '@/components/Icon';
@@ -64,8 +63,7 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
     ],
     "allowedGroups": [
       "canvas",
-      "review_mani_group",
-      "account_detail_group"
+      "review_mani_group"
     ],
     "blockedControls": [],
     "readOnlyControls": []
@@ -76,8 +74,7 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
     ],
     "allowedGroups": [
       "canvas",
-      "review_mani_group",
-      "account_detail_group"
+      "review_mani_group"
     ],
     "blockedControls": [],
     "readOnlyControls": []
@@ -88,8 +85,7 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
     ],
     "allowedGroups": [
       "canvas",
-      "review_mani_group",
-      "account_detail_group"
+      "review_mani_group"
     ],
     "blockedControls": [],
     "readOnlyControls": []
@@ -112,8 +108,6 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
    //another screen
   const {review_mani_group5c4b1, setreview_mani_group5c4b1}= useContext(TotalContext) as TotalContextProps;
   const {review_mani_group5c4b1Props, setreview_mani_group5c4b1Props}= useContext(TotalContext) as TotalContextProps;
-  const {account_detail_group5d91d, setaccount_detail_group5d91d}= useContext(TotalContext) as TotalContextProps;
-  const {account_detail_group5d91dProps, setaccount_detail_group5d91dProps}= useContext(TotalContext) as TotalContextProps;
   const {view_customwidget59e45, setview_customwidget59e45}= useContext(TotalContext) as TotalContextProps;
   const {view_customwidget59e45Props, setview_customwidget59e45Props}= useContext(TotalContext) as TotalContextProps;
   //////////////
@@ -160,16 +154,6 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   }
     
   /////////////
-    if(orchestrationData?.data?.readableControls.includes("account_detail_group")){
-        setaccount_detail_group5d91d((pre:any)=>({...pre,isDisabled:true}));
-
-    }else
-    {
-        if(account_detail_group5d91d?.isDisabled==null)
-      {
-        setaccount_detail_group5d91d((pre:any)=>({...pre,isDisabled:false}));
-      }
-    }
     if(orchestrationData?.data?.readableControls.includes("view_customwidget")){
         setview_customwidget59e45((pre:any)=>({...pre,isDisabled:true}));
 
@@ -187,10 +171,6 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
         codeStates['setreview_mani_group'] = setreview_mani_group5c4b1,
         codeStates['review_mani_group5c4b1'] = review_mani_group5c4b1Props,
         codeStates['setreview_mani_group5c4b1'] = setreview_mani_group5c4b1Props,
-        codeStates['account_detail_group'] = account_detail_group5d91d,
-        codeStates['setaccount_detail_group'] = setaccount_detail_group5d91d,
-        codeStates['account_detail_group5d91d'] = account_detail_group5d91dProps,
-        codeStates['setaccount_detail_group5d91d'] = setaccount_detail_group5d91dProps,
         codeStates['view_customwidget'] = view_customwidget59e45,
         codeStates['setview_customwidget'] = setview_customwidget59e45,
         codeStates['view_customwidget59e45'] = view_customwidget59e45Props,
@@ -206,7 +186,6 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   // Clear any enable/disable state left over from a previous visit (e.g. tab switch)
   useEffect(() => {
     setreview_mani_group5c4b1Props((pre:any)=>({...pre, isDisabled:false, enableDisableTrigger:undefined}));
-       setaccount_detail_group5d91d((pre:any)=>({...pre,isDisabled:null}));
        setview_customwidget59e45((pre:any)=>({...pre,isDisabled:null}));
   }, []);
 
@@ -218,7 +197,6 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   if (trigger == null || trigger === stateEnableDisableTriggerRef.current) return;
 
   const disabled = review_mani_group5c4b1Props?.isDisabled === true;
-      setaccount_detail_group5d91d((pre:any)=>({...pre,isDisabled:disabled}));
       setview_customwidget59e45((pre:any)=>({...pre,isDisabled:disabled}));
 },[review_mani_group5c4b1Props?.isDisabled, review_mani_group5c4b1Props?.enableDisableTrigger])
 
@@ -259,10 +237,6 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
         codeStates['setreview_mani_group'] = setreview_mani_group5c4b1,
         codeStates['review_mani_group5c4b1'] = review_mani_group5c4b1Props,
         codeStates['setreview_mani_group5c4b1'] = setreview_mani_group5c4b1Props,
-        codeStates['account_detail_group'] = account_detail_group5d91d,
-        codeStates['setaccount_detail_group'] = setaccount_detail_group5d91d,
-        codeStates['account_detail_group5d91d'] = account_detail_group5d91dProps,
-        codeStates['setaccount_detail_group5d91d'] = setaccount_detail_group5d91dProps,
         codeStates['view_customwidget'] = view_customwidget59e45,
         codeStates['setview_customwidget'] = setview_customwidget59e45,
         codeStates['view_customwidget59e45'] = view_customwidget59e45Props,
@@ -343,22 +317,6 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
           setreview_v1((pre:any)=>({...pre,_selectedGroup_:"review_mani_group"}))
         }}
     >
-        {allowedComponent.includes("account_detail_group")  &&<Groupaccount_detail_group  
-          lockedData={lockedData} 
-          setLockedData={setLockedData} 
-          tableData={tableData}
-          setTableData={setTableData}
-          primaryTableData={primaryTableData}
-          setPrimaryTableData={setPrimaryTableData}
-          checkToAdd={checkToAdd} 
-          setCheckToAdd={setCheckToAdd}  
-          refetch={refetch}
-          setRefetch={setRefetch}
-          encryptionFlagPageData={encryptionFlagPageData}
-          paginationDetails={paginationDetails}
-          setIsProcessing={setIsProcessing}
-          groupData={groupData}
-          controlData={controlData}        />}
         {allowedControls.includes("view_customwidget") ?<CustomWidgetview_customwidget /* 59e45 */ encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
     </div>
  )

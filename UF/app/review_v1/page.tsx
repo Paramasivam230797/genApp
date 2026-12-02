@@ -43,32 +43,6 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
     "view_customwidget": {
       "show": false
     }
-  },
-  "account_detail_group": {
-    "account_text": {
-      "show": false
-    },
-    "account_no": {
-      "show": false
-    },
-    "cust_name": {
-      "show": false
-    },
-    "divider": {
-      "show": false
-    },
-    "state_code": {
-      "show": false
-    },
-    "venue_name": {
-      "show": false
-    },
-    "status_checks_customwidget": {
-      "show": false
-    },
-    "ready_for_attorney_review_text": {
-      "show": false
-    }
   }
 }
   const { token } = useGlobal();
@@ -85,9 +59,7 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
   const {review_v1, setreview_v1} = useContext(TotalContext) as TotalContextProps;
   const {review_v1Props, setreview_v1Props} = useContext(TotalContext) as TotalContextProps;
   const [checkreview_mani_group,setCheckreview_mani_group,]=useState<boolean>(false);
-  const [checkaccount_detail_group,setCheckaccount_detail_group,]=useState<boolean>(false);
   const {review_mani_group5c4b1, setreview_mani_group5c4b1} = useContext(TotalContext) as TotalContextProps;
-  const {account_detail_group5d91d, setaccount_detail_group5d91d} = useContext(TotalContext) as TotalContextProps;
   const {dfd_attachment_v1Props, setdfd_attachment_v1Props} = useContext(TotalContext) as TotalContextProps;
   const {dfd_activitychecklistitem_v1Props, setdfd_activitychecklistitem_v1Props} = useContext(TotalContext) as TotalContextProps;
   const [controlData, setControlData] = useState<any>({});
@@ -404,10 +376,6 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
             {
               setCheckreview_mani_group(true)
             }
-            if(nodes?.groupName == 'account_detail_group' && (nodes?.security== 'AA' || nodes?.security == 'ATO' || nodes?.security == 'RA'))
-            {
-              setCheckaccount_detail_group(true)
-            }
           })
           }
            }catch(err:any)
@@ -423,8 +391,6 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
           let codeStates: Record<string, any> = {}
           codeStates['review_mani_group'] = review_mani_group5c4b1;
           codeStates['setreview_mani_group'] = setreview_mani_group5c4b1;
-          codeStates['account_detail_group'] = account_detail_group5d91d;
-          codeStates['setaccount_detail_group'] = setaccount_detail_group5d91d;
           const { codeExecution } = await import("../utils/codeExecution");
           codeExecution(code,codeStates);
         }   
