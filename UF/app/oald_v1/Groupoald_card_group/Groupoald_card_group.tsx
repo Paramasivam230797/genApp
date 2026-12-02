@@ -420,7 +420,7 @@ const Groupoald_card_group = ({lockedData={},setLockedData,primaryTableData={},t
         backgroundClip: '',
         backgroundBlendMode: ''
       }}
-      className={`flex flex-col overflow-auto rounded-md  ${isDark ? 'text-white' : 'text-black'}`}
+      className={`flex flex-col overflow-auto rounded-md !bg-transparent !border-0 ${isDark ? 'text-white' : 'text-black'}`}
        onClick={(e:any)=>{e.stopPropagation()
         handleOnClick({}, 0);
           setdashboard_v1((pre:any)=>({...pre,_selectedGroup_:"oald_card_group"}))

@@ -55,7 +55,7 @@ return (
   contentAlign={"left"}
   className=""
   variant="code-3"
-  color="primary"
+  color="secondary"
 >
       {keyset("accounts ready for initial review in your states · first in, first out")}
 </Text>

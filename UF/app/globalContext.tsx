@@ -402,6 +402,10 @@ export interface TotalContextProps {
   setdocupload_v1Props: React.Dispatch<React.SetStateAction<any>>
 
 ///////// dfd
+  dfd_attachment_v1Props: any 
+  setdfd_attachment_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_activitychecklistitem_v1Props: any 
+  setdfd_activitychecklistitem_v1Props: React.Dispatch<React.SetStateAction<any>>
   dfd_statecodecombo_v1Props: any 
   setdfd_statecodecombo_v1Props: React.Dispatch<React.SetStateAction<any>>
   dfd_dashboardlist_v1Props: any 
@@ -574,7 +578,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "view_customwidget",
+            "doc_url",
       ]
       }) 
         const [account_detail_group5d91d, setaccount_detail_group5d91d ] = React.useState<any>({}) 
@@ -1722,6 +1726,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
   const [docupload_v1Props,setdocupload_v1Props] = React.useState<any>({})
 
 ///////// dfd
+  const [dfd_attachment_v1Props,setdfd_attachment_v1Props] = React.useState<any>([])
+  const [dfd_activitychecklistitem_v1Props,setdfd_activitychecklistitem_v1Props] = React.useState<any>([])
   const [dfd_statecodecombo_v1Props,setdfd_statecodecombo_v1Props] = React.useState<any>([])
   const [dfd_dashboardlist_v1Props,setdfd_dashboardlist_v1Props] = React.useState<any>([])
   const [dfd_validation_v1Props,setdfd_validation_v1Props] = React.useState<any>([])
@@ -2537,7 +2543,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "view_customwidget",
+            "doc_url",
       ]
       }) 
         setaccount_detail_group5d91d({}) 
@@ -3136,6 +3142,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         //////////
 
         ///////// dfd
+        dfd_attachment_v1Props,
+        setdfd_attachment_v1Props,
+        dfd_activitychecklistitem_v1Props,
+        setdfd_activitychecklistitem_v1Props,
         dfd_statecodecombo_v1Props,
         setdfd_statecodecombo_v1Props,
         dfd_dashboardlist_v1Props,

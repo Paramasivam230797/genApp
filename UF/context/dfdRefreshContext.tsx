@@ -133,6 +133,7 @@ export function useHandleDfdRefresh(){
     const {dfd_originalbalancecombo_v1Props,setdfd_originalbalancecombo_v1Props} = useContext(TotalContext) as TotalContextProps;
     const {dfd_filescombo_v1Props,setdfd_filescombo_v1Props} = useContext(TotalContext) as TotalContextProps;
     const {dfd_dashboardlist_v1Props,setdfd_dashboardlist_v1Props} = useContext(TotalContext) as TotalContextProps;
+    const {dfd_attachment_v1Props,setdfd_attachment_v1Props} = useContext(TotalContext) as TotalContextProps;
     const {dfd_validation_v1Props,setdfd_validation_v1Props} = useContext(TotalContext) as TotalContextProps;
     const toast=useInfoMsg();
     const { token } = useGlobal();
@@ -182,6 +183,9 @@ export function useHandleDfdRefresh(){
             }
             if("balance7ece0"==nodename){
                 dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
+            }
+            if("view_customwidget59e45"==nodename){
+                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1",setdfd_attachment_v1Props,page,count,dpdEncryption,toast,token);
             }
             if("batch_idf1f0a"==nodename){
                 dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);

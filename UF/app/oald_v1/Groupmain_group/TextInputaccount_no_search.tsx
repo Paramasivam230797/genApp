@@ -310,6 +310,7 @@ const TextInputaccount_no_search = ({lockedData,setLockedData,checkToAdd,setChec
         onBlur={handleBlur}
         itsHaveCurrency={false}
         type={dynamicStateandType.type}
+        mask={false}
         value={main_groupa2429?.account_no_search||""}
          disabled= {account_no_search212ea?.isDisabled ? true : false}
         pin='brick-brick'     

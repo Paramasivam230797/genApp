@@ -50,6 +50,8 @@ const Groupaccount_detail_group = ({lockedData={},setLockedData,primaryTableData
   let idx = "";
   let item = "";
   const { isDark, isHighContrast, bgStyle, textStyle } = useTheme();
+  const {dfd_attachment_v1Props, setdfd_attachment_v1Props} = useContext(TotalContext) as TotalContextProps;
+  const {dfd_activitychecklistitem_v1Props, setdfd_activitychecklistitem_v1Props} = useContext(TotalContext) as TotalContextProps;
   const encryptionFlagComp: boolean = encryptionFlagPageData?.flag || false;
   let encryptionDpd: string = "";
   encryptionDpd = encryptionDpd !=='' ? encryptionDpd: encryptionFlagPageData?.dpd;
@@ -61,7 +63,65 @@ const Groupaccount_detail_group = ({lockedData={},setLockedData,primaryTableData
     "method":encryptionMethod
   };
   const [showFlag, setShowFlag] = React.useState<string>("");
-  const securityData:any={};
+  const securityData:any={
+  "Advocate": {
+    "allowedControls": [
+      "account_text",
+      "account_no",
+      "cust_name",
+      "divider",
+      "state_code",
+      "venue_name",
+      "status_checks_customwidget",
+      "ready_for_attorney_review_text"
+    ],
+    "allowedGroups": [
+      "canvas",
+      "review_mani_group",
+      "account_detail_group"
+    ],
+    "blockedControls": [],
+    "readOnlyControls": []
+  },
+  "Clerk": {
+    "allowedControls": [
+      "account_text",
+      "account_no",
+      "cust_name",
+      "divider",
+      "state_code",
+      "venue_name",
+      "status_checks_customwidget",
+      "ready_for_attorney_review_text"
+    ],
+    "allowedGroups": [
+      "canvas",
+      "review_mani_group",
+      "account_detail_group"
+    ],
+    "blockedControls": [],
+    "readOnlyControls": []
+  },
+  "Manager": {
+    "allowedControls": [
+      "account_text",
+      "account_no",
+      "cust_name",
+      "divider",
+      "state_code",
+      "venue_name",
+      "status_checks_customwidget",
+      "ready_for_attorney_review_text"
+    ],
+    "allowedGroups": [
+      "canvas",
+      "review_mani_group",
+      "account_detail_group"
+    ],
+    "blockedControls": [],
+    "readOnlyControls": []
+  }
+};
   const prevRefreshRef = useRef(false);
   const handleOnloadCalledRef = useRef(false);
   const securityCheckPromiseRef = useRef<Promise<any> | null>(null);

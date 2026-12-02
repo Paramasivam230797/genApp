@@ -139,6 +139,41 @@ trs_version  String?  @db.VarChar(length: 16)
 }
 
 
+model activity_check_list_item {
+active_cli_id  BigInt @default(autoincrement())
+active_id  BigInt? 
+type  String?  @db.VarChar(length: 64)
+additional_info Json? @db.JsonB
+account_no  String?  @db.VarChar(length: 32)
+trs_created_date  DateTime? 
+trs_created_by  String?  @db.VarChar(length: 64)
+trs_modified_date  DateTime? 
+trs_modified_by  String?  @db.VarChar(length: 64)
+trs_process_id  String?  @db.VarChar(length: 64)
+trs_access_profile  String?  @db.VarChar(length: 32)
+trs_org_grp_code  String?  @db.VarChar(length: 16)
+trs_org_code  String?  @db.VarChar(length: 16)
+trs_role_grp_code  String?  @db.VarChar(length: 64)
+trs_role_code  String?  @db.VarChar(length: 64)
+trs_ps_grp_code  String?  @db.VarChar(length: 64)
+trs_ps_code  String?  @db.VarChar(length: 64)
+trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
+trs_sub_org_code  String?  @db.VarChar(length: 16)
+trs_locked_by  String?  @db.VarChar(length: 64)
+trs_locked_time  DateTime? 
+trs_tenant_id  String?  @db.VarChar(length: 16)
+trs_app_code  String?  @db.VarChar(length: 16)
+trs_product_code  String?  @db.VarChar(length: 16)
+trs_event_process_status  String?  @db.VarChar(length: 64)
+trs_event_status  String?  @db.VarChar(length: 64)
+trs_token_id  String?  @db.VarChar(length: 64)
+trs_version  String?  @db.VarChar(length: 16)
+
+@@id([active_cli_id])
+@@schema("ct006_leap")
+}
+
+
 model leap_batch {
 batch_id  BigInt @default(autoincrement())
 batch_name  String?  @db.VarChar(length: 32)

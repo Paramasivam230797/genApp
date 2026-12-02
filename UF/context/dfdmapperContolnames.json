@@ -358,12 +358,21 @@
     "submit_btn"
   ],
   "c0bd58d38e214092a099aa1908e59e45": {
-    "source": "view_customwidget",
+    "source": "doc_url",
     "target": "view_customwidget",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1|ebc0fc671a43488a9403bf13df127145|properties.doc_url",
+          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:activityCheckListItem:AFVK:v1|c11ab378bb5d4d21bb5f3dbb52eb2efd|properties.type"
+        ],
+        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:review:AFVK:v1|8ce043161255474e8f0341136925c4b1|c0bd58d38e214092a099aa1908e59e45"
+      }
+    ],
     "controlName": "view_customwidget"
   },
   "review_mani_group5c4b1": [
-    "view_customwidget"
+    "doc_url"
   ],
   "d99d66508ce041e8874861aa2225b1a1": {
     "source": "account_text",

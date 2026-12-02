@@ -354,6 +354,7 @@ const TextInputbatch_id = ({lockedData,setLockedData,checkToAdd,setCheckToAdd,re
         onBlur={handleBlur}
         itsHaveCurrency={false}
         type={dynamicStateandType.type}
+        mask={false}
         value={account_batch_identification_groupab61d?.batch_id||""}
          disabled= {batch_idf1f0a?.isDisabled ? true : false}
         pin='brick-brick'     

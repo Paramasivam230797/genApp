@@ -22,7 +22,17 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
   const { isDark, isHighContrast, bgStyle, textStyle } : { isDark: boolean; isHighContrast: boolean; bgStyle: string; textStyle: string } = useTheme();
   const [initialLoad, setInitialLoad] = useState<boolean>(false);
   const [isProcessing, setIsProcessing] = useState(false);
-  const securityData : SecurityData = {};
+  const securityData : SecurityData = {
+  "Advocate": {
+    "blockedGroups": []
+  },
+  "Clerk": {
+    "blockedGroups": []
+  },
+  "Manager": {
+    "blockedGroups": []
+  }
+};
   let code : string = "";
   const routes : AppRouterInstance = useRouter();
   const toast : Function = useInfoMsg();
@@ -78,6 +88,8 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
   const [checkaccount_detail_group,setCheckaccount_detail_group,]=useState<boolean>(false);
   const {review_mani_group5c4b1, setreview_mani_group5c4b1} = useContext(TotalContext) as TotalContextProps;
   const {account_detail_group5d91d, setaccount_detail_group5d91d} = useContext(TotalContext) as TotalContextProps;
+  const {dfd_attachment_v1Props, setdfd_attachment_v1Props} = useContext(TotalContext) as TotalContextProps;
+  const {dfd_activitychecklistitem_v1Props, setdfd_activitychecklistitem_v1Props} = useContext(TotalContext) as TotalContextProps;
   const [controlData, setControlData] = useState<any>({});
   const [groupData, setGroupData] = useState<any>({});
   const encryptionFlagPage: boolean = false|| encAppFalg.flag;
@@ -93,7 +105,227 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
   const [paginationDetails, setpaginationDetails] = useState<Record<string, any>>({});
   const [paginationData,setPaginationData]=useState<PaginationData>({count:10,page:1})
     const prevRefreshRef = useRef<any>({
+      attachment_v1:false,
+      activitychecklistitem_v1:false,
     });
+    async function attachment_v1DFD(pagination:any): Promise<void>{
+        let filterData :any[] =[];
+        let attachment_v1Body:te_refreshDto={
+          key: "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1"+":",
+          refreshFlag: "Y",
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1
+        }
+        if (encryptionFlagPage) {          
+          attachment_v1Body["dpdKey"] = encryptionDpd;
+          attachment_v1Body["method"] = encryptionMethod;
+        }
+        if(review_v1Props.length > 0){
+          for(let i=0;i< review_v1Props.length;i++){
+            if(review_v1Props[i].DFDkey == "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1"){
+              // delete review_v1Props[i].DFDkey;
+              let temp=structuredClone(review_v1Props[i])
+              delete temp?.DFDkey
+              filterData.push(temp)
+            }           
+          }
+          attachment_v1Body['filterData'] = filterData;
+        }
+        const attachment_v1Data:any=await AxiosService.post("/te/eventEmitter",attachment_v1Body,{
+          headers: {
+            Authorization: `Bearer ${token}`
+          }
+        })
+        let dstKey:string=attachment_v1Body?.key || ""
+        dstKey=dstKey.replace(":AFC:",":AFCP:").replace(":AF:",":AFP:").replace(":DF-DFD:",":DF-DST:");
+        if(attachment_v1Data?.data?.dataset === 'Bulk Data Processing'){
+          if(filterData.length>0){
+            const api_paginationBody: api_paginationDto = {
+          key: dstKey,
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1,
+          filterData:filterData
+        }
+        // if(encryptionFlagCont) {
+        // api_paginationBody["dpdKey"] = encryptionDpd
+        // api_paginationBody["method"] = encryptionMethod
+        // }
+        const api_paginationData:any = await AxiosService.post(
+          '/UF/pagination',
+          api_paginationBody,
+          {
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${token}`
+            }
+          }
+        )
+        if (api_paginationData?.data?.error == true) {
+          toast(api_paginationData?.data?.errorDetails?.message, 'danger')
+          return
+        }
+        setdfd_attachment_v1Props(api_paginationData?.data?.records || []);
+      }else{
+          setdfd_attachment_v1Props({ hasLogicCenter: false, dstKey: dstKey })
+      }
+      }else if (attachment_v1Data?.data?.dataset) {
+           setdfd_attachment_v1Props(
+              Array.isArray(attachment_v1Data?.data?.dataset?.data)
+                 ? attachment_v1Data?.data.dataset.data.map((obj: any) =>
+                  Object.fromEntries(
+                    Object.entries(obj || {}).map(([key, value]) => [
+                      key.toLowerCase(),
+                      value
+                    ])
+                  )
+                )
+              : []
+          );   
+        }else{
+         //////////////
+        
+
+        const api_paginationBody: api_paginationDto = {
+          key: dstKey,
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1
+        }
+        // if(encryptionFlagCont) {
+        // api_paginationBody["dpdKey"] = encryptionDpd
+        // api_paginationBody["method"] = encryptionMethod
+        // }
+        const api_paginationData:any = await AxiosService.post(
+          '/UF/pagination',
+          api_paginationBody,
+          {
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${token}`
+            }
+          }
+        )
+        if (api_paginationData?.data?.error == true) {
+          toast(api_paginationData?.data?.errorDetails?.message, 'danger')
+          return
+        }
+        setdfd_attachment_v1Props(api_paginationData?.data?.records || []);
+        }
+      }
+  useEffect(()=>{
+    if (prevRefreshRef?.current?.attachment_v1) {
+      attachment_v1DFD(paginationData)
+    }else 
+      prevRefreshRef.current.attachment_v1= true
+  },[refetch?.attachment_v1])
+    async function activitychecklistitem_v1DFD(pagination:any): Promise<void>{
+        let filterData :any[] =[];
+        let activitychecklistitem_v1Body:te_refreshDto={
+          key: "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:activityCheckListItem:AFVK:v1"+":",
+          refreshFlag: "Y",
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1
+        }
+        if (encryptionFlagPage) {          
+          activitychecklistitem_v1Body["dpdKey"] = encryptionDpd;
+          activitychecklistitem_v1Body["method"] = encryptionMethod;
+        }
+        if(review_v1Props.length > 0){
+          for(let i=0;i< review_v1Props.length;i++){
+            if(review_v1Props[i].DFDkey == "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:activityCheckListItem:AFVK:v1"){
+              // delete review_v1Props[i].DFDkey;
+              let temp=structuredClone(review_v1Props[i])
+              delete temp?.DFDkey
+              filterData.push(temp)
+            }           
+          }
+          activitychecklistitem_v1Body['filterData'] = filterData;
+        }
+        const activitychecklistitem_v1Data:any=await AxiosService.post("/te/eventEmitter",activitychecklistitem_v1Body,{
+          headers: {
+            Authorization: `Bearer ${token}`
+          }
+        })
+        let dstKey:string=activitychecklistitem_v1Body?.key || ""
+        dstKey=dstKey.replace(":AFC:",":AFCP:").replace(":AF:",":AFP:").replace(":DF-DFD:",":DF-DST:");
+        if(activitychecklistitem_v1Data?.data?.dataset === 'Bulk Data Processing'){
+          if(filterData.length>0){
+            const api_paginationBody: api_paginationDto = {
+          key: dstKey,
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1,
+          filterData:filterData
+        }
+        // if(encryptionFlagCont) {
+        // api_paginationBody["dpdKey"] = encryptionDpd
+        // api_paginationBody["method"] = encryptionMethod
+        // }
+        const api_paginationData:any = await AxiosService.post(
+          '/UF/pagination',
+          api_paginationBody,
+          {
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${token}`
+            }
+          }
+        )
+        if (api_paginationData?.data?.error == true) {
+          toast(api_paginationData?.data?.errorDetails?.message, 'danger')
+          return
+        }
+        setdfd_activitychecklistitem_v1Props(api_paginationData?.data?.records || []);
+      }else{
+          setdfd_activitychecklistitem_v1Props({ hasLogicCenter: false, dstKey: dstKey })
+      }
+      }else if (activitychecklistitem_v1Data?.data?.dataset) {
+           setdfd_activitychecklistitem_v1Props(
+              Array.isArray(activitychecklistitem_v1Data?.data?.dataset?.data)
+                 ? activitychecklistitem_v1Data?.data.dataset.data.map((obj: any) =>
+                  Object.fromEntries(
+                    Object.entries(obj || {}).map(([key, value]) => [
+                      key.toLowerCase(),
+                      value
+                    ])
+                  )
+                )
+              : []
+          );   
+        }else{
+         //////////////
+        
+
+        const api_paginationBody: api_paginationDto = {
+          key: dstKey,
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1
+        }
+        // if(encryptionFlagCont) {
+        // api_paginationBody["dpdKey"] = encryptionDpd
+        // api_paginationBody["method"] = encryptionMethod
+        // }
+        const api_paginationData:any = await AxiosService.post(
+          '/UF/pagination',
+          api_paginationBody,
+          {
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${token}`
+            }
+          }
+        )
+        if (api_paginationData?.data?.error == true) {
+          toast(api_paginationData?.data?.errorDetails?.message, 'danger')
+          return
+        }
+        setdfd_activitychecklistitem_v1Props(api_paginationData?.data?.records || []);
+        }
+      }
+  useEffect(()=>{
+    if (prevRefreshRef?.current?.activitychecklistitem_v1) {
+      activitychecklistitem_v1DFD(paginationData)
+    }else 
+      prevRefreshRef.current.activitychecklistitem_v1= true
+  },[refetch?.activitychecklistitem_v1])
   const handleArtfactRule=async(rule:any,data:any={},allRuleData:any)=>{
     const { getAftfactLevelRule } = await import("../utils/evaluateDecisionTable");
     let result :any =await getAftfactLevelRule(rule,data,allRuleData)
@@ -164,6 +396,8 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
           setAccessProfile([user]);
         }
         try{
+    await attachment_v1DFD(pagination)
+    await activitychecklistitem_v1DFD(pagination)
           if (security == 'AA' || security == 'RA') {
           allowedGroup.map((nodes:AllowedGroupNode)=>{
             if(nodes?.groupName == 'review_mani_group' && (nodes?.security== 'AA' || nodes?.security == 'ATO' || nodes?.security == 'RA'))

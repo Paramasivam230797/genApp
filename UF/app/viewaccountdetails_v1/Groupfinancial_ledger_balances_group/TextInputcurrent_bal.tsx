@@ -342,6 +342,7 @@ const TextInputcurrent_bal = ({lockedData,setLockedData,checkToAdd,setCheckToAdd
         onBlur={handleBlur}
         itsHaveCurrency={false}
         type={dynamicStateandType.type}
+        mask={false}
         value={financial_ledger_balances_group3ab6e?.current_date_balance||""}
          disabled= {current_balfe72d?.isDisabled ? true : false}
         pin='brick-brick'     

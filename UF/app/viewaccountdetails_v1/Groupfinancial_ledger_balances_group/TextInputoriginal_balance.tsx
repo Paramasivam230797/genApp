@@ -342,6 +342,7 @@ const TextInputoriginal_balance = ({lockedData,setLockedData,checkToAdd,setCheck
         onBlur={handleBlur}
         itsHaveCurrency={false}
         type={dynamicStateandType.type}
+        mask={false}
         value={financial_ledger_balances_group3ab6e?.original_balance||""}
          disabled= {original_balance8c568?.isDisabled ? true : false}
         pin='brick-brick'     

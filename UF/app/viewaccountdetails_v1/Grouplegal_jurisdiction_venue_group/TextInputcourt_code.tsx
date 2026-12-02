@@ -342,6 +342,7 @@ const TextInputcourt_code = ({lockedData,setLockedData,checkToAdd,setCheckToAdd,
         onBlur={handleBlur}
         itsHaveCurrency={false}
         type={dynamicStateandType.type}
+        mask={false}
         value={legal_jurisdiction_venue_group9cf8a?.venue_name||""}
          disabled= {court_code02ae6?.isDisabled ? true : false}
         pin='brick-brick'     

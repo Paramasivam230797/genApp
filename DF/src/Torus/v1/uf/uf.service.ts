@@ -1402,7 +1402,7 @@ getConfig(): FusionAuthConfig {
       }
     }
     
-    return {pageData, groupData, controlData};  
+    return {pageData, groupData, controlData};
   }
 
   async Orchestration(  
@@ -4441,6 +4441,7 @@ getConfig(): FusionAuthConfig {
           dap: profile?.dap ?? undefined,
           combinations,
           orgGrp: profile.orgGrp,
+          landingScreen: profile?.landingScreen
         };
       });
     } catch (error) {
@@ -4461,7 +4462,8 @@ getConfig(): FusionAuthConfig {
         users_cnt as "no.ofusers" ,
         trs_created_date::text as "createdOn" ,
         role_unique_id as "roleUniqueId" ,
-        assigned_keys as "assignedKeys"
+        assigned_keys as "assignedKeys",
+        landing_screen as "landingScreen"
         from 
         ${schemaName}.tam_opr_access_profile 
         where 
@@ -5074,7 +5076,8 @@ getConfig(): FusionAuthConfig {
           users_cnt AS "no.ofusers",
           trs_created_date::text AS "createdOn",
           role_unique_id AS "roleUniqueId",
-          assigned_keys AS "assignedKeys"
+          assigned_keys AS "assignedKeys",
+          landing_screen As "landingScreen"
         FROM ${schemaName}.tam_opr_access_profile
         WHERE tenant_code = $1
           AND ag_code = $2
@@ -5199,6 +5202,7 @@ getConfig(): FusionAuthConfig {
         loggedInUser.accessProfile.length >= 2
       ) {
         let redirectToORPSelector = true;
+        let filteredCombination
 
         if (oprTemplate == 'wallet') {
           const accessProfileList = await getAccessProfileList();
@@ -5207,7 +5211,7 @@ getConfig(): FusionAuthConfig {
             loggedInUser.accessProfile.includes(item.accessProfile),
           );
 
-          const filteredCombination = await this.transformToCombinations(
+          filteredCombination = await this.transformToCombinations(
             filteredAccessprofile,
           );
 
@@ -5250,6 +5254,7 @@ getConfig(): FusionAuthConfig {
           authorized: true,
           email: loggedInUser.email,
           redirectToORPSelector,
+          landingScreen: filteredCombination?.[0]?.landingScreen
         };
       }
 
@@ -5268,6 +5273,7 @@ getConfig(): FusionAuthConfig {
 
       let orpAccessObj: any = {};
       let redirectToORPSelector = true;
+      let filteredCombination;
 
       // Automatically select a single access-profile combination.
       if (
@@ -5278,7 +5284,7 @@ getConfig(): FusionAuthConfig {
           loggedInUser.accessProfile.includes(item.accessProfile),
         );
 
-        const filteredCombination = await this.transformToCombinations(
+        filteredCombination = await this.transformToCombinations(
           filteredAccessprofile,
         );
 
@@ -5348,6 +5354,7 @@ getConfig(): FusionAuthConfig {
         authorized: true,
         email: loggedInUser.email,
         redirectToORPSelector,
+        landingScreen: redirectToORPSelector ? null : filteredCombination?.[0]?.landingScreen
       };
     }
 

@@ -94,11 +94,19 @@ export const useInfoMsg = () => {
       type: ToastType,
       autoClose: boolean = true,
       variant?: TextVariant
-    ) => {
+    ): Promise<void> => {
+      // Resolves when the toast(s) close, so callers can `await toast(...)`
+      // to run the next steps only after the message is gone.
       if (Array.isArray(message)) {
-        message.forEach((msg) => showToast(msg, type, autoClose, variant));
-        return;
+        return Promise.all(
+          message.map((msg) => showToast(msg, type, autoClose, variant))
+        ).then(() => undefined);
       }
+
+      let resolveClosed: () => void = () => {};
+      const closed = new Promise<void>((resolve) => {
+        resolveClosed = resolve;
+      });
 
       // Create toast container if it doesn't exist
       let container = document.getElementById("toast-container");
@@ -198,6 +206,7 @@ export const useInfoMsg = () => {
         }
 
         timeoutId = setTimeout(() => {
+          console.log("[toast] auto-close timer fired"); // TEMP debug
           removeToast();
         }, 5000);
       };
@@ -209,14 +218,30 @@ export const useInfoMsg = () => {
         }
       };
 
+      // Pause only when the user actually moves the mouse over the toast.
+      // `mouseenter` also fires when the toast slides in under a still cursor
+      // (e.g. the user just clicked a button in the bottom-right corner), which
+      // paused the timer forever and the toast never auto-closed.
+      let isPaused = false;
+      const pauseOnHover = (e: MouseEvent) => {
+        if (isPaused || (e.movementX === 0 && e.movementY === 0)) return;
+        isPaused = true;
+        stopTimer();
+      };
+      const resumeOnLeave = () => {
+        if (!isPaused) return;
+        isPaused = false;
+        startTimer();
+      };
+
       const removeToast = () => {
         if (isRemoving) return;
         isRemoving = true;
 
         stopTimer();
 
-        toast.removeEventListener("mouseenter", stopTimer);
-        toast.removeEventListener("mouseleave", startTimer);
+        toast.removeEventListener("mousemove", pauseOnHover);
+        toast.removeEventListener("mouseleave", resumeOnLeave);
         closeBtn?.removeEventListener("click", removeToast);
 
         toast.style.animation = "slideOutRight 0.3s ease-out";
@@ -227,6 +252,9 @@ export const useInfoMsg = () => {
           if (container && container.children.length === 0) {
             container.remove();
           }
+
+          console.log("[toast] closed, resolving promise"); // TEMP debug
+          resolveClosed();
         }, 300);
       };
 
@@ -236,12 +264,14 @@ export const useInfoMsg = () => {
         // Start initial timer
         startTimer();
 
-        // Pause timer while hovering
-        toast.addEventListener("mouseenter", stopTimer);
+        // Pause timer while the user hovers over the toast
+        toast.addEventListener("mousemove", pauseOnHover);
 
         // Restart full 5-second timer after leaving
-        toast.addEventListener("mouseleave", startTimer);
+        toast.addEventListener("mouseleave", resumeOnLeave);
       }
+
+      return closed;
     },
     []
   );

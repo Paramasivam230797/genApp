@@ -255,14 +255,14 @@ const ContextSelector = () => {
     }
     setLoading(true)
     try {
+      const accessProfileObj = accessProfiles.find(
+        item => item.accessProfile === selectedAccessProfile[0]
+      )
      const res = await axios.post(`${basePath}/next-api/auth/get-access-token`, 
         {
           selectedCombination: selectedCombo,
           selectedAccessProfile: selectedAccessProfile[0],
-          dap:
-            accessProfiles.find(
-              item => item.accessProfile === selectedAccessProfile[0]
-            )?.dap ?? undefined,
+          dap: accessProfileObj?.dap ?? undefined,
           ufClientType: 'UFW'
         }
 )
@@ -278,7 +278,18 @@ const ContextSelector = () => {
         )
         setMatchedAccessProfileData({})
         startTransition(() => {
-          router.push(landingScreen)
+          if (accessProfileObj?.landingScreen?.webScreen) {
+            screenDetails.forEach((screen: any) => {
+              if (accessProfileObj?.landingScreen?.webScreen === screen.ufKey) {
+                landingScreen = screen.screensName
+              }
+            })
+            landingScreen =
+              landingScreen.split('-')[0] + '_' + landingScreen.split('-').at(-1)
+            router.push(landingScreen)
+          } else {
+            router.push(landingScreen)
+          }
         })
         router.refresh()
         // here we have to set the default authentication route

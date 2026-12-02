@@ -354,6 +354,7 @@ const TextInputaccount_no = ({lockedData,setLockedData,checkToAdd,setCheckToAdd,
         onBlur={handleBlur}
         itsHaveCurrency={false}
         type={dynamicStateandType.type}
+        mask={false}
         value={account_batch_identification_groupab61d?.account_no||""}
          disabled= {account_no272dc?.isDisabled ? true : false}
         pin='brick-brick'     

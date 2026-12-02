@@ -354,6 +354,7 @@ const TextInputcust_ssn = ({lockedData,setLockedData,checkToAdd,setCheckToAdd,re
         onBlur={handleBlur}
         itsHaveCurrency={false}
         type={dynamicStateandType.type}
+        mask={false}
         value={account_batch_identification_groupab61d?.cust_ssn||""}
          disabled= {cust_ssn73570?.isDisabled ? true : false}
         pin='brick-brick'     

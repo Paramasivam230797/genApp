@@ -1202,7 +1202,7 @@ const Buttonsubmit_btn = ({ lockedData, setLockedData, tableData, setTableData, 
     ///////////////////////
 
     //infoMsg
-    toast('Data Update successfully', 'success',true,'');
+    await toast('Data Update successfully', 'success',true,'');
     // refreshElement
     //riseListen
     // for group

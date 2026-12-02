@@ -1202,7 +1202,7 @@ const Buttonupdate_account_number = ({ lockedData, setLockedData, tableData, set
     ///////////////////////
 
     //infoMsg
-    toast('Data Usuccessfully', 'success',true,'');
+    await toast('Data Usuccessfully', 'success',true,'');
     // refreshElement
     //riseListen
     // for group

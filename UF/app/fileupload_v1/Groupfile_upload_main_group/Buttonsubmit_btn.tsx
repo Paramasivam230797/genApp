@@ -1097,7 +1097,7 @@ const Buttonsubmit_btn = ({ lockedData, setLockedData, tableData, setTableData, 
     ///////////////////////
 
     //infoMsg
-    toast('Document Uploaded successfully', 'success',true,'');
+    await toast('Document Uploaded successfully', 'success',true,'');
     // closeHandler   
     eventBus.emit('closeModal', 'fileupload');
     // refreshElement

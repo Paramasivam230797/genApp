@@ -14,6 +14,8 @@ import { ConfigService } from "@nestjs/config";
 import { ScheduleModule } from '@nestjs/schedule';
 import { ErdModule } from './erd/erd.module';
 import { CdcPrismaService } from './erd/cdc_prisma.service';
+import { DFattachmentModule } from './dfd/DFattachment/v1/DFattachment.module';    
+import { DFactivityCheckListItemModule } from './dfd/DFactivityCheckListItem/v1/DFactivityCheckListItem.module';    
 import { DFstateCodeComboModule } from './dfd/DFstateCodeCombo/v1/DFstateCodeCombo.module';    
 import { DFdashboardListModule } from './dfd/DFdashboardList/v1/DFdashboardList.module';    
 import { DFValidationModule } from './dfd/DFValidation/v1/DFValidation.module';    
@@ -54,7 +56,7 @@ import { FusionAuthModule } from './Torus/v1/fusionauth/fusionauth.module';
       { name: 'default', ttl: 10_000, limit: 120 }
     ],
   }),
-  ScheduleModule.forRoot(),UfModule, FusionAuthModule, TeModule,EnvDataModule,DFstateCodeComboModule,DFdashboardListModule,DFValidationModule,DFcountyCodeComboModule,DFfilesComboModule,DForiginalBalanceComboModule,DFvenueNameComboModule,DFaccountTotalCountModule,PFPfileUploadModule,PFPcustomerInsertCustomerAccountUpdateCaseLogInsertModule,PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsertModule,PFPdocUploadModule,PFPdocumentsRequiredFlowModule,PFPruleEvaluationModule,PFPactionFlowModule,ErdModule,], 
+  ScheduleModule.forRoot(),UfModule, FusionAuthModule, TeModule,EnvDataModule,DFattachmentModule,DFactivityCheckListItemModule,DFstateCodeComboModule,DFdashboardListModule,DFValidationModule,DFcountyCodeComboModule,DFfilesComboModule,DForiginalBalanceComboModule,DFvenueNameComboModule,DFaccountTotalCountModule,PFPfileUploadModule,PFPcustomerInsertCustomerAccountUpdateCaseLogInsertModule,PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsertModule,PFPdocUploadModule,PFPdocumentsRequiredFlowModule,PFPruleEvaluationModule,PFPactionFlowModule,ErdModule,], 
   controllers: [AppController],
   providers: [AppService,CommonService,RuleService,CodeService,JwtService,JwtServices,RedisService,ConfigService,EnvData,PersistenceService,SwaggerGuard, {
       provide: APP_INTERCEPTOR,

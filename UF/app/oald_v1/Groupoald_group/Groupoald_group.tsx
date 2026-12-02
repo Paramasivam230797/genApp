@@ -365,7 +365,7 @@ const Groupoald_group = ({lockedData={},setLockedData,primaryTableData={},tableD
         backgroundClip: '',
         backgroundBlendMode: ''
       }}
-      className={`flex flex-col overflow-auto rounded-md p-5 !border-l-4 !border-[#0d3a61] !rounded-lg !border-t-2 !border-t-gray-200 !border-b-2 !border-b-gray-200 !border-r-2 !border-r-gray-200 ${isDark ? 'text-white' : 'text-black'}`}
+      className={`flex flex-col overflow-auto rounded-md relative p-5 !border-l-4 !border-[#0d3a61] !rounded-lg !border-t-2 !border-t-gray-200 !border-b-2 !border-b-gray-200 !border-r-2 !border-r-gray-200 absolute bg-gradient-to-l from-sky-50/80 to-transparent ${isDark ? 'text-white' : 'text-black'}`}
        onClick={(e:any)=>{e.stopPropagation()
         handleOnClick({}, 0);
           setdashboard_v1((pre:any)=>({...pre,_selectedGroup_:"oald_group"}))

@@ -519,7 +519,7 @@ const SideNav = ({
   const oprMatrixSection = (
     <div
       className={clsx('px-0 col-span-full flex flex-col justify-start overflow-x-hidden [&>*]:h-auto [&>*]:flex-none', {
-        hidden: !tp_ps,
+        hidden: !tp_ps && oprTemplate !== "wallet",
         '': fullView
       })}
       style={getGridStyle('opr matrix')}

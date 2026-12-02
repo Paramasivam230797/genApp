@@ -517,6 +517,7 @@ export class DynamicFlowService {
                         let filterParams = customConfigPro?.request?.value?.filterParams?.items;                        
                         let nodeVersion = customConfig?.nodeVersion;
                         let rollback = customConfigPro?.enableRollback?.value
+                        let allowNullToPayload = customConfigPro?.allowNullToPayload?.value
                         if(rollback){
                             rquery = customConfigPro?.enableRollback?.subSelection._true?.manualQuery?.value
                             rapikey = customConfigPro?.enableRollback?.subSelection._true?.apiKey?.value
@@ -712,7 +713,7 @@ export class DynamicFlowService {
                                     }                                   
                                 }
                                 else {
-                                    let mappedData = await this.mapEdgeValuesToParams(pfdto, currentNodeEdge, inputparam, processedKey, upId, collectionName,  parameter, codeObj, pfo, childtable, {referenceKey,sourceStatus,SessionToken})
+                                    let mappedData = await this.mapEdgeValuesToParams(pfdto, currentNodeEdge, inputparam, processedKey, upId, collectionName,  parameter, codeObj, pfo, childtable, {referenceKey,sourceStatus,SessionToken},allowNullToPayload)
                                     childInsertArr = mappedData.childInsertArr
                                     tempQryVal = mappedData.tempQryVal
                                     textobj = mappedData.textobj
@@ -8038,7 +8039,7 @@ private getTransport(emailConfig) {
         return { mapObj, tempQryVal }
     }     
     
-     ​async mapEdgeValuesToParams(pfdto: any, currentNodeEdge: any, inputparam: any, processedKey: string, upId: string, collectionName: string,  parameter: any, codeObj: any, pfo: any, childtable?, defaultValues?): Promise<any> {
+     ​async mapEdgeValuesToParams(pfdto: any, currentNodeEdge: any, inputparam: any, processedKey: string, upId: string, collectionName: string,  parameter: any, codeObj: any, pfo: any, childtable?, defaultValues?,allowNullToPayload?): Promise<any> {
         try {
             let childInsertArr = []
             
@@ -8264,8 +8265,11 @@ private getTransport(emailConfig) {
                                                             if(sourceFilteredVal.includes('.')){
                                                                 let srcFilArr = sourceFilteredVal.split('.')
                                                                 objVal = srcFilArr[srcFilArr.length-1]
-                                                            }  
-                                                            if(srcData || (targetType == 'boolean' && (srcData == true || srcData == false))){
+                                                            } 
+                                                            if(allowNullToPayload && !srcData)
+                                                                srcData = null
+
+                                                            if(srcData || (targetType == 'boolean' && (srcData == true || srcData == false)) || allowNullToPayload){
                                                                 if ((targetType === 'number' || targetType ==='integer') && typeof srcData === 'string') {
                                                                     let num = Number(srcData)
                                                                     if (!Number.isNaN(num)) {
@@ -8285,7 +8289,7 @@ private getTransport(emailConfig) {
                                                                     }
                                                                     else if(targetType == 'object' && ['string','number','boolean','date','integer','array'].includes(typeof srcData)){
                                                                         _.set(mapObj, targetFilteredVal, {[objVal]:srcData});
-                                                                    }else if(['string','number','boolean','date','integer','array'].includes(targetType) && (typeof srcData != 'object' || Array.isArray(srcData) && srcData?.length>0)){
+                                                                    }else if(['string','number','boolean','date','integer','array'].includes(targetType) && (typeof srcData != 'object' || Array.isArray(srcData) && srcData?.length>0) || allowNullToPayload){
                                                                         _.set(mapObj, targetFilteredVal, srcData);
                                                                     }
                                                                     else{
@@ -8356,7 +8360,9 @@ private getTransport(emailConfig) {
                                                         let srcFilArr = sourceFilteredVal.split('.')
                                                         objVal = srcFilArr[srcFilArr.length-1]
                                                     }
-                                                    if(srcData || (targetType == 'boolean' && (srcData == true || srcData == false))){
+                                                    if(allowNullToPayload && !srcData)
+                                                        srcData = null
+                                                    if(srcData || (targetType == 'boolean' && (srcData == true || srcData == false)) || allowNullToPayload){
                                                         if ((targetType === 'number' || targetType ==='integer') && typeof srcData === 'string') {
                                                             let num = Number(srcData)
                                                             if (!Number.isNaN(num)) {
@@ -8375,7 +8381,7 @@ private getTransport(emailConfig) {
                                                             }
                                                             else if(targetType == 'object' && ['string','number','boolean','date','integer','array'].includes(typeof srcData)){
                                                                _.set(mapObj, targetVal, {[objVal]:srcData});
-                                                            }else if(['string','number','boolean','date','integer','array'].includes(targetType) && (typeof srcData != 'object' || Array.isArray(srcData) && srcData?.length>0)){
+                                                            }else if(['string','number','boolean','date','integer','array'].includes(targetType) && (typeof srcData != 'object' || Array.isArray(srcData) && srcData?.length>0) || allowNullToPayload){
                                                                 _.set(mapObj, targetVal, srcData);
                                                             }
                                                             else{

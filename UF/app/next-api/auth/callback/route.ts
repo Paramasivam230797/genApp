@@ -97,7 +97,7 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ error: errBody?.message ?? 'Authentication with Torus failed' }, { status: torusRes.status ?? 500 })
     }
 
-    const { token, redirectToORPSelector } = await torusRes.json()
+    const { token, redirectToORPSelector, landingScreen: routeScreen } = await torusRes.json()
 
     let screenName:string = 'CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1';
     let screenDetails: any = {
@@ -116,12 +116,23 @@ export async function GET(request: NextRequest) {
     } else if (screenName === 'Logs Screen') {
       screenName = 'logs'
     } else {
-      screenDetails.forEach((screen: any) => {
-        if (screenName === screen.ufKey) {
-          screenName = screen.screensName
-        }
-      })
-      screenName = screenName.split('-')[0] + '_' + screenName.split('-').at(-1)
+      let screen = screenDetails.find(
+        (item: any) => item.ufKey === routeScreen?.webScreen
+      );
+
+      if (!screen) {
+        screen = screenDetails.find(
+          (item: any) => item.ufKey === screenName
+        );
+      }
+
+      if (screen) {
+        screenName = screen.screensName;
+      }
+
+      const parts = screenName.split('-');
+
+      screenName = parts[0] + '_' + parts[parts.length - 1];
     }
     const landingScreen = `/${screenName}`
 

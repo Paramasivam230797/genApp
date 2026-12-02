@@ -1,4 +1,6 @@
 
+    
+​
 'use client'
 /* =============================================================================
    OALD Review section (ported from Attorney-v7.011.html, Review view).
@@ -15,6 +17,7 @@ import React, { createContext, useCallback, useContext, useEffect, useId, useLay
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
 import { useGlobal } from '@/context/GlobalContext';
 import decodeToken from '@/app/components/decodeToken';
+import { AxiosService } from '@/app/components/axiosService';
 
 
 /* useLayoutEffect on the client, useEffect during server rendering. */
@@ -389,6 +392,29 @@ function Paper({ doc, page, p }: { doc: string; page: number; p: DocPage }) {
 function Documents({ m }: { m: Model }) {
   return <>{m.docOrder.map(d => (m.docs[d].pages || []).map((p, i) => <Paper key={d + '-' + i} doc={d} page={i + 1} p={p} />))}</>;
 }
+/* The real document, served from the url the attachment API returned.
+   Images render inline; PDFs and everything else go in an iframe. */
+function DocumentFile({ url, name, contentType }: { url: string; name: string; contentType?: string }) {
+  const [failed, setFailed] = useState(false);
+  /* A blob url carries no extension, so the mime type from the response decides. */
+  const isImage = /^image\//i.test(contentType || '') || /\.(png|jpe?g|gif|webp|bmp|svg)(\?|#|$)/i.test(url);
+  if (failed) {
+    return (
+      <article className="paper" style={{ display: 'grid', gap: 10, placeItems: 'center', padding: 32 }}>
+        <p>This document could not be displayed.</p>
+        <a className="btn btn--secondary btn--sm" href={url} target="_blank" rel="noreferrer">Open in a new tab</a>
+      </article>
+    );
+  }
+  return (
+    <article className="paper paper--file" data-doc-url={url} style={{ padding: 0, overflow: 'hidden' }}>
+      {isImage
+        ? <img src={url} alt={name} onError={() => setFailed(true)} style={{ display: 'block', width: '100%', height: 'auto' }} />
+        : <iframe src={url} title={name} onError={() => setFailed(true)}
+            style={{ display: 'block', width: '100%', height: '100%', minHeight: '78vh', border: 0 }} />}
+    </article>
+  );
+}
 
 /* ---------------------------------------------------- review context ---- */
 interface RejectProps {
@@ -504,6 +530,7 @@ type SrcPop = { key: string; src: string; html: string; page: number; of: number
 interface ViewProps { data: ReviewData; account: AccountInfo; reviewer: string; onAction: (action: string, payload: any, state: ReviewState) => void; onReload: () => void }
 
 function ReviewView({ data, account, reviewer, onAction, onReload }: ViewProps) {
+  const { token } = useGlobal();
   const m = useMemo(() => buildModel(data), [data]);
   const storeKey = 'oald-review-' + account.accountNo;
   const rootRef = useRef<HTMLDivElement>(null);
@@ -605,6 +632,79 @@ function ReviewView({ data, account, reviewer, onAction, onReload }: ViewProps) 
     }
     resetView(source); setSt(n); setRailExpanded(ex);
   };
+  /* Loads the file for whichever document is current (Bill of Sale, Affidavit, ...).
+     docId is the document's id, i.e. documentDatas[i].code from the container. */
+  const [docDetail, setDocDetail] = useState<any>(null);
+  const [docLoading, setDocLoading] = useState(false);
+  const reqDoc = useRef<string>('');      // the document the in-flight request is for
+  const fetchDocumentDetail = useCallback(async (docId: string) => {
+    if (!docId) return;
+    reqDoc.current = docId;
+    setDocDetail(null);          // drop the previous document while the new one loads
+    setDocLoading(true);
+    console.log(m.docNames[docId],'m.docNames[docId]');
+    console.log(account.accountNo,'account.accountNo');
+    
+    try {
+      
+      const res: any = await AxiosService.post(
+          '/UF/pagination',
+          {
+              key: "CK:CT006:FNGK:AFP:FNK:DF-DST:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1:",
+              page: 1,
+              count: 10,
+              searchFilter: { doc_group: m.docNames[docId], account_no: account.accountNo }
+          },
+          {
+              headers: {
+                  'Content-Type': 'application/json',
+                  Authorization: `Bearer ${token}`
+              }
+          }
+      )
+      if (reqDoc.current !== docId) return;      // another document was picked meanwhile
+      const fileUrl = res?.data?.records?.[0]?.url;
+      if (!fileUrl) { setDocLoading(false); return; }
+
+      /* The file sits behind DFS auth, so it cannot be used as a src directly.
+         Pull the bytes through getDFS and hand the viewer a blob url instead. */
+      const fileRes: any = await AxiosService.post(
+        '/UF/getDFS',
+        { id: fileUrl, enableEncryption: false },
+        {
+          responseType: 'blob',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${token}`
+          }
+        }
+      );
+      if (reqDoc.current !== docId) return;      // another document was picked meanwhile
+      const contentType = fileRes.headers['content-type'] || fileRes.data.type || '';
+      const blob = new Blob([fileRes.data], { type: contentType });
+      const blobUrl = window.URL.createObjectURL(blob);
+      setDocDetail({ blobUrl, contentType, fileUrl });
+    } catch (err) {
+      console.error('document detail failed', docId, err);
+    } finally {
+      if (reqDoc.current === docId) setDocLoading(false);
+    }
+  }, [token, m, account.accountNo]);
+
+  /* Load the current document's file: on first render for the first document in
+     the list, and again whenever the document changes (menu, arrows, Alt+Arrow). */
+  useEffect(() => {
+    if (curDoc && reqDoc.current !== curDoc) fetchDocumentDetail(curDoc);
+  }, [curDoc, fetchDocumentDetail]);
+
+  /* Object urls are held by the browser until revoked; release the previous one
+     whenever it is replaced, and the last one when the view closes. */
+  useEffect(() => {
+    const url = docDetail?.blobUrl;
+    if (!url) return;
+    return () => { try { window.URL.revokeObjectURL(url); } catch { } };
+  }, [docDetail]);
+
   const moveDocument = (delta: number) => {
     const next = Math.min(Math.max(m.docOrder.indexOf(curDoc) + delta, 0), m.docOrder.length - 1);
     if (m.docOrder[next] === curDoc) return;
@@ -1140,7 +1240,14 @@ function ReviewView({ data, account, reviewer, onAction, onReload }: ViewProps) 
                     </div>
                     <div className="canvas" ref={canvasRef} style={{ ['--doc-zoom' as any]: zoom }}
                       onMouseLeave={e => { const rt = e.relatedTarget as HTMLElement | null; if (!askPop.open && !(rt && rt.closest && rt.closest('.ask-trigger'))) hideAsk(); }}>
-                      <Documents m={m} />
+                      {docLoading
+                        ? <div className="paper" style={{ display: 'grid', gap: 14 }}>
+                            <Sk w="40%" style={{ margin: '0 auto' }} /><Sk w="55%" h={20} style={{ margin: '0 auto' }} /><Sk w="50%" style={{ margin: '0 auto 18px' }} />
+                            {Array.from({ length: 9 }).map((_, i) => <Sk key={i} w={i % 3 === 2 ? '70%' : '100%'} />)}
+                          </div>
+                        : docDetail
+                          ? <DocumentFile url={docDetail.blobUrl} contentType={docDetail.contentType} name={m.docNames[curDoc] || ''} />
+                          : <Documents m={m} />}
                     </div>
                   </div>
                 </div>
@@ -1433,7 +1540,7 @@ useEffect(() => {
 
   /* Called on every attorney action (open, confirm, reject, approve, sign, value edit).
      TODO: write the action or the new review state back to context if needed. */
-  const onAction = useCallback((_action: string, _payload: any, _state: ReviewState) => { }, []);
+  const onAction = useCallback((_action: string, _payload: any, _state: ReviewState) => {},[]);
   const onReload = useCallback(() => { }, []);
 
   /* Skeleton until the account and its documents are in context. */
@@ -1441,3 +1548,4 @@ useEffect(() => {
   return <ReviewView key={accountNo} data={data} account={account} reviewer={reviewer} onAction={onAction} onReload={onReload} />;
 }
 export default ForNotFound
+ 

@@ -35,6 +35,7 @@ export class activity_check_listService {
   ],
   "leap_case_template_dtl": [],
   "activity_check_list": [],
+  "activity_check_list_item": [],
   "leap_batch": [
     {
       "column": "leap_customer",
