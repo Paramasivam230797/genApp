@@ -21,6 +21,7 @@ import React, {
   useRef,
   useState
 } from 'react'
+import { useRouter } from 'next/navigation'
 import { TotalContext, TotalContextProps } from '@/app/globalContext'
 import { useGlobal } from '@/context/GlobalContext'
 import decodeToken from '@/app/components/decodeToken'
@@ -1759,6 +1760,7 @@ function ReviewView({
   onReload
 }: ViewProps) {
   const { token } = useGlobal()
+  const router = useRouter()
   const m = useMemo(() => buildModel(data), [data])
   const storeKey = 'oald-review-' + account.accountNo
   const rootRef = useRef<HTMLDivElement>(null)
@@ -2982,7 +2984,7 @@ function ReviewView({
                   <nav className='crumbs' aria-label='Breadcrumb'>
                     <button
                       type='button'
-                      onClick={() => toast('Back to the OALD queue')}
+                      onClick={() => router.back()}
                     >
                       OALD
                     </button>
