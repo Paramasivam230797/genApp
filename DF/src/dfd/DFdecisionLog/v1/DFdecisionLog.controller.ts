@@ -11,5 +11,9 @@ export class DFdecisionLogController {
         async decisionLog_bcae31607fc04a4a84588e58235aaa27_RequestInitiated(input: PoEvent) { 
            return await this.dynamicFlowService.DynamicFlowProcess(input)
         }       
+           @EventPattern('decisionLog_52b3e4dbd0a6495ab6b36d8e73a39ab2_RequestInitiated') 
+        async decisionLog_52b3e4dbd0a6495ab6b36d8e73a39ab2_RequestInitiated(input: PoEvent) { 
+           return await this.dynamicFlowService.DynamicFlowProcess(input)
+        }       
     
 }
