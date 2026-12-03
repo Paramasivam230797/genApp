@@ -257,9 +257,10 @@ const Buttonsearch_btn = ({ lockedData, setLockedData, tableData, setTableData, 
       if(search_btnd8f9a?.trigger){
       setsearch_btnd8f9a((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[search_btnd8f9a?.trigger])

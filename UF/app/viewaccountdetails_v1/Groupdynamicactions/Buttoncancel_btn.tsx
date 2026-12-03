@@ -315,9 +315,10 @@ const Buttoncancel_btn = ({ lockedData, setLockedData, tableData, setTableData, 
       if(cancel_btnf451f?.trigger){
       setcancel_btnf451f((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[cancel_btnf451f?.trigger])

@@ -16,6 +16,7 @@ import { ErdModule } from './erd/erd.module';
 import { CdcPrismaService } from './erd/cdc_prisma.service';
 import { DFattachmentModule } from './dfd/DFattachment/v1/DFattachment.module';    
 import { DFactivityCheckListItemModule } from './dfd/DFactivityCheckListItem/v1/DFactivityCheckListItem.module';    
+import { DFdecisionLogModule } from './dfd/DFdecisionLog/v1/DFdecisionLog.module';    
 import { DFstateCodeComboModule } from './dfd/DFstateCodeCombo/v1/DFstateCodeCombo.module';    
 import { DFdashboardListModule } from './dfd/DFdashboardList/v1/DFdashboardList.module';    
 import { DFValidationModule } from './dfd/DFValidation/v1/DFValidation.module';    
@@ -25,6 +26,7 @@ import { DForiginalBalanceComboModule } from './dfd/DForiginalBalanceCombo/v1/DF
 import { DFvenueNameComboModule } from './dfd/DFvenueNameCombo/v1/DFvenueNameCombo.module';    
 import { DFaccountTotalCountModule } from './dfd/DFaccountTotalCount/v1/DFaccountTotalCount.module';    
 import { PFPfileUploadModule } from './pfd/PFPfileUpload/v1/PFPfileUpload.module';    
+import { PFPdecisionLogModule } from './pfd/PFPdecisionLog/v1/PFPdecisionLog.module';    
 import { PFPcustomerInsertCustomerAccountUpdateCaseLogInsertModule } from './pfd/PFPcustomerInsertCustomerAccountUpdateCaseLogInsert/v1/PFPcustomerInsertCustomerAccountUpdateCaseLogInsert.module';    
 import { PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsertModule } from './pfd/PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsert/v1/PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsert.module';    
 import { PFPdocUploadModule } from './pfd/PFPdocUpload/v1/PFPdocUpload.module';    
@@ -56,7 +58,7 @@ import { FusionAuthModule } from './Torus/v1/fusionauth/fusionauth.module';
       { name: 'default', ttl: 10_000, limit: 120 }
     ],
   }),
-  ScheduleModule.forRoot(),UfModule, FusionAuthModule, TeModule,EnvDataModule,DFattachmentModule,DFactivityCheckListItemModule,DFstateCodeComboModule,DFdashboardListModule,DFValidationModule,DFcountyCodeComboModule,DFfilesComboModule,DForiginalBalanceComboModule,DFvenueNameComboModule,DFaccountTotalCountModule,PFPfileUploadModule,PFPcustomerInsertCustomerAccountUpdateCaseLogInsertModule,PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsertModule,PFPdocUploadModule,PFPdocumentsRequiredFlowModule,PFPruleEvaluationModule,PFPactionFlowModule,ErdModule,], 
+  ScheduleModule.forRoot(),UfModule, FusionAuthModule, TeModule,EnvDataModule,DFattachmentModule,DFactivityCheckListItemModule,DFdecisionLogModule,DFstateCodeComboModule,DFdashboardListModule,DFValidationModule,DFcountyCodeComboModule,DFfilesComboModule,DForiginalBalanceComboModule,DFvenueNameComboModule,DFaccountTotalCountModule,PFPfileUploadModule,PFPdecisionLogModule,PFPcustomerInsertCustomerAccountUpdateCaseLogInsertModule,PFPcustomerAccountsUpdateCaseActionInsertCaseLogInsertModule,PFPdocUploadModule,PFPdocumentsRequiredFlowModule,PFPruleEvaluationModule,PFPactionFlowModule,ErdModule,], 
   controllers: [AppController],
   providers: [AppService,CommonService,RuleService,CodeService,JwtService,JwtServices,RedisService,ConfigService,EnvData,PersistenceService,SwaggerGuard, {
       provide: APP_INTERCEPTOR,

@@ -288,9 +288,10 @@ const Buttonexport_btn = ({ lockedData, setLockedData, tableData, setTableData, 
       if(export_btn82047?.trigger){
       setexport_btn82047((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[export_btn82047?.trigger])

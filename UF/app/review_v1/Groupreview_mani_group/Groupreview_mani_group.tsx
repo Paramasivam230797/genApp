@@ -19,6 +19,7 @@ import evaluateDecisionTable,{ evaluateDecisionForDynamicActions,eventDecisionTa
 import decodeToken from '@/app/components/decodeToken';
 import uoMapperData from '@/context/dfdmapperContolnames.json';
 import CustomWidgetview_customwidget  from "./CustomWidgetview_customwidget";
+import Buttonmock_api_btn  from "./Buttonmock_api_btn";
 import { useInfoMsg } from "@/app/components/infoMsgHandler";
 import { useGlobal } from '@/context/GlobalContext'
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
@@ -45,6 +46,7 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   const { isDark, isHighContrast, bgStyle, textStyle } = useTheme();
   const {dfd_attachment_v1Props, setdfd_attachment_v1Props} = useContext(TotalContext) as TotalContextProps;
   const {dfd_activitychecklistitem_v1Props, setdfd_activitychecklistitem_v1Props} = useContext(TotalContext) as TotalContextProps;
+  const {dfd_decisionlog_v1Props, setdfd_decisionlog_v1Props} = useContext(TotalContext) as TotalContextProps;
   const encryptionFlagComp: boolean = encryptionFlagPageData?.flag || false;
   let encryptionDpd: string = "";
   encryptionDpd = encryptionDpd !=='' ? encryptionDpd: encryptionFlagPageData?.dpd;
@@ -59,7 +61,8 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   const securityData:any={
   "Advocate": {
     "allowedControls": [
-      "view_customwidget"
+      "view_customwidget",
+      "mock_api_btn"
     ],
     "allowedGroups": [
       "canvas",
@@ -70,7 +73,8 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   },
   "Clerk": {
     "allowedControls": [
-      "view_customwidget"
+      "view_customwidget",
+      "mock_api_btn"
     ],
     "allowedGroups": [
       "canvas",
@@ -81,7 +85,8 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   },
   "Manager": {
     "allowedControls": [
-      "view_customwidget"
+      "view_customwidget",
+      "mock_api_btn"
     ],
     "allowedGroups": [
       "canvas",
@@ -110,6 +115,8 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   const {review_mani_group5c4b1Props, setreview_mani_group5c4b1Props}= useContext(TotalContext) as TotalContextProps;
   const {view_customwidget59e45, setview_customwidget59e45}= useContext(TotalContext) as TotalContextProps;
   const {view_customwidget59e45Props, setview_customwidget59e45Props}= useContext(TotalContext) as TotalContextProps;
+  const {mock_api_btn0b100, setmock_api_btn0b100}= useContext(TotalContext) as TotalContextProps;
+  const {mock_api_btn0b100Props, setmock_api_btn0b100Props}= useContext(TotalContext) as TotalContextProps;
   //////////////
   const [ruleData,setRuleData]=useState<any>([])
   const [open, setOpen] = React.useState(false);
@@ -164,6 +171,16 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
         setview_customwidget59e45((pre:any)=>({...pre,isDisabled:false}));
       }
     }
+    if(orchestrationData?.data?.readableControls.includes("mock_api_btn")){
+        setmock_api_btn0b100((pre:any)=>({...pre,isDisabled:true}));
+
+    }else
+    {
+        if(mock_api_btn0b100?.isDisabled==null)
+      {
+        setmock_api_btn0b100((pre:any)=>({...pre,isDisabled:false}));
+      }
+    }
   //////////////
     if (code != '') {
       let codeStates: any = {};
@@ -175,6 +192,10 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
         codeStates['setview_customwidget'] = setview_customwidget59e45,
         codeStates['view_customwidget59e45'] = view_customwidget59e45Props,
         codeStates['setview_customwidget59e45'] = setview_customwidget59e45Props,
+        codeStates['mock_api_btn'] = mock_api_btn0b100,
+        codeStates['setmock_api_btn'] = setmock_api_btn0b100,
+        codeStates['mock_api_btn0b100'] = mock_api_btn0b100Props,
+        codeStates['setmock_api_btn0b100'] = setmock_api_btn0b100Props,
 
     codeExecution(code,codeStates);
     } 
@@ -187,6 +208,7 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
   useEffect(() => {
     setreview_mani_group5c4b1Props((pre:any)=>({...pre, isDisabled:false, enableDisableTrigger:undefined}));
        setview_customwidget59e45((pre:any)=>({...pre,isDisabled:null}));
+       setmock_api_btn0b100((pre:any)=>({...pre,isDisabled:null}));
   }, []);
 
   //////////Disable/Enable controls based on Events
@@ -198,6 +220,7 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
 
   const disabled = review_mani_group5c4b1Props?.isDisabled === true;
       setview_customwidget59e45((pre:any)=>({...pre,isDisabled:disabled}));
+      setmock_api_btn0b100((pre:any)=>({...pre,isDisabled:disabled}));
 },[review_mani_group5c4b1Props?.isDisabled, review_mani_group5c4b1Props?.enableDisableTrigger])
 
 
@@ -241,6 +264,10 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
         codeStates['setview_customwidget'] = setview_customwidget59e45,
         codeStates['view_customwidget59e45'] = view_customwidget59e45Props,
         codeStates['setview_customwidget59e45'] = setview_customwidget59e45Props,
+        codeStates['mock_api_btn'] = mock_api_btn0b100,
+        codeStates['setmock_api_btn'] = setmock_api_btn0b100,
+        codeStates['mock_api_btn0b100'] = mock_api_btn0b100Props,
+        codeStates['setmock_api_btn0b100'] = setmock_api_btn0b100Props,
       customCode = codeExecution(allCode,codeStates);
       return customCode;
     }
@@ -318,6 +345,8 @@ const Groupreview_mani_group = ({lockedData={},setLockedData,primaryTableData={}
         }}
     >
         {allowedControls.includes("view_customwidget") ?<CustomWidgetview_customwidget /* 59e45 */ encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
+        {        ((ruleData?.length>0 && "mock_api_btn" in ButtonGoRuleData)?ButtonGoRuleData["mock_api_btn"]:true) && 
+          allowedControls.includes("mock_api_btn")  ?            <Buttonmock_api_btn tableData={tableData} setTableData={setTableData} lockedData={lockedData} setLockedData={setLockedData} primaryTableData={primaryTableData} setPrimaryTableData={setPrimaryTableData} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} controlData={controlData} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing}/>: <div></div>} 
     </div>
  )
 }

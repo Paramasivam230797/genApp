@@ -293,9 +293,10 @@ const Buttonupload_files_btn = ({ lockedData, setLockedData, tableData, setTable
       if(upload_files_btn02faf?.trigger){
       setupload_files_btn02faf((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[upload_files_btn02faf?.trigger])

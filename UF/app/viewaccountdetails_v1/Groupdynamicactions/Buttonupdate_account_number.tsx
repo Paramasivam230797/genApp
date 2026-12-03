@@ -322,9 +322,10 @@ const Buttonupdate_account_number = ({ lockedData, setLockedData, tableData, set
       if(update_account_numberd20e3?.trigger){
       setupdate_account_numberd20e3((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[update_account_numberd20e3?.trigger])
@@ -1220,7 +1221,8 @@ const Buttonupdate_account_number = ({ lockedData, setLockedData, tableData, set
       itsrefreshElementtriggered:true,
       selectedIds:[],
       presetValues: '',
-      clearData: true
+      clearData: true,
+      filterProps:[]
     }));
     setLockedData({}) //Clears lockedData and resets it in subsequent screens.
     lockedData={} //Clears lockedData; clicking the button again without a selection returns no value.

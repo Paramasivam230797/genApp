@@ -110,7 +110,7 @@ const LayoutDecider = ({
     const marginClass: string = mode === 'detached' ? 'm-2' : ''
     const extraClass: string = mode === 'detached' ? 'rounded-md shadow-md' : ''
     const detachedBorder: string = mode === 'detached' ? 'border' : ''
-  
+
     if (['condensed', 'hoverView'].includes(sidebarStyle)) {
       return `${marginClass} ${widthClass} ${baseClass} ${detachedBorder}  ${extraClass}`.trim()
     }
@@ -201,6 +201,13 @@ const LayoutDecider = ({
 
     const getNavData = async(): Promise<void> => {
     try {
+      if(encryptionDpd){
+      setEncAppFalg({
+        flag: encryptionFlagApp,
+        dpd: encryptionDpd,
+        method: encryptionMethod
+      })
+    }
       const res = await AxiosService.post(
         `/UF/getNavbarData`,
         { key: aKey },
@@ -270,16 +277,6 @@ const LayoutDecider = ({
       setLoading(false)
     }
   }
-
-  useEffect(() => {
-    if (encryptionDpd) {
-      setEncAppFalg({
-        flag: encryptionFlagApp,
-        dpd: encryptionDpd,
-        method: encryptionMethod
-      })
-    }
-  }, [encryptionDpd, encryptionFlagApp, encryptionMethod])
 
   useEffect(() => {
     if (typeof window !== undefined) {
@@ -419,7 +416,6 @@ const LayoutDecider = ({
           navigationStyles={navigationStyles}
           userDetails={userDetails}
           navBarItemsOrder={navBarItemsOrder}
-          productNavigationData={navData}
         />
       </div>
       <div className='flex h-[90%] 2xl:h-[95%] flex-1'>
@@ -439,7 +435,6 @@ const LayoutDecider = ({
             appName={appName}
             logo={logo}
             appLogo={appLogo}
-            productNavigationData={navData}
           />
         </div>
         <div

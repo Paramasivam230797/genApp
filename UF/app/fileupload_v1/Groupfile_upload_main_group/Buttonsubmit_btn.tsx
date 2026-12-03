@@ -231,9 +231,10 @@ const Buttonsubmit_btn = ({ lockedData, setLockedData, tableData, setTableData, 
       if(submit_btnedd0d?.trigger){
       setsubmit_btnedd0d((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[submit_btnedd0d?.trigger])
@@ -1117,7 +1118,8 @@ const Buttonsubmit_btn = ({ lockedData, setLockedData, tableData, setTableData, 
       itsrefreshElementtriggered:true,
       selectedIds:[],
       presetValues: '',
-      clearData: true
+      clearData: true,
+      filterProps:[]
     }));
     setLockedData({}) //Clears lockedData and resets it in subsequent screens.
     lockedData={} //Clears lockedData; clicking the button again without a selection returns no value.

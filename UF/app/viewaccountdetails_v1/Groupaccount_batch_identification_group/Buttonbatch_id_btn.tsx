@@ -281,9 +281,10 @@ const Buttonbatch_id_btn = ({ lockedData, setLockedData, tableData, setTableData
       if(batch_id_btnb4d70?.trigger){
       setbatch_id_btnb4d70((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[batch_id_btnb4d70?.trigger])

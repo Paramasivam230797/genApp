@@ -202,6 +202,10 @@ export interface TotalContextProps {
   setview_customwidget59e45:React.Dispatch<React.SetStateAction<any>>
   view_customwidget59e45Props: any 
   setview_customwidget59e45Props: React.Dispatch<React.SetStateAction<any>>
+  mock_api_btn0b100: any,
+  setmock_api_btn0b100:React.Dispatch<React.SetStateAction<any>>
+  mock_api_btn0b100Props: any 
+  setmock_api_btn0b100Props: React.Dispatch<React.SetStateAction<any>>
   divider_topdab38: any,
   setdivider_topdab38:React.Dispatch<React.SetStateAction<any>>
   divider_topdab38Props: any 
@@ -370,6 +374,8 @@ export interface TotalContextProps {
   setdfd_attachment_v1Props: React.Dispatch<React.SetStateAction<any>>
   dfd_activitychecklistitem_v1Props: any 
   setdfd_activitychecklistitem_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_decisionlog_v1Props: any 
+  setdfd_decisionlog_v1Props: React.Dispatch<React.SetStateAction<any>>
   dfd_statecodecombo_v1Props: any 
   setdfd_statecodecombo_v1Props: React.Dispatch<React.SetStateAction<any>>
   dfd_dashboardlist_v1Props: any 
@@ -543,6 +549,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "doc_url",
+            "mock_api_btn",
       ]
       }) 
         const [view_account_details_maingroupee853, setview_account_details_maingroupee853 ] = React.useState<any>({}) 
@@ -1053,6 +1060,17 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     totalFiles: 0
     }) 
    const [view_customwidget59e45Props,setview_customwidget59e45Props] = React.useState<any>({}) 
+   const [mock_api_btn0b100,setmock_api_btn0b100] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [mock_api_btn0b100Props,setmock_api_btn0b100Props] = React.useState<any>({}) 
    const [divider_topdab38,setdivider_topdab38] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
@@ -1470,6 +1488,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        buttoncancel_btn8f797:false,
        buttonsubmit_btnedd0d:false,
        customwidgetview_customwidget59e45:false,
+       buttonmock_api_btn0b100:false,
        dividerdivider_topdab38:false,
        textaccount_batch_identification_text562c1:false,
        buttonbatch_id_btnb4d70:false,
@@ -1574,6 +1593,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
 ///////// dfd
   const [dfd_attachment_v1Props,setdfd_attachment_v1Props] = React.useState<any>([])
   const [dfd_activitychecklistitem_v1Props,setdfd_activitychecklistitem_v1Props] = React.useState<any>([])
+  const [dfd_decisionlog_v1Props,setdfd_decisionlog_v1Props] = React.useState<any>([])
   const [dfd_statecodecombo_v1Props,setdfd_statecodecombo_v1Props] = React.useState<any>([])
   const [dfd_dashboardlist_v1Props,setdfd_dashboardlist_v1Props] = React.useState<any>([])
   const [dfd_validation_v1Props,setdfd_validation_v1Props] = React.useState<any>([])
@@ -1881,6 +1901,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             trigger: false
                           }) 
     setview_customwidget59e45(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setmock_api_btn0b100(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -2318,6 +2347,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "doc_url",
+            "mock_api_btn",
       ]
       }) 
         setview_account_details_maingroupee853({}) 
@@ -2695,6 +2725,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setview_customwidget59e45, 
         view_customwidget59e45Props,
         setview_customwidget59e45Props,
+        mock_api_btn0b100,
+        setmock_api_btn0b100, 
+        mock_api_btn0b100Props,
+        setmock_api_btn0b100Props,
         divider_topdab38,
         setdivider_topdab38, 
         divider_topdab38Props,
@@ -2863,6 +2897,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setdfd_attachment_v1Props,
         dfd_activitychecklistitem_v1Props,
         setdfd_activitychecklistitem_v1Props,
+        dfd_decisionlog_v1Props,
+        setdfd_decisionlog_v1Props,
         dfd_statecodecombo_v1Props,
         setdfd_statecodecombo_v1Props,
         dfd_dashboardlist_v1Props,

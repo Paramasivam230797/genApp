@@ -23,9 +23,9 @@ export class FusionAuthController {
   }
 
   @Post('user/update')
-  createOrUpdateUser(@Body() payload: any, @Req() req: any) {
-    const token = req.headers.authorization?.split(' ')?.[1];
-    return this.fusionAuthService.createOrUpdateUser(payload, token);
+  createOrUpdateUser(@Body() payload: any) {
+    const { token, ...restElements } = payload;
+    return this.fusionAuthService.createOrUpdateUser(restElements, token);
   }
 
   @Post('savepin')

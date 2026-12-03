@@ -8,6 +8,7 @@ import { EnvData } from 'src/envData/envData.service';
 import { UfService } from '../uf/uf.service';
 import { RedisService } from 'src/redisService';
 import { JwtServices } from 'src/jwt.services';
+import { handleFusionAuthUserRegistrationForTokenLambda } from 'src/fusionAuth.api';
 
 const client = process.env.CLIENTCODE;
 const tenant = process.env.TENANT;
@@ -161,7 +162,69 @@ export class FusionAuthService {
       `${tenant}_${ag}_${app}_fa_pwless:${phoneNumber}`,
     );
 
-    const { token, refreshToken, user } = res.data;
+    let { token, refreshToken, user } = res.data;
+
+    if (access_profile && access_profile.length) {
+      const accessProfileQuery = `
+            select 
+              opr_ap_id ,
+              access_profile as "accessProfile" ,
+              dap ,
+              org_grp as "orgGrp" ,
+              users_cnt as "no.ofusers" ,
+              trs_created_date::text as "createdOn" ,
+              role_unique_id as "roleUniqueId" ,
+              assigned_keys as "assignedKeys",
+              landing_screen as "landingScreen"
+            from tam.tam_opr_access_profile toap 
+            where 
+            toap.tenant_code = $1 and 
+            toap.ag_code = $2 
+            and toap.app_code = $3 
+            and toap.access_profile = ANY($4::text[])
+      `;
+      const accessProfileValues = [tenant, ag, app, access_profile];
+      const accessProfileResult = await this.ufService.query(
+        accessProfileQuery,
+        accessProfileValues,
+      );
+      const filteredCombination =
+        this.ufService.transformToCombinations(accessProfileResult);
+      if (
+        filteredCombination?.length &&
+        filteredCombination[0]?.combinations?.length
+      ) {
+        const orpAccessObj: any = {
+          selectedAccessProfile: filteredCombination?.[0]?.accessProfile,
+          dap: filteredCombination?.[0]?.dap,
+          ...filteredCombination?.[0]?.combinations?.[0],
+        };
+        let tokenData = {
+          tenant,
+          type: 't',
+          ag,
+          app,
+          tenantId: tenant,
+          ...orpAccessObj,
+        };
+        const config = this.ufService.getConfig();
+        await handleFusionAuthUserRegistrationForTokenLambda(
+          fusionAuthDetails.tenantUniqueId,
+          fusionAuthDetails.applicationId,
+          config.fusionAuthApiKey,
+          config.fusionAuthBaseUrl,
+          user.id,
+          tokenData,
+        );
+
+        const value = await this.ufService.fusionAuthVerifyRefreshToken(
+          refreshToken,
+          tenant,
+        );
+        token = value?.access_token;
+      }
+    }
+
     await this.createUserInAuthTables(
       user,
       token,
@@ -264,6 +327,8 @@ export class FusionAuthService {
       if (error instanceof HttpException) {
         throw error;
       }
+      console.error('createUserInAuth Error:', error);
+
       throw new InternalServerErrorException(
         'Could not create user in auth tables',
       );
@@ -282,7 +347,7 @@ export class FusionAuthService {
       }
 
       const schemaName = new URL(process.env.PG_URL).searchParams.get('schema');
-      const userExistQuery = `select org_tu_id from ${schemaName}.tam_tenant_user where user_unique_id = $1 and tenant_code = $2`;
+      const userExistQuery = `select org_tu_id , user_additional_details from ${schemaName}.tam_tenant_user where user_unique_id = $1 and tenant_code = $2`;
       const userExistResult = await this.ufService.query(userExistQuery, [
         decoded.sub,
         tenant,
@@ -292,10 +357,15 @@ export class FusionAuthService {
         throw new UnauthorizedException('User not found');
       }
 
-      const updatedTenantUser = await this.ufService.updateTable(
+      await this.ufService.updateTable(
         'tam_tenant_user',
         {
-          user_additional_details: JSON.stringify(payload),
+          user_additional_details: userExistResult?.[0]?.user_additional_details
+            ? JSON.stringify({
+                ...userExistResult?.[0]?.user_additional_details,
+                ...payload,
+              })
+            : JSON.stringify(payload),
           first_name: payload.first_name,
           last_name: payload.last_name,
           user_unique_id: decoded.sub,

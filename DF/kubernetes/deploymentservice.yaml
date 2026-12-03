@@ -74,7 +74,7 @@ spec:
           - name: MONGODB_NAME
             value: "Torus9x"
           - name: OUTBOUND_HOST_ALLOWLIST
-            value: "tgaprod910.toruslowcode.com,tdpfsdev.toruslowcode.com,vgphdev.toruslowcode.com,192.168.2.159"
+            value: "tgaprod910.toruslowcode.com,tdpfsdev.toruslowcode.com,vgphdev.toruslowcode.com,dev3wp.tvlgss.com,192.168.2.159"
           - name: APPGROUPCODE
             value: "LAP"
           - name: APPCODE

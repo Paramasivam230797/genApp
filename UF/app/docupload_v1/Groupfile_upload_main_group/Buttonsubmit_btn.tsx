@@ -224,9 +224,10 @@ const Buttonsubmit_btn = ({ lockedData, setLockedData, tableData, setTableData, 
       if(submit_btn63ec5?.trigger){
       setsubmit_btn63ec5((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(500)
+        await handleClick()
       })();
     }
   },[submit_btn63ec5?.trigger])

@@ -367,6 +367,7 @@ const Buttonvalidate_btn = ({ mainData,lockedData,setLockedData,primaryTableData
 
     if (hasInvalidField) {
       toast('Please verify the data', 'danger');
+      setIsProcessing(false);
       return;
     }
     try{
@@ -1366,6 +1367,8 @@ const Buttonvalidate_btn = ({ mainData,lockedData,setLockedData,primaryTableData
 
 
       return
+    }finally{
+      setIsProcessing(false);
     }
   }
   const handleClick=async()=>{

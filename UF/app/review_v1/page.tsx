@@ -42,6 +42,9 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
   "review_mani_group": {
     "view_customwidget": {
       "show": false
+    },
+    "mock_api_btn": {
+      "show": false
     }
   }
 }
@@ -62,6 +65,7 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
   const {review_mani_group5c4b1, setreview_mani_group5c4b1} = useContext(TotalContext) as TotalContextProps;
   const {dfd_attachment_v1Props, setdfd_attachment_v1Props} = useContext(TotalContext) as TotalContextProps;
   const {dfd_activitychecklistitem_v1Props, setdfd_activitychecklistitem_v1Props} = useContext(TotalContext) as TotalContextProps;
+  const {dfd_decisionlog_v1Props, setdfd_decisionlog_v1Props} = useContext(TotalContext) as TotalContextProps;
   const [controlData, setControlData] = useState<any>({});
   const [groupData, setGroupData] = useState<any>({});
   const encryptionFlagPage: boolean = false|| encAppFalg.flag;
@@ -79,6 +83,7 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
     const prevRefreshRef = useRef<any>({
       attachment_v1:false,
       activitychecklistitem_v1:false,
+      decisionlog_v1:false,
     });
     async function attachment_v1DFD(pagination:any): Promise<void>{
         let filterData :any[] =[];
@@ -298,6 +303,115 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
     }else 
       prevRefreshRef.current.activitychecklistitem_v1= true
   },[refetch?.activitychecklistitem_v1])
+    async function decisionlog_v1DFD(pagination:any): Promise<void>{
+        let filterData :any[] =[];
+        let decisionlog_v1Body:te_refreshDto={
+          key: "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:decisionLog:AFVK:v1"+":",
+          refreshFlag: "Y",
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1
+        }
+        if (encryptionFlagPage) {          
+          decisionlog_v1Body["dpdKey"] = encryptionDpd;
+          decisionlog_v1Body["method"] = encryptionMethod;
+        }
+        if(review_v1Props.length > 0){
+          for(let i=0;i< review_v1Props.length;i++){
+            if(review_v1Props[i].DFDkey == "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:decisionLog:AFVK:v1"){
+              // delete review_v1Props[i].DFDkey;
+              let temp=structuredClone(review_v1Props[i])
+              delete temp?.DFDkey
+              filterData.push(temp)
+            }           
+          }
+          decisionlog_v1Body['filterData'] = filterData;
+        }
+        const decisionlog_v1Data:any=await AxiosService.post("/te/eventEmitter",decisionlog_v1Body,{
+          headers: {
+            Authorization: `Bearer ${token}`
+          }
+        })
+        let dstKey:string=decisionlog_v1Body?.key || ""
+        dstKey=dstKey.replace(":AFC:",":AFCP:").replace(":AF:",":AFP:").replace(":DF-DFD:",":DF-DST:");
+        if(decisionlog_v1Data?.data?.dataset === 'Bulk Data Processing'){
+          if(filterData.length>0){
+            const api_paginationBody: api_paginationDto = {
+          key: dstKey,
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1,
+          filterData:filterData
+        }
+        // if(encryptionFlagCont) {
+        // api_paginationBody["dpdKey"] = encryptionDpd
+        // api_paginationBody["method"] = encryptionMethod
+        // }
+        const api_paginationData:any = await AxiosService.post(
+          '/UF/pagination',
+          api_paginationBody,
+          {
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${token}`
+            }
+          }
+        )
+        if (api_paginationData?.data?.error == true) {
+          toast(api_paginationData?.data?.errorDetails?.message, 'danger')
+          return
+        }
+        setdfd_decisionlog_v1Props(api_paginationData?.data?.records || []);
+      }else{
+          setdfd_decisionlog_v1Props({ hasLogicCenter: false, dstKey: dstKey })
+      }
+      }else if (decisionlog_v1Data?.data?.dataset) {
+           setdfd_decisionlog_v1Props(
+              Array.isArray(decisionlog_v1Data?.data?.dataset?.data)
+                 ? decisionlog_v1Data?.data.dataset.data.map((obj: any) =>
+                  Object.fromEntries(
+                    Object.entries(obj || {}).map(([key, value]) => [
+                      key.toLowerCase(),
+                      value
+                    ])
+                  )
+                )
+              : []
+          );   
+        }else{
+         //////////////
+        
+
+        const api_paginationBody: api_paginationDto = {
+          key: dstKey,
+          count:parseInt(pagination?.count) || 10,
+          page:parseInt(pagination?.page) || 1
+        }
+        // if(encryptionFlagCont) {
+        // api_paginationBody["dpdKey"] = encryptionDpd
+        // api_paginationBody["method"] = encryptionMethod
+        // }
+        const api_paginationData:any = await AxiosService.post(
+          '/UF/pagination',
+          api_paginationBody,
+          {
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${token}`
+            }
+          }
+        )
+        if (api_paginationData?.data?.error == true) {
+          toast(api_paginationData?.data?.errorDetails?.message, 'danger')
+          return
+        }
+        setdfd_decisionlog_v1Props(api_paginationData?.data?.records || []);
+        }
+      }
+  useEffect(()=>{
+    if (prevRefreshRef?.current?.decisionlog_v1) {
+      decisionlog_v1DFD(paginationData)
+    }else 
+      prevRefreshRef.current.decisionlog_v1= true
+  },[refetch?.decisionlog_v1])
   const handleArtfactRule=async(rule:any,data:any={},allRuleData:any)=>{
     const { getAftfactLevelRule } = await import("../utils/evaluateDecisionTable");
     let result :any =await getAftfactLevelRule(rule,data,allRuleData)
@@ -370,6 +484,7 @@ export default function PageReviewV1({ onReady }: { onReady?: () => void } = {})
         try{
     await attachment_v1DFD(pagination)
     await activitychecklistitem_v1DFD(pagination)
+    await decisionlog_v1DFD(pagination)
           if (security == 'AA' || security == 'RA') {
           allowedGroup.map((nodes:AllowedGroupNode)=>{
             if(nodes?.groupName == 'review_mani_group' && (nodes?.security== 'AA' || nodes?.security == 'ATO' || nodes?.security == 'RA'))
