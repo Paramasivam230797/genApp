@@ -1224,35 +1224,22 @@ function DocumentFile({
 
 /* ------------------------------------------------------- decision log ---- */
 /* "Latest runs" lists the readiness checklist from the decision log:
-     outputs.basis.checklist    -> Check
-     outputs.documents[].status -> Result   (the document in the same position)
-     outputs.checks[].name      -> Detail   (joined on the checklist item)
-     Last run                   -> today, at the time the log was read. */
-const DECISION_LOG_URL = 'http://dev3wp.tvlgss.com:31428/tpc/decision-log'
+     outputs.basis.checklist   -> Check
+     outputs.checks[].passed   -> Result   (Clear / Needs attention)
+     outputs.checks[].name     -> Detail   (joined on the checklist item)
+     Last run                  -> today, at the time the log was read. */
+const DECISION_LOG_URL_KEY = 'CK:CT006:FNGK:AFP:FNK:DF-DST:CATK:LAP:AFGK:LEAP:AFK:decisionLog:AFVK:v1:'
 
 export interface RunRow {
   check: string
   detail: string
-  result: string
-  tone: 'ok' | 'warn' | 'fail' | 'none'
+  label: string // 'Clear' when the check passed, 'Needs attention' when it did not
+  tone: 'ok' | 'warn' | 'none'
 }
-
-const RESULT_FAIL =
-  /(missing|absent|not received|expired|fail|defect|reject|invalid)/i
-const RESULT_WARN = /(pending|awaiting|partial|unconfirmed|outstanding|review)/i
-const resultTone = (s: string): RunRow['tone'] =>
-  !s
-    ? 'none'
-    : RESULT_FAIL.test(s)
-    ? 'fail'
-    : RESULT_WARN.test(s)
-    ? 'warn'
-    : 'ok'
 
 function decisionRunRows(payload: any): RunRow[] {
   const out = payload?.outputs || payload || {}
   const checks: any[] = Array.isArray(out?.checks) ? out.checks : []
-  const documents: any[] = Array.isArray(out?.documents) ? out.documents : []
   const checklist: string[] =
     Array.isArray(out?.basis?.checklist) && out.basis.checklist.length
       ? out.basis.checklist.map((c: any) => txt(c))
@@ -1260,78 +1247,46 @@ function decisionRunRows(payload: any): RunRow[] {
   return checklist.filter(Boolean).map((item, i) => {
     const check =
       checks.filter(c => txt(c?.item) === item)[0] || checks[i] || {}
-    /* The result is the status of the document in the same position. The
-       checklist can be longer than the document list; those rows fall back to
-       the outcome the check itself reported. */
-    const result =
-      txt(documents[i]?.status) ||
-      (check?.passed === false
-        ? 'failed'
-        : check?.passed === true
-        ? 'passed'
-        : '')
+    /* The chip reads the check's own outcome. */
+    const passed = check?.passed
     return {
       check: sentence(item),
       detail: txt(check?.name),
-      result: sentence(result),
-      tone: resultTone(result)
+      label: passed === true ? 'Clear' : passed === false ? 'Needs attention' : '',
+      tone: passed === true ? 'ok' : passed === false ? 'warn' : 'none'
     }
   })
 }
 
-/* Read each time the Latest runs sheet is opened. */
-function LatestRuns() {
-  const [rows, setRows] = useState<RunRow[] | null>(null)
-  const [failed, setFailed] = useState(false)
-  const [ranAt, setRanAt] = useState('')
-  const { token } = useGlobal()
-  useEffect(() => {
-    let live = true
-    ;(async () => {
-      try {
-        // const res: any = await AxiosService.post(
-        //   DECISION_LOG_URL,
-        //   {}, // inputs for the decision go here
-        //   { headers: { 'Content-Type': 'application/json' } }
-        // )
-        const res: any = await AxiosService.post(
-          '/UF/pagination',
-          {
-            key: DECISION_LOG_URL,
-            page: 1,
-            count: 10,
-            searchFilter: {}
-          },
-          {
-            headers: {
-              'Content-Type': 'application/json',
-              Authorization: `Bearer ${token}`
-            }
-          }
-        )
-        console.log(
-          '🚀 ~ fetchData ~ api_paginationData:',
-          res.data
-        )
-        if (!live) return
-        const d = new Date()
-        setRanAt('Today ' + pad(d.getHours()) + ':' + pad(d.getMinutes()))
-        setRows(decisionRunRows(res?.data))
-      } catch (err) {
-        console.error('decision log failed', err)
-        if (live) setFailed(true)
+/* The Result chip: green when the check passed, amber when it did not. */
+const RunChip = ({ row }: { row: RunRow }) =>
+  row.tone === 'none' ? (
+    <span className='small'>—</span>
+  ) : (
+    <span
+      className={
+        'prep ' + (row.tone === 'warn' ? 'prep--incomplete' : 'prep--ready')
       }
-    })()
-    return () => {
-      live = false
-    }
-  }, [])
+    >
+      {row.label}
+    </span>
+  )
 
+/* The rows are read by the view, so the chips above the document and this
+   table always show the same response. */
+function LatestRuns({
+  rows,
+  failed,
+  ranAt
+}: {
+  rows: RunRow[] | null
+  failed: boolean
+  ranAt: string
+}) {
   if (failed)
     return (
       <p className='mini-note'>
-        The decision log could not be read. Close this and open it again to
-        retry.
+        The decision log could not be read. Use Re-run now to try again.
       </p>
     )
   if (!rows) return <p className='mini-note'>Reading the latest runs…</p>
@@ -1358,22 +1313,7 @@ function LatestRuns() {
               <tr key={r.check + '-' + i}>
                 <td className='t-strong lead'>{r.check}</td>
                 <td data-label='Result'>
-                  {r.tone === 'none' ? (
-                    <span className='small'>—</span>
-                  ) : (
-                    <span
-                      className={
-                        'prep ' +
-                        (r.tone === 'fail'
-                          ? 'prep--impeded'
-                          : r.tone === 'warn'
-                          ? 'prep--incomplete'
-                          : 'prep--ready')
-                      }
-                    >
-                      {r.result}
-                    </span>
-                  )}
+                  <RunChip row={r} />
                 </td>
                 <td data-label='Last run' className='tnum'>
                   {ranAt || '—'}
@@ -1733,7 +1673,8 @@ type SheetSpec = {
   title: string
   sub?: string
   wide?: boolean
-  body: React.ReactNode
+  body?: React.ReactNode
+  kind?: 'runs' // rendered live from the decision log, not from a snapshot
   foot?: React.ReactNode
 } | null
 type SrcPop = {
@@ -1835,6 +1776,46 @@ function ReviewView({
   const current = baseCurrent ? resolve(baseCurrent) : null
   const hostCode = data.hostCode || ''
   const hostChecks = data.hostChecks || []
+
+  /* ---- decision log ----
+     One read feeds both the status chips above the document and the Latest
+     runs sheet. Read on open, and again on Latest runs / Re-run now. */
+  const [runRows, setRunRows] = useState<RunRow[] | null>(null)
+  const [runsFailed, setRunsFailed] = useState(false)
+  const [ranAt, setRanAt] = useState('')
+  const runSeq = useRef(0)
+  const fetchDecisionLog = useCallback(async () => {
+    const tag = ++runSeq.current
+    setRunRows(null)
+    setRunsFailed(false)
+    try {
+      const res: any = await AxiosService.post(
+        '/UF/pagination',
+        {
+          key: DECISION_LOG_URL_KEY,
+          page: 1,
+          count: 10,
+          searchFilter: {}
+        },
+        {
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${token}`
+          }
+        }
+      )
+      if (tag !== runSeq.current) return // a later read is already in flight
+      const d = new Date()
+      setRanAt('Today ' + pad(d.getHours()) + ':' + pad(d.getMinutes()))
+      setRunRows(decisionRunRows(res?.data?.records?.[0]))
+    } catch (err) {
+      console.error('decision log failed', err)
+      if (tag === runSeq.current) setRunsFailed(true)
+    }
+  }, [token])
+  useEffect(() => {
+    fetchDecisionLog()
+  }, [fetchDecisionLog])
   const priorRej = data.priorRejections || []
 
   /* Every state change made by an attorney action is also posted to the action API. */
@@ -2399,60 +2380,6 @@ function ReviewView({
       )
     })
   }
-  const prep = (k: HostCheck, short?: boolean) =>
-    k.state === 'stop' ? (
-      <span className='prep prep--impeded'>
-        {short ? 'Impedes' : 'Impedes this account'}
-      </span>
-    ) : k.state === 'note' ? (
-      <span className='prep prep--incomplete'>Needs attention</span>
-    ) : (
-      <span className='prep prep--ready'>Clear</span>
-    )
-  const openCheckDetail = (k: HostCheck) =>
-    setSheet({
-      eyebrow: 'Host system status check',
-      title: k.label,
-      sub:
-        'Account ' +
-        account.accountNo +
-        ' · ' +
-        account.customerName +
-        (k.lastRun ? ' · checked ' + k.lastRun : ''),
-      body: (
-        <>
-          <div className='sheet-section'>
-            <div className='sheet-section__head'>
-              <h4>Result</h4>
-              {prep(k)}
-            </div>
-            <p style={{ fontSize: 14, fontWeight: 600 }}>{k.value}</p>
-            <p
-              style={{ fontSize: 13, color: 'var(--ink-2)', lineHeight: 1.55 }}
-            >
-              {k.detail}
-            </p>
-          </div>
-          {k.routesTo && (
-            <div className='sheet-section'>
-              <div className='sheet-section__head'>
-                <h4>If this check fails</h4>
-              </div>
-              <dl className='kv'>
-                <dt>Routes to</dt>
-                <dd>{k.routesTo}</dd>
-                <dt>What happens</dt>
-                <dd>{k.whatHappens}</dd>
-              </dl>
-            </div>
-          )}
-          <p className='mini-note'>
-            Checks run continuously. A failure takes the account out of every
-            attorney queue, even mid-review.
-          </p>
-        </>
-      )
-    })
   const openCheckRoutes = () =>
     setSheet({
       wide: true,
@@ -2521,7 +2448,7 @@ function ReviewView({
         ' · ' +
         account.customerName +
         ' · checks run continuously, so this can change mid-review',
-      body: <LatestRuns />,
+      kind: 'runs',
       foot: (
         <>
           <button
@@ -2536,7 +2463,7 @@ function ReviewView({
             type='button'
             className='btn btn--ghost btn--sm'
             onClick={() => {
-              setSheet(null)
+              fetchDecisionLog()
               onReload()
             }}
           >
@@ -3054,39 +2981,25 @@ function ReviewView({
                         type='button'
                         className='btn btn--link btn--xs acct-status__runs'
                         title='See when each check last ran and what it found'
-                        onClick={openCheckRuns}
+                        onClick={() => openCheckRuns()}
                       >
                         <Ico n='info' />
                         Latest runs
                       </button>
                     </div>
                     <div className='acct-status__chips'>
-                      {hostChecks.map(k => (
-                        <button
-                          key={k.id}
-                          type='button'
+                      {(runRows || []).map((r, i) => (
+                        <span
+                          key={r.check + '-' + i}
                           className={
                             'chk ' +
-                            (k.state === 'stop'
-                              ? 'chk--stop'
-                              : k.state === 'note'
-                              ? 'chk--note'
-                              : 'chk--clear')
+                            (r.tone === 'warn' ? 'chk--note' : 'chk--clear')
                           }
-                          title={k.value}
-                          onClick={() => openCheckDetail(k)}
+                          title={r.detail}
                         >
-                          <Ico
-                            n={
-                              k.state === 'stop'
-                                ? 'lock'
-                                : k.state === 'note'
-                                ? 'alert'
-                                : 'check'
-                            }
-                          />
-                          {k.label}
-                        </button>
+                          <Ico n={r.tone === 'warn' ? 'alert' : 'check'} />
+                          {r.check}
+                        </span>
                       ))}
                     </div>
                   </div>
@@ -3878,7 +3791,17 @@ function ReviewView({
                 <Ico n='x' />
               </button>
             </div>
-            <div className='sheet__body'>{sheet.body}</div>
+            <div className='sheet__body'>
+              {sheet.kind === 'runs' ? (
+                <LatestRuns
+                  rows={runRows}
+                  failed={runsFailed}
+                  ranAt={ranAt}
+                />
+              ) : (
+                sheet.body
+              )}
+            </div>
             {sheet.foot && <div className='sheet__foot'>{sheet.foot}</div>}
           </div>
         )}

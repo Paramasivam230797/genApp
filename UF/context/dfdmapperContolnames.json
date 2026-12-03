@@ -365,7 +365,7 @@
         "sourceKey": [
           "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1|ebc0fc671a43488a9403bf13df127145|properties.doc_url",
           "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:activityCheckListItem:AFVK:v1|c11ab378bb5d4d21bb5f3dbb52eb2efd|properties.type",
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:decisionLog:AFVK:v1|bcae31607fc04a4a84588e58235aaa27|responses.200.content.application/json.schema.properties.outputs.properties.basis.properties.checklist"
+          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:decisionLog:AFVK:v1|52b3e4dbd0a6495ab6b36d8e73a39ab2|items.properties.outputs"
         ],
         "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:review:AFVK:v1|8ce043161255474e8f0341136925c4b1|c0bd58d38e214092a099aa1908e59e45"
       }

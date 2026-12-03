@@ -58,7 +58,7 @@ spec:
           - name: NEXT_PUBLIC_DFS_PATH
             value: "ct006/lap/leap/v1"
           - name: AUTH_SECRET
-            value: "UeHgb9OHjAR1fNpFl05reK22or4yd63D41xb2x1016dS"
+            value: "f9ZopcREJm+PGGEx7WFUP8FvtyMe5Mr2svWUjWEFDRoZ"
           - name: NEXT_PUBLIC_APP_URL
             value: "https://tgaprod910.toruslowcode.com"
           - name: INTERNAL_SERVICE_KEY
