@@ -1,0 +1,129 @@
+
+{
+  "Canvasroot": [],
+  "927830a109e14d0e934a69d0cfa6db17": {
+    "source": "id",
+    "target": "newtimeline",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|name"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|status"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|code"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.type"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|summary"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|processedAt"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.id"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|id"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.id"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17"
+      }
+    ],
+    "controlName": "newtimeline"
+  },
+  "cfa86ca1a2874e6b859670c1827edd7d": {
+    "source": "name",
+    "target": "name",
+    "controlName": "name"
+  },
+  "6a9395a194124a1791ef84c94d3d0ff5": {
+    "source": "save",
+    "target": "save",
+    "controlName": "save"
+  },
+  "group793ca": [
+    "id",
+    "id",
+    "name",
+    "save"
+  ],
+  "e5300cf0c77646e19f98c3a3c6f4a3e9": {
+    "source": "name",
+    "target": "name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|937fdcf25e324536ab99bd0d7225c0fd|e5300cf0c77646e19f98c3a3c6f4a3e9"
+      }
+    ],
+    "controlName": "name"
+  },
+  "dd33eb36168e4f949f8b51bc4252e798": {
+    "source": "code",
+    "target": "code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|937fdcf25e324536ab99bd0d7225c0fd|dd33eb36168e4f949f8b51bc4252e798"
+      }
+    ],
+    "controlName": "code"
+  },
+  "9da0a29a60ca4113b257147fca8b3b1f": {
+    "source": "trs_created_date",
+    "target": "date",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|937fdcf25e324536ab99bd0d7225c0fd|9da0a29a60ca4113b257147fca8b3b1f"
+      }
+    ],
+    "controlName": "date"
+  },
+  "table5c0fd": [
+    "name",
+    "code",
+    "trs_created_date"
+  ],
+  "b11c5d626a244afb9505bcb020c975b0": {
+    "source": "id",
+    "target": "timeline",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.id"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|bd351069130d41dc8a72b308795f9177|b11c5d626a244afb9505bcb020c975b0"
+      }
+    ],
+    "controlName": "timeline"
+  },
+  "secondgroupf9177": [
+    "id"
+  ]
+}

@@ -1,0 +1,20 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: ct001-tgw002-uf-generator-httproute
+  namespace: ct001-tgw002-uf-v13
+spec:
+  parentRefs:
+    - name: tgatest-gw
+      namespace: kgateway-system
+      sectionName: https
+  hostnames:
+    - "192.168.2.94:3010"
+  rules:
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /ct001/tgw01/tgw002/v13
+      backendRefs:
+        - name: ct001-tgw002-uf-generator
+          port: 443

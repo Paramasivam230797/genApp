@@ -1,0 +1,86 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ct001-tgw002-uf-generator
+  namespace: ct001-tgw002-uf-v13
+  labels:
+    app: ct001-tgw002-uf-generator
+spec:
+  replicas: 1
+  revisionHistoryLimit: 2
+  selector:
+    matchLabels:
+      app: ct001-tgw002-uf-generator
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: ct001-tgw002-uf-generator
+    spec:
+      containers:
+      - name: ct001-tgw002-uf-generator-frontend-container
+        image: 192.168.2.34:5000/ct001-tgw002-uf-v13:docker_tag
+        imagePullPolicy: IfNotPresent
+        ports:
+        - name: http
+          containerPort: 3000
+        env:
+          - name: NEXT_PUBLIC_API_BASE_URL
+            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v13/api"
+          - name: NEXT_PUBLIC_TENANT_CODE
+            value: "CT001"
+          - name: NEXT_PUBLIC_APPGROUPCODE
+            value: "TGW01"
+          - name: NEXT_PUBLIC_APPCODE
+            value: "TGW002"
+          - name: NEXT_PUBLIC_TORUS_API_URL
+            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v13/api/"
+          - name: REDIS_HOST
+            value: "192.168.2.27"
+          - name: REDIS_PORT
+            value: "32055"
+          - name: ENCRYPTIONKEY
+            value: "w9dH6b9t3JH9L4MvqIgFbq12H2nm8D9AoG7j0ZCxOrk="
+          - name: ENCRYPTIONIVLENGTH
+            value: "MTIzNDU2Nzg5MDEyMzQ1Ng=="
+          - name: ENCRYPTIONMODE
+            value: "aes-256-ctr"
+          - name: NEXT_PUBLIC_FTP_OUTPUT_HOST
+            value: "https://tfstests3.toruslowcode.com"
+          - name: NEXT_PUBLIC_BASE_PATH
+            value: "/ct001/tgw01/tgw002/v13"
+          - name: NEXT_PUBLIC_DFS_BUCKETNAME
+            value: "torus9x-mobile-app-test"
+          - name: NEXT_PUBLIC_DFS_PATH
+            value: "ct001/tgw01/tgw002/v13"
+          - name: AUTH_SECRET
+            value: "gQ89NOyfle7Wt6IzKiyz9NGtZIEbLuRUSBrGx6/XzokP"
+          - name: NEXT_PUBLIC_APP_URL
+            value: "http://192.168.2.94:3010"
+          - name: INTERNAL_SERVICE_KEY
+            value: "torus_verified_server_credentials_call"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ct001-tgw002-uf-generator
+  namespace: ct001-tgw002-uf-v13
+  labels:
+    app: ct001-tgw002-uf-generator
+spec:
+  selector:
+    app: ct001-tgw002-uf-generator
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 3000
+    - name: https
+      protocol: TCP
+      port: 443
+      targetPort: 3000
+  type: ClusterIP
