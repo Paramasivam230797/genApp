@@ -265,67 +265,38 @@ export const parseMobileNumber = (
 // ---------------------------------------------------------------------------
 // Flag
 //
-// Flags come from the ISO code as a regional-indicator emoji, so all 245
-// countries are covered with no image assets and no network calls. Windows
-// has no flag glyphs, so support is detected once and an ISO-code badge is
-// drawn instead; `renderFlag` lets a host plug in its own artwork.
+// The flag is an image addressed by the ISO code, so all 245 countries are
+// covered from inside this file - no artwork to bundle, generate or deploy,
+// and nothing to keep in sync. Images are ~200 bytes each, browser-cached, and
+// only the rows actually scrolled into view are fetched.
+//
+// The default source is the `circle-flags` set on jsDelivr: the artwork is
+// already round, so it drops straight into this design with nothing cropped.
+// Rectangular sets (flagcdn and friends) lose half the width of a 1:2 flag
+// such as Nigeria or the UK once it is clipped to a circle. The version is
+// pinned so the images stay immutable and cacheable.
+//
+// `flagUrl` repoints the component at any other source (your own CDN, or
+// files you ship), and if an image fails to load - offline, or a proxy
+// blocking the host - that flag falls back to an ISO-code badge, so the field
+// keeps working either way.
 // ---------------------------------------------------------------------------
 
-const REGIONAL_INDICATOR_A = 0x1f1e6
-
-export const toFlagEmoji = (code: string) =>
-  code
-    .toUpperCase()
-    .replace(/[^A-Z]/g, '')
-    .split('')
-    .map(char => String.fromCodePoint(REGIONAL_INDICATOR_A + char.charCodeAt(0) - 65))
-    .join('')
-
-let flagEmojiSupport: boolean | null = null
-
-const detectFlagEmojiSupport = (): boolean => {
-  if (flagEmojiSupport !== null) return flagEmojiSupport
-  flagEmojiSupport = false
-  try {
-    const canvas = document.createElement('canvas')
-    canvas.width = 16
-    canvas.height = 16
-    const ctx = canvas.getContext('2d', { willReadFrequently: true })
-    if (!ctx) return flagEmojiSupport
-    ctx.font = '16px serif'
-    ctx.textBaseline = 'top'
-    // The GB flag is red/white/blue, so a colourful pixel means it really rendered;
-    // platforms without flag glyphs draw the letters "GB" in the text colour.
-    ctx.fillText(toFlagEmoji('GB'), 0, 0)
-    const { data } = ctx.getImageData(0, 0, 16, 16)
-    for (let i = 0; i < data.length; i += 4) {
-      if (data[i + 3] === 0) continue
-      const max = Math.max(data[i], data[i + 1], data[i + 2])
-      const min = Math.min(data[i], data[i + 1], data[i + 2])
-      if (max - min > 40) {
-        flagEmojiSupport = true
-        break
-      }
-    }
-  } catch {
-    flagEmojiSupport = false
-  }
-  return flagEmojiSupport
-}
-
-/** false until mounted, so the server and the first client render agree */
-const useFlagEmojiSupport = () => {
-  const [supportsEmoji, setSupportsEmoji] = useState(false)
-  useEffect(() => setSupportsEmoji(detectFlagEmojiSupport()), [])
-  return supportsEmoji
-}
+/** Round flag SVG, ~300 bytes, crisp at any size or pixel density */
+const defaultFlagUrl = (code: string) =>
+  `https://cdn.jsdelivr.net/npm/circle-flags@2.8.3/flags/${code.toLowerCase()}.svg`
 
 const CountryFlag: React.FC<{
   country: CountryOption
   size?: number
-  emoji?: boolean
+  /** Defers loading until the row is scrolled into view, for the country list */
+  lazy?: boolean
+  flagUrl?: (code: string) => string
   render?: (country: CountryOption) => React.ReactNode
-}> = ({ country, size = 20, emoji = false, render }) => {
+}> = ({ country, size = 20, lazy = false, flagUrl = defaultFlagUrl, render }) => {
+  // Held as a code rather than a boolean so the fallback clears by itself
+  // as soon as a different country is shown
+  const [failedCode, setFailedCode] = useState<string | undefined>()
   const custom = render?.(country) ?? country.flag
 
   if (custom) {
@@ -339,15 +310,27 @@ const CountryFlag: React.FC<{
     )
   }
 
-  if (emoji) {
+  if (failedCode !== country.code) {
     return (
-      <span
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={flagUrl(country.code)}
+        alt=''
         aria-hidden='true'
-        className='inline-flex shrink-0 items-center justify-center leading-none'
-        style={{ width: size, height: size, fontSize: size * 0.95 }}
-      >
-        {toFlagEmoji(country.code)}
-      </span>
+        width={size}
+        height={size}
+        loading={lazy ? 'lazy' : undefined}
+        decoding='async'
+        // Keeps the app's own hostname out of the request to a third-party host
+        referrerPolicy='no-referrer'
+        onError={() => setFailedCode(country.code)}
+        className='shrink-0 rounded-full object-cover'
+        style={{
+          width: size,
+          height: size,
+          boxShadow: 'inset 0 0 0 1px rgba(0, 0, 0, 0.08)'
+        }}
+      />
     )
   }
 
@@ -400,9 +383,9 @@ export interface MobileNumberInputProps {
   locale?: string
   /** Shows a search box in the country list */
   searchable?: boolean
-  /** Shows "+91" next to the flag on the trigger */
-  showDialCode?: boolean
-  /** Custom flag artwork, e.g. an <Image /> per country */
+  /** Builds the flag image URL; defaults to the round `circle-flags` set on jsDelivr */
+  flagUrl?: (code: string) => string
+  /** Custom flag artwork, e.g. an <Image /> per country; overrides `flagUrl` */
   renderFlag?: (country: CountryOption) => React.ReactNode
   validationState?: 'valid' | 'invalid'
   errorMessage?: string
@@ -461,7 +444,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
   priorityCountries,
   locale = 'en',
   searchable = true,
-  showDialCode = true,
+  flagUrl,
   renderFlag,
   validationState,
   errorMessage,
@@ -486,7 +469,6 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
   const eventBus = useEventBus()
   const showToast = useInfoMsg()
   const isDark = theme === 'dark' || theme === 'dark-hc'
-  const supportsFlagEmoji = useFlagEmojiSupport()
 
   // Keyed on the joined codes so an inline `priorityCountries={['IN', 'GB']}`
   // does not rebuild the whole list on every render
@@ -988,7 +970,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
                   : undefined
               }}
             >
-              <CountryFlag country={option} emoji={supportsFlagEmoji} render={renderFlag} />
+              <CountryFlag country={option} lazy flagUrl={flagUrl} render={renderFlag} />
               <span className='flex-1 truncate'>{option.name}</span>
               <span className='tabular-nums opacity-80' dir='ltr'>+{option.dialCode}</span>
             </div>
@@ -1038,12 +1020,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
           onFocus={focusBorder}
           onBlur={e => !isOpen && blurBorder(e)}
         >
-          <CountryFlag country={country} emoji={supportsFlagEmoji} render={renderFlag} />
-          {showDialCode && (
-            <span className='tabular-nums text-sm' dir='ltr'>
-              +{country.dialCode}
-            </span>
-          )}
+          <CountryFlag country={country} flagUrl={flagUrl} render={renderFlag} />
           {isOpen ? <IoIosArrowUp size={12} /> : <IoIosArrowDown size={12} />}
         </button>
 

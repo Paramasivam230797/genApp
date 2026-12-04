@@ -106,6 +106,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
  /////////////
    //another screen
   const {group793ca, setgroup793ca}= useContext(TotalContext) as TotalContextProps;
+  console.log("group793ca ==> ", group793ca);
   const {group793caProps, setgroup793caProps}= useContext(TotalContext) as TotalContextProps;
   const {newtimeline6db17, setnewtimeline6db17}= useContext(TotalContext) as TotalContextProps;
   const {newtimeline6db17Props, setnewtimeline6db17Props}= useContext(TotalContext) as TotalContextProps;

@@ -25,6 +25,7 @@
     "ioredis": "5.6.1",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
+    "libphonenumber-js": "^1.13.18",
     "lodash": "^4.18.1",
     "mammoth": "^1.12.0",
     "mitt": "3.0.1",
