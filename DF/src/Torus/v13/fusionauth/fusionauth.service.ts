@@ -204,6 +204,7 @@ export class FusionAuthService {
           type: 't',
           ag,
           app,
+          tenantId: tenant,
           ...orpAccessObj,
         };
         const config = this.ufService.getConfig();
@@ -346,7 +347,7 @@ export class FusionAuthService {
       }
 
       const schemaName = new URL(process.env.PG_URL).searchParams.get('schema');
-      const userExistQuery = `select org_tu_id from ${schemaName}.tam_tenant_user where user_unique_id = $1 and tenant_code = $2`;
+      const userExistQuery = `select org_tu_id , user_additional_details from ${schemaName}.tam_tenant_user where user_unique_id = $1 and tenant_code = $2`;
       const userExistResult = await this.ufService.query(userExistQuery, [
         decoded.sub,
         tenant,
@@ -356,14 +357,27 @@ export class FusionAuthService {
         throw new UnauthorizedException('User not found');
       }
 
-      const updatedTenantUser = await this.ufService.updateTable(
+      const payloadToUpdate = {
+        user_additional_details: userExistResult?.[0]?.user_additional_details
+          ? JSON.stringify({
+              ...userExistResult?.[0]?.user_additional_details,
+              ...payload,
+            })
+          : JSON.stringify(payload),
+        first_name: payload.first_name ?? undefined,
+        last_name: payload.last_name ?? undefined,
+        user_unique_id: decoded.sub,
+      };
+
+      const result = Object.fromEntries(
+        Object.entries(payloadToUpdate).filter(
+          ([key, value]) => value !== undefined && value !== null,
+        ),
+      );
+
+      await this.ufService.updateTable(
         'tam_tenant_user',
-        {
-          user_additional_details: JSON.stringify(payload),
-          first_name: payload.first_name,
-          last_name: payload.last_name,
-          user_unique_id: decoded.sub,
-        },
+        result,
         'user_unique_id',
       );
 

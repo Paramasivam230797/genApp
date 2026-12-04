@@ -11,7 +11,7 @@ function generateRandomString(length: number): string {
     .join('')
 }
 
-function decodeTokenPayload(token: string): any {
+export function decodeTokenPayload(token: string): any {
   try {
     return JSON.parse(
       Buffer.from(token.split('.')[1], 'base64').toString('utf8')
@@ -33,6 +33,11 @@ export async function middleware(request: NextRequest) {
     "screenName": "menu",
     "screensName": "menu-v1",
     "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+  },
+  {
+    "screenName": "mobilenumberinput",
+    "screensName": "mobilenumberinput-v1",
+    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
   }
 ]
     }

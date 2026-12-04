@@ -91,6 +91,18 @@ const LayoutDecider = ({
       }
     ],
     "items": []
+  },
+  {
+    "menuGroupLabel": "MobileNumberInput",
+    "screenDetails": [
+      {
+        "name": "mobilenumberinput",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+        "restrictedAccessProfile": [],
+        "static": false
+      }
+    ],
+    "items": []
   }
 ]
   const decodedTokenObj: DecodedToken = decodeToken(token)
@@ -392,7 +404,6 @@ const LayoutDecider = ({
           navigationStyles={navigationStyles}
           userDetails={userDetails}
           navBarItemsOrder={navBarItemsOrder}
-          productNavigationData={navData}
         />
       </div>
       <div className='flex h-[90%] 2xl:h-[95%] flex-1'>
@@ -412,7 +423,6 @@ const LayoutDecider = ({
             appName={appName}
             logo={logo}
             appLogo={appLogo}
-            productNavigationData={navData}
           />
         </div>
         <div

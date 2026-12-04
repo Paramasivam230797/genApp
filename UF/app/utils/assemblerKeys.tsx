@@ -7,6 +7,11 @@ export function getRouteScreenDetails(key: string, artfactName: string,other:str
     "screenName": "menu",
     "screensName": "menu-v1",
     "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+  },
+  {
+    "screenName": "mobilenumberinput",
+    "screensName": "mobilenumberinput-v1",
+    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
   }
 ]
 

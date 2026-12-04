@@ -135,7 +135,7 @@ const Buttonsave = ({ lockedData, setLockedData, tableData, setTableData, primar
   // keep update group state in ref to access latest state value
   const group793caRef = useRef(group793ca);
   useEffect(() => {
-    group793caRef.current = group793ca;
+   group793caRef.current = group793ca;
     if (!pendingAutoSearch.current) return;
       pendingAutoSearch.current = false;
       handleClick(false);
@@ -230,9 +230,10 @@ const Buttonsave = ({ lockedData, setLockedData, tableData, setTableData, primar
       if(saved0ff5?.trigger){
       setsaved0ff5((prev:any) => ({...prev, trigger: false}));
 (async()=>{
-        await handleMapper();
-        await handleClick()
+        await handleMapper();      
         pendingAutoSearch.current = true;
+        await delay(1000)
+        await handleClick()
       })();
     }
   },[saved0ff5?.trigger])

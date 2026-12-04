@@ -39,6 +39,18 @@
         }
       ],
       "items": []
+    },
+    {
+      "menuGroupLabel": "MobileNumberInput",
+      "screenDetails": [
+        {
+          "name": "mobilenumberinput",
+          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+          "restrictedAccessProfile": [],
+          "static": false
+        }
+      ],
+      "items": []
     }
   ],
   "setupData": {
@@ -124,11 +136,12 @@
       "drawerStyle": "float"
     },
     "navigationStyles": "horizontal",
-    "appBackgroundImage": "torus/9.1/CT001/resources/images/vivid-blurred-colorful-wallpaper-background_58702-3883.avif"
+    "appBackgroundImage": ""
   },
   "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v1:appearance",
   "allKeys": [
-    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
   ],
   "loginDetails": {
     "loginId": "madhu",
@@ -157,7 +170,7 @@
         }
       }
     },
-    "lastActive": "2026-12-02T14:10:05.991Z",
+    "lastActive": "2026-12-04T04:54:31.108Z",
     "client": "CT001",
     "users": "madhuMadhu Bala",
     "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
@@ -201,6 +214,11 @@
       "screenName": "menu",
       "screensName": "menu-v1",
       "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+    },
+    {
+      "screenName": "mobilenumberinput",
+      "screensName": "mobilenumberinput-v1",
+      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
     }
   ],
   "deploymentArtifactKey": "CK:CT001:FNGK:AF:FNK:CDF-DPD:CATK:TGW01:AFGK:TGW002:AFK:tgw2_dpd:AFVK:v1",

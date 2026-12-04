@@ -22,6 +22,10 @@ export interface TotalContextProps {
   setsecondgroupf9177: React.Dispatch<React.SetStateAction<any>>
   secondgroupf9177Props: any 
   setsecondgroupf9177Props: React.Dispatch<React.SetStateAction<any>>
+  groupe1869: any 
+  setgroupe1869: React.Dispatch<React.SetStateAction<any>>
+  groupe1869Props: any 
+  setgroupe1869Props: React.Dispatch<React.SetStateAction<any>>
   newtimeline6db17: any,
   setnewtimeline6db17:React.Dispatch<React.SetStateAction<any>>
   newtimeline6db17Props: any 
@@ -50,12 +54,20 @@ export interface TotalContextProps {
   settimeline975b0:React.Dispatch<React.SetStateAction<any>>
   timeline975b0Props: any 
   settimeline975b0Props: React.Dispatch<React.SetStateAction<any>>
+  mobilenumberinput6215c: any,
+  setmobilenumberinput6215c:React.Dispatch<React.SetStateAction<any>>
+  mobilenumberinput6215cProps: any 
+  setmobilenumberinput6215cProps: React.Dispatch<React.SetStateAction<any>>
 
 ////// screen states 
   processingtimeline_v1: any 
   setprocessingtimeline_v1: React.Dispatch<React.SetStateAction<any>>
   processingtimeline_v1Props: any 
   setprocessingtimeline_v1Props: React.Dispatch<React.SetStateAction<any>>
+  mobilenumberinput_v1: any 
+  setmobilenumberinput_v1: React.Dispatch<React.SetStateAction<any>>
+  mobilenumberinput_v1Props: any 
+  setmobilenumberinput_v1Props: React.Dispatch<React.SetStateAction<any>>
 
 ///////// dfd
   dfd_mytable_dfd_v1Props: any 
@@ -149,6 +161,20 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
             "id",
       ]
       }) 
+        const [groupe1869, setgroupe1869 ] = React.useState<any>({}) 
+    const [groupe1869Props, setgroupe1869Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "mobilenumberinput",
+      ]
+      }) 
    const [newtimeline6db17,setnewtimeline6db17] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
@@ -226,6 +252,17 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     totalFiles: 0
     }) 
    const [timeline975b0Props,settimeline975b0Props] = React.useState<any>({}) 
+   const [mobilenumberinput6215c,setmobilenumberinput6215c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [mobilenumberinput6215cProps,setmobilenumberinput6215cProps] = React.useState<any>({}) 
     ///////////
     const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       processingtimelinenewtimeline6db17:false,
        textinputnameedd7d:false,
@@ -234,9 +271,11 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        columncode2e798:false,
        columndateb3b1f:false,
        timelinetimeline975b0:false,
+       mobilenumberinputmobilenumberinput6215c:false,
        groupgroup793ca:false,
        tabletable5c0fd:false,
        groupsecondgroupf9177:false,
+       groupgroupe1869:false,
       })
 
   ////// screen states 
@@ -249,6 +288,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __editIndex:0
     })
   const [processingtimeline_v1Props,setprocessingtimeline_v1Props] = React.useState<any>({})
+  const [mobilenumberinput_v1,setmobilenumberinput_v1] = React.useState<any>({
+    _selectedGroup_:"",
+    _selectionColor_:"!bg-blue-200",
+    __data:[],
+    __index:0,
+    __currentIndex:0,
+    __editIndex:0
+    })
+  const [mobilenumberinput_v1Props,setmobilenumberinput_v1Props] = React.useState<any>({})
 
 ///////// dfd
   const [dfd_mytable_dfd_v1Props,setdfd_mytable_dfd_v1Props] = React.useState<any>([])
@@ -343,6 +391,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
+    setmobilenumberinput6215c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
 
         setgroup793ca({}) 
     setgroup793caProps({
@@ -389,6 +446,20 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
             "id",
       ]
       }) 
+        setgroupe1869({}) 
+    setgroupe1869Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "mobilenumberinput",
+      ]
+      }) 
   }
   useEffect(() => {
     if (pathname?.includes('select-context')) {
@@ -417,6 +488,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setsecondgroupf9177,
         secondgroupf9177Props, 
         setsecondgroupf9177Props,
+        groupe1869, 
+        setgroupe1869,
+        groupe1869Props, 
+        setgroupe1869Props,
         newtimeline6db17,
         setnewtimeline6db17, 
         newtimeline6db17Props,
@@ -445,11 +520,19 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         settimeline975b0, 
         timeline975b0Props,
         settimeline975b0Props,
+        mobilenumberinput6215c,
+        setmobilenumberinput6215c, 
+        mobilenumberinput6215cProps,
+        setmobilenumberinput6215cProps,
         ////// screen states 
           processingtimeline_v1,
           setprocessingtimeline_v1,
           processingtimeline_v1Props,
           setprocessingtimeline_v1Props,
+          mobilenumberinput_v1,
+          setmobilenumberinput_v1,
+          mobilenumberinput_v1Props,
+          setmobilenumberinput_v1Props,
         //////////
 
         ///////// dfd

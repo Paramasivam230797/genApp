@@ -29,6 +29,7 @@ import { RiUserShared2Line } from 'react-icons/ri'
 import clsx from 'clsx'
 import { logout } from "@/app/components/utils";
 import { getPublicEnv } from '@/app/components/public-env'
+import { findScreenByKey, navData } from '@/lib/navDetails'
 
 const ContextSelector = () => {
   const [selectedAccessProfile, setSelectedAccessProfile] = useState<string[]>(
@@ -64,6 +65,11 @@ const ContextSelector = () => {
     "screenName": "menu",
     "screensName": "menu-v1",
     "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+  },
+  {
+    "screenName": "mobilenumberinput",
+    "screensName": "mobilenumberinput-v1",
+    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
   }
 ]
   }
@@ -279,17 +285,20 @@ const ContextSelector = () => {
         setMatchedAccessProfileData({})
         startTransition(() => {
           if (accessProfileObj?.landingScreen?.webScreen) {
-            screenDetails.forEach((screen: any) => {
-              if (accessProfileObj?.landingScreen?.webScreen === screen.ufKey) {
-                landingScreen = screen.screensName
-              }
-            })
-            landingScreen =
-              landingScreen.split('-')[0] + '_' + landingScreen.split('-').at(-1)
-            router.push(landingScreen)
-          } else {
-            router.push(landingScreen)
+            const processMenuItems = findScreenByKey(
+              navData,
+              accessProfileObj.landingScreen.webScreen
+            )
+
+            if (
+              processMenuItems &&
+              !processMenuItems.restrictedAccessProfile.includes(selectedAccessProfile[0])
+            ) {
+              landingScreen = `${processMenuItems.name.replace(/ /g, '_')}_${processMenuItems.key.split(':').at(-1)}`
+            }
           }
+
+          router.push(landingScreen)
         })
         router.refresh()
         // here we have to set the default authentication route
