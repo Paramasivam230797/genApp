@@ -116,7 +116,7 @@ const SideNav = ({
   const handleLogout = useCallback(() => {
     logout(token)
   }, [token])
-  const oprTemplate : "standard"| "wallet" ="standard"
+  const oprTemplate : "standard"| "wallet" ="wallet"
   // Always work with the 24 grid version of the saved order
   const navBarItemsOrder = useMemo(
     () => normalizeNavBarItems(navBarItemsOrderProp),

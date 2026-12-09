@@ -6,6 +6,7 @@ import axios from 'axios';
 import * as fs from 'fs';
 import { UfService } from './Torus/v1/uf/uf.service';
 import { CommonService } from './common.Service';
+import { CdcPrismaService } from './erd/cdc_prisma.service';
 import { SwaggerGuard } from './swagger.guard';
 @Injectable()
 export class AppService {
@@ -15,34 +16,58 @@ export class AppService {
   private swaggerDocument: any = null;
   constructor(private readonly ufservice: UfService,
   private readonly swaggerGuard: SwaggerGuard,
-  private readonly commonService: CommonService  ) {}
+  private readonly commonService: CommonService,
+    private readonly triggerSqlQueries:CdcPrismaService
+  ) {}
 
   setSwaggerDocument(document: any): void {
     this.swaggerDocument = document;
   }
 
    async initSwaggerUpload() {
-    let pKey = process.env.PKEY;
-    if(pKey){
-    let  outboundHostAllowlist = process.env.OUTBOUND_HOST_ALLOWLIST;  
-    await axios.patch(
-      `${process.env.APP_MANAGER_URL}//app_deploy_detail/${pKey}`,
-      {
-        "allow_host_list":outboundHostAllowlist
-      },
-      { headers: { 
-        'Content-Type': 'application/json',
-         username: 'madhu',
-      }
-      }
-    );  
-    }      
     console.info('Starting Swagger upload to API Fabric...');
     if (!this.swaggerDocument) {
       console.warn('Swagger document not set — skipping Swagger upload to API Fabric.');
       return;
     }
     let preParedData:any=await this.dataPrep(this.swaggerDocument)
+    await this.triggerFuntionExecute()
+    if(Object.keys(preParedData).includes('erdWithData'))
+      {
+      let endPointData : any = {};
+      let erdDatas: any = {};
+      endPointData.data = preParedData?.erdWithData||{}
+      endPointData.type =  "json";
+      let res =  await this.ufservice.getEndPoints(endPointData);
+      erdDatas.endpoint = res;
+      erdDatas.tenant =  "CT003";
+      erdDatas.domain = "Torus";
+      erdDatas.collection = "Reimfast";
+      erdDatas.data = preParedData?.erdWithData||{}
+      erdDatas.fabric = 'API-APIPD';
+      erdDatas.loginId = this.loginId;
+      erdDatas.erdFlag = true;
+
+      if (!this.swaggerGuard.canActivate()) {
+        return;
+      }
+
+      await this.ufservice.createApiCollection(erdDatas,this.clientcode);
+      console.info('Swagger upload to API Fabric completed successfully.');
+      }
+  }
+  async triggerFuntionExecute(isLocal:string='prod'){
+    const migrationsDir = isLocal === 'dev'
+      ? './src/erd/prisma/migrations'
+      : './dist/prisma/migrations';
+       const migrationsFile = `${migrationsDir}/allTriggers.sql`;
+    if (!fs.existsSync(migrationsFile)) {
+      console.warn(`${migrationsFile} not found — skipping trigger function execution.`);
+      return;
+    }
+    let migrationSql_trigger = await fs.readFileSync(migrationsFile, 'utf-8'); 
+    await this.triggerSqlQueries.$executeRawUnsafe(migrationSql_trigger);
+    console.info('trigger queries executed');
   }
 
   getHello(): string {

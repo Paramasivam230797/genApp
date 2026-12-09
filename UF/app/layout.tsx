@@ -1,5 +1,5 @@
 /* {
-  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT005:AFGK:GSS:AFK:RTGS:AFVK:v1:bldc",
+  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT003:AFGK:Trs:AFK:RF:AFVK:v1:bldc",
   "ufKey": "Logs Screen",
   "screenName": "logs",
   "screenLabel": "logs",
@@ -14,7 +14,7 @@
           "key": "Logs Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
+          "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
         },
         {
           "name": "user",
@@ -22,151 +22,286 @@
           "key": "User Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
+          "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
         }
       ],
       "items": [],
-      "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
+      "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
     },
     {
-      "menuGroupLabel": "Transactions",
+      "menuGroupLabel": "User Home Screen",
       "screenDetails": [
         {
-          "name": "transactions",
-          "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1",
-          "restrictedAccessProfile": [],
-          "static": false
+          "name": "user home screen",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_User:AFVK:v1",
+          "restrictedAccessProfile": [
+            "Manager"
+          ],
+          "static": false,
+          "icon": "/torus/9.1/resources/icons/garage-svgrepo-com.svg"
         }
       ],
-      "items": []
+      "items": [],
+      "icon": "/torus/9.1/resources/icons/garage-svgrepo-com.svg"
     },
     {
-      "menuGroupLabel": "Simulator",
+      "menuGroupLabel": "Manager Home Screen",
       "screenDetails": [
         {
-          "name": "simulator",
-          "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1",
-          "restrictedAccessProfile": [],
-          "static": false
+          "name": "manager home screen",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_Manager:AFVK:v1",
+          "restrictedAccessProfile": [
+            "Employee"
+          ],
+          "static": false,
+          "icon": "/torus/9.1/resources/icons/home-4-svgrepo-com.svg"
         }
       ],
-      "items": []
+      "items": [],
+      "icon": "/torus/9.1/resources/icons/home-4-svgrepo-com.svg"
+    },
+    {
+      "menuGroupLabel": "User Daily Expense",
+      "screenDetails": [
+        {
+          "name": "user daily expense",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_User_Table:AFVK:v1",
+          "restrictedAccessProfile": [
+            "Manager"
+          ],
+          "static": false,
+          "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+        }
+      ],
+      "items": [],
+      "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+    },
+    {
+      "menuGroupLabel": "User Offsite Expense",
+      "screenDetails": [
+        {
+          "name": "user offsite expense",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_User_Table:AFVK:v1",
+          "restrictedAccessProfile": [
+            "Manager"
+          ],
+          "static": false,
+          "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+        }
+      ],
+      "items": [],
+      "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+    },
+    {
+      "menuGroupLabel": "Manager Daily Expense",
+      "screenDetails": [
+        {
+          "name": "manager daily expense",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_Manager_Table:AFVK:v1",
+          "restrictedAccessProfile": [
+            "Employee"
+          ],
+          "static": false,
+          "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+        }
+      ],
+      "items": [],
+      "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+    },
+    {
+      "menuGroupLabel": "Manager Offsite Expense",
+      "screenDetails": [
+        {
+          "name": "manager offsite expense",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_Manager_Table:AFVK:v1",
+          "restrictedAccessProfile": [
+            "Employee"
+          ],
+          "static": false,
+          "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+        }
+      ],
+      "items": [],
+      "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+    },
+    {
+      "menuGroupLabel": "Report",
+      "screenDetails": [
+        {
+          "name": "report",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Report:AFVK:v1",
+          "restrictedAccessProfile": [],
+          "static": false,
+          "icon": "/torus/9.1/resources/icons/pallete-2-svgrepo-com.svg"
+        }
+      ],
+      "items": [],
+      "icon": "/torus/9.1/resources/icons/pallete-2-svgrepo-com.svg"
     }
   ],
   "setupData": {
     "appInfo": {
-      "code": "RTGS",
-      "name": "RTGS",
-      "appLogo": "torus/9.1/CT005/resources/images/White global payment hub.png",
-      "accessUrl": "https://tgaprod910.toruslowcode.com/ct005/gss/rtgs/v1",
+      "name": "Reimfast",
+      "code": "RF",
+      "needAutoDbPush": true,
       "encryption": {
         "type": ""
       },
-      "lastBuildOn": "2026-07-30T05:32:59.339Z",
+      "applicationUniqueId": "8291f326-206b-4e4e-89a6-01d9e96c6ca3",
+      "deploymentArtifactKey": "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:Trs:AFGK:RF:AFK:Reimfast_dpd:AFVK:v1",
       "lastBuildVersion": "v1",
-      "applicationUniqueId": "ae093d5d-f44a-444b-afab-9476f31e7dca",
-      "deploymentArtifactKey": "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:GSS:AFGK:RTGS:AFK:RTGS_DPD:AFVK:v1",
-      "appGrpName": "GSS",
-      "appGrpCode": "GSS",
-      "fusionAuthAppClientSecret": "AKE3Mkrdhezw9vln9mTV-Wnb8WVEivZ3BY0KTxqtmbc",
-      "localization": {
-        "datetime": {
-          "display": {
-            "date": {
-              "value": "YYYY-MM-DD"
-            },
-            "time": {
-              "value": "hh:mm:ss a"
-            }
-          },
-          "timezone": {
-            "name": {
-              "value": "Asia/Kolkata"
-            },
-            "offset": {
-              "value": "+05:30"
-            },
-            "abbreviation": {
-              "value": "IST"
-            },
-            "is_dst": {
-              "value": false
-            }
-          }
+      "lastBuildOn": "2026-12-08T11:48:25.048Z",
+      "accessUrl": "https://tgatest910.toruslowcode.com/ct003/trs/rf/v1",
+      "isSaasApplication": true,
+      "appTenants": [
+        {
+          "at_id": "13",
+          "tenant_id": "GSS1",
+          "tenant_name": "GSS",
+          "created_at": "2026-10-24T10:50:07.743Z",
+          "trs_created_date": "2026-10-24T10:50:07.743Z",
+          "trs_created_by": null,
+          "trs_modified_date": null,
+          "trs_modified_by": null,
+          "trs_process_id": null,
+          "trs_access_profile": null,
+          "trs_org_grp_code": null,
+          "trs_org_code": null,
+          "trs_role_grp_code": null,
+          "trs_role_code": null,
+          "trs_ps_grp_code": null,
+          "trs_ps_code": null,
+          "trs_sub_org_grp_code": null,
+          "trs_sub_org_code": null,
+          "trs_locked_by": null,
+          "trs_locked_time": null,
+          "trs_tenant_id": "CT003",
+          "trs_app_code": "RF",
+          "trs_product_code": "00000_00000",
+          "trs_event_process_status": null,
+          "trs_event_status": null,
+          "trs_token_id": null,
+          "trs_prev_process_code": null,
+          "trs_prev_status": null,
+          "trs_prev_process_status": null,
+          "trs_process_code": null,
+          "trs_status": null,
+          "trs_process_status": null,
+          "trs_next_process_code": null,
+          "trs_next_status": null,
+          "trs_next_process_status": null,
+          "trs_version": null,
+          "aat_id": "21",
+          "tenant_code": "CT003",
+          "ag_code": "Trs",
+          "app_code": "RF"
         },
-        "currency": {
-          "display": {
-            "currency": "",
-            "symbol": "",
-            "decimal_separator": ".",
-            "thousands_separator": ",",
-            "grouping_rules": [
-              3
-            ],
-            "decimal_places": 0
-          },
-          "rounding_rules": {
-            "rule": 3
-          }
+        {
+          "at_id": "14",
+          "tenant_id": "ABC1",
+          "tenant_name": "ABC",
+          "created_at": "2026-10-24T10:50:07.759Z",
+          "trs_created_date": "2026-10-24T10:50:07.759Z",
+          "trs_created_by": null,
+          "trs_modified_date": null,
+          "trs_modified_by": null,
+          "trs_process_id": null,
+          "trs_access_profile": null,
+          "trs_org_grp_code": null,
+          "trs_org_code": null,
+          "trs_role_grp_code": null,
+          "trs_role_code": null,
+          "trs_ps_grp_code": null,
+          "trs_ps_code": null,
+          "trs_sub_org_grp_code": null,
+          "trs_sub_org_code": null,
+          "trs_locked_by": null,
+          "trs_locked_time": null,
+          "trs_tenant_id": "CT003",
+          "trs_app_code": "RF",
+          "trs_product_code": "00000_00000",
+          "trs_event_process_status": null,
+          "trs_event_status": null,
+          "trs_token_id": null,
+          "trs_prev_process_code": null,
+          "trs_prev_status": null,
+          "trs_prev_process_status": null,
+          "trs_process_code": null,
+          "trs_status": null,
+          "trs_process_status": null,
+          "trs_next_process_code": null,
+          "trs_next_status": null,
+          "trs_next_process_status": null,
+          "trs_version": null,
+          "aat_id": "22",
+          "tenant_code": "CT003",
+          "ag_code": "Trs",
+          "app_code": "RF"
         },
-        "legal_and_compliance": {
-          "privacy": {
-            "regulations": {
-              "GDPR": {
-                "regions": [
-                  "EU",
-                  "EEA",
-                  "UK"
-                ],
-                "consent_required": false,
-                "right_to_erasure": false,
-                "data_portability": false,
-                "dpo_required": false,
-                "breach_notification_hours": 72
-              },
-              "CCPA": {
-                "regions": [
-                  "US-CA"
-                ],
-                "opt_out_sale": false,
-                "right_to_know": false,
-                "right_to_delete": false
-              },
-              "LGPD": {
-                "regions": [
-                  "BR"
-                ],
-                "consent_required": false,
-                "data_subject_rights": false
-              },
-              "PIPL": {
-                "regions": [
-                  "CN"
-                ],
-                "data_localization": false,
-                "cross_border_transfer_restricted": false
-              },
-              "PDPA": {
-                "regions": [
-                  "TH",
-                  "MY",
-                  "SG"
-                ],
-                "consent_required": false
-              }
-            }
-          }
+        {
+          "at_id": "49",
+          "tenant_id": "NPSS1",
+          "tenant_name": "NPSS",
+          "created_at": "2026-10-27T10:47:05.115Z",
+          "trs_created_date": "2026-10-27T10:47:05.115Z",
+          "trs_created_by": null,
+          "trs_modified_date": null,
+          "trs_modified_by": null,
+          "trs_process_id": null,
+          "trs_access_profile": null,
+          "trs_org_grp_code": null,
+          "trs_org_code": null,
+          "trs_role_grp_code": null,
+          "trs_role_code": null,
+          "trs_ps_grp_code": null,
+          "trs_ps_code": null,
+          "trs_sub_org_grp_code": null,
+          "trs_sub_org_code": null,
+          "trs_locked_by": null,
+          "trs_locked_time": null,
+          "trs_tenant_id": "CT003",
+          "trs_app_code": "RF",
+          "trs_product_code": "00000_00000",
+          "trs_event_process_status": null,
+          "trs_event_status": null,
+          "trs_token_id": null,
+          "trs_prev_process_code": null,
+          "trs_prev_status": null,
+          "trs_prev_process_status": null,
+          "trs_process_code": null,
+          "trs_status": null,
+          "trs_process_status": null,
+          "trs_next_process_code": null,
+          "trs_next_status": null,
+          "trs_next_process_status": null,
+          "trs_version": null,
+          "aat_id": "24",
+          "tenant_code": "CT003",
+          "ag_code": "Trs",
+          "app_code": "RF"
         }
-      }
+      ],
+      "oprMatrixTemplate": "wallet",
+      "logo": "",
+      "appGrpName": "Torus",
+      "appGrpCode": "Trs",
+      "fusionAuthAppClientSecret": "gwSeq2xTYs-W7GmxpL9Gbr5vtZeto3RrkzR1S1TyIbU"
     },
-    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT005:AFK:PROFILE:AFVK:v1:appearance",
+    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT003:AFK:PROFILE:AFVK:v1:appearance",
     "selectedPresetKey": "default",
-    "appBackgroundImage": "torus/9.1/CT005/resources/images/Home.png",
+    "group-bg-color": "#ffffff",
+    "fontSize": {
+      "preferredVw": "1",
+      "minPx": "12",
+      "maxPx": "16"
+    },
     "direction": "LTR",
-    "brandColor": "#0737c9",
-    "selectionColor": "#579eff",
-    "hoverColor": "#d5eeff",
-    "borderRadius": "m",
+    "brandColor": "#6462ea",
+    "selectionColor": "#5c8bbc",
+    "hoverColor": "#F1F2F7",
+    "borderRadius": "s",
+    "topbarColor": "#ffffff",
+    "menubarColor": "#ffffff",
     "sidebarStyle": "",
     "navigationStyles": "horizontal",
     "theme": "light",
@@ -176,13 +311,13 @@
       "direction": "LTR",
       "theme": "light",
       "brandColors": {
-        "primary": "#810304",
-        "secondary": "#f3f4f6",
-        "tertiary": "#FFFFFF"
+        "primary": "#062684",
+        "secondary": "#dad7d7",
+        "tertiary": "#000000"
       },
       "accentColors": {
-        "accentOne": "#000000",
-        "accentTwo": "#810304"
+        "accentOne": "#fafafa",
+        "accentTwo": "#646464"
       },
       "utilityColors": {
         "lightMode": {
@@ -219,27 +354,24 @@
       "navigationStyle": "Bottom Navigation",
       "drawerStyle": ""
     },
+    "page-bg-color": "#ffffff",
     "language": "English",
-    "fontFamily": [
-      {
-        "label": "Inter",
-        "fontUrl": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&d…"
-      }
-    ],
-    "text-body-font": "Inter",
-    "text-header-font": "Inter",
-    "text-display-font": "Inter",
     "name": "default",
-    "fontSize": {
-      "minPx": "6",
-      "preferredVw": "1",
-      "maxPx": "12"
-    }
+    "appBackgroundImage": "",
+    "fontFamily": [],
+    "text-body-font": "",
+    "text-header-font": "",
+    "text-display-font": ""
   },
-  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT005:AFGK:GSS:AFK:RTGS:AFVK:v1:appearance",
+  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT003:AFGK:Trs:AFK:RF:AFVK:v1:appearance",
   "allKeys": [
-    "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1",
-    "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1"
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_User:AFVK:v1",
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_Manager:AFVK:v1",
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_User_Table:AFVK:v1",
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_User_Table:AFVK:v1",
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_Manager_Table:AFVK:v1",
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_Manager_Table:AFVK:v1",
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Report:AFVK:v1"
   ],
   "loginDetails": {
     "loginId": "madhu",
@@ -256,7 +388,7 @@
     "accessExpires": "",
     "dateAdded": "2026-05-05T12:11:42.383Z",
     "isRestricted": false,
-    "userUniqueId": "beaa1b7f-62af-4af7-b0ed-1694b359483b",
+    "userUniqueId": "3fbf5f6b-5975-47f0-a29f-742c00b00905",
     "touring": {
       "isneedTouring": false,
       "touringData": {
@@ -268,7 +400,7 @@
         }
       }
     },
-    "lastActive": "2026-12-03T18:41:19.020Z",
+    "lastActive": "2026-12-09T05:38:16.326Z",
     "client": "CT001",
     "users": "madhuMadhu Bala",
     "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
@@ -277,55 +409,82 @@
   },
   "webOnBoarding": {
     "navBarStyle": {
-      "activeItems": [
-        {
-          "name": "app logo",
-          "gridColumn": "1/3"
-        },
-        {
-          "name": "menu items",
-          "gridColumn": "3/8",
-          "gridRow": "1/6"
-        },
-        {
-          "name": "profile",
-          "gridColumn": "12/13",
-          "gridRow": "12/13"
-        },
-        {
-          "name": "opr matrix",
-          "gridColumn": "9/12",
-          "gridRow": "6/9"
-        }
-      ],
+      "activeItems": [],
       "deletedItems": [
         {
           "name": "logo",
-          "gridColumn": "1/2"
+          "gridColumn": "1/3",
+          "gridSize": 24
+        },
+        {
+          "name": "app logo",
+          "gridColumn": "3/7",
+          "gridSize": 24
+        },
+        {
+          "name": "menu items",
+          "gridColumn": "7/17",
+          "gridRow": "1/11",
+          "gridSize": 24
+        },
+        {
+          "name": "opr matrix",
+          "gridColumn": "17/23",
+          "gridRow": "11/17",
+          "gridSize": 24
+        },
+        {
+          "name": "profile",
+          "gridColumn": "23/25",
+          "gridRow": "23/25",
+          "gridSize": 24
         }
       ]
     },
-    "landingScreen": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1",
-    "loginType": "standard",
-    "image": "torus/9.1/CT005/resources/images/Login 1.png"
+    "loadingImage": "/torus/9.1/CT003/resources/splashImage/1497 (1).gif",
+    "landingScreen": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Report:AFVK:v1"
   },
   "allKeyswithScreenNames": [
     {
-      "screenName": "transactions",
-      "screensName": "transactions-v1",
-      "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1"
+      "screenName": "user home screen",
+      "screensName": "user_home_screen-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_User:AFVK:v1"
     },
     {
-      "screenName": "simulator",
-      "screensName": "simulator-v1",
-      "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1"
+      "screenName": "manager home screen",
+      "screensName": "manager_home_screen-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_Manager:AFVK:v1"
+    },
+    {
+      "screenName": "user daily expense",
+      "screensName": "user_daily_expense-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_User_Table:AFVK:v1"
+    },
+    {
+      "screenName": "user offsite expense",
+      "screensName": "user_offsite_expense-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_User_Table:AFVK:v1"
+    },
+    {
+      "screenName": "manager daily expense",
+      "screensName": "manager_daily_expense-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_Manager_Table:AFVK:v1"
+    },
+    {
+      "screenName": "manager offsite expense",
+      "screensName": "manager_offsite_expense-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_Manager_Table:AFVK:v1"
+    },
+    {
+      "screenName": "report",
+      "screensName": "report-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Report:AFVK:v1"
     }
   ],
-  "deploymentArtifactKey": "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:GSS:AFGK:RTGS:AFK:RTGS_DPD:AFVK:v1",
-  "appGroupDesc": "GSS",
+  "deploymentArtifactKey": "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:Trs:AFGK:RF:AFK:Reimfast_dpd:AFVK:v1",
+  "appGroupDesc": "Torus",
   "logType": "dfs",
-  "appDesc": "RTGS",
-  "appLogo": "torus/9.1/CT005/resources/images/White global payment hub.png",
+  "appDesc": "Reimfast",
   "isOld": true,
   "clientCode": "CT001"
 } */
@@ -343,8 +502,8 @@ import { COOKIE_PREFIX } from '@/lib/cookies';
 import { getServerPublicEnv } from '@/app/components/public-env';
 
 export const metadata: Metadata = {
-  title: 'RTGS',
-  description: 'RTGS Generated by Torus'
+  title: 'Reimfast',
+  description: 'Reimfast Generated by Torus'
 }
 
 export default async function RootLayout({

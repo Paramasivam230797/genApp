@@ -37,7 +37,7 @@ const LayoutDecider = ({
     | 'hidden'
   children: React.ReactNode
 }) => {
-  const oprTemplate : "standard"| "wallet" ="standard"  
+  const oprTemplate : "standard"| "wallet" ="wallet"  
   const [fullView, setFullView] = useState<boolean>(
     sidebarStyle == 'default' || sidebarStyle == 'condensed' ? true : false
   )
@@ -46,16 +46,16 @@ const LayoutDecider = ({
   const { borderColor, bgColor } : { borderColor: string; bgColor: string } = useTheme()
   const { brandColor, hoverColor, selectionColor } : { brandColor: string; hoverColor: string; selectionColor: string } = branding;
   const encryptionFlagApp: boolean = false;    
-  const encryptionDpd: string = "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:GSS:AFGK:RTGS:AFK:RTGS_DPD:AFVK:v1";
+  const encryptionDpd: string = "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:Trs:AFGK:RF:AFK:Reimfast_dpd:AFVK:v1";
   const encryptionMethod: string = "";
   const { encAppFalg, setEncAppFalg }  = useContext(TotalContext) as TotalContextProps;
   const logo: string = ""
-  const appLogo: string = "torus/9.1/CT005/resources/images/White global payment hub.png"
-  const appName: string = "RTGS"
+  const appLogo: string = ""
+  const appName: string = "Reimfast"
   const toast: Function = useInfoMsg()
   const [loading, setLoading] = useState<boolean>(true)
   const [updatedNavData, setUpdatedNavData] = useState<MenuItem[]>([])
-  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT005:AFGK:GSS:AFK:RTGS:AFVK:v1:bldc"
+  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT003:AFGK:Trs:AFK:RF:AFVK:v1:bldc"
   const [rawNavData, setRawNavData] = useState<MenuItem[] | null>(null);
   const navData: MenuItem[] = [
   {
@@ -68,7 +68,7 @@ const LayoutDecider = ({
         "key": "Logs Screen",
         "restrictedAccessProfile": [],
         "static": true,
-        "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
+        "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
       },
       {
         "name": "user",
@@ -76,35 +76,121 @@ const LayoutDecider = ({
         "key": "User Screen",
         "restrictedAccessProfile": [],
         "static": true,
-        "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
+        "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
       }
     ],
     "items": [],
-    "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
+    "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "Transactions",
+    "menuGroupLabel": "User Home Screen",
     "screenDetails": [
       {
-        "name": "transactions",
-        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1",
-        "restrictedAccessProfile": [],
-        "static": false
+        "name": "user home screen",
+        "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_User:AFVK:v1",
+        "restrictedAccessProfile": [
+          "Manager"
+        ],
+        "static": false,
+        "icon": "/torus/9.1/resources/icons/garage-svgrepo-com.svg"
       }
     ],
-    "items": []
+    "items": [],
+    "icon": "/torus/9.1/resources/icons/garage-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "Simulator",
+    "menuGroupLabel": "Manager Home Screen",
     "screenDetails": [
       {
-        "name": "simulator",
-        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1",
-        "restrictedAccessProfile": [],
-        "static": false
+        "name": "manager home screen",
+        "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Dashboard_For_Manager:AFVK:v1",
+        "restrictedAccessProfile": [
+          "Employee"
+        ],
+        "static": false,
+        "icon": "/torus/9.1/resources/icons/home-4-svgrepo-com.svg"
       }
     ],
-    "items": []
+    "items": [],
+    "icon": "/torus/9.1/resources/icons/home-4-svgrepo-com.svg"
+  },
+  {
+    "menuGroupLabel": "User Daily Expense",
+    "screenDetails": [
+      {
+        "name": "user daily expense",
+        "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_User_Table:AFVK:v1",
+        "restrictedAccessProfile": [
+          "Manager"
+        ],
+        "static": false,
+        "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+      }
+    ],
+    "items": [],
+    "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+  },
+  {
+    "menuGroupLabel": "User Offsite Expense",
+    "screenDetails": [
+      {
+        "name": "user offsite expense",
+        "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_User_Table:AFVK:v1",
+        "restrictedAccessProfile": [
+          "Manager"
+        ],
+        "static": false,
+        "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+      }
+    ],
+    "items": [],
+    "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+  },
+  {
+    "menuGroupLabel": "Manager Daily Expense",
+    "screenDetails": [
+      {
+        "name": "manager daily expense",
+        "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Daily_Expense_Manager_Table:AFVK:v1",
+        "restrictedAccessProfile": [
+          "Employee"
+        ],
+        "static": false,
+        "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+      }
+    ],
+    "items": [],
+    "icon": "/torus/9.1/resources/icons/clipboard-list-svgrepo-com.svg"
+  },
+  {
+    "menuGroupLabel": "Manager Offsite Expense",
+    "screenDetails": [
+      {
+        "name": "manager offsite expense",
+        "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Offsite_Expense_Manager_Table:AFVK:v1",
+        "restrictedAccessProfile": [
+          "Employee"
+        ],
+        "static": false,
+        "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+      }
+    ],
+    "items": [],
+    "icon": "/torus/9.1/resources/icons/flight-plane-svgrepo-com.svg"
+  },
+  {
+    "menuGroupLabel": "Report",
+    "screenDetails": [
+      {
+        "name": "report",
+        "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Report:AFVK:v1",
+        "restrictedAccessProfile": [],
+        "static": false,
+        "icon": "/torus/9.1/resources/icons/pallete-2-svgrepo-com.svg"
+      }
+    ],
+    "items": [],
+    "icon": "/torus/9.1/resources/icons/pallete-2-svgrepo-com.svg"
   }
 ]
   const [selectedAccessProfileForWallet, setSelectedAccessProfileForWallet] = useState<string[]>([])
@@ -387,27 +473,7 @@ const LayoutDecider = ({
     'gridColumn'?: string
     'gridRow'?: string
     'gridSize'?: number
-  }[] =[
-  {
-    "name": "app logo",
-    "gridColumn": "1/3"
-  },
-  {
-    "name": "menu items",
-    "gridColumn": "3/8",
-    "gridRow": "1/6"
-  },
-  {
-    "name": "profile",
-    "gridColumn": "12/13",
-    "gridRow": "12/13"
-  },
-  {
-    "name": "opr matrix",
-    "gridColumn": "9/12",
-    "gridRow": "6/9"
-  }
-]
+  }[] =[]
 
    if (loading == true){
     return (<div className='flex w-[100vw] h-[100vh] bg-slate-200 justify-center items-center '><span>Loading...</span></div>);

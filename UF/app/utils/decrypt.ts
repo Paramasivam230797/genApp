@@ -16,7 +16,7 @@ export async function decryptData(value:any, dpdKey:string) {
           }
         }
         const Method = Credentials.type;
-        const context = "ct005_gss_rtgs_v1";
+        const context = "ct003_trs_rf_v1";
         let getCredentials: any = {
           encCredentials:Credentials,
           encMethod:Method

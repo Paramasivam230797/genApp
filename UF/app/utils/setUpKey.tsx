@@ -91,12 +91,12 @@ export const GetSetupKey = ({ children }: { children: React.ReactNode }) => {
   const [loading, setLoading] = useState<boolean>(true);
   const { token } = useGlobal();
   const encryptionFlagApp: boolean = true;
-  const encryptionDpd: string = "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:GSS:AFGK:RTGS:AFK:RTGS_DPD:AFVK:v1";
+  const encryptionDpd: string = "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:Trs:AFGK:RF:AFK:Reimfast_dpd:AFVK:v1";
   const encryptionMethod: string = "";
   const cdnOutputHost = getPublicEnv('NEXT_PUBLIC_FTP_OUTPUT_HOST')
   const fetchSetupKey = async () => {
     try {
-      let setUpKeyDto:any = {key:"CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT005:AFGK:GSS:AFK:RTGS:AFVK:v1:appearance"
+      let setUpKeyDto:any = {key:"CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT003:AFGK:Trs:AFK:RF:AFVK:v1:appearance"
 };
       if (encryptionFlagApp) {
         setUpKeyDto["dpdKey"] = encryptionDpd;
@@ -237,7 +237,7 @@ export const GetSetupKey = ({ children }: { children: React.ReactNode }) => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data]);
 
-  if (loading && !data) return <div className='flex w-[100vw] h-[100vh] bg-slate-200 justify-center items-center '><span>Loading...</span></div>;
+  if (loading && !data) return <div className='flex w-[100vw] h-[100vh] bg-slate-200 justify-center items-center '><Image src={`${process.env.NEXT_PUBLIC_FTP_OUTPUT_HOST}/torus/9.1/CT003/resources/splashImage/1497 (1).gif`} alt="loadingImage" width={100} height={100} /></div>;
 
 
   return <div>{children}</div>;

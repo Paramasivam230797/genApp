@@ -1362,8 +1362,8 @@ export class CommonService{
         
         if(typeof key != 'string')
         key = 'commonError'
-         tenant=tenant || "CT005"
-        app=app ||  "RTGS"
+         tenant=tenant || "CT003"
+        app=app ||  "RF"
         await this.redisService.setStreamData(tenant+'-'+app+'-TSL',key,JSON.stringify(logs))    
         return logs
 
