@@ -481,10 +481,7 @@ const Tabledaily_user_table = ({ headerButtonsRenders=()=>{return<></>},headerPo
   }, [lockedData])
 
     const setLockMode=async(ids:any)=>{
-    const { needLockingAndRule, lockedData, allData } = latestLockStateRef.current
-    const daily_user_table76baf: any[] = Array.isArray(latestLockStateRef.current.daily_user_table76baf)
-      ? latestLockStateRef.current.daily_user_table76baf
-      : []
+    const { needLockingAndRule, lockedData, allData, daily_user_table76baf } = latestLockStateRef.current
     /// setdaily_user_table76bafProps
     let postIds: any = []
     let processIds: any = []
@@ -844,6 +841,10 @@ const Tabledaily_user_table = ({ headerButtonsRenders=()=>{return<></>},headerPo
           ...prevState,
           total: api_pagination.data.totalRecords
         }))
+        if(daily_user_table76bafProps?.selectFirstRecord){
+          setdaily_user_table76bafProps((pre:any)=>({...pre, selectedIds:[api_pagination?.data?.records[0]?.claim_id]}))
+          selectFirstRecordPendingRef.current = api_pagination?.data?.records[0]?.claim_id
+        }
         if (api_pagination.data.records.length == 0 && api_pagination.data.totalRecords != 0) {
           api_paginationBody.page =  page-1
           api_pagination = await AxiosService.post(
@@ -998,17 +999,12 @@ const Tabledaily_user_table = ({ headerButtonsRenders=()=>{return<></>},headerPo
       }
       
       if (api_pagination?.data?.records.length > 0) {
-        if(daily_user_table76bafProps?.selectFirstRecord){
-          const firstRecordId = api_pagination?.data?.records?.[0]?.claim_id
-          setdaily_user_table76bafProps((pre:any)=>(
-            firstRecordId != null
-              ? {...pre, selectFirstRecord:false, selectedIds:[firstRecordId]}
-              : {...pre, selectFirstRecord:false, selectedIds:[]}
-          ))
-          selectFirstRecordPendingRef.current = firstRecordId ?? null
-        }
         const mappedResult: Record<string, any>[] = api_pagination?.data?.records.map((emp:any) => {
         const result: Record<string, any> = {};
+        if(daily_user_table76bafProps?.selectFirstRecord){
+          setdaily_user_table76bafProps((pre:any)=>({...pre, selectedIds:[api_pagination?.data?.records[0]?.claim_id]}))
+          selectFirstRecordPendingRef.current = api_pagination?.data?.records[0]?.claim_id
+        }
 
         mapperData.forEach((m:any) => {
           const path = extractPath(m.sourcekey);
@@ -1411,12 +1407,8 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     if (!allData?.length || !allDataObject?.length || !translatedColumns?.length) return
     const row = allDataObject.find((item: any) => item?.claim_id == pendingUuid)
     if (!row) return
-    const lockRows = latestLockStateRef.current?.daily_user_table76baf
-    if (!Array.isArray(lockRows) || !lockRows.some((item: any) => item?.claim_id == pendingUuid)) return
-    if (!latestLockStateRef.current?.allData?.some((item: any) => item?.claim_id == pendingUuid)) return
     selectFirstRecordPendingRef.current = null
     handleOnRowClick(row, [pendingUuid])
-    Promise.resolve(setLockMode([pendingUuid])).catch(() => {})
   }, [allData, allDataObject, translatedColumns])
 
   function onButtonSecurityHandle(data: any) {
