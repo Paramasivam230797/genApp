@@ -374,101 +374,25 @@
     "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:Trs:AFGK:RF:AFK:Report:AFVK:v1"
   ],
   "loginDetails": {
-    "firstName": "Muthu",
-    "lastName": "lakshmi",
-    "loginId": "muthu",
-    "email": "muthus@torus.tech",
-    "mobile": "",
+    "loginId": "madhu",
+    "firstName": "Madhu",
+    "lastName": "Bala",
+    "email": "madhus@torus.tech",
+    "mobile": "9874563210",
+    "2FAFlag": "N",
+    "scope": "client_admin",
     "status": "active",
     "accessProfile": [
-      "Testing"
+      "admin"
     ],
     "accessExpires": "",
-    "dateAdded": "2026-06-09T08:15:06.186Z",
-    "profile": "",
-    "userUniqueId": "db494334-a1ae-4eea-9d17-33ee4ce5714f",
+    "dateAdded": "2026-05-05T12:11:42.383Z",
+    "isRestricted": false,
+    "userUniqueId": "3fbf5f6b-5975-47f0-a29f-742c00b00905",
     "touring": {
-      "isneedTouring": true,
+      "isneedTouring": false,
       "touringData": {
         "/torus": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/home": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "artifactselector": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/control-center/company-profile": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/control-center/tenant": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "build": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/logs_hub": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/control-center/user-management": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/logic-center": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "Security": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/control-center/user-roles": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/tenant-settings": {
-          "stepIndex": 0,
-          "isSkipped": true,
-          "completed": false,
-          "notVisited": []
-        },
-        "/control-center/account-profile": {
           "stepIndex": 0,
           "isSkipped": true,
           "completed": false,
@@ -476,11 +400,12 @@
         }
       }
     },
-    "users": "muthuMuthu lakshmi",
-    "noOfProductsService": 0,
+    "lastActive": "2026-12-09T05:38:16.326Z",
+    "client": "CT001",
+    "users": "madhuMadhu Bala",
+    "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
     "edit": "",
-    "lastActive": "2026-12-09T04:00:44.023Z",
-    "client": "CT003"
+    "noOfProductsService": 0
   },
   "webOnBoarding": {
     "navBarStyle": {
@@ -561,8 +486,7 @@
   "logType": "dfs",
   "appDesc": "Reimfast",
   "isOld": true,
-  "clientCode": "CT003",
-  "isForceBuild": true
+  "clientCode": "CT001"
 } */
 import './globals.css';
 import type { Metadata } from 'next';
@@ -592,8 +516,8 @@ export default async function RootLayout({
   const publicEnv = getServerPublicEnv();
 
   return (
-    <html lang='en'>
-      <body>
+    <html lang='en' suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <GlobalContext>
           <GlobalProvider tokenParam={tokenParam ?? ""} publicEnv={publicEnv}>
             <EventBusProvider>

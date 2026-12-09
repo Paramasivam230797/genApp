@@ -523,7 +523,10 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
   }, [lockedData])
 
     const setLockMode=async(ids:any)=>{
-    const { needLockingAndRule, lockedData, allData, table98ff5 } = latestLockStateRef.current
+    const { needLockingAndRule, lockedData, allData } = latestLockStateRef.current
+    const table98ff5: any[] = Array.isArray(latestLockStateRef.current.table98ff5)
+      ? latestLockStateRef.current.table98ff5
+      : []
     /// settable98ff5Props
     let postIds: any = []
     let processIds: any = []
@@ -962,10 +965,6 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
           ...prevState,
           total: api_pagination.data.totalRecords
         }))
-        if(table98ff5Props?.selectFirstRecord){
-          settable98ff5Props((pre:any)=>({...pre, selectedIds:[api_pagination?.data?.records[0]?.claim_id]}))
-          selectFirstRecordPendingRef.current = api_pagination?.data?.records[0]?.claim_id
-        }
         if (api_pagination.data.records.length == 0 && api_pagination.data.totalRecords != 0) {
           api_paginationBody.page =  page-1
           api_pagination = await AxiosService.post(
@@ -1120,12 +1119,17 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
       }
       
       if (api_pagination?.data?.records.length > 0) {
+        if(table98ff5Props?.selectFirstRecord){
+          const firstRecordId = api_pagination?.data?.records?.[0]?.claim_id
+          settable98ff5Props((pre:any)=>(
+            firstRecordId != null
+              ? {...pre, selectFirstRecord:false, selectedIds:[firstRecordId]}
+              : {...pre, selectFirstRecord:false, selectedIds:[]}
+          ))
+          selectFirstRecordPendingRef.current = firstRecordId ?? null
+        }
         const mappedResult: Record<string, any>[] = api_pagination?.data?.records.map((emp:any) => {
         const result: Record<string, any> = {};
-        if(table98ff5Props?.selectFirstRecord){
-          settable98ff5Props((pre:any)=>({...pre, selectedIds:[api_pagination?.data?.records[0]?.claim_id]}))
-          selectFirstRecordPendingRef.current = api_pagination?.data?.records[0]?.claim_id
-        }
 
         mapperData.forEach((m:any) => {
           const path = extractPath(m.sourcekey);
@@ -1584,8 +1588,12 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     if (!allData?.length || !allDataObject?.length || !translatedColumns?.length) return
     const row = allDataObject.find((item: any) => item?.claim_id == pendingUuid)
     if (!row) return
+    const lockRows = latestLockStateRef.current?.table98ff5
+    if (!Array.isArray(lockRows) || !lockRows.some((item: any) => item?.claim_id == pendingUuid)) return
+    if (!latestLockStateRef.current?.allData?.some((item: any) => item?.claim_id == pendingUuid)) return
     selectFirstRecordPendingRef.current = null
     handleOnRowClick(row, [pendingUuid])
+    Promise.resolve(setLockMode([pendingUuid])).catch(() => {})
   }, [allData, allDataObject, translatedColumns])
 
   function onButtonSecurityHandle(data: any) {

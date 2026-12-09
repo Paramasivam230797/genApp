@@ -58,7 +58,7 @@ spec:
           - name: NEXT_PUBLIC_DFS_PATH
             value: "ct003/trs/rf/v1"
           - name: AUTH_SECRET
-            value: "lFEtxPYCz7mP/xA/p6MfFDX9YDEOFJEnLqB6gHcIatd/"
+            value: "vloOoSbNxnvdsGmDZsHX3XEwmLpK1xbLmvLPuNNDE0B/"
           - name: NEXT_PUBLIC_IS_SAAS_APPLICATION
             value: "true" 
           - name: NEXT_PUBLIC_APP_URL

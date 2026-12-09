@@ -37,9 +37,10 @@ import { HttpModule } from "@nestjs/axios";
       ]),
       HttpModule,
       // Global module: DynamicFlowService injects TemporalService
+      TemporalModule,
     ],
     controllers: [TeController],
-    providers: [TeService, RedisService, CommonService,SecurityService,RuleService,JwtService,JwtServices,CodeService,LockService,ConfigService,DynamicFlowService,EnvData,],
+    providers: [TeService, RedisService, CommonService,SecurityService,RuleService,JwtService,JwtServices,CodeService,LockService,ConfigService,DynamicFlowService,DynamicFlowWorker,EnvData,],
     exports:[DynamicFlowService,]
 })
   export class TeModule implements NestModule
