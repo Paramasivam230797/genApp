@@ -1,5 +1,5 @@
 {
-  "name": "ct006_lap_leap_v1_next-ui",
+  "name": "ct005_vpp_pob_v1_next-ui",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -25,6 +25,7 @@
     "ioredis": "5.6.1",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
+    "libphonenumber-js": "^1.13.18",
     "lodash": "^4.18.1",
     "mammoth": "^1.12.0",
     "mitt": "3.0.1",

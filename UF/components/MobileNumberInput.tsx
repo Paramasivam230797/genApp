@@ -9,6 +9,16 @@ import React, {
   useMemo
 } from 'react'
 import { createPortal } from 'react-dom'
+import {
+  AsYouType,
+  getCountries,
+  getCountryCallingCode,
+  getExampleNumber,
+  isSupportedCountry,
+  parsePhoneNumberFromString,
+  type CountryCode
+} from 'libphonenumber-js/mobile'
+import examples from 'libphonenumber-js/mobile/examples'
 import { useGlobal } from '@/context/GlobalContext'
 import { useEventBus } from '@/context/EventBusContext'
 import { useInfoMsg } from '@/app/components/infoMsgHandler'
@@ -40,91 +50,130 @@ const getDefaultStroke = (isDark: boolean, view: TextInputView) =>
 
 // ---------------------------------------------------------------------------
 // Country data
+//
+// Every country is derived at runtime from libphonenumber-js's mobile metadata
+// (245 countries) plus Intl.DisplayNames for the localized names, so there is
+// no hand-maintained table to keep in sync and no network call. Dial codes,
+// number formats and length rules all come from the same metadata, which is
+// refreshed by bumping the libphonenumber-js dependency.
 // ---------------------------------------------------------------------------
-
-/**
- * Simplified, round flag drawn as inline SVG, so no image assets or network
- * calls are needed. Stripes fill the circle; the optional parts are drawn on top.
- */
-export interface FlagSpec {
-  stripes: string[]
-  direction?: 'h' | 'v'
-  /** Vertical band on the hoist (left) side */
-  hoist?: string
-  /** Top-left rectangle */
-  canton?: string
-  /** Centered cross, optionally with a border (e.g. GB) */
-  cross?: { color: string; border?: string }
-  /** Circle emblem, in a 20x20 viewBox */
-  dot?: { color: string; cx?: number; cy?: number; r?: number }
-}
 
 export interface CountryOption {
   /** ISO 3166-1 alpha-2 code, e.g. "IN" */
-  code: string
+  code: CountryCode
+  /** Localized country name, e.g. "India" */
   name: string
   /** Dial code without "+", e.g. "91" */
   dialCode: string
-  /** Allowed length of the national number (trunk prefix excluded) */
-  minLength: number
-  maxLength: number
-  /** Digit groups used for display, e.g. [3, 3, 3] -> "977 123 456" */
-  format: number[]
-  /** National trunk prefix the user may type, e.g. "0" -> "0977 123 456" */
-  trunkPrefix?: string
-  /** Built-in flag spec, or any custom node (e.g. an <Image />) */
-  flag?: FlagSpec | React.ReactNode
+  /** Optional custom flag node; overrides the built-in flag rendering */
+  flag?: React.ReactNode
 }
 
-export const MOBILE_COUNTRIES: CountryOption[] = [
-  { code: 'IN', name: 'India', dialCode: '91', minLength: 10, maxLength: 10, format: [4, 3, 3], trunkPrefix: '0', flag: { stripes: ['#FF9933', '#FFFFFF', '#138808'], dot: { color: '#000080', r: 2.2 } } },
-  { code: 'ZM', name: 'Zambia', dialCode: '260', minLength: 9, maxLength: 9, format: [3, 3, 3], trunkPrefix: '0', flag: { stripes: ['#198A00', '#198A00', '#198A00', '#DE2010', '#000000', '#EF7D00'], direction: 'v' } },
-  { code: 'US', name: 'United States', dialCode: '1', minLength: 10, maxLength: 10, format: [3, 3, 4], flag: { stripes: ['#B22234', '#FFFFFF', '#B22234', '#FFFFFF', '#B22234', '#FFFFFF', '#B22234'], canton: '#3C3B6E' } },
-  { code: 'GB', name: 'United Kingdom', dialCode: '44', minLength: 10, maxLength: 10, format: [4, 6], trunkPrefix: '0', flag: { stripes: ['#012169'], cross: { color: '#C8102E', border: '#FFFFFF' } } },
-  { code: 'AE', name: 'United Arab Emirates', dialCode: '971', minLength: 9, maxLength: 9, format: [2, 3, 4], trunkPrefix: '0', flag: { stripes: ['#00732F', '#FFFFFF', '#000000'], hoist: '#FF0000' } },
-  { code: 'ZA', name: 'South Africa', dialCode: '27', minLength: 9, maxLength: 9, format: [2, 3, 4], trunkPrefix: '0', flag: { stripes: ['#E03C31', '#FFFFFF', '#007749', '#FFFFFF', '#001489'], hoist: '#000000' } },
-  { code: 'KE', name: 'Kenya', dialCode: '254', minLength: 9, maxLength: 9, format: [3, 3, 3], trunkPrefix: '0', flag: { stripes: ['#000000', '#BB0000', '#006600'] } },
-  { code: 'TZ', name: 'Tanzania', dialCode: '255', minLength: 9, maxLength: 9, format: [3, 3, 3], trunkPrefix: '0', flag: { stripes: ['#1EB53A', '#000000', '#00A3DD'] } },
-  { code: 'MW', name: 'Malawi', dialCode: '265', minLength: 9, maxLength: 9, format: [3, 3, 3], trunkPrefix: '0', flag: { stripes: ['#000000', '#CE1126', '#339E35'] } },
-  { code: 'ZW', name: 'Zimbabwe', dialCode: '263', minLength: 9, maxLength: 9, format: [2, 3, 4], trunkPrefix: '0', flag: { stripes: ['#006400', '#FFD200', '#D40000', '#000000', '#D40000', '#FFD200', '#006400'], hoist: '#FFFFFF' } },
-  { code: 'BW', name: 'Botswana', dialCode: '267', minLength: 8, maxLength: 8, format: [2, 3, 3], flag: { stripes: ['#75AADB', '#75AADB', '#FFFFFF', '#000000', '#FFFFFF', '#75AADB', '#75AADB'] } },
-  { code: 'NG', name: 'Nigeria', dialCode: '234', minLength: 10, maxLength: 10, format: [3, 3, 4], trunkPrefix: '0', flag: { stripes: ['#008751', '#FFFFFF', '#008751'], direction: 'v' } },
-  { code: 'SG', name: 'Singapore', dialCode: '65', minLength: 8, maxLength: 8, format: [4, 4], flag: { stripes: ['#EF3340', '#FFFFFF'] } },
-  { code: 'MY', name: 'Malaysia', dialCode: '60', minLength: 9, maxLength: 10, format: [2, 4, 4], trunkPrefix: '0', flag: { stripes: ['#CC0001', '#FFFFFF', '#CC0001', '#FFFFFF', '#CC0001', '#FFFFFF', '#CC0001'], canton: '#010066' } },
-  { code: 'CN', name: 'China', dialCode: '86', minLength: 11, maxLength: 11, format: [3, 4, 4], flag: { stripes: ['#DE2910'], dot: { color: '#FFDE00', cx: 6, cy: 6, r: 2.4 } } },
-  { code: 'DE', name: 'Germany', dialCode: '49', minLength: 10, maxLength: 11, format: [3, 4, 4], trunkPrefix: '0', flag: { stripes: ['#000000', '#DD0000', '#FFCE00'] } },
-  { code: 'FR', name: 'France', dialCode: '33', minLength: 9, maxLength: 9, format: [1, 2, 2, 2, 2], trunkPrefix: '0', flag: { stripes: ['#002395', '#FFFFFF', '#ED2939'], direction: 'v' } }
-]
+const countryCache = new Map<string, CountryOption[]>()
+
+/** All countries libphonenumber-js knows, named in `locale` and sorted by name. */
+export const getAllCountries = (locale = 'en'): CountryOption[] => {
+  const cached = countryCache.get(locale)
+  if (cached) return cached
+
+  let displayNames: Intl.DisplayNames | undefined
+  try {
+    displayNames = new Intl.DisplayNames([locale], { type: 'region' })
+  } catch {
+    displayNames = undefined
+  }
+
+  let collator: Intl.Collator | undefined
+  try {
+    collator = new Intl.Collator(locale)
+  } catch {
+    collator = undefined
+  }
+
+  const nameOf = (code: CountryCode) => {
+    try {
+      return displayNames?.of(code) || code
+    } catch {
+      return code
+    }
+  }
+
+  const list = getCountries()
+    .map(code => ({
+      code,
+      name: nameOf(code),
+      dialCode: getCountryCallingCode(code) as string
+    }))
+    .sort((a, b) =>
+      collator ? collator.compare(a.name, b.name) : a.name.localeCompare(b.name)
+    )
+
+  countryCache.set(locale, list)
+  return list
+}
+
+/** Every supported country, named in English. Pass `locale` to `getAllCountries` for others. */
+export const MOBILE_COUNTRIES: CountryOption[] = getAllCountries()
+
+/** Moves `priority` codes (in the given order) to the top of the list. */
+export const withPriorityCountries = (
+  countries: CountryOption[],
+  priority: string[]
+): CountryOption[] => {
+  if (!priority.length) return countries
+  const pinned = priority
+    .map(code => countries.find(c => c.code === code.toUpperCase()))
+    .filter((c): c is CountryOption => !!c)
+  if (!pinned.length) return countries
+  return [...pinned, ...countries.filter(c => !pinned.includes(c))]
+}
 
 // ---------------------------------------------------------------------------
 // Pure helpers (exported so forms can validate on submit with the same rules)
 // ---------------------------------------------------------------------------
 
-/** Removes a leading trunk prefix ("0977..." -> "977...") */
-export const getNationalNumber = (digits: string, country: CountryOption) =>
-  country.trunkPrefix && digits.startsWith(country.trunkPrefix)
-    ? digits.slice(country.trunkPrefix.length)
-    : digits
+const supported = (country: CountryOption) => isSupportedCountry(country.code)
 
-/** Groups digits for display, keeping a typed trunk prefix in the first group */
-export const formatMobileNumber = (digits: string, country: CountryOption) => {
-  if (!digits) return ''
-  const national = getNationalNumber(digits, country)
-  const trunk = digits.slice(0, digits.length - national.length)
-  const parts: string[] = []
-  let i = 0
-  for (const size of country.format) {
-    if (i >= national.length) break
-    parts.push(national.slice(i, i + size))
-    i += size
-  }
-  if (i < national.length) {
-    if (parts.length) parts[parts.length - 1] += national.slice(i)
-    else parts.push(national.slice(i))
-  }
-  if (trunk) parts[0] = trunk + (parts[0] ?? '')
-  return parts.join(' ')
+interface NumberInfo {
+  /** Digits grouped the way the country writes them, e.g. "97712 34560" */
+  formatted: string
+  /** National number with any trunk prefix removed, '' when only one was typed */
+  national: string
+  /** 'TOO_SHORT' | 'TOO_LONG' | ... , or undefined when the length is allowed */
+  lengthIssue?: string
+  /** True only for a complete, valid mobile number */
+  isValid: boolean
 }
+
+/**
+ * Formats, splits and checks the digits in one pass - `AsYouType` already
+ * computes all of it, so this keeps it to a single instance per keystroke.
+ */
+const inspectNumber = (digits: string, country: CountryOption): NumberInfo => {
+  if (!digits || !supported(country)) {
+    return { formatted: digits ?? '', national: digits ?? '', isValid: false }
+  }
+  const formatter = new AsYouType(country.code)
+  const formatted = formatter.input(digits)
+  return {
+    formatted,
+    national: formatter.getNumber()?.nationalNumber ?? '',
+    lengthIssue: formatter.validateLength(),
+    isValid: formatter.isValid()
+  }
+}
+
+/**
+ * National number for the digits as typed, with any national trunk prefix
+ * removed ("09771234560" -> "9771234560"). Empty when only a trunk prefix
+ * has been typed.
+ */
+export const getNationalNumber = (digits: string, country: CountryOption) =>
+  inspectNumber(digits, country).national
+
+/** Groups digits the way the country writes them, e.g. "97712 34560" */
+export const formatMobileNumber = (digits: string, country: CountryOption) =>
+  digits ? inspectNumber(digits, country).formatted : ''
 
 /** "+<dial><national>" (E.164), or '' when no number is entered */
 export const toFullNumber = (digits: string, country: CountryOption) => {
@@ -132,34 +181,72 @@ export const toFullNumber = (digits: string, country: CountryOption) => {
   return national ? `+${country.dialCode}${national}` : ''
 }
 
+/** A real mobile number for the country, used as the default placeholder */
+export const getExampleMobileNumber = (country: CountryOption) => {
+  if (!supported(country)) return ''
+  try {
+    return getExampleNumber(country.code, examples)?.formatNational() ?? ''
+  } catch {
+    return ''
+  }
+}
+
 /** Returns an error message, or undefined when empty or valid */
 export const validateMobileNumber = (
   digits: string,
   country: CountryOption
 ): string | undefined => {
-  if (!digits) return undefined
-  const { length } = getNationalNumber(digits, country)
-  if (length >= country.minLength && length <= country.maxLength) return undefined
-  const expected =
-    country.minLength === country.maxLength
-      ? `${country.minLength}`
-      : `${country.minLength}-${country.maxLength}`
-  return `Enter a valid ${expected}-digit mobile number for ${country.name}`
+  if (!digits || !supported(country)) return undefined
+  const { isValid, lengthIssue } = inspectNumber(digits, country)
+  if (isValid) return undefined
+  if (lengthIssue === 'TOO_SHORT') return `Mobile number is too short for ${country.name}`
+  if (lengthIssue === 'TOO_LONG') return `Mobile number is too long for ${country.name}`
+
+  const example = getExampleMobileNumber(country)
+  return example
+    ? `Enter a valid mobile number for ${country.name} (e.g. ${example})`
+    : `Enter a valid mobile number for ${country.name}`
+}
+
+const isTooLong = (digits: string, country: CountryOption) =>
+  inspectNumber(digits, country).lengthIssue === 'TOO_LONG'
+
+/** Drops trailing digits until the number is no longer than the country allows */
+const clampToMaxLength = (digits: string, country: CountryOption) => {
+  let next = digits
+  while (next && isTooLong(next, country)) next = next.slice(0, -1)
+  return next
 }
 
 /**
  * Splits a stored value into country + digits. A value starting with "+" is
- * matched on the longest dial code; ties (e.g. +1) prefer `preferredCode`.
+ * matched on its dial code; ties (e.g. +1) prefer `preferredCode`.
  */
 export const parseMobileNumber = (
   raw: string,
-  countries: CountryOption[],
+  countries: CountryOption[] = MOBILE_COUNTRIES,
   preferredCode?: string
 ): { country?: CountryOption; digits: string } => {
   const trimmed = (raw ?? '').trim()
   const allDigits = trimmed.replace(/\D/g, '')
   if (!allDigits) return { digits: '' }
+
   if (trimmed.startsWith('+')) {
+    const parsed = parsePhoneNumberFromString(trimmed)
+    if (parsed?.countryCallingCode) {
+      const dialCode = String(parsed.countryCallingCode)
+      // Prefer the caller's country when it shares the dial code (e.g. +1 US/CA)
+      const preferred = countries.find(
+        c => c.code === preferredCode && c.dialCode === dialCode
+      )
+      const match =
+        preferred ??
+        countries.find(c => c.code === parsed.country) ??
+        countries.find(c => c.dialCode === dialCode)
+      if (match) return { country: match, digits: String(parsed.nationalNumber) }
+    }
+
+    // Unparseable (e.g. still being typed): fall back to the longest dial code
     const matches = countries
       .filter(c => allDigits.startsWith(c.dialCode))
       .sort((a, b) => b.dialCode.length - a.dialCode.length)
@@ -171,88 +258,90 @@ export const parseMobileNumber = (
       return { country: best, digits: allDigits.slice(best.dialCode.length) }
     }
   }
+
   return { digits: allDigits }
 }
 
 // ---------------------------------------------------------------------------
 // Flag
+//
+// The flag is an image addressed by the ISO code, so all 245 countries are
+// covered from inside this file - no artwork to bundle, generate or deploy,
+// and nothing to keep in sync. Images are ~200 bytes each, browser-cached, and
+// only the rows actually scrolled into view are fetched.
+//
+// The default source is the `circle-flags` set on jsDelivr: the artwork is
+// already round, so it drops straight into this design with nothing cropped.
+// Rectangular sets (flagcdn and friends) lose half the width of a 1:2 flag
+// such as Nigeria or the UK once it is clipped to a circle. The version is
+// pinned so the images stay immutable and cacheable.
+//
+// `flagUrl` repoints the component at any other source (your own CDN, or
+// files you ship), and if an image fails to load - offline, or a proxy
+// blocking the host - that flag falls back to an ISO-code badge, so the field
+// keeps working either way.
 // ---------------------------------------------------------------------------
 
-const isFlagSpec = (flag: CountryOption['flag']): flag is FlagSpec =>
-  !!flag && typeof flag === 'object' && !React.isValidElement(flag) && 'stripes' in flag
+/** Round flag SVG, ~300 bytes, crisp at any size or pixel density */
+const defaultFlagUrl = (code: string) =>
+  `https://cdn.jsdelivr.net/npm/circle-flags@2.8.3/flags/${code.toLowerCase()}.svg`
 
-const CountryFlag: React.FC<{ country: CountryOption; size?: number }> = ({
-  country,
-  size = 20
-}) => {
-  const clipId = `mni-flag-${useId().replace(/:/g, '')}`
-  const { flag } = country
+const CountryFlag: React.FC<{
+  country: CountryOption
+  size?: number
+  /** Defers loading until the row is scrolled into view, for the country list */
+  lazy?: boolean
+  flagUrl?: (code: string) => string
+  render?: (country: CountryOption) => React.ReactNode
+}> = ({ country, size = 20, lazy = false, flagUrl = defaultFlagUrl, render }) => {
+  // Held as a code rather than a boolean so the fallback clears by itself
+  // as soon as a different country is shown
+  const [failedCode, setFailedCode] = useState<string | undefined>()
+  const custom = render?.(country) ?? country.flag
 
-  if (flag && !isFlagSpec(flag)) {
+  if (custom) {
     return (
       <span
-        className='inline-flex shrink-0 overflow-hidden rounded-full'
+        className='inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full'
         style={{ width: size, height: size }}
       >
-        {flag}
+        {custom}
       </span>
     )
   }
 
-  if (!flag) {
+  if (failedCode !== country.code) {
     return (
-      <span
-        className='inline-flex shrink-0 items-center justify-center rounded-full bg-gray-200 text-[8px] font-semibold text-gray-700'
-        style={{ width: size, height: size }}
-      >
-        {country.code}
-      </span>
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={flagUrl(country.code)}
+        alt=''
+        aria-hidden='true'
+        width={size}
+        height={size}
+        loading={lazy ? 'lazy' : undefined}
+        decoding='async'
+        // Keeps the app's own hostname out of the request to a third-party host
+        referrerPolicy='no-referrer'
+        onError={() => setFailedCode(country.code)}
+        className='shrink-0 rounded-full object-cover'
+        style={{
+          width: size,
+          height: size,
+          boxShadow: 'inset 0 0 0 1px rgba(0, 0, 0, 0.08)'
+        }}
+      />
     )
   }
 
-  const spec = flag as FlagSpec
-  const count = spec.stripes.length
-  const band = 20 / count
   return (
-    <svg width={size} height={size} viewBox='0 0 20 20' aria-hidden='true' className='shrink-0'>
-      <defs>
-        <clipPath id={clipId}>
-          <circle cx='10' cy='10' r='10' />
-        </clipPath>
-      </defs>
-      <g clipPath={`url(#${clipId})`}>
-        {spec.stripes.map((color, i) =>
-          spec.direction === 'v' ? (
-            <rect key={i} x={i * band} y='0' width={band + 0.05} height='20' fill={color} />
-          ) : (
-            <rect key={i} x='0' y={i * band} width='20' height={band + 0.05} fill={color} />
-          )
-        )}
-        {spec.hoist && <rect x='0' y='0' width='6' height='20' fill={spec.hoist} />}
-        {spec.canton && <rect x='0' y='0' width='10' height='10' fill={spec.canton} />}
-        {spec.cross && (
-          <>
-            {spec.cross.border && (
-              <>
-                <rect x='7' y='0' width='6' height='20' fill={spec.cross.border} />
-                <rect x='0' y='7' width='20' height='6' fill={spec.cross.border} />
-              </>
-            )}
-            <rect x='8.25' y='0' width='3.5' height='20' fill={spec.cross.color} />
-            <rect x='0' y='8.25' width='20' height='3.5' fill={spec.cross.color} />
-          </>
-        )}
-        {spec.dot && (
-          <circle
-            cx={spec.dot.cx ?? 10}
-            cy={spec.dot.cy ?? 10}
-            r={spec.dot.r ?? 2.5}
-            fill={spec.dot.color}
-          />
-        )}
-      </g>
-      <circle cx='10' cy='10' r='9.6' fill='none' stroke='rgba(0,0,0,0.08)' strokeWidth='0.8' />
-    </svg>
+    <span
+      aria-hidden='true'
+      className='inline-flex shrink-0 items-center justify-center rounded-full bg-gray-200 text-[8px] font-semibold text-gray-700'
+      style={{ width: size, height: size }}
+    >
+      {country.code}
+    </span>
   )
 }
 
@@ -277,6 +366,7 @@ export interface MobileNumberInputProps {
   label?: string
   topContent?: boolean
   pin?: TextAreaPin
+  /** Defaults to a real example mobile number for the selected country */
   placeholder?: string
   readOnly?: boolean
   view?: TextInputView
@@ -285,13 +375,21 @@ export interface MobileNumberInputProps {
   value?: string
   /** ISO code selected on load when `value` has no dial code */
   defaultCountry?: string
-  /** Overrides the built-in country list */
+  /** Overrides the built-in list; by default every supported country is offered */
   countries?: CountryOption[]
+  /** ISO codes pinned to the top of the list, e.g. ['IN', 'ZM', 'GB'] */
+  priorityCountries?: string[]
+  /** Locale for the country names; keep it stable between server and client */
+  locale?: string
   /** Shows a search box in the country list */
   searchable?: boolean
+  /** Builds the flag image URL; defaults to the round `circle-flags` set on jsDelivr */
+  flagUrl?: (code: string) => string
+  /** Custom flag artwork, e.g. an <Image /> per country; overrides `flagUrl` */
+  renderFlag?: (country: CountryOption) => React.ReactNode
   validationState?: 'valid' | 'invalid'
   errorMessage?: string
-  /** Validates the length on blur and shows the result like `errorMessage` */
+  /** Validates on blur and shows the result like `errorMessage` */
   autoValidate?: boolean
   hasClear?: boolean
   autoFocus?: boolean
@@ -336,14 +434,18 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
   label,
   topContent = false,
   pin = 'clear-clear',
-  placeholder = '',
+  placeholder,
   readOnly = false,
   view = 'normal',
   name = '',
   value = '',
   defaultCountry = 'IN',
-  countries = MOBILE_COUNTRIES,
+  countries: countriesProp,
+  priorityCountries,
+  locale = 'en',
   searchable = true,
+  flagUrl,
+  renderFlag,
   validationState,
   errorMessage,
   autoValidate = true,
@@ -367,6 +469,14 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
   const eventBus = useEventBus()
   const showToast = useInfoMsg()
   const isDark = theme === 'dark' || theme === 'dark-hc'
+
+  // Keyed on the joined codes so an inline `priorityCountries={['IN', 'GB']}`
+  // does not rebuild the whole list on every render
+  const priorityKey = (priorityCountries ?? []).join(',')
+  const countries = useMemo(
+    () => withPriorityCountries(countriesProp ?? getAllCountries(locale), priorityKey ? priorityKey.split(',') : []),
+    [countriesProp, locale, priorityKey]
+  )
 
   const fallbackCountry = useMemo(
     () => countries.find(c => c.code === defaultCountry) ?? countries[0],
@@ -406,7 +516,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
     }
   }, [validationState, errorMessage])
 
-  // Toast our own length error once per new message
+  // Toast our own validation error once per new message
   useEffect(() => {
     if (internalError && !errorMessage) showToast(internalError, 'danger')
   }, [internalError])
@@ -426,15 +536,16 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
     nextCountry: CountryOption,
     baseEvent?: React.ChangeEvent<HTMLInputElement>
   ) => {
-    const fullNumber = toFullNumber(nextDigits, nextCountry)
+    const { national, isValid } = inspectNumber(nextDigits, nextCountry)
+    const fullNumber = national ? `+${nextCountry.dialCode}${national}` : ''
     lastEmittedRef.current = fullNumber
     onChange?.(withValue(baseEvent, fullNumber, name))
     onValueChange?.({
       value: fullNumber,
       number: nextDigits,
-      nationalNumber: getNationalNumber(nextDigits, nextCountry),
+      nationalNumber: national,
       country: nextCountry,
-      isValid: !!nextDigits && !validateMobileNumber(nextDigits, nextCountry)
+      isValid
     })
 
     const onChangeEvent = events?.find(e => e.name === 'onChange')
@@ -459,10 +570,6 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
     emit(nextDigits, nextCountry, baseEvent)
   }
 
-  const maxDigitsFor = (c: CountryOption, typed: string) =>
-    c.maxLength +
-    (c.trunkPrefix && typed.startsWith(c.trunkPrefix) ? c.trunkPrefix.length : 0)
-
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const raw = e.target.value
 
@@ -474,7 +581,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
         setCountry(parsed.country)
         onCountryChange?.(parsed.country)
       }
-      updateDigits(parsed.digits.slice(0, nextCountry.maxLength), nextCountry, e)
+      updateDigits(clampToMaxLength(parsed.digits, nextCountry), nextCountry, e)
       return
     }
 
@@ -483,10 +590,10 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
       showToast('please enter numbers only', 'danger')
       return
     }
-    if (cleaned.length > maxDigitsFor(country, cleaned)) {
+    if (isTooLong(cleaned, country)) {
       // Pasted too much: keep what fits; typed past the limit: ignore the key
       if (cleaned.length - digits.length > 1) {
-        updateDigits(cleaned.slice(0, maxDigitsFor(country, cleaned)), country, e)
+        updateDigits(clampToMaxLength(cleaned, country), country, e)
       }
       return
     }
@@ -497,7 +604,12 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
     updateDigits(cleaned, country, e)
   }
 
-  const displayValue = formatMobileNumber(digits, country)
+  const displayValue = useMemo(() => formatMobileNumber(digits, country), [digits, country])
+
+  const resolvedPlaceholder = useMemo(
+    () => placeholder ?? getExampleMobileNumber(country),
+    [placeholder, country]
+  )
 
   useLayoutEffect(() => {
     const target = pendingCaretRef.current
@@ -529,7 +641,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
     setFilterText('')
     inputRef.current?.focus()
     if (next.code === country.code) return
-    const trimmed = digits.slice(0, maxDigitsFor(next, digits))
+    const trimmed = clampToMaxLength(digits, next)
     setCountry(next)
     onCountryChange?.(next)
     if (internalError) setInternalError(validateMobileNumber(trimmed, next))
@@ -858,7 +970,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
                   : undefined
               }}
             >
-              <CountryFlag country={option} />
+              <CountryFlag country={option} lazy flagUrl={flagUrl} render={renderFlag} />
               <span className='flex-1 truncate'>{option.name}</span>
               <span className='tabular-nums opacity-80' dir='ltr'>+{option.dialCode}</span>
             </div>
@@ -901,13 +1013,14 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
             readOnly && !isDisabled ? 'cursor-default' : ''
           }`}
           style={{
+            fontFamily: 'var(--font-body)',
             borderColor: !hasFixedBorder && isOpen ? branding.selectionColor : getBorderColor()
           }}
           {...hoverHandlers}
           onFocus={focusBorder}
           onBlur={e => !isOpen && blurBorder(e)}
         >
-          <CountryFlag country={country} />
+          <CountryFlag country={country} flagUrl={flagUrl} render={renderFlag} />
           {isOpen ? <IoIosArrowUp size={12} /> : <IoIosArrowDown size={12} />}
         </button>
 
@@ -922,7 +1035,7 @@ export const MobileNumberInput: React.FC<MobileNumberInputProps> = ({
             name={name}
             value={displayValue}
             onChange={handleChange}
-            placeholder={placeholder}
+            placeholder={resolvedPlaceholder}
             disabled={isDisabled}
             readOnly={readOnly}
             autoFocus={autoFocus}

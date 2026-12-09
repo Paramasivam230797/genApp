@@ -26,13 +26,18 @@ export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname
   const isAuthRoute = ["/" , "/forgot-password"].includes(path);
   const isForgotPasswordRoute = ["/forgot-password"].includes(path);
-   let screenName:string = 'CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1';
+   let screenName:string = 'CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1';
     let screenDetails: any = {
         keys:[
   {
-    "screenName": "oald",
-    "screensName": "oald-v1",
-    "ufKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1"
+    "screenName": "customer registration",
+    "screensName": "customer_registration-v1",
+    "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1"
+  },
+  {
+    "screenName": "agent registration",
+    "screensName": "agent_registration-v1",
+    "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1"
   }
 ]
     }

@@ -3,16 +3,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ct006-leap-df-generator
-  namespace: ct006-leap-df-v1
+  name: ct005-pob-df-generator
+  namespace: ct005-pob-df-v1
   labels:
-    app: ct006-leap-df-generator
+    app: ct005-pob-df-generator
 spec:
   replicas: 1
   revisionHistoryLimit: 2
   selector:
     matchLabels:
-      app: ct006-leap-df-generator
+      app: ct005-pob-df-generator
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -21,11 +21,11 @@ spec:
   template:
     metadata:
       labels:
-        app: ct006-leap-df-generator
+        app: ct005-pob-df-generator
     spec:
       containers:
-      - name: ct006-leap-df-generator-backend-container
-        image: 192.168.2.164:5000/ct006-leap-df-v1:docker_tag
+      - name: ct005-pob-df-generator-backend-container
+        image: 192.168.2.164:5000/ct005-pob-df-v1:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
@@ -56,7 +56,7 @@ spec:
           - name: PO_PORT
             value: "3003"
           - name: DATABASE_URL
-            value: "postgresql://postgres:Torus@123@192.168.2.192:30032/torus9x?schema=ct006_leap"
+            value: "postgresql://postgres:Torus@123@192.168.2.192:30032/torus9x?schema=ct005_vpp"
           - name: APP_PORT
             value: "3000"
           - name: AES_KEY
@@ -68,19 +68,19 @@ spec:
           - name: API_URL
             value: ""
           - name: BE_URL
-            value: "https://tgaprod910.toruslowcode.com/ct006/lap/leap/v1/api"
+            value: "https://tgaprod1910.toruslowcode.com/ct005/vpp/pob/v1/api"
           - name: MONGODB_URL
             value: "mongodb://admin:Torus%40123@192.168.2.192:32017/Torus9x?authSource=admin&directConnection=true"
           - name: MONGODB_NAME
             value: "Torus9x"
           - name: OUTBOUND_HOST_ALLOWLIST
-            value: "tgaprod910.toruslowcode.com,tdpfsdev.toruslowcode.com,vgphdev.toruslowcode.com,dev3wp.tvlgss.com,192.168.2.159"
+            value: "tgaprod1910.toruslowcode.com,tdpfsdev.toruslowcode.com,vgphdev.toruslowcode.com"
           - name: APPGROUPCODE
-            value: "LAP"
+            value: "VPP"
           - name: APPCODE
-            value: "LEAP"
+            value: "POB"
           - name: TENANT
-            value: "CT006"
+            value: "CT005"
           - name: CLIENTCODE
             value: "CT001"
           - name: APPNAME
@@ -106,7 +106,7 @@ spec:
           - name: LOGINID
             value: "madhu"
           - name: TOKENIZATION_BASE_URL
-            value: ""
+            value: "https://vgphdev.toruslowcode.com"
           - name: INTERNAL_SERVICE_KEY
             value: "torus_verified_server_credentials_call"
           - name: SURREAL_URL
@@ -134,13 +134,13 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: ct006-leap-df-generator
-  namespace: ct006-leap-df-v1
+  name: ct005-pob-df-generator
+  namespace: ct005-pob-df-v1
   labels:
-    app: ct006-leap-df-generator
+    app: ct005-pob-df-generator
 spec:
   selector:
-    app: ct006-leap-df-generator
+    app: ct005-pob-df-generator
   ports:
     - name: http
       protocol: TCP

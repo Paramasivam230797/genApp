@@ -1,755 +1,1529 @@
 
 {
   "Canvasroot": [],
-  "oald_groupa89e9": [],
-  "7914f2bf950c437f82b3185adc7aadd5": {
-    "source": "oald_text",
-    "target": "oald_text",
-    "controlName": "oald_text"
+  "b3efa72a3d2944beaed6e43398ff2319": {
+    "source": "text_overall",
+    "target": "text_overall",
+    "controlName": "text_overall"
   },
-  "c083e40eacb946be89f626844d14c2b7": {
-    "source": "total_count",
-    "target": "account_total_count",
+  "a4be44f238ff47b68b7c6c6eb9602a05": {
+    "source": "customwidget",
+    "target": "customwidget",
+    "controlName": "customwidget"
+  },
+  "f46b124094a948d0b9159ac7af17ab2f": {
+    "source": "preview_customwidget",
+    "target": "preview_customwidget",
+    "controlName": "preview_customwidget"
+  },
+  "dfa13f88e4e14b4e9b8fb2b85b25cf44": {
+    "source": "button_submit_for_approval",
+    "target": "button_submit_for_approval",
+    "controlName": "button_submit_for_approval"
+  },
+  "group_overalld2682": [
+    "text_overall",
+    "customwidget",
+    "preview_customwidget",
+    "button_submit_for_approval"
+  ],
+  "3fef7a94c37d439095618a69377fbf97": {
+    "source": "h_mobile",
+    "target": "h_mobile",
+    "controlName": "h_mobile"
+  },
+  "00b947aa65ca4827b977c31ee3e367f2": {
+    "source": "primary_msisdn",
+    "target": "txt_msisdn",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:accountTotalCount:AFVK:v1|2a15668096a04bb0ba11d16c4edf0105|properties.total_count"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.primary_msisdn"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|346ecb2c3eaf496e976d18ddf35bf18c|c083e40eacb946be89f626844d14c2b7"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|22de2fa7eb8c4cef907fac7bcee010e9|00b947aa65ca4827b977c31ee3e367f2"
       }
     ],
-    "controlName": "account_total_count"
+    "controlName": "txt_msisdn"
   },
-  "fa73113a1028417491dcbb0385f23f93": {
-    "source": "account_content",
-    "target": "account_content",
-    "controlName": "account_content"
+  "868d47d054104bf79073b3b0d61767d5": {
+    "source": "textinput_otp",
+    "target": "textinput_otp",
+    "controlName": "textinput_otp"
   },
-  "oald_card_groupbf18c": [
-    "oald_text",
-    "total_count",
-    "account_content"
+  "eba24ed0e2cf493abacd70661425f20d": {
+    "source": "button_send_resend_otp",
+    "target": "button_send_resend_otp",
+    "controlName": "button_send_resend_otp"
+  },
+  "group_mobile_consent010e9": [
+    "h_mobile",
+    "primary_msisdn",
+    "textinput_otp",
+    "button_send_resend_otp"
   ],
-  "21ca20d22db64667be63b70d99482047": {
-    "source": "export_btn",
-    "target": "export_btn",
-    "controlName": "export_btn"
+  "11d98bd08c974552ae1311360fa62038": {
+    "source": "h_mobile",
+    "target": "h_mobile",
+    "controlName": "h_mobile"
   },
-  "baf3086cceca4596ab2b7e7114b02faf": {
-    "source": "upload_files_btn",
-    "target": "upload_files_btn",
-    "controlName": "upload_files_btn"
-  },
-  "dynamicactions942d2": [
-    "export_btn",
-    "upload_files_btn"
-  ],
-  "537d034ba71844ea8cbd7c8e63784583": {
-    "source": "state_combo",
-    "target": "state_combo",
+  "46d6b2b785814f57b26c60f9cf254c12": {
+    "source": "id_document_type",
+    "target": "combobox_id_type",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_document_type"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|537d034ba71844ea8cbd7c8e63784583|text"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|46d6b2b785814f57b26c60f9cf254c12"
       },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerIDType:AFVK:v1|cf224fd2743984c8e94660194dd3eb62|properties.value"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|537d034ba71844ea8cbd7c8e63784583|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|46d6b2b785814f57b26c60f9cf254c12|value"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerIDType:AFVK:v1|cf224fd2743984c8e94660194dd3eb62|properties.code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|46d6b2b785814f57b26c60f9cf254c12|text"
       }
     ],
-    "controlName": "state_combo",
+    "controlName": "combobox_id_type",
+    "46d6b2b785814f57b26c60f9cf254c12": "id_document_type",
+    "value": "value",
+    "text": "code"
+  },
+  "4943331033b1497b94c2464c27521a66": {
+    "source": "id_document_number",
+    "target": "txt_id_num",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_document_number"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|4943331033b1497b94c2464c27521a66"
+      }
+    ],
+    "controlName": "txt_id_num"
+  },
+  "acf25c77c7a145b49244273192b4135f": {
+    "source": "customer_type",
+    "target": "combobox_customer_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.customer_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|acf25c77c7a145b49244273192b4135f"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerType:AFVK:v1|e379d471316d23734639583fb0841b70|properties.code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|acf25c77c7a145b49244273192b4135f|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerType:AFVK:v1|e379d471316d23734639583fb0841b70|properties.value"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|acf25c77c7a145b49244273192b4135f|value"
+      }
+    ],
+    "controlName": "combobox_customer_type",
+    "acf25c77c7a145b49244273192b4135f": "customer_type",
     "text": "code",
-    "value": "name"
+    "value": "value"
   },
-  "e50826a50b96401496d6a03bed6c9ba3": {
-    "source": "country_combo",
-    "target": "country_combo",
+  "3b994d878cca4f2b9183b2fc4e6e77e1": {
+    "source": "tpin",
+    "target": "txt_tpin",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:countyCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.tpin"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e50826a50b96401496d6a03bed6c9ba3|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|3b994d878cca4f2b9183b2fc4e6e77e1"
+      }
+    ],
+    "controlName": "txt_tpin"
+  },
+  "b1919d6815b04b0aa3bbf1ae6915f0fc": {
+    "source": "first_name",
+    "target": "txt_full_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.first_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|b1919d6815b04b0aa3bbf1ae6915f0fc"
+      }
+    ],
+    "controlName": "txt_full_name"
+  },
+  "746f90c27766459797500178a7556234": {
+    "source": "date_of_birth",
+    "target": "dob",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.date_of_birth"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|746f90c27766459797500178a7556234"
+      }
+    ],
+    "controlName": "dob"
+  },
+  "4504987f54ff41eab107201e912c93fc": {
+    "source": "gender",
+    "target": "combobox_gender",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.gender"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|4504987f54ff41eab107201e912c93fc"
+      }
+    ],
+    "controlName": "combobox_gender",
+    "4504987f54ff41eab107201e912c93fc": "gender"
+  },
+  "c6d6cccff8b64bad8ae4337347439287": {
+    "source": "secondary_msisdn",
+    "target": "txt_secondary_msisdn",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.secondary_msisdn"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6d6cccff8b64bad8ae4337347439287"
+      }
+    ],
+    "controlName": "txt_secondary_msisdn"
+  },
+  "02aa895f4e43407187a982e9506013a1": {
+    "source": "email",
+    "target": "txt_email",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.email"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|02aa895f4e43407187a982e9506013a1"
+      }
+    ],
+    "controlName": "txt_email"
+  },
+  "7479b55e9ed14b1b868345c48d889338": {
+    "source": "residential_address",
+    "target": "txt_residential_addr",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.residential_address"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|7479b55e9ed14b1b868345c48d889338"
+      }
+    ],
+    "controlName": "txt_residential_addr"
+  },
+  "72cfa8f4ace245f1959b71c1dff1a8cd": {
+    "source": "txt_physical_address",
+    "target": "txt_physical_address",
+    "controlName": "txt_physical_address"
+  },
+  "729fd324d1eb4d26a8efea9b8bb2ac92": {
+    "source": "txt_postal_address",
+    "target": "txt_postal_address",
+    "controlName": "txt_postal_address"
+  },
+  "4d2e8922fe294f6189c0e7a006104e1d": {
+    "source": "txt_town",
+    "target": "txt_town",
+    "controlName": "txt_town"
+  },
+  "ebbc359be6e94190880009efd8ac3ee1": {
+    "source": "province_code",
+    "target": "combobox_province",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|ebbc359be6e94190880009efd8ac3ee1|text"
       },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:countyCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_value"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e50826a50b96401496d6a03bed6c9ba3|text"
-      }
-    ],
-    "controlName": "country_combo",
-    "value": "name",
-    "text": "name"
-  },
-  "e29d256f141d4436a1eb0cb30467938b": {
-    "source": "venues_combo",
-    "target": "venues_combo",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:venueNameCombo:AFVK:v1|29167d8491f05796997c4844dfd22a00|properties.name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e29d256f141d4436a1eb0cb30467938b|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|ebbc359be6e94190880009efd8ac3ee1|value"
       },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:venueNameCombo:AFVK:v1|29167d8491f05796997c4844dfd22a00|properties.name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_code",
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.Province"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e29d256f141d4436a1eb0cb30467938b|text"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|ebbc359be6e94190880009efd8ac3ee1"
       }
     ],
-    "controlName": "venues_combo",
-    "value": "name",
-    "text": "name"
+    "controlName": "combobox_province",
+    "text": "province_code",
+    "value": "province_value",
+    "ebbc359be6e94190880009efd8ac3ee1": "province_code"
   },
-  "03ebecc61d48495b96fde9658dd92d15": {
-    "source": "balance_combo",
-    "target": "balance_combo",
+  "c6efdc91d5e54fcc93649804b3936211": {
+    "source": "district",
+    "target": "combobox_district",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:originalBalanceCombo:AFVK:v1|296864519fb638c252f90a3c4d5870ec|properties.original_balance"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|03ebecc61d48495b96fde9658dd92d15|text"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6efdc91d5e54fcc93649804b3936211|value"
       },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:originalBalanceCombo:AFVK:v1|296864519fb638c252f90a3c4d5870ec|properties.original_balance"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|03ebecc61d48495b96fde9658dd92d15|value"
-      }
-    ],
-    "controlName": "balance_combo",
-    "text": "original_balance",
-    "value": "original_balance"
-  },
-  "877bc15c74c64c239e911c1089188b71": {
-    "source": "files_combo",
-    "target": "files_combo",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:filesCombo:AFVK:v1|5c7f1a98ecd95f369db70dd21aa3607c|properties.trs_status"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|877bc15c74c64c239e911c1089188b71|text"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6efdc91d5e54fcc93649804b3936211|text"
       },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:filesCombo:AFVK:v1|5c7f1a98ecd95f369db70dd21aa3607c|properties.trs_status"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.district"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|877bc15c74c64c239e911c1089188b71|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6efdc91d5e54fcc93649804b3936211"
       }
     ],
-    "controlName": "files_combo",
-    "text": "trs_status",
-    "value": "trs_status"
+    "controlName": "combobox_district",
+    "value": "district",
+    "text": "district",
+    "c6efdc91d5e54fcc93649804b3936211": "district"
   },
-  "bd6d137a1063409bbb7d3031e0e212ea": {
-    "source": "account_no_search",
-    "target": "account_no_search",
-    "controlName": "account_no_search"
+  "2b4665c9ab6f4161987014adae906e2e": {
+    "source": "nationality",
+    "target": "txt_nationality",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.nationality"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|2b4665c9ab6f4161987014adae906e2e"
+      }
+    ],
+    "controlName": "txt_nationality"
   },
-  "a3d1845b082b44cebecfbeabe72d8f9a": {
-    "source": "search_btn",
-    "target": "search_btn",
-    "controlName": "search_btn"
+  "15a3b2f79d2d4d9ab046de3f3139ec34": {
+    "source": "language",
+    "target": "txt_preferred_language",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.language"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|15a3b2f79d2d4d9ab046de3f3139ec34"
+      }
+    ],
+    "controlName": "txt_preferred_language"
   },
-  "main_groupa2429": [
-    "state_combo",
-    "state_combo",
-    "country_combo",
-    "country_combo",
-    "venues_combo",
-    "venues_combo",
-    "balance_combo",
-    "balance_combo",
-    "files_combo",
-    "files_combo",
-    "account_no_search",
-    "search_btn"
+  "3eb6a2fdba09419c9d0eb8dc9d8e7dfa": {
+    "source": "checkbox_special_rate",
+    "target": "checkbox_special_rate",
+    "controlName": "checkbox_special_rate"
+  },
+  "group_kyc657b1": [
+    "h_mobile",
+    "id_document_type",
+    "id_document_number",
+    "customer_type",
+    "tpin",
+    "first_name",
+    "date_of_birth",
+    "gender",
+    "secondary_msisdn",
+    "email",
+    "residential_address",
+    "txt_physical_address",
+    "txt_postal_address",
+    "txt_town",
+    "combobox_province",
+    "combobox_province",
+    "province_code",
+    "combobox_district",
+    "combobox_district",
+    "district",
+    "nationality",
+    "language",
+    "checkbox_special_rate"
   ],
-  "fd7c2b47e0544b948ca82f67f34e4329": {
-    "source": "account_no",
-    "target": "account",
+  "2c62241181dc40cfa778e89a7b965a46": {
+    "source": "h_doc",
+    "target": "h_doc",
+    "controlName": "h_doc"
+  },
+  "7f3d807760a446f2ade8fc48f010bbcf": {
+    "source": "h_doc_label",
+    "target": "h_doc_label",
+    "controlName": "h_doc_label"
+  },
+  "b72edc9fb344441186b05bc0793e00c7": {
+    "source": "id_back_ref",
+    "target": "documentuploader_id_back",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.account_no"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_back_ref"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|fd7c2b47e0544b948ca82f67f34e4329"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|2a4779b05d9b4dbda87dfc5b5c35d5e1|b72edc9fb344441186b05bc0793e00c7"
       }
     ],
-    "controlName": "account"
+    "controlName": "documentuploader_id_back"
   },
-  "ffd4a8746284415c993127471874f128": {
-    "source": "state_code",
-    "target": "state",
+  "7a5a782e1a4e4fd6bf943e791ff15045": {
+    "source": "id_front_ref",
+    "target": "documentuploader_front",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.state_code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_front_ref"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|ffd4a8746284415c993127471874f128"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|2a4779b05d9b4dbda87dfc5b5c35d5e1|7a5a782e1a4e4fd6bf943e791ff15045"
       }
     ],
-    "controlName": "state"
+    "controlName": "documentuploader_front"
   },
-  "8219a34e2ca842ff969433edcfa58ea0": {
-    "source": "county_code",
-    "target": "country",
+  "dd95cce9ab174a498f80b5b3a3d0c04c": {
+    "source": "text_front_img",
+    "target": "text_front_img",
+    "controlName": "text_front_img"
+  },
+  "1ff5d43e60f0433b9c6bacb1c0209d64": {
+    "source": "text_front_back",
+    "target": "text_front_back",
+    "controlName": "text_front_back"
+  },
+  "168fc49106a044348fd597aeb6561fa7": {
+    "source": "selfie_ref",
+    "target": "documentuploader_selfie",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.county_code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.selfie_ref"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|8219a34e2ca842ff969433edcfa58ea0"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|2a4779b05d9b4dbda87dfc5b5c35d5e1|168fc49106a044348fd597aeb6561fa7"
       }
     ],
-    "controlName": "country"
+    "controlName": "documentuploader_selfie"
   },
-  "0588e27c9e3642b484ab3b4cfea54507": {
-    "source": "venue_name",
-    "target": "venue",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.venue_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|0588e27c9e3642b484ab3b4cfea54507"
-      }
-    ],
-    "controlName": "venue"
+  "1a40ebcd7fa64e4eba62a800149422f6": {
+    "source": "text_selfie",
+    "target": "text_selfie",
+    "controlName": "text_selfie"
   },
-  "07ef9460ff21481c9a87649b0afb6a27": {
-    "source": "seller_name",
-    "target": "seller",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.seller_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|07ef9460ff21481c9a87649b0afb6a27"
-      }
-    ],
-    "controlName": "seller"
-  },
-  "8c1a852c60bc4719a64f3e8bced04252": {
-    "source": "trs_created_date",
-    "target": "placed",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.trs_created_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|8c1a852c60bc4719a64f3e8bced04252"
-      }
-    ],
-    "controlName": "placed"
-  },
-  "5a7e1cfaef324acb9ac590a9d08ce6f9": {
-    "source": "action_due_date",
-    "target": "task_due",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.action_due_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|5a7e1cfaef324acb9ac590a9d08ce6f9"
-      }
-    ],
-    "controlName": "task_due"
-  },
-  "c4fb0730ec0649d39626c9b21ed2a240": {
-    "source": "sol_date",
-    "target": "sol",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.sol_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|c4fb0730ec0649d39626c9b21ed2a240"
-      }
-    ],
-    "controlName": "sol"
-  },
-  "7ea5cda5154c48708018a9f03db7ece0": {
-    "source": "original_balance",
-    "target": "balance",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.original_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|7ea5cda5154c48708018a9f03db7ece0"
-      }
-    ],
-    "controlName": "balance"
-  },
-  "56d81a3a84f643ff8cb099586ebffa9b": {
-    "source": "notes",
-    "target": "notes",
-    "controlName": "notes"
-  },
-  "1357382df7e34530be1aad4bea72daba": {
-    "source": "validate_btn",
-    "target": "validate_btn",
-    "controlName": "validate_btn"
-  },
-  "1ea8c29f7f214e5d8385dbd7b2717b7e": {
-    "source": "action_btn",
-    "target": "action_btn",
-    "controlName": "action_btn"
-  },
-  "7d74e9baed4649909bce3e2cf932095e": {
-    "source": "doc_upload_btn",
-    "target": "doc_upload_btn",
-    "controlName": "doc_upload_btn"
-  },
-  "leap_transaction_list678d4": [
-    "account_no",
-    "state_code",
-    "county_code",
-    "venue_name",
-    "seller_name",
-    "trs_created_date",
-    "action_due_date",
-    "sol_date",
-    "original_balance",
-    "notes",
-    "validate_btn",
-    "action_btn",
-    "doc_upload_btn"
+  "group_doc5d5e1": [
+    "h_doc",
+    "h_doc_label",
+    "id_back_ref",
+    "id_front_ref",
+    "text_front_img",
+    "text_front_back",
+    "selfie_ref",
+    "text_selfie"
   ],
-  "2a85892d99d74b2f81eec2801c3c6b0a": {
-    "source": "divider_top",
-    "target": "divider_top",
-    "controlName": "divider_top"
+  "98967b30387b4b1e9c4e5c0467527bad": {
+    "source": "h_review",
+    "target": "h_review",
+    "controlName": "h_review"
   },
-  "d17db01fdaad47d88ccffccd93d7c7b2": {
-    "source": "documentuploader",
-    "target": "documentuploader",
-    "controlName": "documentuploader"
+  "e0c07505528b4e87871f7a4de1cd6a10": {
+    "source": "h_review_label",
+    "target": "h_review_label",
+    "controlName": "h_review_label"
   },
-  "34edaf0cdfa24c3db4d679e85ac7e940": {
-    "source": "divider",
-    "target": "divider",
-    "controlName": "divider"
+  "1f2602a67f0d40a7aefa1b7196115650": {
+    "source": "txt_makeremarks",
+    "target": "txt_makeremarks",
+    "controlName": "txt_makeremarks"
   },
-  "4270d28aef6f43f099a84988da38f797": {
-    "source": "cancel_btn",
-    "target": "cancel_btn",
-    "controlName": "cancel_btn"
+  "9741e5077df5479ca9f5a9381fa0c17a": {
+    "source": "checkbox",
+    "target": "checkbox",
+    "controlName": "checkbox"
   },
-  "01572c95e541458e967dfa8d7fcedd0d": {
-    "source": "submit_btn",
-    "target": "submit_btn",
-    "controlName": "submit_btn"
-  },
-  "file_upload_main_group69914": [
-    "divider_top",
-    "documentuploader",
-    "divider",
-    "cancel_btn",
-    "submit_btn"
+  "group_reviewd203e": [
+    "h_review",
+    "h_review_label",
+    "txt_makeremarks",
+    "checkbox"
   ],
-  "c0bd58d38e214092a099aa1908e59e45": {
-    "source": "doc_url",
-    "target": "view_customwidget",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1|ebc0fc671a43488a9403bf13df127145|properties.doc_url",
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:activityCheckListItem:AFVK:v1|c11ab378bb5d4d21bb5f3dbb52eb2efd|properties.type",
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:decisionLog:AFVK:v1|52b3e4dbd0a6495ab6b36d8e73a39ab2|items.properties.outputs"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:review:AFVK:v1|8ce043161255474e8f0341136925c4b1|c0bd58d38e214092a099aa1908e59e45"
-      }
-    ],
-    "controlName": "view_customwidget"
-  },
-  "89a924a87bf64af8a82bd2214970b100": {
-    "source": "mock_api_btn",
-    "target": "mock_api_btn",
-    "controlName": "mock_api_btn"
-  },
-  "review_mani_group5c4b1": [
-    "doc_url",
-    "mock_api_btn"
-  ],
-  "1df9b6485a7c46b4893cb379f1adab38": {
-    "source": "divider_top",
-    "target": "divider_top",
-    "controlName": "divider_top"
-  },
-  "785243aa68b44e77a958a3f4f32394d5": {
-    "source": "divider",
-    "target": "divider",
-    "controlName": "divider"
-  },
-  "view_account_details_maingroupee853": [
-    "divider_top",
-    "divider"
-  ],
-  "caef3cbd7ddc4b37ae021141def562c1": {
-    "source": "account_batch_identification_text",
-    "target": "account_batch_identification_text",
-    "controlName": "account_batch_identification_text"
-  },
-  "ebc4715afb604490ae513de9b99b4d70": {
-    "source": "batch_id_btn",
-    "target": "batch_id_btn",
-    "controlName": "batch_id_btn"
-  },
-  "cc4bea24c4f54b2d814131e1055f1f0a": {
-    "source": "batch_id",
-    "target": "batch_id",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.batch_id"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|cc4bea24c4f54b2d814131e1055f1f0a"
-      }
-    ],
-    "controlName": "batch_id"
-  },
-  "d33ebcbc777b415387e1654565f272dc": {
-    "source": "account_no",
-    "target": "account_no",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.account_no"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|d33ebcbc777b415387e1654565f272dc"
-      }
-    ],
-    "controlName": "account_no"
-  },
-  "7f5b523659cb472ea37e8209eba5dc61": {
-    "source": "batch_name",
-    "target": "batch_name",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.batch_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|7f5b523659cb472ea37e8209eba5dc61"
-      }
-    ],
-    "controlName": "batch_name"
-  },
-  "18e64181d9314cc98857ddf4a5773570": {
-    "source": "cust_ssn",
-    "target": "cust_ssn",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.cust_ssn"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|18e64181d9314cc98857ddf4a5773570"
-      }
-    ],
-    "controlName": "cust_ssn"
-  },
-  "859ddcb6b63245bc993d861a66cd7055": {
-    "source": "seller_name",
-    "target": "seller_name",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.seller_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|859ddcb6b63245bc993d861a66cd7055"
-      }
-    ],
-    "controlName": "seller_name"
-  },
-  "account_batch_identification_groupab61d": [
-    "account_batch_identification_text",
-    "batch_id_btn",
-    "batch_id",
-    "account_no",
-    "batch_name",
-    "cust_ssn",
-    "seller_name"
-  ],
-  "validation_group43a27": [],
-  "8d700363fb9943719db524cadabaec29": {
+  "cce652287cb84c5092cfdad0307b2e95": {
     "source": "icon",
     "target": "icon",
     "controlName": "icon"
   },
-  "fb154238fdda4d5d92641471d99febbe": {
-    "source": "action_type_text",
-    "target": "action_type_text",
-    "controlName": "action_type_text"
+  "32652a63896a472196a7c4b545b4f7f6": {
+    "source": "enter_tpin",
+    "target": "enter_tpin",
+    "controlName": "enter_tpin"
   },
-  "a8e279504d034e25ad1ec263924b8025": {
-    "source": "action_type",
-    "target": "action_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1|8ef59d6b7e15459f9c5b036ca4de2802|properties.action_type"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|4ad145c79ccc4a508bc42df4babc1319|a8e279504d034e25ad1ec263924b8025"
-      }
-    ],
-    "controlName": "action_type"
+  "763b45da3005420eb4b300288bba539d": {
+    "source": "enter_tpin_desc",
+    "target": "enter_tpin_desc",
+    "controlName": "enter_tpin_desc"
   },
-  "245def8286d4484890685c25735541f8": {
-    "source": "action_code_text",
-    "target": "action_code_text",
-    "controlName": "action_code_text"
+  "d880bf9136244e32a00c304ed8461ce2": {
+    "source": "pin_input",
+    "target": "pin_input",
+    "controlName": "pin_input"
   },
-  "873d183b283a46d1ae287506fbf19c80": {
-    "source": "action_code",
-    "target": "action_code",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1|8ef59d6b7e15459f9c5b036ca4de2802|properties.action_code"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|4ad145c79ccc4a508bc42df4babc1319|873d183b283a46d1ae287506fbf19c80"
-      }
-    ],
-    "controlName": "action_code"
+  "fb5d2a6c190e48a7a3e54d932d883c80": {
+    "source": "one",
+    "target": "one",
+    "controlName": "one"
   },
-  "213c4d64372a455d97e2a1f5d22ce9ff": {
-    "source": "comments",
-    "target": "comments",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1|8ef59d6b7e15459f9c5b036ca4de2802|properties.comments"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|4ad145c79ccc4a508bc42df4babc1319|213c4d64372a455d97e2a1f5d22ce9ff"
-      }
-    ],
-    "controlName": "comments"
+  "aabd71782a57455f8b270aff08c70ab1": {
+    "source": "two",
+    "target": "two",
+    "controlName": "two"
   },
-  "dynamic_groupc1319": [
+  "e1108ccbafc648c990f4b27bc705b9ba": {
+    "source": "three",
+    "target": "three",
+    "controlName": "three"
+  },
+  "58a0c23b589a4e1ea139218037c33ac7": {
+    "source": "four",
+    "target": "four",
+    "controlName": "four"
+  },
+  "f598dba0d2324088bd7761017a8787e1": {
+    "source": "five",
+    "target": "five",
+    "controlName": "five"
+  },
+  "47432ed0088d4b64820c816f860ccab7": {
+    "source": "six",
+    "target": "six",
+    "controlName": "six"
+  },
+  "137b364203054bc781c1c6fb7ac1bc69": {
+    "source": "seven",
+    "target": "seven",
+    "controlName": "seven"
+  },
+  "d09933304b5a48e5b87afe0bfbdab9fa": {
+    "source": "eight",
+    "target": "eight",
+    "controlName": "eight"
+  },
+  "c4c9e20c09d244fc8eb416ce2746defe": {
+    "source": "nine",
+    "target": "nine",
+    "controlName": "nine"
+  },
+  "53a5df35abfe405b860b01348188b40b": {
+    "source": "zero",
+    "target": "zero",
+    "controlName": "zero"
+  },
+  "47b1ed6f18bf4de0934e62c9b27c652e": {
+    "source": "backspace",
+    "target": "backspace",
+    "controlName": "backspace"
+  },
+  "bba7580171ad4bdcb2ba3d092ba719c4": {
+    "source": "tpin_continue",
+    "target": "tpin_continue",
+    "controlName": "tpin_continue"
+  },
+  "overall_group839e5": [
     "icon",
-    "action_type_text",
-    "action_type",
-    "action_code_text",
-    "action_code",
-    "comments"
+    "enter_tpin",
+    "enter_tpin_desc",
+    "pin_input",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "zero",
+    "backspace",
+    "tpin_continue"
   ],
-  "b380ac2c0777493abb123e724aecd651": {
-    "source": "timeline_compliance_dates_text",
-    "target": "timeline_compliance_dates_text",
-    "controlName": "timeline_compliance_dates_text"
+  "5083dafa74f5479597f9ea0868dffeeb": {
+    "source": "icon",
+    "target": "icon",
+    "controlName": "icon"
   },
-  "93b5d8b0be1447b4a0cc7b4b304df731": {
-    "source": "original_balance_date",
-    "target": "open_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.original_balance_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|93b5d8b0be1447b4a0cc7b4b304df731"
-      }
-    ],
-    "controlName": "open_date"
+  "cf036b939c5aa8226a6d7cea10edbad4": {
+    "source": "confirm_tpin",
+    "target": "confirm_tpin",
+    "controlName": "confirm_tpin"
   },
-  "dd20526964f7443aac7adfde28e6ad03": {
-    "source": "placement_date",
-    "target": "placement_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.additional_info.properties.placement_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|dd20526964f7443aac7adfde28e6ad03"
-      }
-    ],
-    "controlName": "placement_date"
+  "dd13111d74159e4553e990f9e9c167ca": {
+    "source": "enter_tpin_desc",
+    "target": "enter_tpin_desc",
+    "controlName": "enter_tpin_desc"
   },
-  "c837e6d321314a03ba164770e3d19171": {
-    "source": "last_pay_date",
-    "target": "last_pay_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.additional_info.properties.last_pay_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|c837e6d321314a03ba164770e3d19171"
-      }
-    ],
-    "controlName": "last_pay_date"
+  "5f770e61b492b60681093aa955cc0c3a": {
+    "source": "confirm_pin_input",
+    "target": "confirm_pin_input",
+    "controlName": "confirm_pin_input"
   },
-  "a5cfd2b845aa4ec4a34e3ba9c9868049": {
-    "source": "sol_date",
-    "target": "sol_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.sol_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|a5cfd2b845aa4ec4a34e3ba9c9868049"
-      }
-    ],
-    "controlName": "sol_date"
+  "314ad7da5f10dd9b34e3c32a6553e0d6": {
+    "source": "one",
+    "target": "one",
+    "controlName": "one"
   },
-  "timeline_compliance_dates_group8109b": [
-    "timeline_compliance_dates_text",
-    "original_balance_date",
-    "placement_date",
-    "last_pay_date",
-    "sol_date"
+  "a317e438144f497d70690bdaec71e0c2": {
+    "source": "two",
+    "target": "two",
+    "controlName": "two"
+  },
+  "d365c6a1a8f5a3bf29898c3e2aeb7ddb": {
+    "source": "three",
+    "target": "three",
+    "controlName": "three"
+  },
+  "23c1dc6442d297e656d7b186c3a0a728": {
+    "source": "four",
+    "target": "four",
+    "controlName": "four"
+  },
+  "e8f445a00b083df827404235a44fe281": {
+    "source": "five",
+    "target": "five",
+    "controlName": "five"
+  },
+  "56f08ea7e9fdc61dcd5e31f0c9eda6aa": {
+    "source": "six",
+    "target": "six",
+    "controlName": "six"
+  },
+  "2770678bfb90bbe72cc8bdf9b4d79b80": {
+    "source": "seven",
+    "target": "seven",
+    "controlName": "seven"
+  },
+  "d421872522236a1e626df63465cc77b5": {
+    "source": "eight",
+    "target": "eight",
+    "controlName": "eight"
+  },
+  "8e486733824915e64635a185b15470a7": {
+    "source": "nine",
+    "target": "nine",
+    "controlName": "nine"
+  },
+  "e0131fd95ba21555e08e0c26c2cc95f3": {
+    "source": "zero",
+    "target": "zero",
+    "controlName": "zero"
+  },
+  "fb73ed6420e0581f1f83fe48f4edd769": {
+    "source": "backspace",
+    "target": "backspace",
+    "controlName": "backspace"
+  },
+  "acfefb1c7d1d4ab52597c693c7820594": {
+    "source": "tpin_confirm",
+    "target": "tpin_confirm",
+    "controlName": "tpin_confirm"
+  },
+  "overall_groupf6dff": [
+    "icon",
+    "confirm_tpin",
+    "enter_tpin_desc",
+    "confirm_pin_input",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "zero",
+    "backspace",
+    "tpin_confirm"
   ],
-  "f3f26659b714446c9d0b8e890e1a9aff": {
-    "source": "financial_ledger_balances_text",
-    "target": "financial_ledger_balances_text",
-    "controlName": "financial_ledger_balances_text"
+  "2b45d504d4ff5673124d8d6bee936ba3": {
+    "source": "btn_cancel",
+    "target": "btn_cancel",
+    "controlName": "btn_cancel"
   },
-  "e507595444af4e77a291032539e8c568": {
-    "source": "original_balance",
-    "target": "original_balance",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.original_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|95e3057d074943c78485e82928c3ab6e|e507595444af4e77a291032539e8c568"
-      }
-    ],
-    "controlName": "original_balance"
+  "2f7a5c203e1ecdb6df6407bc752458a4": {
+    "source": "btn_confirm",
+    "target": "btn_confirm",
+    "controlName": "btn_confirm"
   },
-  "85de57762e03413d907f3bb28a4fe72d": {
-    "source": "current_date_balance",
-    "target": "current_bal",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.current_date_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|95e3057d074943c78485e82928c3ab6e|85de57762e03413d907f3bb28a4fe72d"
-      }
-    ],
-    "controlName": "current_bal"
-  },
-  "financial_ledger_balances_group3ab6e": [
-    "financial_ledger_balances_text",
-    "original_balance",
-    "current_date_balance"
+  "grp_overall_charge_setupbbaee": [
+    "btn_cancel",
+    "btn_confirm"
   ],
-  "8995d07c95af4374a8f12787a83b57ee": {
-    "source": "legal_jurisdiction_venue_text",
-    "target": "legal_jurisdiction_venue_text",
-    "controlName": "legal_jurisdiction_venue_text"
-  },
-  "0ad4b3b322d848be9ac79532b9c15786": {
-    "source": "state_code",
-    "target": "legal_state",
+  "6bda3c2321e6c1f7d8628dccb2646543": {
+    "source": "process_category",
+    "target": "col_prcs_cat",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.process_category"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|0ad4b3b322d848be9ac79532b9c15786|text"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|6bda3c2321e6c1f7d8628dccb2646543"
+      }
+    ],
+    "controlName": "col_prcs_cat"
+  },
+  "3dad6b8726a5479999cead40cb4aa3ec": {
+    "source": "charge_code",
+    "target": "col_charge_code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|3dad6b8726a5479999cead40cb4aa3ec"
+      }
+    ],
+    "controlName": "col_charge_code"
+  },
+  "c8d7d522f2a75a5f24067f327cc5e174": {
+    "source": "charge_name",
+    "target": "col_charge_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|c8d7d522f2a75a5f24067f327cc5e174"
+      }
+    ],
+    "controlName": "col_charge_name"
+  },
+  "b24bfd1c604ddf105631c24bf6bb1f9d": {
+    "source": "charge_type",
+    "target": "charge_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|b24bfd1c604ddf105631c24bf6bb1f9d"
+      }
+    ],
+    "controlName": "charge_type"
+  },
+  "ea7ccfd5498e2977e0eeda257877cdcf": {
+    "source": "charge_amount",
+    "target": "charge_amount",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|ea7ccfd5498e2977e0eeda257877cdcf"
+      }
+    ],
+    "controlName": "charge_amount"
+  },
+  "8c25d77ba390fefaed29ba1a61a604b5": {
+    "source": "tax_flag",
+    "target": "col_tax_flag",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.tax_flag"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|8c25d77ba390fefaed29ba1a61a604b5"
+      }
+    ],
+    "controlName": "col_tax_flag"
+  },
+  "94f2b46bcc7878e7aae7be34b798171f": {
+    "source": "tax_percentage",
+    "target": "tax_percentage",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.tax_percentage"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|94f2b46bcc7878e7aae7be34b798171f"
+      }
+    ],
+    "controlName": "tax_percentage"
+  },
+  "tbl_charge_list14bdf": [
+    "process_category",
+    "charge_code",
+    "charge_name",
+    "charge_type",
+    "charge_amount",
+    "tax_flag",
+    "tax_percentage"
+  ],
+  "2785278ea2ee49bcb2d01ae94ebd4adc": {
+    "source": "agent_registration",
+    "target": "agent_registration",
+    "controlName": "agent_registration"
+  },
+  "69dbf4ff20e84c3facb1b57c391ac755": {
+    "source": "customwidget",
+    "target": "customwidget",
+    "controlName": "customwidget"
+  },
+  "overall_group9b852": [
+    "agent_registration",
+    "customwidget"
+  ],
+  "f5ee9c3b0d174b7ea028d09048ea2319": {
+    "source": "agent_classification",
+    "target": "agent_classification",
+    "controlName": "agent_classification"
+  },
+  "a9f615b4b53a4891932bf03e5ebfd06d": {
+    "source": "msisdn",
+    "target": "msisdn",
+    "controlName": "msisdn"
+  },
+  "c8b608cfe5f7475ead2a0d4f2a4553e0": {
+    "source": "otp",
+    "target": "otp",
+    "controlName": "otp"
+  },
+  "cdd8f541235a4852964d9915d4b0e22e": {
+    "source": "agent_type",
+    "target": "agent_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.agent_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|cdd8f541235a4852964d9915d4b0e22e"
       },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentTypeDropDown:AFVK:v1|80a7d4e86f3c40bd8983ed3e7092b234|properties.agent_type_code"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|0ad4b3b322d848be9ac79532b9c15786|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|cdd8f541235a4852964d9915d4b0e22e|text"
       },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.state_code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentTypeDropDown:AFVK:v1|80a7d4e86f3c40bd8983ed3e7092b234|properties.agent_type_desc"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|0ad4b3b322d848be9ac79532b9c15786"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|cdd8f541235a4852964d9915d4b0e22e|value"
       }
     ],
-    "controlName": "legal_state"
+    "controlName": "agent_type"
   },
-  "3237e669317844d987a13b9a36602ae6": {
-    "source": "venue_name",
-    "target": "court_code",
+  "af5e652ab9aa420784faf6afe6e9b387": {
+    "source": "parent_agent_code",
+    "target": "parent_agent_code",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.venue_name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:parentAgentCodeDropDown:AFVK:v1|6e895ea8c9fb42d8b0cebb4b25118b33|properties.agent_id"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|3237e669317844d987a13b9a36602ae6"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|af5e652ab9aa420784faf6afe6e9b387|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:parentAgentCodeDropDown:AFVK:v1|6e895ea8c9fb42d8b0cebb4b25118b33|properties.agent_id"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|af5e652ab9aa420784faf6afe6e9b387|value"
       }
     ],
-    "controlName": "court_code"
+    "controlName": "parent_agent_code"
   },
-  "legal_jurisdiction_venue_group9cf8a": [
-    "legal_jurisdiction_venue_text",
-    "legal_state",
-    "legal_state",
-    "state_code",
-    "venue_name"
+  "3bb1495041c14a77b7b9ff807edea23f": {
+    "source": "button_send_resend_otp",
+    "target": "button_send_resend_otp",
+    "controlName": "button_send_resend_otp"
+  },
+  "agent_clasiify_group1e61f": [
+    "agent_classification",
+    "msisdn",
+    "otp",
+    "agent_type",
+    "parent_agent_code",
+    "parent_agent_code",
+    "button_send_resend_otp"
   ],
-  "1850e80777374e5db79cb4d739747d53": {
-    "source": "comments",
-    "target": "comments",
-    "controlName": "comments"
+  "75fed767f8a94615a05944f353f1e4ce": {
+    "source": "business_dtls",
+    "target": "business_dtls",
+    "controlName": "business_dtls"
   },
-  "comments_group105ef": [
-    "comments"
+  "6fd2d34741824eac845abe2c9604035d": {
+    "source": "legal_name",
+    "target": "legal_business_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.legal_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|6fd2d34741824eac845abe2c9604035d"
+      }
+    ],
+    "controlName": "legal_business_name"
+  },
+  "03804bd9a50240de91adc80bf4c026cf": {
+    "source": "trading_name",
+    "target": "trading_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.trading_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|03804bd9a50240de91adc80bf4c026cf"
+      }
+    ],
+    "controlName": "trading_name"
+  },
+  "e9c6552d136144e0a1c70113f71d9127": {
+    "source": "business_type",
+    "target": "business_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.business_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|e9c6552d136144e0a1c70113f71d9127"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:businessTypeDropDown:AFVK:v1|2a663be870054da7bdf35ae22b232e09|properties.bus_type_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|e9c6552d136144e0a1c70113f71d9127|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:businessTypeDropDown:AFVK:v1|2a663be870054da7bdf35ae22b232e09|properties.bus_type_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|e9c6552d136144e0a1c70113f71d9127|value"
+      }
+    ],
+    "controlName": "business_type"
+  },
+  "931eaf2d02624561921fd5c65fee5e7d": {
+    "source": "registration_type",
+    "target": "registration_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.registration_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|931eaf2d02624561921fd5c65fee5e7d"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:registrationTypeDropDown:AFVK:v1|0962a37d8cf94a9f9d7c109af0cbd9da|properties.reg_type_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|931eaf2d02624561921fd5c65fee5e7d|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:registrationTypeDropDown:AFVK:v1|0962a37d8cf94a9f9d7c109af0cbd9da|properties.reg_type_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|931eaf2d02624561921fd5c65fee5e7d|value"
+      }
+    ],
+    "controlName": "registration_type"
+  },
+  "313450e5682245fea972c227fafe0d64": {
+    "source": "registration_number",
+    "target": "business_registration_number",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.registration_number"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|313450e5682245fea972c227fafe0d64"
+      }
+    ],
+    "controlName": "business_registration_number"
+  },
+  "dcc37311cd804a9a9a94cb9154633609": {
+    "source": "tpin",
+    "target": "tpin_or_taxid",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.tpin"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|dcc37311cd804a9a9a94cb9154633609"
+      }
+    ],
+    "controlName": "tpin_or_taxid"
+  },
+  "93d77a8b58124b46a8712163c3e42d63": {
+    "source": "business_commenced_on",
+    "target": "business_commencement_date",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.business_commenced_on"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|93d77a8b58124b46a8712163c3e42d63"
+      }
+    ],
+    "controlName": "business_commencement_date"
+  },
+  "b9770a7a54df456bb5f6875927d50cc4": {
+    "source": "trading_licence_no",
+    "target": "operating_licence_number",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.trading_licence_no"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|b9770a7a54df456bb5f6875927d50cc4"
+      }
+    ],
+    "controlName": "operating_licence_number"
+  },
+  "f6bba181feb04f1f9061a408aae08d24": {
+    "source": "business_activity_desc",
+    "target": "business_activity_description",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.business_activity_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|f6bba181feb04f1f9061a408aae08d24"
+      }
+    ],
+    "controlName": "business_activity_description"
+  },
+  "4f278c4d5e434bd68652537b962e28a8": {
+    "source": "spl_rate_chck",
+    "target": "spl_rate_chck",
+    "controlName": "spl_rate_chck"
+  },
+  "business_dtls_groupc0f9a": [
+    "business_dtls",
+    "legal_name",
+    "trading_name",
+    "business_type",
+    "registration_type",
+    "registration_number",
+    "tpin",
+    "business_commenced_on",
+    "trading_licence_no",
+    "business_activity_desc",
+    "spl_rate_chck"
   ],
-  "44d8dd320622420caddfd89106ef451f": {
-    "source": "cancel_btn",
-    "target": "cancel_btn",
-    "controlName": "cancel_btn"
+  "bdcdf7231e584f1c9bbd253247e4f918": {
+    "source": "business_dtls",
+    "target": "business_dtls",
+    "controlName": "business_dtls"
   },
-  "7ac19f949c3345998c8c9cbc043d20e3": {
-    "source": "update_account_number",
-    "target": "update_account_number",
-    "controlName": "update_account_number"
+  "22d5ff92f0b3416c8bab6c26fc913896": {
+    "source": "fullname",
+    "target": "full_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.fullname"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|22d5ff92f0b3416c8bab6c26fc913896"
+      }
+    ],
+    "controlName": "full_name"
   },
-  "c2f87e80284546b28209b96f89a703a5": {
-    "source": "submit_btn",
-    "target": "submit_btn",
-    "controlName": "submit_btn"
+  "8bdd0285d2fd42528d6a6c5e3a42ed3a": {
+    "source": "id_document_type",
+    "target": "national_id_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.id_document_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8bdd0285d2fd42528d6a6c5e3a42ed3a"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:nationalIdDropDown:AFVK:v1|d5bf91cae0a84e139c283d44b0a784eb|properties.nat_id_type_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8bdd0285d2fd42528d6a6c5e3a42ed3a|value"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:nationalIdDropDown:AFVK:v1|d5bf91cae0a84e139c283d44b0a784eb|properties.nat_id_type_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8bdd0285d2fd42528d6a6c5e3a42ed3a|text"
+      }
+    ],
+    "controlName": "national_id_type"
   },
-  "dynamicactionsf109a": [
-    "cancel_btn",
-    "update_account_number",
-    "submit_btn"
+  "caf7fae0b4a34b85a0439823f74336e3": {
+    "source": "id_document_number",
+    "target": "national_id_number",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.id_document_number"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|caf7fae0b4a34b85a0439823f74336e3"
+      }
+    ],
+    "controlName": "national_id_number"
+  },
+  "dbbb6b7c6aeb47819213ed3a88e937ba": {
+    "source": "dateofbirth",
+    "target": "date_of_birth",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.dateofbirth"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|dbbb6b7c6aeb47819213ed3a88e937ba"
+      }
+    ],
+    "controlName": "date_of_birth"
+  },
+  "977483a3eebc441781692558638ea4f0": {
+    "source": "percentage",
+    "target": "ownership_percentage",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.percentage"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|977483a3eebc441781692558638ea4f0"
+      }
+    ],
+    "controlName": "ownership_percentage"
+  },
+  "3c738fdd3ca0406ea67b976bf582feb7": {
+    "source": "authref",
+    "target": "appointment_ref",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.authref"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|3c738fdd3ca0406ea67b976bf582feb7"
+      }
+    ],
+    "controlName": "appointment_ref"
+  },
+  "8778740525b3455cb4b39ae6fdca8bf0": {
+    "source": "email",
+    "target": "email_address",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.email"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8778740525b3455cb4b39ae6fdca8bf0"
+      }
+    ],
+    "controlName": "email_address"
+  },
+  "owner_repre_groupb27f0": [
+    "business_dtls",
+    "fullname",
+    "id_document_type",
+    "id_document_number",
+    "dateofbirth",
+    "percentage",
+    "authref",
+    "email"
   ],
-  "92e97d20cd8fbb18d75ea1a186f04ea6": {
-    "source": "divider_top",
-    "target": "divider_top",
-    "controlName": "divider_top"
+  "77892986f3954ef08afb740e4df8c70b": {
+    "source": "location_dtls",
+    "target": "location_dtls",
+    "controlName": "location_dtls"
   },
-  "eed81a072de343b09b682ee0937deb05": {
-    "source": "documentuploadpanel",
-    "target": "documentuploadpanel",
-    "controlName": "documentuploadpanel"
+  "6514b3679fe2445091c5b68be8d54b02": {
+    "source": "premises_outlet_name",
+    "target": "outlet_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.premises_outlet_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|6514b3679fe2445091c5b68be8d54b02"
+      }
+    ],
+    "controlName": "outlet_name"
   },
-  "89dd6ceff9a5d15589dac73e86dbfe2d": {
-    "source": "divider",
-    "target": "divider",
-    "controlName": "divider"
+  "58a7709f0b954da3bfc1f3c2e37f126d": {
+    "source": "outlet_type",
+    "target": "outlet_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.outlet_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|58a7709f0b954da3bfc1f3c2e37f126d"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:outletTypeDropDown:AFVK:v1|672e3d0994614f099b6c55e6c5c62c65|properties.outlet_type_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|58a7709f0b954da3bfc1f3c2e37f126d|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:outletTypeDropDown:AFVK:v1|672e3d0994614f099b6c55e6c5c62c65|properties.outlet_type_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|58a7709f0b954da3bfc1f3c2e37f126d|value"
+      }
+    ],
+    "controlName": "outlet_type"
   },
-  "cd50f11ac6b366120ead58a1fb001d0f": {
-    "source": "cancel_btn",
-    "target": "cancel_btn",
-    "controlName": "cancel_btn"
+  "cf45682ff38040b280c08e8b94bfc76b": {
+    "source": "province",
+    "target": "province",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|cf45682ff38040b280c08e8b94bfc76b|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_value"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|cf45682ff38040b280c08e8b94bfc76b|value"
+      }
+    ],
+    "controlName": "province"
   },
-  "ffb6e9a7b5c8e4270de6ff095cd63ec5": {
-    "source": "submit_btn",
-    "target": "submit_btn",
-    "controlName": "submit_btn"
+  "9c03c4b4fb904b69999e9bffc4997e51": {
+    "source": "district",
+    "target": "district",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|9c03c4b4fb904b69999e9bffc4997e51|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|9c03c4b4fb904b69999e9bffc4997e51|value"
+      }
+    ],
+    "controlName": "district"
   },
-  "file_upload_main_group7f67b": [
-    "divider_top",
-    "documentuploadpanel",
-    "divider",
-    "cancel_btn",
-    "submit_btn"
+  "379f5ee33317486c9a076b669e8e91cf": {
+    "source": "town",
+    "target": "town",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.town"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|379f5ee33317486c9a076b669e8e91cf"
+      }
+    ],
+    "controlName": "town"
+  },
+  "fb9878e689fd47c3b3093551deebb86d": {
+    "source": "physical_address",
+    "target": "physical_address",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.physical_address"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|fb9878e689fd47c3b3093551deebb86d"
+      }
+    ],
+    "controlName": "physical_address"
+  },
+  "b7b7eaf13de94cccb820e95fbb7db019": {
+    "source": "longitude",
+    "target": "gps_longitude",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.longitude"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|b7b7eaf13de94cccb820e95fbb7db019"
+      }
+    ],
+    "controlName": "gps_longitude"
+  },
+  "bbf981e8e09c4c0e9229a42315c20c34": {
+    "source": "latitude",
+    "target": "gps_latitude",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.latitude"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|bbf981e8e09c4c0e9229a42315c20c34"
+      }
+    ],
+    "controlName": "gps_latitude"
+  },
+  "71ad5775c8ce45e6bdfcf12f6c78be36": {
+    "source": "business_hours",
+    "target": "operating_hours",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.business_hours"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|71ad5775c8ce45e6bdfcf12f6c78be36"
+      }
+    ],
+    "controlName": "operating_hours"
+  },
+  "location_dtls_group3c348": [
+    "location_dtls",
+    "premises_outlet_name",
+    "outlet_type",
+    "province",
+    "province",
+    "district",
+    "district",
+    "town",
+    "physical_address",
+    "longitude",
+    "latitude",
+    "business_hours"
+  ],
+  "08caed94e13e41189737f5f340952a07": {
+    "source": "kyc_due_diligence_documents",
+    "target": "kyc_due_diligence_documents",
+    "controlName": "kyc_due_diligence_documents"
+  },
+  "fc11784951454e56ad1cc8428a55c9f5": {
+    "source": "reg_certificate_upload",
+    "target": "reg_certificate_upload",
+    "controlName": "reg_certificate_upload"
+  },
+  "6fe351788eef4adf805a588c3a5d91cb": {
+    "source": "owner_id_upload",
+    "target": "owner_id_upload",
+    "controlName": "owner_id_upload"
+  },
+  "efb7bcf13a084220a9e07f1b40f07867": {
+    "source": "business_reg_upload_name",
+    "target": "business_reg_upload_name",
+    "controlName": "business_reg_upload_name"
+  },
+  "1986954112ac499ba1b4786cc8a8ec77": {
+    "source": "owner_id_upload_name",
+    "target": "owner_id_upload_name",
+    "controlName": "owner_id_upload_name"
+  },
+  "2d3de863749b41118d80ceb8520b5f28": {
+    "source": "tax_certificate_upload",
+    "target": "tax_certificate_upload",
+    "controlName": "tax_certificate_upload"
+  },
+  "cbee95eea4f648d191db2248bdb34deb": {
+    "source": "operating_licence_upload",
+    "target": "operating_licence_upload",
+    "controlName": "operating_licence_upload"
+  },
+  "3b5b3c1e38694aaf9077b9afb3129aae": {
+    "source": "tax_certificate_upload_name",
+    "target": "tax_certificate_upload_name",
+    "controlName": "tax_certificate_upload_name"
+  },
+  "765b0a3e9e644650a0178e1dc2bedb82": {
+    "source": "operating_licence_upload_name",
+    "target": "operating_licence_upload_name",
+    "controlName": "operating_licence_upload_name"
+  },
+  "093ef4c063cb4fc5baa46519ba5100f2": {
+    "source": "premises_photograph_upload",
+    "target": "premises_photograph_upload",
+    "controlName": "premises_photograph_upload"
+  },
+  "460a05b5013f400aad862f289bbdb158": {
+    "source": "settlement_evidence_upload",
+    "target": "settlement_evidence_upload",
+    "controlName": "settlement_evidence_upload"
+  },
+  "90e0a8ef51d840aabd5a62f48b5a3794": {
+    "source": "premise_photograph_upload_name",
+    "target": "premise_photograph_upload_name",
+    "controlName": "premise_photograph_upload_name"
+  },
+  "44ee3159a79b403b85fe9a2bc6f2b906": {
+    "source": "settlement_evidence_upload_name",
+    "target": "settlement_evidence_upload_name",
+    "controlName": "settlement_evidence_upload_name"
+  },
+  "01423f7e3ddb4861b1d573e6ca421e41": {
+    "source": "due_diligence_notes",
+    "target": "due_diligence_notes",
+    "controlName": "due_diligence_notes"
+  },
+  "4ab312277eb34a1687d810afa00b8146": {
+    "source": "ownership_info",
+    "target": "ownership_info",
+    "controlName": "ownership_info"
+  },
+  "diligence_groupaed96": [
+    "kyc_due_diligence_documents",
+    "reg_certificate_upload",
+    "owner_id_upload",
+    "business_reg_upload_name",
+    "owner_id_upload_name",
+    "tax_certificate_upload",
+    "operating_licence_upload",
+    "tax_certificate_upload_name",
+    "operating_licence_upload_name",
+    "premises_photograph_upload",
+    "settlement_evidence_upload",
+    "premise_photograph_upload_name",
+    "settlement_evidence_upload_name",
+    "due_diligence_notes",
+    "ownership_info"
+  ],
+  "bcc2396df81b4407aa575e5e5700daac": {
+    "source": "review_submit",
+    "target": "review_submit",
+    "controlName": "review_submit"
+  },
+  "3f2a7d23496e4900818ab2b8409e16fa": {
+    "source": "maker_remarks__notes",
+    "target": "maker_remarks__notes",
+    "controlName": "maker_remarks__notes"
+  },
+  "66583447f22e4a09a5fb12ac7375c5c1": {
+    "source": "preview_widget",
+    "target": "preview_widget",
+    "controlName": "preview_widget"
+  },
+  "0b66aa91c2f94ee2b7bdc434033b6e6e": {
+    "source": "submit",
+    "target": "submit",
+    "controlName": "submit"
+  },
+  "submission_group5af44": [
+    "review_submit",
+    "maker_remarks__notes",
+    "preview_widget",
+    "submit"
+  ],
+  "53a0b50cc299050dfdb8ddf441d9a276": {
+    "source": "btn_cancel",
+    "target": "btn_cancel",
+    "controlName": "btn_cancel"
+  },
+  "9ee35a4b4898354eae3bd288286344e4": {
+    "source": "btn_confirm",
+    "target": "btn_confirm",
+    "controlName": "btn_confirm"
+  },
+  "grp_overall_charge_setupe472c": [
+    "btn_cancel",
+    "btn_confirm"
+  ],
+  "29998d1d1f55f8578486ac3141ab06d9": {
+    "source": "process_category",
+    "target": "col_prcs_cat",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.process_category"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|29998d1d1f55f8578486ac3141ab06d9"
+      }
+    ],
+    "controlName": "col_prcs_cat"
+  },
+  "e8545e11309046ac8a326cf00f1e1eb3": {
+    "source": "charge_code",
+    "target": "col_charge_code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|e8545e11309046ac8a326cf00f1e1eb3"
+      }
+    ],
+    "controlName": "col_charge_code"
+  },
+  "62fd569f03f056b456046dc6f737db5c": {
+    "source": "charge_name",
+    "target": "col_charge_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|62fd569f03f056b456046dc6f737db5c"
+      }
+    ],
+    "controlName": "col_charge_name"
+  },
+  "819b0b6f37c04e5f0784bde479d61564": {
+    "source": "charge_type",
+    "target": "charge_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|819b0b6f37c04e5f0784bde479d61564"
+      }
+    ],
+    "controlName": "charge_type"
+  },
+  "87fb4914318b27abba1b066b6cd3865d": {
+    "source": "charge_amount",
+    "target": "charge_amount",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|87fb4914318b27abba1b066b6cd3865d"
+      }
+    ],
+    "controlName": "charge_amount"
+  },
+  "65064cf3684e024175803f3272ab9ee4": {
+    "source": "tax_flag",
+    "target": "col_tax_flag",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.tax_flag"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|65064cf3684e024175803f3272ab9ee4"
+      }
+    ],
+    "controlName": "col_tax_flag"
+  },
+  "8b8a8dcb46a5c53a2259cddb0c205024": {
+    "source": "tax_percentage",
+    "target": "tax_percentage",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.tax_percentage"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|8b8a8dcb46a5c53a2259cddb0c205024"
+      }
+    ],
+    "controlName": "tax_percentage"
+  },
+  "tbl_charge_listb1dfd": [
+    "process_category",
+    "charge_code",
+    "charge_name",
+    "charge_type",
+    "charge_amount",
+    "tax_flag",
+    "tax_percentage"
   ]
 }
