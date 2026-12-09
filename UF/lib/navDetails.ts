@@ -12,7 +12,7 @@ export const navData: MenuItem[] = [
         "key": "Logs Screen",
         "restrictedAccessProfile": [],
         "static": true,
-        "icon": "torus/9.1/resources/icons/document-add-svgrepo-com.svg"
+        "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
       },
       {
         "name": "user",
@@ -20,32 +20,30 @@ export const navData: MenuItem[] = [
         "key": "User Screen",
         "restrictedAccessProfile": [],
         "static": true,
-        "icon": "torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
+        "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
       }
     ],
     "items": [],
-    "icon": "torus/9.1/resources/icons/admin-svgrepo-com.svg"
+    "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "Customer Registration",
+    "menuGroupLabel": "Transactions",
     "screenDetails": [
       {
-        "name": "customer registration",
-        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1",
-        "restrictedAccessProfile": [
-          "Agent Operator"
-        ],
+        "name": "transactions",
+        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1",
+        "restrictedAccessProfile": [],
         "static": false
       }
     ],
     "items": []
   },
   {
-    "menuGroupLabel": "Agent Registration",
+    "menuGroupLabel": "Simulator",
     "screenDetails": [
       {
-        "name": "agent registration",
-        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1",
+        "name": "simulator",
+        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }

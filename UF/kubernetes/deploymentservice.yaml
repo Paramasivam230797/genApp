@@ -1,16 +1,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ct005-pob-uf-generator
-  namespace: ct005-pob-uf-v1
+  name: ct005-rtgs-uf-generator
+  namespace: ct005-rtgs-uf-v1
   labels:
-    app: ct005-pob-uf-generator
+    app: ct005-rtgs-uf-generator
 spec:
   replicas: 1
   revisionHistoryLimit: 2
   selector:
     matchLabels:
-      app: ct005-pob-uf-generator
+      app: ct005-rtgs-uf-generator
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -19,26 +19,26 @@ spec:
   template:
     metadata:
       labels:
-        app: ct005-pob-uf-generator
+        app: ct005-rtgs-uf-generator
     spec:
       containers:
-      - name: ct005-pob-uf-generator-frontend-container
-        image: 192.168.2.164:5000/ct005-pob-uf-v1:docker_tag
+      - name: ct005-rtgs-uf-generator-frontend-container
+        image: 192.168.2.164:5000/ct005-rtgs-uf-v1:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
           containerPort: 3000
         env:
           - name: NEXT_PUBLIC_API_BASE_URL
-            value: "https://tgaprod1910.toruslowcode.com/ct005/vpp/pob/v1/api"
+            value: "https://tgaprod1910.toruslowcode.com/ct005/gss/rtgs/v1/api"
           - name: NEXT_PUBLIC_TENANT_CODE
             value: "CT005"
           - name: NEXT_PUBLIC_APPGROUPCODE
-            value: "VPP"
+            value: "GSS"
           - name: NEXT_PUBLIC_APPCODE
-            value: "POB"
+            value: "RTGS"
           - name: NEXT_PUBLIC_TORUS_API_URL
-            value: "https://tgaprod1910.toruslowcode.com/ct005/vpp/pob/v1/api/"
+            value: "https://tgaprod1910.toruslowcode.com/ct005/gss/rtgs/v1/api/"
           - name: REDIS_HOST
             value: "192.168.2.192"
           - name: REDIS_PORT
@@ -52,13 +52,13 @@ spec:
           - name: NEXT_PUBLIC_FTP_OUTPUT_HOST
             value: "https://tdps3api.toruslowcode.com"
           - name: NEXT_PUBLIC_BASE_PATH
-            value: "/ct005/vpp/pob/v1"
+            value: "/ct005/gss/rtgs/v1"
           - name: NEXT_PUBLIC_DFS_BUCKETNAME
             value: "torus9x-mobile-app-test"
           - name: NEXT_PUBLIC_DFS_PATH
-            value: "ct005/vpp/pob/v1"
+            value: "ct005/gss/rtgs/v1"
           - name: AUTH_SECRET
-            value: "21xENiqH1YisdhpgIDYh+AyYSg1g/WkkTLOcM6CyI9I4"
+            value: "Kw4ga5+G7Dae9doipQXm/bLRvXQtt3ItJpR2f7J/Su/s"
           - name: NEXT_PUBLIC_APP_URL
             value: "https://tgaprod1910.toruslowcode.com"
           - name: INTERNAL_SERVICE_KEY
@@ -67,13 +67,13 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: ct005-pob-uf-generator
-  namespace: ct005-pob-uf-v1
+  name: ct005-rtgs-uf-generator
+  namespace: ct005-rtgs-uf-v1
   labels:
-    app: ct005-pob-uf-generator
+    app: ct005-rtgs-uf-generator
 spec:
   selector:
-    app: ct005-pob-uf-generator
+    app: ct005-rtgs-uf-generator
   ports:
     - name: http
       protocol: TCP

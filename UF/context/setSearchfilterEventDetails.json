@@ -1,37 +1,159 @@
 
 {
-  "dfa13f88e4e14b4e9b8fb2b85b25cf44": [],
-  "bba7580171ad4bdcb2ba3d092ba719c4": [],
-  "acfefb1c7d1d4ab52597c693c7820594": [],
-  "00b947aa65ca4827b977c31ee3e367f2": [],
-  "868d47d054104bf79073b3b0d61767d5": [],
-  "eba24ed0e2cf493abacd70661425f20d": [],
-  "b1919d6815b04b0aa3bbf1ae6915f0fc": [],
-  "ebbc359be6e94190880009efd8ac3ee1": [],
-  "c6efdc91d5e54fcc93649804b3936211": [],
-  "3eb6a2fdba09419c9d0eb8dc9d8e7dfa": [],
-  "2b45d504d4ff5673124d8d6bee936ba3": [],
-  "2f7a5c203e1ecdb6df6407bc752458a4": [],
-  "b72edc9fb344441186b05bc0793e00c7": [],
-  "7a5a782e1a4e4fd6bf943e791ff15045": [],
-  "168fc49106a044348fd597aeb6561fa7": [],
-  "a9f615b4b53a4891932bf03e5ebfd06d": [],
-  "c8b608cfe5f7475ead2a0d4f2a4553e0": [],
-  "cdd8f541235a4852964d9915d4b0e22e": [],
-  "af5e652ab9aa420784faf6afe6e9b387": [],
-  "3bb1495041c14a77b7b9ff807edea23f": [],
-  "4f278c4d5e434bd68652537b962e28a8": [],
-  "53a0b50cc299050dfdb8ddf441d9a276": [],
-  "9ee35a4b4898354eae3bd288286344e4": [],
-  "22d5ff92f0b3416c8bab6c26fc913896": [],
-  "8bdd0285d2fd42528d6a6c5e3a42ed3a": [],
-  "cf45682ff38040b280c08e8b94bfc76b": [],
-  "9c03c4b4fb904b69999e9bffc4997e51": [],
-  "fc11784951454e56ad1cc8428a55c9f5": [],
-  "6fe351788eef4adf805a588c3a5d91cb": [],
-  "2d3de863749b41118d80ceb8520b5f28": [],
-  "cbee95eea4f648d191db2248bdb34deb": [],
-  "093ef4c063cb4fc5baa46519ba5100f2": [],
-  "460a05b5013f400aad862f289bbdb158": [],
-  "0b66aa91c2f94ee2b7bdc434033b6e6e": []
+  "ca12c2b73e5b4e6fb12328ecdb75e076": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    }
+  ],
+  "22571c749d1a41599018e5b102214cf0": [],
+  "b7e783cb935e4e2c99233c9b3460e695": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.cr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f",
+        "properties.trs_status": "d9a26bb02dd843dbabb84b9db334bd75",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f",
+        "[object Object]": ""
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f",
+        "properties.trs_status": "d9a26bb02dd843dbabb84b9db334bd75"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f"
+      }
+    }
+  ],
+  "b9986785ff9446e2b718d7866dbeddfa": [],
+  "2a98d70b71d24d5699d6ff120057f5db": [],
+  "81fd4695b5644dd8b8863c6eb6a31ce1": [],
+  "8561ae7dd8c84f67ba2cb9e7fa4f14e0": [],
+  "0ac0ff5de1474cdc93561e6622df2390": [],
+  "1606eaecab464786b4cc3669d5a2bf72": [],
+  "f15c003da4df4213bd3f5535607ed7a9": [],
+  "13296ded9e0e4d45b1456729e6d3ad2e": [],
+  "6b31c6b63ab740dd95c469e837005fe8": [],
+  "11921d77b053432681d97490bb7a4797": [],
+  "a6edba7ffe25471692901d458707f45a": [],
+  "3773ca523a1849fa92542912ce1599e4": [],
+  "2bd22037690e4c038e1c310720e27abb": [],
+  "d13bcca95ca04ab3a22ae22bcdf8a2bc": [],
+  "0a03463e1db44810a36bb121eba65e0b": [],
+  "ee058e89a99c4b139fdad115366d3ae9": [],
+  "e82feb8c67d5445a847fbef21c9e6a88": [],
+  "941852ad6fce480eaf1b3aaf0ae5e840": [],
+  "93e0542e5f2347658e84247e2e19cd8c": [],
+  "7c476869eca645c99f900763d70c8638": [],
+  "335540448d9b498e84e35dd184a68ac9": [],
+  "a154ca0794ff4aad816079704e7cc9d3": [],
+  "6ed1f0b74cf24e90856e6bc6c81770f9": [],
+  "432c367acd334b9f9f834e0fb964c9a0": [],
+  "7399f283e7b640499b32d049bde00488": [],
+  "58e523e35f3f4a4b810d4b3c48a12b6e": [],
+  "ce90d09ca0dd491b82c760b9c1293cf0": [],
+  "3c826210da8644bfaa0c40da1912a0bf": [],
+  "56776d23dd3b372c9ef8b894ff60f9cc": [],
+  "4f587d2e16df4fa78e3221ac589a52fd": [],
+  "852df16deea848d183d13a86633be5ab": [],
+  "66b7db538775088dcdfd056f837568c6": [],
+  "95d7344c656794fc0b8698672dc953ea": [],
+  "71a161dedb1347609b21adcb3f89a97b": [],
+  "09f2e1426cd74615aac87a0179f0765b": [],
+  "bd86178cd9cb4f569011ec99c431a1a5": [],
+  "f23ecfbf57734c84892474e797f6601c": [],
+  "c29f1625a2fa4bd88deae0d479a98685": [],
+  "d747095e02c64729bb337dadb98cf1e2": [],
+  "7d600af9bb2a43bcab2164a88f005756": [],
+  "4eac108c38eb441db340aabdde898bbf": []
 }

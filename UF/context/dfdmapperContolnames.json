@@ -1,1529 +1,3041 @@
 
 {
   "Canvasroot": [],
-  "b3efa72a3d2944beaed6e43398ff2319": {
-    "source": "text_overall",
-    "target": "text_overall",
-    "controlName": "text_overall"
+  "tran_main_group1dc7f": [],
+  "ca12c2b73e5b4e6fb12328ecdb75e076": {
+    "source": "outbound_or_inbound",
+    "target": "outbound_or_inbound",
+    "controlName": "outbound_or_inbound"
   },
-  "a4be44f238ff47b68b7c6c6eb9602a05": {
+  "22571c749d1a41599018e5b102214cf0": {
+    "source": "search",
+    "target": "search",
+    "controlName": "search"
+  },
+  "1488accb65c54630ad1055230e0313d0": {
+    "source": "refresh",
+    "target": "refresh",
+    "controlName": "refresh"
+  },
+  "2e0bbfd05cfa4a23a2320b6369fcb505": {
+    "source": "download",
+    "target": "download",
+    "controlName": "download"
+  },
+  "2a98d70b71d24d5699d6ff120057f5db": {
+    "source": "new_payment",
+    "target": "new_payment",
+    "controlName": "new_payment"
+  },
+  "tran_tab_group08b64": [
+    "outbound_or_inbound",
+    "search",
+    "refresh",
+    "download",
+    "new_payment"
+  ],
+  "view_all_tab4a963": [],
+  "6886a01b99c74a51bd9e0c0d608b0df6": {
+    "source": "trs_created_date",
+    "target": "value_date_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|6886a01b99c74a51bd9e0c0d608b0df6"
+      }
+    ],
+    "controlName": "value_date_view_all"
+  },
+  "1714b6cab5d945e798bef17ea9d33724": {
+    "source": "dr_account",
+    "target": "dr_account_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|1714b6cab5d945e798bef17ea9d33724"
+      }
+    ],
+    "controlName": "dr_account_view_all"
+  },
+  "0d0d3de2a9fd4ca696561eb408dc0a46": {
+    "source": "dr_name",
+    "target": "dr_name_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|0d0d3de2a9fd4ca696561eb408dc0a46"
+      }
+    ],
+    "controlName": "dr_name_view_all"
+  },
+  "86a4ac7388dc4d1d9eef58f465a54da6": {
+    "source": "dr_currency",
+    "target": "dr_currency_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|86a4ac7388dc4d1d9eef58f465a54da6"
+      }
+    ],
+    "controlName": "dr_currency_view_all"
+  },
+  "a0557be08c13450ca2d0fa71d0988d6b": {
+    "source": "dr_amount",
+    "target": "dr_amount_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|a0557be08c13450ca2d0fa71d0988d6b"
+      }
+    ],
+    "controlName": "dr_amount_view_all"
+  },
+  "8a4786b17fc148c8873bc8c61b2d4b39": {
+    "source": "cr_account",
+    "target": "cr_account_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|8a4786b17fc148c8873bc8c61b2d4b39"
+      }
+    ],
+    "controlName": "cr_account_view_all"
+  },
+  "25fc69365029476bad5a927c07419d14": {
+    "source": "cr_name",
+    "target": "cr_name_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|25fc69365029476bad5a927c07419d14"
+      }
+    ],
+    "controlName": "cr_name_view_all"
+  },
+  "44a99a26b16b4e7087c406f1c7782afd": {
+    "source": "cr_currency",
+    "target": "cr_currency_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|44a99a26b16b4e7087c406f1c7782afd"
+      }
+    ],
+    "controlName": "cr_currency_view_all"
+  },
+  "b032ac74cd7b4fdfa9e4fa99d1047e6b": {
+    "source": "cr_amount",
+    "target": "cr_amount_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|b032ac74cd7b4fdfa9e4fa99d1047e6b"
+      }
+    ],
+    "controlName": "cr_amount_view_all"
+  },
+  "97295868dcc94f3188e9b4593aaef1ca": {
+    "source": "vgphstm_uuid",
+    "target": "uuid_view_all",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|97295868dcc94f3188e9b4593aaef1ca"
+      }
+    ],
+    "controlName": "uuid_view_all"
+  },
+  "2bad4913a3fd42eca067d717959569cf": {
+    "source": "process_type",
+    "target": "view_process_type",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.process_type"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|07c6ad4e30df44ddb49e3e9542ac9e87|2bad4913a3fd42eca067d717959569cf"
+      }
+    ],
+    "controlName": "view_process_type"
+  },
+  "view_all_tablec9e87": [
+    "trs_created_date",
+    "dr_account",
+    "dr_name",
+    "dr_currency",
+    "dr_amount",
+    "cr_account",
+    "cr_name",
+    "cr_currency",
+    "cr_amount",
+    "vgphstm_uuid",
+    "process_type"
+  ],
+  "ee058e89a99c4b139fdad115366d3ae9": {
+    "source": "vgphstm_uuid",
+    "target": "view_all_journey",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|2d439c34493f4559866a2ed55ea67ce4|ee058e89a99c4b139fdad115366d3ae9"
+      }
+    ],
+    "controlName": "view_all_journey"
+  },
+  "view_all_journey_group67ce4": [
+    "vgphstm_uuid"
+  ],
+  "failure_queue_tab69f01": [],
+  "ce17cbf604204322af1a053983212297": {
+    "source": "trs_created_date",
+    "target": "value_date_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|ce17cbf604204322af1a053983212297"
+      }
+    ],
+    "controlName": "value_date_failure_queue"
+  },
+  "59e49adb362547729394d8b656f42953": {
+    "source": "dr_account",
+    "target": "dr_account_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|59e49adb362547729394d8b656f42953"
+      }
+    ],
+    "controlName": "dr_account_failure_queue"
+  },
+  "3658db216f6545cc97e2502cf3503c86": {
+    "source": "dr_name",
+    "target": "dr_name_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|3658db216f6545cc97e2502cf3503c86"
+      }
+    ],
+    "controlName": "dr_name_failure_queue"
+  },
+  "2586474e38b14516a9e8308d4a6f9d2d": {
+    "source": "dr_currency",
+    "target": "dr_currency_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|2586474e38b14516a9e8308d4a6f9d2d"
+      }
+    ],
+    "controlName": "dr_currency_failure_queue"
+  },
+  "48bbb04b92d246669c4b7cc3fbb95d4e": {
+    "source": "dr_amount",
+    "target": "dr_amount_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|48bbb04b92d246669c4b7cc3fbb95d4e"
+      }
+    ],
+    "controlName": "dr_amount_failure_queue"
+  },
+  "cbf30eef44a74063a2bdbe0dbc1a7246": {
+    "source": "cr_account",
+    "target": "cr_account_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|cbf30eef44a74063a2bdbe0dbc1a7246"
+      }
+    ],
+    "controlName": "cr_account_failure_queue"
+  },
+  "28464320c21d47eb87ddd3eadb357c4d": {
+    "source": "cr_name",
+    "target": "cr_name_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|28464320c21d47eb87ddd3eadb357c4d"
+      }
+    ],
+    "controlName": "cr_name_failure_queue"
+  },
+  "777ef03df3244d24894ac43c0bc09d7a": {
+    "source": "cr_currency",
+    "target": "cr_currency_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|777ef03df3244d24894ac43c0bc09d7a"
+      }
+    ],
+    "controlName": "cr_currency_failure_queue"
+  },
+  "58d15bd0bce341d69929ea6de6a0aef8": {
+    "source": "cr_amount",
+    "target": "cr_amount_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|58d15bd0bce341d69929ea6de6a0aef8"
+      }
+    ],
+    "controlName": "cr_amount_failure_queue"
+  },
+  "5fd0c91ebd1e4aa78c766be9694b7b55": {
+    "source": "vgphstm_uuid",
+    "target": "uuid_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|30d27f3c0b15480fac0a14f04f6a476f|5fd0c91ebd1e4aa78c766be9694b7b55"
+      }
+    ],
+    "controlName": "uuid_failure_queue"
+  },
+  "failure_queue_tablea476f": [
+    "trs_created_date",
+    "dr_account",
+    "dr_name",
+    "dr_currency",
+    "dr_amount",
+    "cr_account",
+    "cr_name",
+    "cr_currency",
+    "cr_amount",
+    "vgphstm_uuid"
+  ],
+  "7c476869eca645c99f900763d70c8638": {
+    "source": "vgphstm_uuid",
+    "target": "failure_queue_journey",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|1d92ad18583447e2a1b3f3f7a1436aba|7c476869eca645c99f900763d70c8638"
+      }
+    ],
+    "controlName": "failure_queue_journey"
+  },
+  "failure_queue_journey_group36aba": [
+    "vgphstm_uuid"
+  ],
+  "success_queue_tabef582": [],
+  "d28d6e27d1d64f28a89a6e3d81e7c209": {
+    "source": "trs_created_date",
+    "target": "value_date_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|d28d6e27d1d64f28a89a6e3d81e7c209"
+      }
+    ],
+    "controlName": "value_date_success_queue"
+  },
+  "595590e11f0b493a8898af7a463eddaf": {
+    "source": "dr_account",
+    "target": "dr_account_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|595590e11f0b493a8898af7a463eddaf"
+      }
+    ],
+    "controlName": "dr_account_success_queue"
+  },
+  "cdf1ef1529a94f9d9e65d323337c805b": {
+    "source": "dr_name",
+    "target": "dr_name_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|cdf1ef1529a94f9d9e65d323337c805b"
+      }
+    ],
+    "controlName": "dr_name_success_queue"
+  },
+  "61c62624e3bb467bac88de015b710a49": {
+    "source": "dr_currency",
+    "target": "dr_currency_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|61c62624e3bb467bac88de015b710a49"
+      }
+    ],
+    "controlName": "dr_currency_operational_pending"
+  },
+  "f3f0482ecb1a4934abd9cc71594da254": {
+    "source": "dr_amount",
+    "target": "dr_amount_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|f3f0482ecb1a4934abd9cc71594da254"
+      }
+    ],
+    "controlName": "dr_amount_success_queue"
+  },
+  "bbe8cdacd0de4b91b4a1546d87f60480": {
+    "source": "cr_account",
+    "target": "cr_account_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|bbe8cdacd0de4b91b4a1546d87f60480"
+      }
+    ],
+    "controlName": "cr_account_success_queue"
+  },
+  "2aa66bb6dc954b4ca40f48f61eeb80d4": {
+    "source": "cr_name",
+    "target": "cr_name_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|2aa66bb6dc954b4ca40f48f61eeb80d4"
+      }
+    ],
+    "controlName": "cr_name_success_queue"
+  },
+  "43467147c2fc4f6ab32956ef3382f950": {
+    "source": "cr_currency",
+    "target": "cr_currency_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|43467147c2fc4f6ab32956ef3382f950"
+      }
+    ],
+    "controlName": "cr_currency_success_queue"
+  },
+  "a572277f7389400580571ad2b95019a2": {
+    "source": "cr_amount",
+    "target": "cr_amount_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|a572277f7389400580571ad2b95019a2"
+      }
+    ],
+    "controlName": "cr_amount_success_queue"
+  },
+  "ac2038a77dde4116b1287e73995d0e34": {
+    "source": "vgphstm_uuid",
+    "target": "uuid_success_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|479889fb285d4c6ba08dce5b04663aae|ac2038a77dde4116b1287e73995d0e34"
+      }
+    ],
+    "controlName": "uuid_success_queue"
+  },
+  "success_queue_table63aae": [
+    "trs_created_date",
+    "dr_account",
+    "dr_name",
+    "dr_currency",
+    "dr_amount",
+    "cr_account",
+    "cr_name",
+    "cr_currency",
+    "cr_amount",
+    "vgphstm_uuid"
+  ],
+  "335540448d9b498e84e35dd184a68ac9": {
+    "source": "vgphstm_uuid",
+    "target": "success_queue_journey",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|2fa3079c690343a68140ea8d7ff755eb|335540448d9b498e84e35dd184a68ac9"
+      }
+    ],
+    "controlName": "success_queue_journey"
+  },
+  "success_queue_journey_group755eb": [
+    "vgphstm_uuid"
+  ],
+  "return_queue_tab5611e": [],
+  "9ca7ab9d7e3940cfaad75c65523e5e11": {
+    "source": "trs_created_date",
+    "target": "value_date_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|9ca7ab9d7e3940cfaad75c65523e5e11"
+      }
+    ],
+    "controlName": "value_date_return_queue"
+  },
+  "54bd9789ed484225b1a05080f2cbdabb": {
+    "source": "dr_account",
+    "target": "dr_account_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|54bd9789ed484225b1a05080f2cbdabb"
+      }
+    ],
+    "controlName": "dr_account_return_queue"
+  },
+  "1c11379e2f484d8588334fad35c958c9": {
+    "source": "dr_name",
+    "target": "dr_name_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|1c11379e2f484d8588334fad35c958c9"
+      }
+    ],
+    "controlName": "dr_name_return_queue"
+  },
+  "ece48aad8ed04ae6a4cbda30fcae94b2": {
+    "source": "dr_currency",
+    "target": "dr_currency_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|ece48aad8ed04ae6a4cbda30fcae94b2"
+      }
+    ],
+    "controlName": "dr_currency_return_queue"
+  },
+  "b8d9ecec71ce466fb29c016d1512f324": {
+    "source": "dr_amount",
+    "target": "dr_amount_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|b8d9ecec71ce466fb29c016d1512f324"
+      }
+    ],
+    "controlName": "dr_amount_return_queue"
+  },
+  "ddd45023f46541b683b720c3f7021a57": {
+    "source": "cr_account",
+    "target": "cr_account_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|ddd45023f46541b683b720c3f7021a57"
+      }
+    ],
+    "controlName": "cr_account_return_queue"
+  },
+  "fc9d1ff2be144f4f96d2500883f13fec": {
+    "source": "cr_name",
+    "target": "cr_name_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|fc9d1ff2be144f4f96d2500883f13fec"
+      }
+    ],
+    "controlName": "cr_name_return_queue"
+  },
+  "74e481887e6c4be691e1e4e7fd4f37f7": {
+    "source": "cr_currency",
+    "target": "cr_currency_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|74e481887e6c4be691e1e4e7fd4f37f7"
+      }
+    ],
+    "controlName": "cr_currency_return_queue"
+  },
+  "2611d06a74d044579f6acd8e6c395903": {
+    "source": "cr_amount",
+    "target": "cr_amount_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|2611d06a74d044579f6acd8e6c395903"
+      }
+    ],
+    "controlName": "cr_amount_return_queue"
+  },
+  "ad7a6cf3e7aa4234be6d8b21a789fa04": {
+    "source": "vgphstm_uuid",
+    "target": "uuid_return_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ce697643ace84d8d980a6e32820267f0|ad7a6cf3e7aa4234be6d8b21a789fa04"
+      }
+    ],
+    "controlName": "uuid_return_queue"
+  },
+  "return_queue_table267f0": [
+    "trs_created_date",
+    "dr_account",
+    "dr_name",
+    "dr_currency",
+    "dr_amount",
+    "cr_account",
+    "cr_name",
+    "cr_currency",
+    "cr_amount",
+    "vgphstm_uuid"
+  ],
+  "a154ca0794ff4aad816079704e7cc9d3": {
+    "source": "vgphstm_uuid",
+    "target": "return_queue_journey",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|60afebff1f5a468fa8427d3070192c55|a154ca0794ff4aad816079704e7cc9d3"
+      }
+    ],
+    "controlName": "return_queue_journey"
+  },
+  "return_queue_journey_group92c55": [
+    "vgphstm_uuid"
+  ],
+  "operational_pending_tab67331": [],
+  "d11f4ad2b0a943bcafea5e9145a6ecd4": {
+    "source": "trs_created_date",
+    "target": "value_date_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|d11f4ad2b0a943bcafea5e9145a6ecd4"
+      }
+    ],
+    "controlName": "value_date_operational_pending"
+  },
+  "5bb2df944c4f4e0ab4ef93d2a792ab87": {
+    "source": "dr_account",
+    "target": "dr_account_name_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|5bb2df944c4f4e0ab4ef93d2a792ab87"
+      }
+    ],
+    "controlName": "dr_account_name_operational_pending"
+  },
+  "49079c59a64a4c5da184e8f17e4a8ff6": {
+    "source": "dr_name",
+    "target": "dr_name_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|49079c59a64a4c5da184e8f17e4a8ff6"
+      }
+    ],
+    "controlName": "dr_name_operational_pending"
+  },
+  "e166a02c14be46a2987d913a2b85146b": {
+    "source": "dr_currency",
+    "target": "dr_currency_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|e166a02c14be46a2987d913a2b85146b"
+      }
+    ],
+    "controlName": "dr_currency_operational_pending"
+  },
+  "57cd4c3f3bd54284a2ebf0fffd670e3f": {
+    "source": "dr_amount",
+    "target": "dr_amount_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|57cd4c3f3bd54284a2ebf0fffd670e3f"
+      }
+    ],
+    "controlName": "dr_amount_operational_pending"
+  },
+  "db1f68733de84db09de40abe932f9a9c": {
+    "source": "cr_account",
+    "target": "cr_account_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|db1f68733de84db09de40abe932f9a9c"
+      }
+    ],
+    "controlName": "cr_account_operational_pending"
+  },
+  "a685b0ecc4554a53974559b5c1dbce21": {
+    "source": "cr_name",
+    "target": "cr_name_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|a685b0ecc4554a53974559b5c1dbce21"
+      }
+    ],
+    "controlName": "cr_name_operational_pending"
+  },
+  "8c409521cfe3450ca9e3288c3ff282bc": {
+    "source": "cr_currency",
+    "target": "cr_currency_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|8c409521cfe3450ca9e3288c3ff282bc"
+      }
+    ],
+    "controlName": "cr_currency_operational_pending"
+  },
+  "ce40f5734b5a4fa5bd7cd210f5f0df81": {
+    "source": "cr_amount",
+    "target": "cr_amount_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|ce40f5734b5a4fa5bd7cd210f5f0df81"
+      }
+    ],
+    "controlName": "cr_amount_operational_pending"
+  },
+  "6ed1f0b74cf24e90856e6bc6c81770f9": {
+    "source": "new_payment_chk_approve_btn",
+    "target": "new_payment_chk_approve_btn",
+    "controlName": "new_payment_chk_approve_btn"
+  },
+  "432c367acd334b9f9f834e0fb964c9a0": {
+    "source": "new_payment_chk_send_to_maker_btn",
+    "target": "new_payment_chk_send_to_maker_btn",
+    "controlName": "new_payment_chk_send_to_maker_btn"
+  },
+  "7399f283e7b640499b32d049bde00488": {
+    "source": "view_details",
+    "target": "view_details",
+    "controlName": "view_details"
+  },
+  "71a161dedb1347609b21adcb3f89a97b": {
+    "source": "repair",
+    "target": "repair",
+    "controlName": "repair"
+  },
+  "94bbac4ce05a41f888fd3c637c3eb172": {
+    "source": "vgphstm_uuid",
+    "target": "uuid_operational_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|94bbac4ce05a41f888fd3c637c3eb172"
+      }
+    ],
+    "controlName": "uuid_operational_pending"
+  },
+  "3dfa7d00f99a4a888e4de0bf23111519": {
+    "source": "trs_status",
+    "target": "trs_status",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_status"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|ec0fa3b3e01145269d4d5b2823e0a253|3dfa7d00f99a4a888e4de0bf23111519"
+      }
+    ],
+    "controlName": "trs_status"
+  },
+  "09f2e1426cd74615aac87a0179f0765b": {
+    "source": "reverse_posting",
+    "target": "reverse_posting",
+    "controlName": "reverse_posting"
+  },
+  "operational_pending_table0a253": [
+    "trs_created_date",
+    "dr_account",
+    "dr_name",
+    "dr_currency",
+    "dr_amount",
+    "cr_account",
+    "cr_name",
+    "cr_currency",
+    "cr_amount",
+    "new_payment_chk_approve_btn",
+    "new_payment_chk_send_to_maker_btn",
+    "view_details",
+    "repair",
+    "vgphstm_uuid",
+    "trs_status",
+    "reverse_posting"
+  ],
+  "bd86178cd9cb4f569011ec99c431a1a5": {
+    "source": "vgphstm_uuid",
+    "target": "operational_pending_journey",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|e99523c5df50475e83c05552ec463667|bd86178cd9cb4f569011ec99c431a1a5"
+      }
+    ],
+    "controlName": "operational_pending_journey"
+  },
+  "operational_pending_journey_group63667": [
+    "vgphstm_uuid"
+  ],
+  "technical_pending_tab0b23f": [],
+  "7b7981705c4e49f78e41585489511fe0": {
+    "source": "trs_created_date",
+    "target": "value_date_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|7b7981705c4e49f78e41585489511fe0"
+      }
+    ],
+    "controlName": "value_date_technical_pending"
+  },
+  "d38a7eea4288488cb31935b864fe182f": {
+    "source": "dr_account",
+    "target": "dr_account_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|d38a7eea4288488cb31935b864fe182f"
+      }
+    ],
+    "controlName": "dr_account_technical_pending"
+  },
+  "d9e17b2e1fc84b69b039abb968fbc6bb": {
+    "source": "dr_name",
+    "target": "dr_name_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|d9e17b2e1fc84b69b039abb968fbc6bb"
+      }
+    ],
+    "controlName": "dr_name_technical_pending"
+  },
+  "c197f87e030342edb593ea3ed7ebc856": {
+    "source": "dr_currency",
+    "target": "dr_currency_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|c197f87e030342edb593ea3ed7ebc856"
+      }
+    ],
+    "controlName": "dr_currency_technical_pending"
+  },
+  "304825dbbc8a4b098d8c2d2574d5e6cc": {
+    "source": "dr_amount",
+    "target": "dr_amount_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|304825dbbc8a4b098d8c2d2574d5e6cc"
+      }
+    ],
+    "controlName": "dr_amount_technical_pending"
+  },
+  "fdd4305f838849ecafcec1d28ed3c4aa": {
+    "source": "cr_account",
+    "target": "cr_account_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|fdd4305f838849ecafcec1d28ed3c4aa"
+      }
+    ],
+    "controlName": "cr_account_technical_pending"
+  },
+  "a5607c4e96364f51abddb0ec4211bc34": {
+    "source": "cr_name",
+    "target": "cr_name_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|a5607c4e96364f51abddb0ec4211bc34"
+      }
+    ],
+    "controlName": "cr_name_technical_pending"
+  },
+  "3f12c71aa2dd4b8dbcfc8560cb678349": {
+    "source": "cr_currency",
+    "target": "cr_currency_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|3f12c71aa2dd4b8dbcfc8560cb678349"
+      }
+    ],
+    "controlName": "cr_currency_technical_pending"
+  },
+  "47926a6440c040439f4fafb21d6738a2": {
+    "source": "cr_amount",
+    "target": "cr_amount_technical_pending",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|47926a6440c040439f4fafb21d6738a2"
+      }
+    ],
+    "controlName": "cr_amount_technical_pending"
+  },
+  "e6313d8dd93044faac2d0f4df9d73334": {
+    "source": "vgphstm_uuid",
+    "target": "uuid_failure_queue",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|aa1e672fa7b94d048045b51e2f984f30|e6313d8dd93044faac2d0f4df9d73334"
+      }
+    ],
+    "controlName": "uuid_failure_queue"
+  },
+  "technical_pending_table84f30": [
+    "trs_created_date",
+    "dr_account",
+    "dr_name",
+    "dr_currency",
+    "dr_amount",
+    "cr_account",
+    "cr_name",
+    "cr_currency",
+    "cr_amount",
+    "vgphstm_uuid"
+  ],
+  "f23ecfbf57734c84892474e797f6601c": {
+    "source": "vgphstm_uuid",
+    "target": "technical_pending_journey",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionProduct:AFVK:v1|c7d2a9c0c8474e86a5fc7d3544be4f03|f23ecfbf57734c84892474e797f6601c"
+      }
+    ],
+    "controlName": "technical_pending_journey"
+  },
+  "technical_pending_journey_groupe4f03": [
+    "vgphstm_uuid"
+  ],
+  "bc7811490cc642238540124600752f90": {
+    "source": "top_divider",
+    "target": "top_divider",
+    "controlName": "top_divider"
+  },
+  "acf1d258656b47358f9b6d8a5a12cea8": {
+    "source": "trs_created_date",
+    "target": "trs_created_date",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|acf1d258656b47358f9b6d8a5a12cea8"
+      }
+    ],
+    "controlName": "trs_created_date"
+  },
+  "f2138b56e9f04f25b97ae414d73963e4": {
+    "source": "dr_account",
+    "target": "debtor_account_no",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|f2138b56e9f04f25b97ae414d73963e4"
+      }
+    ],
+    "controlName": "debtor_account_no"
+  },
+  "02ea918896784a32a595a828d70e2d9f": {
+    "source": "dr_name",
+    "target": "debtor_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|02ea918896784a32a595a828d70e2d9f"
+      }
+    ],
+    "controlName": "debtor_name"
+  },
+  "33aedd45e57047308cb6e699151ca692": {
+    "source": "cr_account",
+    "target": "creditor_account_no",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|33aedd45e57047308cb6e699151ca692"
+      }
+    ],
+    "controlName": "creditor_account_no"
+  },
+  "6467c1c317e34e8fa69079e3b48703d2": {
+    "source": "cr_currency",
+    "target": "payment_currency",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.cr_currency",
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|6467c1c317e34e8fa69079e3b48703d2"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|6467c1c317e34e8fa69079e3b48703d2|value"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|6467c1c317e34e8fa69079e3b48703d2|text"
+      }
+    ],
+    "controlName": "payment_currency"
+  },
+  "9a3236945d3940fa946c124e7c7042b1": {
+    "source": "dr_amount",
+    "target": "payment_amount",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|9a3236945d3940fa946c124e7c7042b1"
+      }
+    ],
+    "controlName": "payment_amount"
+  },
+  "145647b72a0f4d5baea6bcf29cb29c9f": {
+    "source": "vgphstm_uuid",
+    "target": "uuid",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.vgphstm_uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|145647b72a0f4d5baea6bcf29cb29c9f"
+      }
+    ],
+    "controlName": "uuid"
+  },
+  "d9a26bb02dd843dbabb84b9db334bd75": {
+    "source": "trs_status",
+    "target": "status",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.trs_status"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:transactionSearch:AFVK:v1|526f0e58d5454270aca67c481a99066f|d9a26bb02dd843dbabb84b9db334bd75"
+      }
+    ],
+    "controlName": "status"
+  },
+  "dc33c0c2e07c4e309c21861a311b9220": {
+    "source": "bottom_divider",
+    "target": "bottom_divider",
+    "controlName": "bottom_divider"
+  },
+  "b7e783cb935e4e2c99233c9b3460e695": {
+    "source": "search",
+    "target": "search",
+    "controlName": "search"
+  },
+  "b9986785ff9446e2b718d7866dbeddfa": {
+    "source": "clear",
+    "target": "clear",
+    "controlName": "clear"
+  },
+  "main_group9066f": [
+    "top_divider",
+    "trs_created_date",
+    "dr_account",
+    "dr_name",
+    "cr_account",
+    "cr_currency",
+    "dr_amount",
+    "vgphstm_uuid",
+    "trs_status",
+    "bottom_divider",
+    "search",
+    "clear"
+  ],
+  "9b8e4edd435448ab98f68a59ea29df1d": {
+    "source": "url",
+    "target": "documentviewer",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:documentListDfd:AFVK:v1|73dd53f1be3447e3a58f80f3186b3266|properties.url"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|2f07f01a54904a4c93e25f47cda01c61|9b8e4edd435448ab98f68a59ea29df1d"
+      }
+    ],
+    "controlName": "documentviewer"
+  },
+  "overallgroup01c61": [
+    "url"
+  ],
+  "controlgroupda197": [],
+  "control_tab_groupbc3e2": [],
+  "81fd4695b5644dd8b8863c6eb6a31ce1": {
+    "source": "scan",
+    "target": "scan",
+    "controlName": "scan"
+  },
+  "8561ae7dd8c84f67ba2cb9e7fa4f14e0": {
+    "source": "folderscan",
+    "target": "folderscan",
+    "controlName": "folderScan"
+  },
+  "0ac0ff5de1474cdc93561e6622df2390": {
+    "source": "save",
+    "target": "save",
+    "controlName": "save"
+  },
+  "1606eaecab464786b4cc3669d5a2bf72": {
+    "source": "cancel",
+    "target": "cancel",
+    "controlName": "cancel"
+  },
+  "f15c003da4df4213bd3f5535607ed7a9": {
+    "source": "update",
+    "target": "update",
+    "controlName": "update"
+  },
+  "13296ded9e0e4d45b1456729e6d3ad2e": {
+    "source": "signature",
+    "target": "signature",
+    "controlName": "signature"
+  },
+  "6b31c6b63ab740dd95c469e837005fe8": {
+    "source": "approve",
+    "target": "approve",
+    "controlName": "approve"
+  },
+  "11921d77b053432681d97490bb7a4797": {
+    "source": "send_to_maker",
+    "target": "send_to_maker",
+    "controlName": "send_to_maker"
+  },
+  "button_group74f3e": [
+    "scan",
+    "folderscan",
+    "save",
+    "cancel",
+    "update",
+    "signature",
+    "approve",
+    "send_to_maker"
+  ],
+  "rtgs_infofd0aa": [],
+  "allControls71c54": [],
+  "744c6dfa51e643dd920ac55b33a3a458": {
+    "source": "common_info",
+    "target": "common_info",
+    "controlName": "common_info"
+  },
+  "2bd22037690e4c038e1c310720e27abb": {
+    "source": "dr_account",
+    "target": "dr_account",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f2dd7aceaf454c72bdb1327c439f4607|2bd22037690e4c038e1c310720e27abb"
+      }
+    ],
+    "controlName": "dr_account"
+  },
+  "5ade2207705445b0a1cfc28f43184266": {
+    "source": "dr_name",
+    "target": "dr_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f2dd7aceaf454c72bdb1327c439f4607|5ade2207705445b0a1cfc28f43184266"
+      }
+    ],
+    "controlName": "dr_name"
+  },
+  "9549a13b6e484a73ae4865515e4b386d": {
+    "source": "dr_currency",
+    "target": "base_currency",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f2dd7aceaf454c72bdb1327c439f4607|9549a13b6e484a73ae4865515e4b386d"
+      }
+    ],
+    "controlName": "base_currency"
+  },
+  "ef43257873b2402b995bbd79124b74f7": {
+    "source": "dr_cust_ac_sanc_lmt",
+    "target": "dr_cust_ac_sanc_lmt",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.dr_cust_ac_sanc_lmt"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f2dd7aceaf454c72bdb1327c439f4607|ef43257873b2402b995bbd79124b74f7"
+      }
+    ],
+    "controlName": "dr_cust_ac_sanc_lmt"
+  },
+  "ff81fb16b4444da4b89336717f6753dd": {
+    "source": "dr_cust_ac_balance",
+    "target": "dr_cust_ac_balance",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.dr_cust_ac_balance"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f2dd7aceaf454c72bdb1327c439f4607|ff81fb16b4444da4b89336717f6753dd"
+      }
+    ],
+    "controlName": "dr_cust_ac_balance"
+  },
+  "commonInfof4607": [
+    "common_info",
+    "dr_account",
+    "dr_name",
+    "dr_currency",
+    "dr_cust_ac_sanc_lmt",
+    "dr_cust_ac_balance"
+  ],
+  "e23f360473ae46f9939e2be8ab0216f3": {
+    "source": "basic_info",
+    "target": "basic_info",
+    "controlName": "basic_info"
+  },
+  "9b9f3e4a5e07422194a9c278d5b929e5": {
+    "source": "waive_charges",
+    "target": "waive_charges",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.waive_charges"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|9b9f3e4a5e07422194a9c278d5b929e5"
+      }
+    ],
+    "controlName": "waive_charges"
+  },
+  "578d127f6fe44253be91fd1230aa818b": {
+    "source": "cr_account",
+    "target": "cr_account",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|578d127f6fe44253be91fd1230aa818b"
+      }
+    ],
+    "controlName": "cr_account"
+  },
+  "ed5ab433883844f9b9437c7fa4ba4b34": {
+    "source": "cr_name",
+    "target": "cr_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|ed5ab433883844f9b9437c7fa4ba4b34"
+      }
+    ],
+    "controlName": "cr_name"
+  },
+  "d13bcca95ca04ab3a22ae22bcdf8a2bc": {
+    "source": "cr_bank_code",
+    "target": "cr_bank_code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.bank_name_withsort"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|d13bcca95ca04ab3a22ae22bcdf8a2bc|value"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.sort_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|d13bcca95ca04ab3a22ae22bcdf8a2bc|text"
+      }
+    ],
+    "controlName": "cr_bank_code"
+  },
+  "eca51347c40c453caca735963ee434eb": {
+    "source": "bank_name",
+    "target": "cr_bank_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.bank_name",
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.cr_bank_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|eca51347c40c453caca735963ee434eb"
+      }
+    ],
+    "controlName": "cr_bank_name"
+  },
+  "c22b200afac143a4b305b1dc87c3d26f": {
+    "source": "bic_code",
+    "target": "cr_bank_bic",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.bic_code",
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.cr_bank_bic"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|c22b200afac143a4b305b1dc87c3d26f"
+      }
+    ],
+    "controlName": "cr_bank_bic"
+  },
+  "0a03463e1db44810a36bb121eba65e0b": {
+    "source": "cr_currency",
+    "target": "forex_currency",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|0a03463e1db44810a36bb121eba65e0b|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|0a03463e1db44810a36bb121eba65e0b|value"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|0a03463e1db44810a36bb121eba65e0b|saveTo"
+      }
+    ],
+    "controlName": "forex_currency"
+  },
+  "54d2007379c34ae88098ab09cbb88caf": {
+    "source": "exchange_rate",
+    "target": "exchange_rate",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.exchange_rate"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|54d2007379c34ae88098ab09cbb88caf"
+      }
+    ],
+    "controlName": "exchange_rate"
+  },
+  "5d10ccecea1648d597de15c458de56ad": {
+    "source": "rate_code",
+    "target": "rate_code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.rate_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|5d10ccecea1648d597de15c458de56ad"
+      }
+    ],
+    "controlName": "rate_code"
+  },
+  "033d10c820374a4fa40de84cfeca58a5": {
+    "source": "dr_amount",
+    "target": "forex_amount",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|033d10c820374a4fa40de84cfeca58a5"
+      }
+    ],
+    "controlName": "forex_amount"
+  },
+  "43669d503a94467982239c6659b3b226": {
+    "source": "cr_amount",
+    "target": "base_amount",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|43669d503a94467982239c6659b3b226"
+      }
+    ],
+    "controlName": "base_amount"
+  },
+  "62b60509a8084b77bfa223a118a82399": {
+    "source": "rate_ref_no",
+    "target": "rate_ref_no",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.rate_ref_no"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|62b60509a8084b77bfa223a118a82399"
+      }
+    ],
+    "controlName": "rate_ref_no"
+  },
+  "b661bda49225438eb99e8b0118ead42a": {
+    "source": "rate_cust_id",
+    "target": "rate_cust_id",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_basic.properties.rate_cust_id"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|409b134cde0449b5a031a7686df3d198|b661bda49225438eb99e8b0118ead42a"
+      }
+    ],
+    "controlName": "rate_cust_id"
+  },
+  "basicInfo3d198": [
+    "basic_info",
+    "waive_charges",
+    "cr_account",
+    "cr_name",
+    "cr_bank_code",
+    "cr_bank_code",
+    "bank_name",
+    "bic_code",
+    "forex_currency",
+    "forex_currency",
+    "cr_currency",
+    "exchange_rate",
+    "rate_code",
+    "dr_amount",
+    "cr_amount",
+    "rate_ref_no",
+    "rate_cust_id"
+  ],
+  "91b331fe3ba64e1382dea26580846cb8": {
+    "source": "addtional_info",
+    "target": "addtional_info",
+    "controlName": "addtional_info"
+  },
+  "d66426e83c0345ada00ee349445413bb": {
+    "source": "signature_screen",
+    "target": "signature_screen",
+    "controlName": "signature_screen"
+  },
+  "5d80022ad84947259d615c470dfba5e0": {
+    "source": "remittance_info",
+    "target": "remittance_info",
+    "controlName": "remittance_info"
+  },
+  "28554e1639da4e139f594b56061f63a3": {
+    "source": "additional_reference",
+    "target": "additional_ref",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_additional.properties.additional_reference"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|18c17fb7694d4c3a944cddb2c4ed2894|28554e1639da4e139f594b56061f63a3"
+      }
+    ],
+    "controlName": "additional_ref"
+  },
+  "8bccc5cda73e49509e9a95d78bfd7e47": {
     "source": "customwidget",
     "target": "customwidget",
     "controlName": "customwidget"
   },
-  "f46b124094a948d0b9159ac7af17ab2f": {
-    "source": "preview_customwidget",
-    "target": "preview_customwidget",
-    "controlName": "preview_customwidget"
+  "d8c63820961a4d69b4213aab865cf6fc": {
+    "source": "vgphstm_uuid",
+    "target": "vgphstm_uuid",
+    "controlName": "vgphstm_uuid"
   },
-  "dfa13f88e4e14b4e9b8fb2b85b25cf44": {
-    "source": "button_submit_for_approval",
-    "target": "button_submit_for_approval",
-    "controlName": "button_submit_for_approval"
-  },
-  "group_overalld2682": [
-    "text_overall",
+  "additionalInfod2894": [
+    "addtional_info",
+    "signature_screen",
+    "remittance_info",
+    "additional_reference",
     "customwidget",
-    "preview_customwidget",
-    "button_submit_for_approval"
+    "vgphstm_uuid"
   ],
-  "3fef7a94c37d439095618a69377fbf97": {
-    "source": "h_mobile",
-    "target": "h_mobile",
-    "controlName": "h_mobile"
+  "53446088151d4ce58dea07665e0dbe37": {
+    "source": "verification_info_txt",
+    "target": "verification_info_txt",
+    "controlName": "verification_info_txt"
   },
-  "00b947aa65ca4827b977c31ee3e367f2": {
-    "source": "primary_msisdn",
-    "target": "txt_msisdn",
+  "f4ca5f3ea34e446c84d8b3acf27aaf44": {
+    "source": "cl_currency_verified",
+    "target": "currency",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.primary_msisdn"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_additional.properties.cl_currency_verified"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|22de2fa7eb8c4cef907fac7bcee010e9|00b947aa65ca4827b977c31ee3e367f2"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f41ff2f50eff40508f9ad7f24540e33b|f4ca5f3ea34e446c84d8b3acf27aaf44"
       }
     ],
-    "controlName": "txt_msisdn"
+    "controlName": "currency"
   },
-  "868d47d054104bf79073b3b0d61767d5": {
-    "source": "textinput_otp",
-    "target": "textinput_otp",
-    "controlName": "textinput_otp"
-  },
-  "eba24ed0e2cf493abacd70661425f20d": {
-    "source": "button_send_resend_otp",
-    "target": "button_send_resend_otp",
-    "controlName": "button_send_resend_otp"
-  },
-  "group_mobile_consent010e9": [
-    "h_mobile",
-    "primary_msisdn",
-    "textinput_otp",
-    "button_send_resend_otp"
-  ],
-  "11d98bd08c974552ae1311360fa62038": {
-    "source": "h_mobile",
-    "target": "h_mobile",
-    "controlName": "h_mobile"
-  },
-  "46d6b2b785814f57b26c60f9cf254c12": {
-    "source": "id_document_type",
-    "target": "combobox_id_type",
+  "9e7a6ed958344451bf6835261bdbc2af": {
+    "source": "cl_amount_verified",
+    "target": "amount",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_document_type"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_additional.properties.cl_amount_verified"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|46d6b2b785814f57b26c60f9cf254c12"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f41ff2f50eff40508f9ad7f24540e33b|9e7a6ed958344451bf6835261bdbc2af"
+      }
+    ],
+    "controlName": "amount"
+  },
+  "1ca9a1f611c64279a7cf7d9b621c1750": {
+    "source": "cl_documents_verified",
+    "target": "documents",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_additional.properties.cl_documents_verified"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f41ff2f50eff40508f9ad7f24540e33b|1ca9a1f611c64279a7cf7d9b621c1750"
+      }
+    ],
+    "controlName": "documents"
+  },
+  "20b8e14855814e3ebc9f1590fe3970f5": {
+    "source": "cl_ex_rate_verified",
+    "target": "exchange_rate",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.product_additional.properties.cl_ex_rate_verified"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|f41ff2f50eff40508f9ad7f24540e33b|20b8e14855814e3ebc9f1590fe3970f5"
+      }
+    ],
+    "controlName": "exchange_rate"
+  },
+  "verification_info0e33b": [
+    "verification_info_txt",
+    "cl_currency_verified",
+    "cl_amount_verified",
+    "cl_documents_verified",
+    "cl_ex_rate_verified"
+  ],
+  "listgroupdcdbd": [],
+  "list_tab_groupd6905": [],
+  "document_list38c6e": [],
+  "512e5f5a301a4512b7d6bf215587c104": {
+    "source": "doc_name",
+    "target": "filename",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:documentListDfd:AFVK:v1|73dd53f1be3447e3a58f80f3186b3266|properties.doc_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|0999fb419263477bb8b19cf211256e97|512e5f5a301a4512b7d6bf215587c104"
+      }
+    ],
+    "controlName": "fileName"
+  },
+  "0858bc7ef7374dc9a2ce07224d9f530a": {
+    "source": "action",
+    "target": "action",
+    "controlName": "action"
+  },
+  "docListTable56e97": [
+    "doc_name",
+    "action"
+  ],
+  "validation_listae827": [],
+  "c200c748b79c40a4a2b1a69390c0c0ce": {
+    "source": "error_code",
+    "target": "vldcode",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|6b332e1a71dd48d3a5b440a432017ec7|c200c748b79c40a4a2b1a69390c0c0ce"
+      }
+    ],
+    "controlName": "vldCode"
+  },
+  "3900d3290ef242ecb243f68c9a72ef16": {
+    "source": "error_desc",
+    "target": "vldreason",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|6b332e1a71dd48d3a5b440a432017ec7|3900d3290ef242ecb243f68c9a72ef16"
+      }
+    ],
+    "controlName": "vldReason"
+  },
+  "valdnListTable17ec7": [
+    "error_code",
+    "error_desc"
+  ],
+  "comment_list72944": [],
+  "15d64e2af4994b8ba17e13eb7b011ffa": {
+    "source": "comments",
+    "target": "cmnts",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:commentListDfd:AFVK:v1|6b56e843346d496cb61d4538ea942742|properties.comments"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|bfcb81a3220f484494becea016e02d0e|15d64e2af4994b8ba17e13eb7b011ffa"
+      }
+    ],
+    "controlName": "cmnts"
+  },
+  "cmntListTable02d0e": [
+    "comments"
+  ],
+  "rtgs_lista0a19": [],
+  "rtgs_list_grpcf7d8": [],
+  "rtgs_list_tble_groupab24b": [],
+  "e2eec2717ed64a7ab5228f35ccf5f12f": {
+    "source": "uuid",
+    "target": "tran_id",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a736657afc324e0089b1e7744632926a|e2eec2717ed64a7ab5228f35ccf5f12f"
+      }
+    ],
+    "controlName": "tran_id"
+  },
+  "e1942377ef1946adb5fbc18ea7d469c1": {
+    "source": "dr_account",
+    "target": "dr_acnt_no",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a736657afc324e0089b1e7744632926a|e1942377ef1946adb5fbc18ea7d469c1"
+      }
+    ],
+    "controlName": "dr_acnt_no"
+  },
+  "b1f631040e6943d2806e28e8efecb409": {
+    "source": "cr_account",
+    "target": "cr_acnt_no",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a736657afc324e0089b1e7744632926a|b1f631040e6943d2806e28e8efecb409"
+      }
+    ],
+    "controlName": "cr_acnt_no"
+  },
+  "ec5a857a786744c9bb97ba24889ef7a4": {
+    "source": "cr_amount",
+    "target": "amnt",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a736657afc324e0089b1e7744632926a|ec5a857a786744c9bb97ba24889ef7a4"
+      }
+    ],
+    "controlName": "amnt"
+  },
+  "0dbc0255d8604c7eb2c8741258e24beb": {
+    "source": "cr_bank_code",
+    "target": "cr_bank_code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.cr_bank_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a736657afc324e0089b1e7744632926a|0dbc0255d8604c7eb2c8741258e24beb"
+      }
+    ],
+    "controlName": "cr_bank_code"
+  },
+  "dca0608b363646278066083f132e14cd": {
+    "source": "trs_created_by",
+    "target": "created_by",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.trs_created_by"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a736657afc324e0089b1e7744632926a|dca0608b363646278066083f132e14cd"
+      }
+    ],
+    "controlName": "created_by"
+  },
+  "d21448ee80fc4879adc9c9f970b14669": {
+    "source": "trs_created_date",
+    "target": "created_date",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a736657afc324e0089b1e7744632926a|d21448ee80fc4879adc9c9f970b14669"
+      }
+    ],
+    "controlName": "created_date"
+  },
+  "rtgs_list_table2926a": [
+    "uuid",
+    "dr_account",
+    "cr_account",
+    "cr_amount",
+    "cr_bank_code",
+    "trs_created_by",
+    "trs_created_date"
+  ],
+  "group05462": [],
+  "rtgs_list_tab_grp28533": [],
+  "documnt_list3a31d": [],
+  "1611ed4193cb46519c61eade31706cd7": {
+    "source": "doc_name",
+    "target": "file_name_rtgs_list",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:documentListDfd:AFVK:v1|73dd53f1be3447e3a58f80f3186b3266|properties.doc_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|50633997eba74d5a8b6e1d00b0e32147|1611ed4193cb46519c61eade31706cd7"
+      }
+    ],
+    "controlName": "file_name_rtgs_list"
+  },
+  "e3e1602c0c944527a4fa61bf18acf67e": {
+    "source": "action_rtgs_list",
+    "target": "action_rtgs_list",
+    "controlName": "action_rtgs_list"
+  },
+  "rtgs_lst_doc_list_table32147": [
+    "doc_name",
+    "action_rtgs_list"
+  ],
+  "validtn_list10f93": [],
+  "01e9267e04ef4984a5f9b2088baa5e1f": {
+    "source": "error_code",
+    "target": "vld_code_rtgs_lst",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a296019fb2344177ad1369a2c3e84666|01e9267e04ef4984a5f9b2088baa5e1f"
+      }
+    ],
+    "controlName": "vld_code_rtgs_lst"
+  },
+  "b22ef5c952e549d480ab8286b11dd73b": {
+    "source": "error_desc",
+    "target": "vld_reason_rtgs_list",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|a296019fb2344177ad1369a2c3e84666|b22ef5c952e549d480ab8286b11dd73b"
+      }
+    ],
+    "controlName": "vld_reason_rtgs_list"
+  },
+  "rtgs_list_validtn_table84666": [
+    "error_code",
+    "error_desc"
+  ],
+  "cmnt_liste161c": [],
+  "b1172d9aa1c24944aa0225792ceee03b": {
+    "source": "comments",
+    "target": "cmnts_rtgs_list",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:commentListDfd:AFVK:v1|6b56e843346d496cb61d4538ea942742|properties.comments"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessUi:AFVK:v1|d8f270b65a4145dc8f2f910ce942148d|b1172d9aa1c24944aa0225792ceee03b"
+      }
+    ],
+    "controlName": "cmnts_rtgs_list"
+  },
+  "rtgs_list_cmnts_list2148d": [
+    "comments"
+  ],
+  "a667597928fa461b862b9a2919e9205d": {
+    "source": "text",
+    "target": "text",
+    "controlName": "text"
+  },
+  "56497782ba684d58aa261afcb0720b1a": {
+    "source": "comments",
+    "target": "reasondesc",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:rejectPopupDfd:AFVK:v1|d29b375f45f64a8f903a84281048a662|properties.comments"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:rejectPopUpUi:AFVK:v1|8741182b2ce945e89bbf9d7810f05ff6|56497782ba684d58aa261afcb0720b1a"
+      }
+    ],
+    "controlName": "reasonDesc"
+  },
+  "a6edba7ffe25471692901d458707f45a": {
+    "source": "cancel",
+    "target": "cancel",
+    "controlName": "cancel"
+  },
+  "3773ca523a1849fa92542912ce1599e4": {
+    "source": "continue",
+    "target": "continue",
+    "controlName": "continue"
+  },
+  "overallgroup05ff6": [
+    "text",
+    "comments",
+    "cancel",
+    "continue"
+  ],
+  "52e0965f6799425bb20bc571486e6917": {
+    "source": "divider_top",
+    "target": "divider_top",
+    "controlName": "divider_top"
+  },
+  "11bbb0a954424f15b2985eaf9eb669d7": {
+    "source": "transaction_date_time_label",
+    "target": "transaction_date_time_label",
+    "controlName": "transaction_date_time_label"
+  },
+  "9f72614773b843ec82ecff3ead4f3713": {
+    "source": "status_label",
+    "target": "status_label",
+    "controlName": "status_label"
+  },
+  "19463c7ccb5247b6ae3b3ab88d114856": {
+    "source": "trs_created_date",
+    "target": "transaction_date_time",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|19463c7ccb5247b6ae3b3ab88d114856"
+      }
+    ],
+    "controlName": "transaction_date_time"
+  },
+  "8b8c460c7e6640fb94c823e41cd88bc7": {
+    "source": "trs_status",
+    "target": "status",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.trs_status"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|8b8c460c7e6640fb94c823e41cd88bc7"
+      }
+    ],
+    "controlName": "status"
+  },
+  "874c85b72ae244f4a16367a07cc542e8": {
+    "source": "processed_by_label",
+    "target": "processed_by_label",
+    "controlName": "processed_by_label"
+  },
+  "6c196ff7d7b44258b081b22643b3b1b7": {
+    "source": "debit_account_label",
+    "target": "debit_account_label",
+    "controlName": "debit_account_label"
+  },
+  "8c9f4254f2994622899156eb864d2b69": {
+    "source": "processing_system",
+    "target": "processed_by",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.processing_system"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|8c9f4254f2994622899156eb864d2b69"
+      }
+    ],
+    "controlName": "processed_by"
+  },
+  "d4555b7864b0413881a431279e636b40": {
+    "source": "dr_account",
+    "target": "dr_account",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.product_common.properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|d4555b7864b0413881a431279e636b40"
+      }
+    ],
+    "controlName": "dr_account"
+  },
+  "67ac22684ffe4430b21ef3b9e6fe21ba": {
+    "source": "currency_label",
+    "target": "currency_label",
+    "controlName": "currency_label"
+  },
+  "90b2584601e04e658292741211465c7b": {
+    "source": "credit_account_label",
+    "target": "credit_account_label",
+    "controlName": "credit_account_label"
+  },
+  "64b629e9aebf4b31811b6f44e369c8a2": {
+    "source": "dr_currency",
+    "target": "dr_currency",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.product_common.properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|64b629e9aebf4b31811b6f44e369c8a2"
+      }
+    ],
+    "controlName": "dr_currency"
+  },
+  "98e59ea179be4e969da3603b9880d1f4": {
+    "source": "cr_account",
+    "target": "cr_account",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.product_common.properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|98e59ea179be4e969da3603b9880d1f4"
+      }
+    ],
+    "controlName": "cr_account"
+  },
+  "bf101c2f597d4dd196e78eaaf62fd725": {
+    "source": "amount_label",
+    "target": "amount_label",
+    "controlName": "amount_label"
+  },
+  "757d1dc579df4feba8cc4522149b1ca9": {
+    "source": "process_status_label",
+    "target": "process_status_label",
+    "controlName": "process_status_label"
+  },
+  "3533306d506748628754d2ef70701416": {
+    "source": "cr_amount",
+    "target": "cr_amount",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transaction:AFVK:v1|c2a320f6a30140a487ed20c46f1763dd|properties.product_common.properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|3533306d506748628754d2ef70701416"
+      }
+    ],
+    "controlName": "cr_amount"
+  },
+  "c3eb0d874bfd4ca5abe565fee90500d6": {
+    "source": "trs_process_status",
+    "target": "process_status",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.trs_process_status"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranJourneyDetails:AFVK:v1|21c6b985251b46b2a031d20162ad9a0e|c3eb0d874bfd4ca5abe565fee90500d6"
+      }
+    ],
+    "controlName": "process_status"
+  },
+  "275a4bc7335e459ea4ea0c317ea8bad5": {
+    "source": "divider_bottom",
+    "target": "divider_bottom",
+    "controlName": "divider_bottom"
+  },
+  "e82feb8c67d5445a847fbef21c9e6a88": {
+    "source": "view_msg_data_btn",
+    "target": "view_msg_data_btn",
+    "controlName": "view_msg_data_btn"
+  },
+  "93e0542e5f2347658e84247e2e19cd8c": {
+    "source": "view_tran_log_btn",
+    "target": "view_tran_log_btn",
+    "controlName": "view_tran_log_btn"
+  },
+  "journey_details_groupd9a0e": [
+    "divider_top",
+    "transaction_date_time_label",
+    "status_label",
+    "trs_created_date",
+    "trs_status",
+    "processed_by_label",
+    "debit_account_label",
+    "processing_system",
+    "dr_account",
+    "currency_label",
+    "credit_account_label",
+    "dr_currency",
+    "cr_account",
+    "amount_label",
+    "process_status_label",
+    "cr_amount",
+    "trs_process_status",
+    "divider_bottom",
+    "view_msg_data_btn",
+    "view_tran_log_btn"
+  ],
+  "2f26410857cd458ba759b331520f46a0": {
+    "source": "divider_top",
+    "target": "divider_top",
+    "controlName": "divider_top"
+  },
+  "d27f594596224ec8be2654b5ae29fe8d": {
+    "source": "message_data",
+    "target": "xmlviewer",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.message_data"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:messageDataView:AFVK:v1|548f837ab1014476af45ffa25dd84f25|d27f594596224ec8be2654b5ae29fe8d"
+      }
+    ],
+    "controlName": "xmlviewer"
+  },
+  "ebc728ead8f7404e89a9f37ed106920d": {
+    "source": "divider_bottom",
+    "target": "divider_bottom",
+    "controlName": "divider_bottom"
+  },
+  "941852ad6fce480eaf1b3aaf0ae5e840": {
+    "source": "cancel_btn",
+    "target": "cancel_btn",
+    "controlName": "cancel_btn"
+  },
+  "tran_data_group84f25": [
+    "divider_top",
+    "divider_bottom",
+    "cancel_btn"
+  ],
+  "6ccd47deda5442488c4ae9feac48d071": {
+    "source": "request_data",
+    "target": "req_jsonviewer",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.request_data"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranDataView:AFVK:v1|359f2639ce6145718dd2f74e0b98d4d7|6ccd47deda5442488c4ae9feac48d071"
+      }
+    ],
+    "controlName": "req_jsonviewer"
+  },
+  "req_data_group8d4d7": [
+    "request_data"
+  ],
+  "6d6a7fba4c3b42ea89cc15aed11dd261": {
+    "source": "response_data",
+    "target": "res_jsonviewer",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:journey:AFVK:v1|0f0ab463021546318f4ee4408eea68c4|properties.response_data"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:tranDataView:AFVK:v1|1ce544d17ea34d5f8d5551f99c99d75a|6d6a7fba4c3b42ea89cc15aed11dd261"
+      }
+    ],
+    "controlName": "res_jsonviewer"
+  },
+  "res_data_group9d75a": [
+    "response_data"
+  ],
+  "overallgroup1218f": [],
+  "controlgroupfbb48": [],
+  "control_tab_group161ff": [],
+  "58e523e35f3f4a4b810d4b3c48a12b6e": {
+    "source": "hold",
+    "target": "hold",
+    "controlName": "hold"
+  },
+  "ce90d09ca0dd491b82c760b9c1293cf0": {
+    "source": "force_pass",
+    "target": "force_pass",
+    "controlName": "force_pass"
+  },
+  "3c826210da8644bfaa0c40da1912a0bf": {
+    "source": "ip_approve",
+    "target": "ip_approve",
+    "controlName": "ip_approve"
+  },
+  "56776d23dd3b372c9ef8b894ff60f9cc": {
+    "source": "return",
+    "target": "return",
+    "controlName": "return"
+  },
+  "66b7db538775088dcdfd056f837568c6": {
+    "source": "cancel",
+    "target": "cancel",
+    "controlName": "cancel"
+  },
+  "button_groupb9855": [
+    "hold",
+    "force_pass",
+    "ip_approve",
+    "return",
+    "cancel"
+  ],
+  "rtgs_info5957a": [],
+  "allControlsb8c72": [],
+  "164de6a055691c9275e08fa4c76e66a9": {
+    "source": "common_info",
+    "target": "common_info",
+    "controlName": "common_info"
+  },
+  "95d7344c656794fc0b8698672dc953ea": {
+    "source": "dr_account",
+    "target": "dr_account",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|229399c32b1d4a11f4f06811a49d7eda|95d7344c656794fc0b8698672dc953ea"
+      }
+    ],
+    "controlName": "dr_account"
+  },
+  "1a35f11481ef6604d1b9d1c0844d06e2": {
+    "source": "dr_name",
+    "target": "dr_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|229399c32b1d4a11f4f06811a49d7eda|1a35f11481ef6604d1b9d1c0844d06e2"
+      }
+    ],
+    "controlName": "dr_name"
+  },
+  "288a1082ca02bfc45fc5a499edf57d7d": {
+    "source": "dr_currency",
+    "target": "base_currency",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_currency"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|229399c32b1d4a11f4f06811a49d7eda|288a1082ca02bfc45fc5a499edf57d7d"
+      }
+    ],
+    "controlName": "base_currency"
+  },
+  "commonInfod7eda": [
+    "common_info",
+    "dr_account",
+    "dr_name",
+    "dr_currency"
+  ],
+  "f87d2cc3dca4a44daebd8876c79219cf": {
+    "source": "basic_info",
+    "target": "basic_info",
+    "controlName": "basic_info"
+  },
+  "dba3c3598752ad38bbd3dd292a4ddb15": {
+    "source": "cr_account",
+    "target": "cr_account",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|dba3c3598752ad38bbd3dd292a4ddb15"
+      }
+    ],
+    "controlName": "cr_account"
+  },
+  "c6a3a0892adf4a31ebafd887ee5517b4": {
+    "source": "cr_name",
+    "target": "cr_name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_name"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|c6a3a0892adf4a31ebafd887ee5517b4"
+      }
+    ],
+    "controlName": "cr_name"
+  },
+  "7589e3b339fcada61ab8e21ad8b9af27": {
+    "source": "cr_bank_code",
+    "target": "cr_bank_code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.bank_name_withsort"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|7589e3b339fcada61ab8e21ad8b9af27|value"
       },
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerIDType:AFVK:v1|cf224fd2743984c8e94660194dd3eb62|properties.value"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.sort_code"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|46d6b2b785814f57b26c60f9cf254c12|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|7589e3b339fcada61ab8e21ad8b9af27|text"
+      }
+    ],
+    "controlName": "cr_bank_code"
+  },
+  "d75fe9e40ca7d39decfe6946bd110f51": {
+    "source": "cr_currency",
+    "target": "forex_currency",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|d75fe9e40ca7d39decfe6946bd110f51|text"
       },
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerIDType:AFVK:v1|cf224fd2743984c8e94660194dd3eb62|properties.code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|46d6b2b785814f57b26c60f9cf254c12|text"
-      }
-    ],
-    "controlName": "combobox_id_type",
-    "46d6b2b785814f57b26c60f9cf254c12": "id_document_type",
-    "value": "value",
-    "text": "code"
-  },
-  "4943331033b1497b94c2464c27521a66": {
-    "source": "id_document_number",
-    "target": "txt_id_num",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_document_number"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|4943331033b1497b94c2464c27521a66"
-      }
-    ],
-    "controlName": "txt_id_num"
-  },
-  "acf25c77c7a145b49244273192b4135f": {
-    "source": "customer_type",
-    "target": "combobox_customer_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.customer_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|acf25c77c7a145b49244273192b4135f"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|d75fe9e40ca7d39decfe6946bd110f51|value"
       },
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerType:AFVK:v1|e379d471316d23734639583fb0841b70|properties.code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_currency"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|acf25c77c7a145b49244273192b4135f|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerType:AFVK:v1|e379d471316d23734639583fb0841b70|properties.value"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|acf25c77c7a145b49244273192b4135f|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|d75fe9e40ca7d39decfe6946bd110f51|saveTo"
       }
     ],
-    "controlName": "combobox_customer_type",
-    "acf25c77c7a145b49244273192b4135f": "customer_type",
-    "text": "code",
-    "value": "value"
+    "controlName": "forex_currency"
   },
-  "3b994d878cca4f2b9183b2fc4e6e77e1": {
-    "source": "tpin",
-    "target": "txt_tpin",
+  "b68c2d667e361e15d3716e71dda2d477": {
+    "source": "dr_amount",
+    "target": "forex_amount",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.tpin"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.dr_amount"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|3b994d878cca4f2b9183b2fc4e6e77e1"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|b68c2d667e361e15d3716e71dda2d477"
       }
     ],
-    "controlName": "txt_tpin"
+    "controlName": "forex_amount"
   },
-  "b1919d6815b04b0aa3bbf1ae6915f0fc": {
-    "source": "first_name",
-    "target": "txt_full_name",
+  "9156fa4b7669e373206b9cfed6b2df6d": {
+    "source": "cr_amount",
+    "target": "base_amount",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.first_name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:scanSaveProcessDfd:AFVK:v1|2e406af65f3a4e38bfad9e92c2647a4c|properties.cr_amount"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|b1919d6815b04b0aa3bbf1ae6915f0fc"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|abf150d5ae6f90069b1723bc4bdffb0a|9156fa4b7669e373206b9cfed6b2df6d"
       }
     ],
-    "controlName": "txt_full_name"
+    "controlName": "base_amount"
   },
-  "746f90c27766459797500178a7556234": {
-    "source": "date_of_birth",
-    "target": "dob",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.date_of_birth"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|746f90c27766459797500178a7556234"
-      }
-    ],
-    "controlName": "dob"
-  },
-  "4504987f54ff41eab107201e912c93fc": {
-    "source": "gender",
-    "target": "combobox_gender",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.gender"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|4504987f54ff41eab107201e912c93fc"
-      }
-    ],
-    "controlName": "combobox_gender",
-    "4504987f54ff41eab107201e912c93fc": "gender"
-  },
-  "c6d6cccff8b64bad8ae4337347439287": {
-    "source": "secondary_msisdn",
-    "target": "txt_secondary_msisdn",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.secondary_msisdn"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6d6cccff8b64bad8ae4337347439287"
-      }
-    ],
-    "controlName": "txt_secondary_msisdn"
-  },
-  "02aa895f4e43407187a982e9506013a1": {
-    "source": "email",
-    "target": "txt_email",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.email"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|02aa895f4e43407187a982e9506013a1"
-      }
-    ],
-    "controlName": "txt_email"
-  },
-  "7479b55e9ed14b1b868345c48d889338": {
-    "source": "residential_address",
-    "target": "txt_residential_addr",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.residential_address"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|7479b55e9ed14b1b868345c48d889338"
-      }
-    ],
-    "controlName": "txt_residential_addr"
-  },
-  "72cfa8f4ace245f1959b71c1dff1a8cd": {
-    "source": "txt_physical_address",
-    "target": "txt_physical_address",
-    "controlName": "txt_physical_address"
-  },
-  "729fd324d1eb4d26a8efea9b8bb2ac92": {
-    "source": "txt_postal_address",
-    "target": "txt_postal_address",
-    "controlName": "txt_postal_address"
-  },
-  "4d2e8922fe294f6189c0e7a006104e1d": {
-    "source": "txt_town",
-    "target": "txt_town",
-    "controlName": "txt_town"
-  },
-  "ebbc359be6e94190880009efd8ac3ee1": {
-    "source": "province_code",
-    "target": "combobox_province",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_code"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|ebbc359be6e94190880009efd8ac3ee1|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_value"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|ebbc359be6e94190880009efd8ac3ee1|value"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_code",
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.Province"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|ebbc359be6e94190880009efd8ac3ee1"
-      }
-    ],
-    "controlName": "combobox_province",
-    "text": "province_code",
-    "value": "province_value",
-    "ebbc359be6e94190880009efd8ac3ee1": "province_code"
-  },
-  "c6efdc91d5e54fcc93649804b3936211": {
-    "source": "district",
-    "target": "combobox_district",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6efdc91d5e54fcc93649804b3936211|value"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6efdc91d5e54fcc93649804b3936211|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.district"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|c6efdc91d5e54fcc93649804b3936211"
-      }
-    ],
-    "controlName": "combobox_district",
-    "value": "district",
-    "text": "district",
-    "c6efdc91d5e54fcc93649804b3936211": "district"
-  },
-  "2b4665c9ab6f4161987014adae906e2e": {
-    "source": "nationality",
-    "target": "txt_nationality",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.nationality"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|2b4665c9ab6f4161987014adae906e2e"
-      }
-    ],
-    "controlName": "txt_nationality"
-  },
-  "15a3b2f79d2d4d9ab046de3f3139ec34": {
-    "source": "language",
-    "target": "txt_preferred_language",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.contact_info.properties.language"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|5800c1a84ba740b290ea27edbc8657b1|15a3b2f79d2d4d9ab046de3f3139ec34"
-      }
-    ],
-    "controlName": "txt_preferred_language"
-  },
-  "3eb6a2fdba09419c9d0eb8dc9d8e7dfa": {
-    "source": "checkbox_special_rate",
-    "target": "checkbox_special_rate",
-    "controlName": "checkbox_special_rate"
-  },
-  "group_kyc657b1": [
-    "h_mobile",
-    "id_document_type",
-    "id_document_number",
-    "customer_type",
-    "tpin",
-    "first_name",
-    "date_of_birth",
-    "gender",
-    "secondary_msisdn",
-    "email",
-    "residential_address",
-    "txt_physical_address",
-    "txt_postal_address",
-    "txt_town",
-    "combobox_province",
-    "combobox_province",
-    "province_code",
-    "combobox_district",
-    "combobox_district",
-    "district",
-    "nationality",
-    "language",
-    "checkbox_special_rate"
+  "basicInfoffb0a": [
+    "basic_info",
+    "cr_account",
+    "cr_name",
+    "cr_bank_code",
+    "cr_bank_code",
+    "forex_currency",
+    "forex_currency",
+    "cr_currency",
+    "dr_amount",
+    "cr_amount"
   ],
-  "2c62241181dc40cfa778e89a7b965a46": {
-    "source": "h_doc",
-    "target": "h_doc",
-    "controlName": "h_doc"
+  "fc93dd238d1383b50e1387436d6f3fad": {
+    "source": "addtional_info",
+    "target": "addtional_info",
+    "controlName": "addtional_info"
   },
-  "7f3d807760a446f2ade8fc48f010bbcf": {
-    "source": "h_doc_label",
-    "target": "h_doc_label",
-    "controlName": "h_doc_label"
+  "a70a9400a61a8dd58feecb1a51ded28f": {
+    "source": "signature_screen",
+    "target": "signature_screen",
+    "controlName": "signature_screen"
   },
-  "b72edc9fb344441186b05bc0793e00c7": {
-    "source": "id_back_ref",
-    "target": "documentuploader_id_back",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_back_ref"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|2a4779b05d9b4dbda87dfc5b5c35d5e1|b72edc9fb344441186b05bc0793e00c7"
-      }
-    ],
-    "controlName": "documentuploader_id_back"
+  "94834857091fe8714e3f9159cc20bded": {
+    "source": "remittance_info",
+    "target": "remittance_info",
+    "controlName": "remittance_info"
   },
-  "7a5a782e1a4e4fd6bf943e791ff15045": {
-    "source": "id_front_ref",
-    "target": "documentuploader_front",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.id_front_ref"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|2a4779b05d9b4dbda87dfc5b5c35d5e1|7a5a782e1a4e4fd6bf943e791ff15045"
-      }
-    ],
-    "controlName": "documentuploader_front"
-  },
-  "dd95cce9ab174a498f80b5b3a3d0c04c": {
-    "source": "text_front_img",
-    "target": "text_front_img",
-    "controlName": "text_front_img"
-  },
-  "1ff5d43e60f0433b9c6bacb1c0209d64": {
-    "source": "text_front_back",
-    "target": "text_front_back",
-    "controlName": "text_front_back"
-  },
-  "168fc49106a044348fd597aeb6561fa7": {
-    "source": "selfie_ref",
-    "target": "documentuploader_selfie",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:customerRegistrationUI:AFVK:v1|5f900c87e08f49efb004f41fbb73f931|properties.properties.identity_info.properties.selfie_ref"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:customerRegistration:AFVK:v1|2a4779b05d9b4dbda87dfc5b5c35d5e1|168fc49106a044348fd597aeb6561fa7"
-      }
-    ],
-    "controlName": "documentuploader_selfie"
-  },
-  "1a40ebcd7fa64e4eba62a800149422f6": {
-    "source": "text_selfie",
-    "target": "text_selfie",
-    "controlName": "text_selfie"
-  },
-  "group_doc5d5e1": [
-    "h_doc",
-    "h_doc_label",
-    "id_back_ref",
-    "id_front_ref",
-    "text_front_img",
-    "text_front_back",
-    "selfie_ref",
-    "text_selfie"
-  ],
-  "98967b30387b4b1e9c4e5c0467527bad": {
-    "source": "h_review",
-    "target": "h_review",
-    "controlName": "h_review"
-  },
-  "e0c07505528b4e87871f7a4de1cd6a10": {
-    "source": "h_review_label",
-    "target": "h_review_label",
-    "controlName": "h_review_label"
-  },
-  "1f2602a67f0d40a7aefa1b7196115650": {
-    "source": "txt_makeremarks",
-    "target": "txt_makeremarks",
-    "controlName": "txt_makeremarks"
-  },
-  "9741e5077df5479ca9f5a9381fa0c17a": {
-    "source": "checkbox",
-    "target": "checkbox",
-    "controlName": "checkbox"
-  },
-  "group_reviewd203e": [
-    "h_review",
-    "h_review_label",
-    "txt_makeremarks",
-    "checkbox"
-  ],
-  "cce652287cb84c5092cfdad0307b2e95": {
-    "source": "icon",
-    "target": "icon",
-    "controlName": "icon"
-  },
-  "32652a63896a472196a7c4b545b4f7f6": {
-    "source": "enter_tpin",
-    "target": "enter_tpin",
-    "controlName": "enter_tpin"
-  },
-  "763b45da3005420eb4b300288bba539d": {
-    "source": "enter_tpin_desc",
-    "target": "enter_tpin_desc",
-    "controlName": "enter_tpin_desc"
-  },
-  "d880bf9136244e32a00c304ed8461ce2": {
-    "source": "pin_input",
-    "target": "pin_input",
-    "controlName": "pin_input"
-  },
-  "fb5d2a6c190e48a7a3e54d932d883c80": {
-    "source": "one",
-    "target": "one",
-    "controlName": "one"
-  },
-  "aabd71782a57455f8b270aff08c70ab1": {
-    "source": "two",
-    "target": "two",
-    "controlName": "two"
-  },
-  "e1108ccbafc648c990f4b27bc705b9ba": {
-    "source": "three",
-    "target": "three",
-    "controlName": "three"
-  },
-  "58a0c23b589a4e1ea139218037c33ac7": {
-    "source": "four",
-    "target": "four",
-    "controlName": "four"
-  },
-  "f598dba0d2324088bd7761017a8787e1": {
-    "source": "five",
-    "target": "five",
-    "controlName": "five"
-  },
-  "47432ed0088d4b64820c816f860ccab7": {
-    "source": "six",
-    "target": "six",
-    "controlName": "six"
-  },
-  "137b364203054bc781c1c6fb7ac1bc69": {
-    "source": "seven",
-    "target": "seven",
-    "controlName": "seven"
-  },
-  "d09933304b5a48e5b87afe0bfbdab9fa": {
-    "source": "eight",
-    "target": "eight",
-    "controlName": "eight"
-  },
-  "c4c9e20c09d244fc8eb416ce2746defe": {
-    "source": "nine",
-    "target": "nine",
-    "controlName": "nine"
-  },
-  "53a5df35abfe405b860b01348188b40b": {
-    "source": "zero",
-    "target": "zero",
-    "controlName": "zero"
-  },
-  "47b1ed6f18bf4de0934e62c9b27c652e": {
-    "source": "backspace",
-    "target": "backspace",
-    "controlName": "backspace"
-  },
-  "bba7580171ad4bdcb2ba3d092ba719c4": {
-    "source": "tpin_continue",
-    "target": "tpin_continue",
-    "controlName": "tpin_continue"
-  },
-  "overall_group839e5": [
-    "icon",
-    "enter_tpin",
-    "enter_tpin_desc",
-    "pin_input",
-    "one",
-    "two",
-    "three",
-    "four",
-    "five",
-    "six",
-    "seven",
-    "eight",
-    "nine",
-    "zero",
-    "backspace",
-    "tpin_continue"
-  ],
-  "5083dafa74f5479597f9ea0868dffeeb": {
-    "source": "icon",
-    "target": "icon",
-    "controlName": "icon"
-  },
-  "cf036b939c5aa8226a6d7cea10edbad4": {
-    "source": "confirm_tpin",
-    "target": "confirm_tpin",
-    "controlName": "confirm_tpin"
-  },
-  "dd13111d74159e4553e990f9e9c167ca": {
-    "source": "enter_tpin_desc",
-    "target": "enter_tpin_desc",
-    "controlName": "enter_tpin_desc"
-  },
-  "5f770e61b492b60681093aa955cc0c3a": {
-    "source": "confirm_pin_input",
-    "target": "confirm_pin_input",
-    "controlName": "confirm_pin_input"
-  },
-  "314ad7da5f10dd9b34e3c32a6553e0d6": {
-    "source": "one",
-    "target": "one",
-    "controlName": "one"
-  },
-  "a317e438144f497d70690bdaec71e0c2": {
-    "source": "two",
-    "target": "two",
-    "controlName": "two"
-  },
-  "d365c6a1a8f5a3bf29898c3e2aeb7ddb": {
-    "source": "three",
-    "target": "three",
-    "controlName": "three"
-  },
-  "23c1dc6442d297e656d7b186c3a0a728": {
-    "source": "four",
-    "target": "four",
-    "controlName": "four"
-  },
-  "e8f445a00b083df827404235a44fe281": {
-    "source": "five",
-    "target": "five",
-    "controlName": "five"
-  },
-  "56f08ea7e9fdc61dcd5e31f0c9eda6aa": {
-    "source": "six",
-    "target": "six",
-    "controlName": "six"
-  },
-  "2770678bfb90bbe72cc8bdf9b4d79b80": {
-    "source": "seven",
-    "target": "seven",
-    "controlName": "seven"
-  },
-  "d421872522236a1e626df63465cc77b5": {
-    "source": "eight",
-    "target": "eight",
-    "controlName": "eight"
-  },
-  "8e486733824915e64635a185b15470a7": {
-    "source": "nine",
-    "target": "nine",
-    "controlName": "nine"
-  },
-  "e0131fd95ba21555e08e0c26c2cc95f3": {
-    "source": "zero",
-    "target": "zero",
-    "controlName": "zero"
-  },
-  "fb73ed6420e0581f1f83fe48f4edd769": {
-    "source": "backspace",
-    "target": "backspace",
-    "controlName": "backspace"
-  },
-  "acfefb1c7d1d4ab52597c693c7820594": {
-    "source": "tpin_confirm",
-    "target": "tpin_confirm",
-    "controlName": "tpin_confirm"
-  },
-  "overall_groupf6dff": [
-    "icon",
-    "confirm_tpin",
-    "enter_tpin_desc",
-    "confirm_pin_input",
-    "one",
-    "two",
-    "three",
-    "four",
-    "five",
-    "six",
-    "seven",
-    "eight",
-    "nine",
-    "zero",
-    "backspace",
-    "tpin_confirm"
-  ],
-  "2b45d504d4ff5673124d8d6bee936ba3": {
-    "source": "btn_cancel",
-    "target": "btn_cancel",
-    "controlName": "btn_cancel"
-  },
-  "2f7a5c203e1ecdb6df6407bc752458a4": {
-    "source": "btn_confirm",
-    "target": "btn_confirm",
-    "controlName": "btn_confirm"
-  },
-  "grp_overall_charge_setupbbaee": [
-    "btn_cancel",
-    "btn_confirm"
-  ],
-  "6bda3c2321e6c1f7d8628dccb2646543": {
-    "source": "process_category",
-    "target": "col_prcs_cat",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.process_category"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|6bda3c2321e6c1f7d8628dccb2646543"
-      }
-    ],
-    "controlName": "col_prcs_cat"
-  },
-  "3dad6b8726a5479999cead40cb4aa3ec": {
-    "source": "charge_code",
-    "target": "col_charge_code",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_code"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|3dad6b8726a5479999cead40cb4aa3ec"
-      }
-    ],
-    "controlName": "col_charge_code"
-  },
-  "c8d7d522f2a75a5f24067f327cc5e174": {
-    "source": "charge_name",
-    "target": "col_charge_name",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_name"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|c8d7d522f2a75a5f24067f327cc5e174"
-      }
-    ],
-    "controlName": "col_charge_name"
-  },
-  "b24bfd1c604ddf105631c24bf6bb1f9d": {
-    "source": "charge_type",
-    "target": "charge_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|b24bfd1c604ddf105631c24bf6bb1f9d"
-      }
-    ],
-    "controlName": "charge_type"
-  },
-  "ea7ccfd5498e2977e0eeda257877cdcf": {
-    "source": "charge_amount",
-    "target": "charge_amount",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.charge_amount"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|ea7ccfd5498e2977e0eeda257877cdcf"
-      }
-    ],
-    "controlName": "charge_amount"
-  },
-  "8c25d77ba390fefaed29ba1a61a604b5": {
-    "source": "tax_flag",
-    "target": "col_tax_flag",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.tax_flag"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|8c25d77ba390fefaed29ba1a61a604b5"
-      }
-    ],
-    "controlName": "col_tax_flag"
-  },
-  "94f2b46bcc7878e7aae7be34b798171f": {
-    "source": "tax_percentage",
-    "target": "tax_percentage",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:custChargeSetup:AFVK:v1|34100beae00aef0a96c59bec5ec34f5d|properties.tax_percentage"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:custAddChargeSetup:AFVK:v1|5f651440b3afdeab64028ba808714bdf|94f2b46bcc7878e7aae7be34b798171f"
-      }
-    ],
-    "controlName": "tax_percentage"
-  },
-  "tbl_charge_list14bdf": [
-    "process_category",
-    "charge_code",
-    "charge_name",
-    "charge_type",
-    "charge_amount",
-    "tax_flag",
-    "tax_percentage"
-  ],
-  "2785278ea2ee49bcb2d01ae94ebd4adc": {
-    "source": "agent_registration",
-    "target": "agent_registration",
-    "controlName": "agent_registration"
-  },
-  "69dbf4ff20e84c3facb1b57c391ac755": {
+  "7a29a8fbc96fabb12b77c38164e339ed": {
     "source": "customwidget",
     "target": "customwidget",
     "controlName": "customwidget"
   },
-  "overall_group9b852": [
-    "agent_registration",
+  "86a56c669d1458aac7ce6538457f9485": {
+    "source": "vgphstm_uuid",
+    "target": "vgphstm_uuid",
+    "controlName": "vgphstm_uuid"
+  },
+  "additionalInfo4baba": [
+    "addtional_info",
+    "signature_screen",
+    "remittance_info",
+    "customwidget",
+    "vgphstm_uuid"
+  ],
+  "listgroup97a7c": [],
+  "list_tab_group6782e": [],
+  "validation_listcc09d": [],
+  "dba8815a93accffe031320b6dd8d6381": {
+    "source": "error_code",
+    "target": "vldcode",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|350585c031252e28732f2f119b74db84|dba8815a93accffe031320b6dd8d6381"
+      }
+    ],
+    "controlName": "vldCode"
+  },
+  "baccd9a04071f21265556ea3b39fca81": {
+    "source": "error_desc",
+    "target": "vldreason",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|350585c031252e28732f2f119b74db84|baccd9a04071f21265556ea3b39fca81"
+      }
+    ],
+    "controlName": "vldReason"
+  },
+  "valdnListTable4db84": [
+    "error_code",
+    "error_desc"
+  ],
+  "comment_listb158b": [],
+  "947c0a4e9477951734ad4086f76a418a": {
+    "source": "comments",
+    "target": "cmnts",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:commentListDfd:AFVK:v1|6b56e843346d496cb61d4538ea942742|properties.comments"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|ac53fbfc1a67cb0563533d6ce2596834|947c0a4e9477951734ad4086f76a418a"
+      }
+    ],
+    "controlName": "cmnts"
+  },
+  "cmntListTable96834": [
+    "comments"
+  ],
+  "rtgs_listf12c6": [],
+  "rtgs_list_grp82cfc": [],
+  "rtgs_list_tble_groupe1ac5": [],
+  "f01403921bded19d581e6fccb1a6705e": {
+    "source": "uuid",
+    "target": "tran_id",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.uuid"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|2dd50c83e10eedb8e9f91cb7b56ad2c7|f01403921bded19d581e6fccb1a6705e"
+      }
+    ],
+    "controlName": "tran_id"
+  },
+  "f349f9df259dcf043846a584ee228ad2": {
+    "source": "dr_account",
+    "target": "dr_acnt_no",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.dr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|2dd50c83e10eedb8e9f91cb7b56ad2c7|f349f9df259dcf043846a584ee228ad2"
+      }
+    ],
+    "controlName": "dr_acnt_no"
+  },
+  "b41d2e61eb57b06093cfe1d95c458585": {
+    "source": "cr_account",
+    "target": "cr_acnt_no",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.cr_account"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|2dd50c83e10eedb8e9f91cb7b56ad2c7|b41d2e61eb57b06093cfe1d95c458585"
+      }
+    ],
+    "controlName": "cr_acnt_no"
+  },
+  "6aa5d31303e5f86789c8e2d54d295ed1": {
+    "source": "cr_amount",
+    "target": "amnt",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.cr_amount"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|2dd50c83e10eedb8e9f91cb7b56ad2c7|6aa5d31303e5f86789c8e2d54d295ed1"
+      }
+    ],
+    "controlName": "amnt"
+  },
+  "74bf57133a02f85615433d3ddf801850": {
+    "source": "cr_bank_code",
+    "target": "cr_bank_code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.cr_bank_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|2dd50c83e10eedb8e9f91cb7b56ad2c7|74bf57133a02f85615433d3ddf801850"
+      }
+    ],
+    "controlName": "cr_bank_code"
+  },
+  "342e00c6ee8b150cdef8d1cc290b7915": {
+    "source": "trs_created_by",
+    "target": "created_by",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.trs_created_by"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|2dd50c83e10eedb8e9f91cb7b56ad2c7|342e00c6ee8b150cdef8d1cc290b7915"
+      }
+    ],
+    "controlName": "created_by"
+  },
+  "3553a44d515468fd5042662abc36b8a8": {
+    "source": "trs_created_date",
+    "target": "created_date",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:transactionListDfd:AFVK:v1|53d25bc41a37484eaad23436c6d3cfe3|properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|2dd50c83e10eedb8e9f91cb7b56ad2c7|3553a44d515468fd5042662abc36b8a8"
+      }
+    ],
+    "controlName": "created_date"
+  },
+  "rtgs_list_tablead2c7": [
+    "uuid",
+    "dr_account",
+    "cr_account",
+    "cr_amount",
+    "cr_bank_code",
+    "trs_created_by",
+    "trs_created_date"
+  ],
+  "group1b1aa": [],
+  "rtgs_list_tab_grp43579": [],
+  "validtn_list3a9a1": [],
+  "cad759e28c3f2650d35980662f2274ca": {
+    "source": "error_code",
+    "target": "vld_code_rtgs_lst",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_code"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|d5e9a4b8e350e8aad037498875a10755|cad759e28c3f2650d35980662f2274ca"
+      }
+    ],
+    "controlName": "vld_code_rtgs_lst"
+  },
+  "56dce118c734b0989f3f19d4494ff18d": {
+    "source": "error_desc",
+    "target": "vld_reason_rtgs_list",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:errorListDfd:AFVK:v1|e2a1bf0a1d4645618906bff2e32889af|properties.error_desc"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|d5e9a4b8e350e8aad037498875a10755|56dce118c734b0989f3f19d4494ff18d"
+      }
+    ],
+    "controlName": "vld_reason_rtgs_list"
+  },
+  "rtgs_list_validtn_table10755": [
+    "error_code",
+    "error_desc"
+  ],
+  "cmnt_list18a3b": [],
+  "5b72b6ce89f0bb33fafda114db7d0091": {
+    "source": "comments",
+    "target": "cmnts_rtgs_list",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:commentListDfd:AFVK:v1|6b56e843346d496cb61d4538ea942742|properties.comments"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:inboundScanProcessUi:AFVK:v1|aa8324302c4cf6d0af7179b8c0a85130|5b72b6ce89f0bb33fafda114db7d0091"
+      }
+    ],
+    "controlName": "cmnts_rtgs_list"
+  },
+  "rtgs_list_cmnts_list85130": [
+    "comments"
+  ],
+  "e009d90307564e498c7e0a387a9574c6": {
+    "source": "text",
+    "target": "text",
+    "controlName": "text"
+  },
+  "9ac6b4981efc4618825c61ea1d96f51c": {
+    "source": "return_reason_dropdown",
+    "target": "return_reason_dropdown",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:returnReasonDfd:AFVK:v1|3ce567bf02174372962095686e0080ad|properties.reason"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:returnReasonPopUpUi:AFVK:v1|da18ab071c7c4d43957d8fd1f9ddd3f6|9ac6b4981efc4618825c61ea1d96f51c|value"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:returnReasonDfd:AFVK:v1|3ce567bf02174372962095686e0080ad|properties.reason"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:returnReasonPopUpUi:AFVK:v1|da18ab071c7c4d43957d8fd1f9ddd3f6|9ac6b4981efc4618825c61ea1d96f51c|text"
+      }
+    ],
+    "controlName": "return_reason_dropdown"
+  },
+  "4f587d2e16df4fa78e3221ac589a52fd": {
+    "source": "close",
+    "target": "close",
+    "controlName": "close"
+  },
+  "852df16deea848d183d13a86633be5ab": {
+    "source": "save",
+    "target": "save",
+    "controlName": "save"
+  },
+  "groupdd3f6": [
+    "text",
+    "return_reason_dropdown",
+    "return_reason_dropdown",
+    "close",
+    "save"
+  ],
+  "simulator_main_group0541e": [],
+  "simulator_tab_groupfd732": [],
+  "op_financial4735b": [],
+  "a2a289723fe043c38da47ef22408fcb1": {
+    "source": "product_code_op",
+    "target": "product_code_op",
+    "controlName": "product_code_op"
+  },
+  "2c33c8c889404f9b9357e82d6e192df8": {
+    "source": "product_code_op_financ",
+    "target": "product_code_op_financ",
+    "controlName": "product_code_op_financ"
+  },
+  "b2306d23a6014996a51b7b4e8ddc2fc6": {
+    "source": "message_type_op",
+    "target": "message_type_op",
+    "controlName": "message_type_op"
+  },
+  "fa2782ed9b6148c5ba4337719c7cbd29": {
+    "source": "message_type_op_financ",
+    "target": "message_type_op_financ",
+    "controlName": "message_type_op_financ"
+  },
+  "9c8040f1ffb34a6ebddbff509879a41b": {
+    "source": "date_op",
+    "target": "date_op",
+    "controlName": "date_op"
+  },
+  "ead507ecc86d4c04b40ebb6203f516b0": {
+    "source": "date_op_fianc",
+    "target": "date_op_fianc",
+    "controlName": "date_op_fianc"
+  },
+  "910a728a350146389d957c2b7974c851": {
+    "source": "uuid_op",
+    "target": "uuid_op",
+    "controlName": "uuid_op"
+  },
+  "0a94d78d7ade40edba6a572c451b7282": {
+    "source": "uuid_op_financ",
+    "target": "uuid_op_financ",
+    "controlName": "uuid_op_financ"
+  },
+  "c29f1625a2fa4bd88deae0d479a98685": {
+    "source": "status_op",
+    "target": "status_op",
+    "controlName": "status_op"
+  },
+  "fdf7ae65a0454f02a682c2b6e02c8de7": {
+    "source": "status_op_financ",
+    "target": "status_op_financ",
+    "controlName": "status_op_financ"
+  },
+  "50c455a3e4eb4b84a7ecc40575e5ba8d": {
+    "source": "reason",
+    "target": "reject_reason_op",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:returnReasonDfd:AFVK:v1|3ce567bf02174372962095686e0080ad|properties.reason"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|1687ee1f949f41fdbe50d7088248a39a|50c455a3e4eb4b84a7ecc40575e5ba8d"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:returnReasonDfd:AFVK:v1|3ce567bf02174372962095686e0080ad|properties.reason"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|1687ee1f949f41fdbe50d7088248a39a|50c455a3e4eb4b84a7ecc40575e5ba8d|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:returnReasonDfd:AFVK:v1|3ce567bf02174372962095686e0080ad|properties.reason"
+        ],
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|1687ee1f949f41fdbe50d7088248a39a|50c455a3e4eb4b84a7ecc40575e5ba8d|value"
+      }
+    ],
+    "controlName": "reject_reason_op"
+  },
+  "a361018bff60424e838e95e318013f05": {
+    "source": "rej_reasn_op_financ",
+    "target": "rej_reasn_op_financ",
+    "controlName": "rej_reasn_op_financ"
+  },
+  "d747095e02c64729bb337dadb98cf1e2": {
+    "source": "submit_op",
+    "target": "submit_op",
+    "controlName": "submit_op"
+  },
+  "3252eb2ac39a47b2ad63a24e0890c844": {
+    "source": "customwidget",
+    "target": "customwidget",
+    "controlName": "customwidget"
+  },
+  "op_financial_grp8a39a": [
+    "product_code_op",
+    "product_code_op_financ",
+    "message_type_op",
+    "message_type_op_financ",
+    "date_op",
+    "date_op_fianc",
+    "uuid_op",
+    "uuid_op_financ",
+    "status_op",
+    "status_op_financ",
+    "reason",
+    "rej_reasn_op_financ",
+    "submit_op",
     "customwidget"
   ],
-  "f5ee9c3b0d174b7ea028d09048ea2319": {
-    "source": "agent_classification",
-    "target": "agent_classification",
-    "controlName": "agent_classification"
+  "op_settlemente399b": [],
+  "3870d2929b8a4e889d8f3bd710f63258": {
+    "source": "op_setl_product_code",
+    "target": "op_setl_product_code",
+    "controlName": "op_setl_product_code"
   },
-  "a9f615b4b53a4891932bf03e5ebfd06d": {
-    "source": "msisdn",
-    "target": "msisdn",
-    "controlName": "msisdn"
+  "5137eb4e4e7545ea82667f7b26320fab": {
+    "source": "product_code_setl_op",
+    "target": "product_code_setl_op",
+    "controlName": "product_code_setl_op"
   },
-  "c8b608cfe5f7475ead2a0d4f2a4553e0": {
-    "source": "otp",
-    "target": "otp",
-    "controlName": "otp"
+  "fa0cd32090dd435fb9bdc56eccc41552": {
+    "source": "op_setl_message_type",
+    "target": "op_setl_message_type",
+    "controlName": "op_setl_message_type"
   },
-  "cdd8f541235a4852964d9915d4b0e22e": {
-    "source": "agent_type",
-    "target": "agent_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.agent_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|cdd8f541235a4852964d9915d4b0e22e"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentTypeDropDown:AFVK:v1|80a7d4e86f3c40bd8983ed3e7092b234|properties.agent_type_code"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|cdd8f541235a4852964d9915d4b0e22e|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentTypeDropDown:AFVK:v1|80a7d4e86f3c40bd8983ed3e7092b234|properties.agent_type_desc"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|cdd8f541235a4852964d9915d4b0e22e|value"
-      }
-    ],
-    "controlName": "agent_type"
+  "c3199a623bf9449eb8c4d9538d3a011a": {
+    "source": "msg_type_op_setlmnt",
+    "target": "msg_type_op_setlmnt",
+    "controlName": "msg_type_op_setlmnt"
   },
-  "af5e652ab9aa420784faf6afe6e9b387": {
-    "source": "parent_agent_code",
-    "target": "parent_agent_code",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:parentAgentCodeDropDown:AFVK:v1|6e895ea8c9fb42d8b0cebb4b25118b33|properties.agent_id"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|af5e652ab9aa420784faf6afe6e9b387|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:parentAgentCodeDropDown:AFVK:v1|6e895ea8c9fb42d8b0cebb4b25118b33|properties.agent_id"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|5a610a8c52fe4eef92a4e4dc4ee1e61f|af5e652ab9aa420784faf6afe6e9b387|value"
-      }
-    ],
-    "controlName": "parent_agent_code"
+  "30df951483ae460db91edcb9a0b62e49": {
+    "source": "op_setl_date",
+    "target": "op_setl_date",
+    "controlName": "op_setl_date"
   },
-  "3bb1495041c14a77b7b9ff807edea23f": {
-    "source": "button_send_resend_otp",
-    "target": "button_send_resend_otp",
-    "controlName": "button_send_resend_otp"
+  "09d0164a2d35496098eb8c65f72af3c2": {
+    "source": "date_op_setlmnt",
+    "target": "date_op_setlmnt",
+    "controlName": "date_op_setlmnt"
   },
-  "agent_clasiify_group1e61f": [
-    "agent_classification",
-    "msisdn",
-    "otp",
-    "agent_type",
-    "parent_agent_code",
-    "parent_agent_code",
-    "button_send_resend_otp"
+  "cb5576067d924ac9b30bb3d5edf831e5": {
+    "source": "uuid_op_settlmnt",
+    "target": "uuid_op_settlmnt",
+    "controlName": "uuid_op_settlmnt"
+  },
+  "25781927a407432292bf96e7ac3ffbc8": {
+    "source": "uuid_op_setlmnt",
+    "target": "uuid_op_setlmnt",
+    "controlName": "uuid_op_setlmnt"
+  },
+  "7d600af9bb2a43bcab2164a88f005756": {
+    "source": "op_setlmnt_submit",
+    "target": "op_setlmnt_submit",
+    "controlName": "op_setlmnt_submit"
+  },
+  "op_settlement_grpb706d": [
+    "op_setl_product_code",
+    "product_code_setl_op",
+    "op_setl_message_type",
+    "msg_type_op_setlmnt",
+    "op_setl_date",
+    "date_op_setlmnt",
+    "uuid_op_settlmnt",
+    "uuid_op_setlmnt",
+    "op_setlmnt_submit"
   ],
-  "75fed767f8a94615a05944f353f1e4ce": {
-    "source": "business_dtls",
-    "target": "business_dtls",
-    "controlName": "business_dtls"
+  "ip_financial66005": [],
+  "7194cd2d8a9c4f22b8bd60b354a5fbb6": {
+    "source": "debtor_info",
+    "target": "debtor_info",
+    "controlName": "debtor_info"
   },
-  "6fd2d34741824eac845abe2c9604035d": {
-    "source": "legal_name",
-    "target": "legal_business_name",
+  "a99ddd96dbb94d3f9df4b56422250944": {
+    "source": "dr_account",
+    "target": "dr_account",
+    "controlName": "dr_account"
+  },
+  "ff0dc3c764824bc8a946ad28db6e3517": {
+    "source": "dr_account_lbl",
+    "target": "dr_account_lbl",
+    "controlName": "dr_account_lbl"
+  },
+  "115c518f17eb411cbe43c627c879810f": {
+    "source": "dr_name",
+    "target": "dr_name",
+    "controlName": "dr_name"
+  },
+  "da41d5e7821340e18ce167fb6bd2b7b9": {
+    "source": "dr_name_lbl",
+    "target": "dr_name_lbl",
+    "controlName": "dr_name_lbl"
+  },
+  "c5b37da94b964823aae9f1cbc2587b8f": {
+    "source": "dr_bank",
+    "target": "dr_bank",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.legal_name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.bank_name_withsort"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|6fd2d34741824eac845abe2c9604035d"
-      }
-    ],
-    "controlName": "legal_business_name"
-  },
-  "03804bd9a50240de91adc80bf4c026cf": {
-    "source": "trading_name",
-    "target": "trading_name",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.trading_name"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|03804bd9a50240de91adc80bf4c026cf"
-      }
-    ],
-    "controlName": "trading_name"
-  },
-  "e9c6552d136144e0a1c70113f71d9127": {
-    "source": "business_type",
-    "target": "business_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.business_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|e9c6552d136144e0a1c70113f71d9127"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|318ab60f259b4c5ea160ebf1a948143c|c5b37da94b964823aae9f1cbc2587b8f|value"
       },
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:businessTypeDropDown:AFVK:v1|2a663be870054da7bdf35ae22b232e09|properties.bus_type_code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.sort_code"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|e9c6552d136144e0a1c70113f71d9127|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:businessTypeDropDown:AFVK:v1|2a663be870054da7bdf35ae22b232e09|properties.bus_type_desc"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|e9c6552d136144e0a1c70113f71d9127|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|318ab60f259b4c5ea160ebf1a948143c|c5b37da94b964823aae9f1cbc2587b8f|text"
       }
     ],
-    "controlName": "business_type"
+    "controlName": "dr_bank"
   },
-  "931eaf2d02624561921fd5c65fee5e7d": {
-    "source": "registration_type",
-    "target": "registration_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.registration_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|931eaf2d02624561921fd5c65fee5e7d"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:registrationTypeDropDown:AFVK:v1|0962a37d8cf94a9f9d7c109af0cbd9da|properties.reg_type_code"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|931eaf2d02624561921fd5c65fee5e7d|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:registrationTypeDropDown:AFVK:v1|0962a37d8cf94a9f9d7c109af0cbd9da|properties.reg_type_desc"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|931eaf2d02624561921fd5c65fee5e7d|value"
-      }
-    ],
-    "controlName": "registration_type"
+  "43135971ad4648cc92148f04d1a81c4c": {
+    "source": "dr_bank_lbl",
+    "target": "dr_bank_lbl",
+    "controlName": "dr_bank_lbl"
   },
-  "313450e5682245fea972c227fafe0d64": {
-    "source": "registration_number",
-    "target": "business_registration_number",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.registration_number"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|313450e5682245fea972c227fafe0d64"
-      }
-    ],
-    "controlName": "business_registration_number"
-  },
-  "dcc37311cd804a9a9a94cb9154633609": {
-    "source": "tpin",
-    "target": "tpin_or_taxid",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.tpin"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|dcc37311cd804a9a9a94cb9154633609"
-      }
-    ],
-    "controlName": "tpin_or_taxid"
-  },
-  "93d77a8b58124b46a8712163c3e42d63": {
-    "source": "business_commenced_on",
-    "target": "business_commencement_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.business_commenced_on"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|93d77a8b58124b46a8712163c3e42d63"
-      }
-    ],
-    "controlName": "business_commencement_date"
-  },
-  "b9770a7a54df456bb5f6875927d50cc4": {
-    "source": "trading_licence_no",
-    "target": "operating_licence_number",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.trading_licence_no"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|b9770a7a54df456bb5f6875927d50cc4"
-      }
-    ],
-    "controlName": "operating_licence_number"
-  },
-  "f6bba181feb04f1f9061a408aae08d24": {
-    "source": "business_activity_desc",
-    "target": "business_activity_description",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.business_activity_desc"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|03e96f5e83a9420186ede89b082c0f9a|f6bba181feb04f1f9061a408aae08d24"
-      }
-    ],
-    "controlName": "business_activity_description"
-  },
-  "4f278c4d5e434bd68652537b962e28a8": {
-    "source": "spl_rate_chck",
-    "target": "spl_rate_chck",
-    "controlName": "spl_rate_chck"
-  },
-  "business_dtls_groupc0f9a": [
-    "business_dtls",
-    "legal_name",
-    "trading_name",
-    "business_type",
-    "registration_type",
-    "registration_number",
-    "tpin",
-    "business_commenced_on",
-    "trading_licence_no",
-    "business_activity_desc",
-    "spl_rate_chck"
+  "ip_debtor_dtls8143c": [
+    "debtor_info",
+    "dr_account",
+    "dr_account_lbl",
+    "dr_name",
+    "dr_name_lbl",
+    "dr_bank",
+    "dr_bank",
+    "dr_bank_lbl"
   ],
-  "bdcdf7231e584f1c9bbd253247e4f918": {
-    "source": "business_dtls",
-    "target": "business_dtls",
-    "controlName": "business_dtls"
+  "3b5358e5a9a448ee829555759c71146f": {
+    "source": "creditor_info",
+    "target": "creditor_info",
+    "controlName": "creditor_info"
   },
-  "22d5ff92f0b3416c8bab6c26fc913896": {
-    "source": "fullname",
-    "target": "full_name",
+  "5711ffd6f24a4880bb3d5db643bb0c70": {
+    "source": "cr_account",
+    "target": "cr_account",
+    "controlName": "cr_account"
+  },
+  "8d7f1f35625343dda0d4340ab4109825": {
+    "source": "cr_account_lbl",
+    "target": "cr_account_lbl",
+    "controlName": "cr_account_lbl"
+  },
+  "7e4c2c50f0ff4bc09017b7d1f2989142": {
+    "source": "cr_name",
+    "target": "cr_name",
+    "controlName": "cr_name"
+  },
+  "8619ab3fe4694e10829332ad1caa2539": {
+    "source": "cr_name_lbl",
+    "target": "cr_name_lbl",
+    "controlName": "cr_name_lbl"
+  },
+  "5a4682ec584e41b58ec041cbf1ffad21": {
+    "source": "cr_bank",
+    "target": "cr_bank",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.fullname"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.bank_name_withsort"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|22d5ff92f0b3416c8bab6c26fc913896"
-      }
-    ],
-    "controlName": "full_name"
-  },
-  "8bdd0285d2fd42528d6a6c5e3a42ed3a": {
-    "source": "id_document_type",
-    "target": "national_id_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.id_document_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8bdd0285d2fd42528d6a6c5e3a42ed3a"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|c364ac8aca8541bf865408713fe1ade4|5a4682ec584e41b58ec041cbf1ffad21|value"
       },
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:nationalIdDropDown:AFVK:v1|d5bf91cae0a84e139c283d44b0a784eb|properties.nat_id_type_desc"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:crBankCodeDropDownDfd:AFVK:v1|b3bcefa5100b40a48d55edfe1b6821cf|properties.sort_code"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8bdd0285d2fd42528d6a6c5e3a42ed3a|value"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:nationalIdDropDown:AFVK:v1|d5bf91cae0a84e139c283d44b0a784eb|properties.nat_id_type_code"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8bdd0285d2fd42528d6a6c5e3a42ed3a|text"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|c364ac8aca8541bf865408713fe1ade4|5a4682ec584e41b58ec041cbf1ffad21|text"
       }
     ],
-    "controlName": "national_id_type"
+    "controlName": "cr_bank"
   },
-  "caf7fae0b4a34b85a0439823f74336e3": {
-    "source": "id_document_number",
-    "target": "national_id_number",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.reg_tax_info.properties.id_document_number"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|caf7fae0b4a34b85a0439823f74336e3"
-      }
-    ],
-    "controlName": "national_id_number"
+  "95f380c200984a2696406f9d2d6e07fc": {
+    "source": "cr_bank_lbl",
+    "target": "cr_bank_lbl",
+    "controlName": "cr_bank_lbl"
   },
-  "dbbb6b7c6aeb47819213ed3a88e937ba": {
-    "source": "dateofbirth",
-    "target": "date_of_birth",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.dateofbirth"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|dbbb6b7c6aeb47819213ed3a88e937ba"
-      }
-    ],
-    "controlName": "date_of_birth"
-  },
-  "977483a3eebc441781692558638ea4f0": {
-    "source": "percentage",
-    "target": "ownership_percentage",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.percentage"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|977483a3eebc441781692558638ea4f0"
-      }
-    ],
-    "controlName": "ownership_percentage"
-  },
-  "3c738fdd3ca0406ea67b976bf582feb7": {
-    "source": "authref",
-    "target": "appointment_ref",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.authref"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|3c738fdd3ca0406ea67b976bf582feb7"
-      }
-    ],
-    "controlName": "appointment_ref"
-  },
-  "8778740525b3455cb4b39ae6fdca8bf0": {
-    "source": "email",
-    "target": "email_address",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.email"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|f13185c3a32b4d8eb61fcdc6f30b27f0|8778740525b3455cb4b39ae6fdca8bf0"
-      }
-    ],
-    "controlName": "email_address"
-  },
-  "owner_repre_groupb27f0": [
-    "business_dtls",
-    "fullname",
-    "id_document_type",
-    "id_document_number",
-    "dateofbirth",
-    "percentage",
-    "authref",
-    "email"
+  "ip_creditor_dtls1ade4": [
+    "creditor_info",
+    "cr_account",
+    "cr_account_lbl",
+    "cr_name",
+    "cr_name_lbl",
+    "cr_bank",
+    "cr_bank",
+    "cr_bank_lbl"
   ],
-  "77892986f3954ef08afb740e4df8c70b": {
-    "source": "location_dtls",
-    "target": "location_dtls",
-    "controlName": "location_dtls"
+  "379d90c5d9f744bb8ff2826541c0041b": {
+    "source": "payment_info",
+    "target": "payment_info",
+    "controlName": "payment_info"
   },
-  "6514b3679fe2445091c5b68be8d54b02": {
-    "source": "premises_outlet_name",
-    "target": "outlet_name",
+  "7651e6254f154beea430c33096e61e3b": {
+    "source": "currency",
+    "target": "currency",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.premises_outlet_name"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|6514b3679fe2445091c5b68be8d54b02"
-      }
-    ],
-    "controlName": "outlet_name"
-  },
-  "58a7709f0b954da3bfc1f3c2e37f126d": {
-    "source": "outlet_type",
-    "target": "outlet_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.outlet_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|58a7709f0b954da3bfc1f3c2e37f126d"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|71ceb0152cd74336baca2f5ba1a30132|7651e6254f154beea430c33096e61e3b|text"
       },
       {
         "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:outletTypeDropDown:AFVK:v1|672e3d0994614f099b6c55e6c5c62c65|properties.outlet_type_code"
+          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:RTGS:AFK:forexCurrencyDropDownDfd:AFVK:v1|5550064328cc444a9297f6c7ee1cf577|properties.currency_code"
         ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|58a7709f0b954da3bfc1f3c2e37f126d|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:outletTypeDropDown:AFVK:v1|672e3d0994614f099b6c55e6c5c62c65|properties.outlet_type_desc"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|58a7709f0b954da3bfc1f3c2e37f126d|value"
+        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:RTGS:AFK:simulatorProcessUi:AFVK:v1|71ceb0152cd74336baca2f5ba1a30132|7651e6254f154beea430c33096e61e3b|value"
       }
     ],
-    "controlName": "outlet_type"
+    "controlName": "currency"
   },
-  "cf45682ff38040b280c08e8b94bfc76b": {
-    "source": "province",
-    "target": "province",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_code"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|cf45682ff38040b280c08e8b94bfc76b|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:provinceDropDown:AFVK:v1|b6e8d879f7e143009ba2e78909d273aa|properties.province_value"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|cf45682ff38040b280c08e8b94bfc76b|value"
-      }
-    ],
-    "controlName": "province"
+  "c94085f8f71442fdb036c3ffebe99714": {
+    "source": "currency_lbl",
+    "target": "currency_lbl",
+    "controlName": "currency_lbl"
   },
-  "9c03c4b4fb904b69999e9bffc4997e51": {
-    "source": "district",
-    "target": "district",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|9c03c4b4fb904b69999e9bffc4997e51|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:districtDropDown:AFVK:v1|eaeffe2bfca145b2af54a571872267ec|properties.district"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|9c03c4b4fb904b69999e9bffc4997e51|value"
-      }
-    ],
-    "controlName": "district"
+  "641c2dd86b6348dca6a5cca638a07414": {
+    "source": "amount",
+    "target": "amount",
+    "controlName": "amount"
   },
-  "379f5ee33317486c9a076b669e8e91cf": {
-    "source": "town",
-    "target": "town",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.town"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|379f5ee33317486c9a076b669e8e91cf"
-      }
-    ],
-    "controlName": "town"
+  "b94ad2523de14d60bd0bd69542dc3248": {
+    "source": "amount_lbl",
+    "target": "amount_lbl",
+    "controlName": "amount_lbl"
   },
-  "fb9878e689fd47c3b3093551deebb86d": {
-    "source": "physical_address",
-    "target": "physical_address",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.physical_address"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|fb9878e689fd47c3b3093551deebb86d"
-      }
-    ],
-    "controlName": "physical_address"
-  },
-  "b7b7eaf13de94cccb820e95fbb7db019": {
-    "source": "longitude",
-    "target": "gps_longitude",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.longitude"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|b7b7eaf13de94cccb820e95fbb7db019"
-      }
-    ],
-    "controlName": "gps_longitude"
-  },
-  "bbf981e8e09c4c0e9229a42315c20c34": {
-    "source": "latitude",
-    "target": "gps_latitude",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.latitude"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|bbf981e8e09c4c0e9229a42315c20c34"
-      }
-    ],
-    "controlName": "gps_latitude"
-  },
-  "71ad5775c8ce45e6bdfcf12f6c78be36": {
-    "source": "business_hours",
-    "target": "operating_hours",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:agentRegistrationDfd:AFVK:v1|b289f978704340859c4f3137c33c48d4|properties.properties.contact_info.properties.business_hours"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentRegistration:AFVK:v1|233e7e1e51474aa59d5d04d2ac83c348|71ad5775c8ce45e6bdfcf12f6c78be36"
-      }
-    ],
-    "controlName": "operating_hours"
-  },
-  "location_dtls_group3c348": [
-    "location_dtls",
-    "premises_outlet_name",
-    "outlet_type",
-    "province",
-    "province",
-    "district",
-    "district",
-    "town",
-    "physical_address",
-    "longitude",
-    "latitude",
-    "business_hours"
+  "payment_dtls30132": [
+    "payment_info",
+    "currency",
+    "currency",
+    "currency_lbl",
+    "amount",
+    "amount_lbl"
   ],
-  "08caed94e13e41189737f5f340952a07": {
-    "source": "kyc_due_diligence_documents",
-    "target": "kyc_due_diligence_documents",
-    "controlName": "kyc_due_diligence_documents"
+  "97e29638991e437389e5f60b10960a69": {
+    "source": "addtional_info",
+    "target": "addtional_info",
+    "controlName": "addtional_info"
   },
-  "fc11784951454e56ad1cc8428a55c9f5": {
-    "source": "reg_certificate_upload",
-    "target": "reg_certificate_upload",
-    "controlName": "reg_certificate_upload"
+  "a1d3f56f692c496e8db05bdff3cd7394": {
+    "source": "remittance_info",
+    "target": "remittance_info",
+    "controlName": "remittance_info"
   },
-  "6fe351788eef4adf805a588c3a5d91cb": {
-    "source": "owner_id_upload",
-    "target": "owner_id_upload",
-    "controlName": "owner_id_upload"
+  "04c33fea25de469fa41f8faac113a5c2": {
+    "source": "remittance_lbl",
+    "target": "remittance_lbl",
+    "controlName": "remittance_lbl"
   },
-  "efb7bcf13a084220a9e07f1b40f07867": {
-    "source": "business_reg_upload_name",
-    "target": "business_reg_upload_name",
-    "controlName": "business_reg_upload_name"
-  },
-  "1986954112ac499ba1b4786cc8a8ec77": {
-    "source": "owner_id_upload_name",
-    "target": "owner_id_upload_name",
-    "controlName": "owner_id_upload_name"
-  },
-  "2d3de863749b41118d80ceb8520b5f28": {
-    "source": "tax_certificate_upload",
-    "target": "tax_certificate_upload",
-    "controlName": "tax_certificate_upload"
-  },
-  "cbee95eea4f648d191db2248bdb34deb": {
-    "source": "operating_licence_upload",
-    "target": "operating_licence_upload",
-    "controlName": "operating_licence_upload"
-  },
-  "3b5b3c1e38694aaf9077b9afb3129aae": {
-    "source": "tax_certificate_upload_name",
-    "target": "tax_certificate_upload_name",
-    "controlName": "tax_certificate_upload_name"
-  },
-  "765b0a3e9e644650a0178e1dc2bedb82": {
-    "source": "operating_licence_upload_name",
-    "target": "operating_licence_upload_name",
-    "controlName": "operating_licence_upload_name"
-  },
-  "093ef4c063cb4fc5baa46519ba5100f2": {
-    "source": "premises_photograph_upload",
-    "target": "premises_photograph_upload",
-    "controlName": "premises_photograph_upload"
-  },
-  "460a05b5013f400aad862f289bbdb158": {
-    "source": "settlement_evidence_upload",
-    "target": "settlement_evidence_upload",
-    "controlName": "settlement_evidence_upload"
-  },
-  "90e0a8ef51d840aabd5a62f48b5a3794": {
-    "source": "premise_photograph_upload_name",
-    "target": "premise_photograph_upload_name",
-    "controlName": "premise_photograph_upload_name"
-  },
-  "44ee3159a79b403b85fe9a2bc6f2b906": {
-    "source": "settlement_evidence_upload_name",
-    "target": "settlement_evidence_upload_name",
-    "controlName": "settlement_evidence_upload_name"
-  },
-  "01423f7e3ddb4861b1d573e6ca421e41": {
-    "source": "due_diligence_notes",
-    "target": "due_diligence_notes",
-    "controlName": "due_diligence_notes"
-  },
-  "4ab312277eb34a1687d810afa00b8146": {
-    "source": "ownership_info",
-    "target": "ownership_info",
-    "controlName": "ownership_info"
-  },
-  "diligence_groupaed96": [
-    "kyc_due_diligence_documents",
-    "reg_certificate_upload",
-    "owner_id_upload",
-    "business_reg_upload_name",
-    "owner_id_upload_name",
-    "tax_certificate_upload",
-    "operating_licence_upload",
-    "tax_certificate_upload_name",
-    "operating_licence_upload_name",
-    "premises_photograph_upload",
-    "settlement_evidence_upload",
-    "premise_photograph_upload_name",
-    "settlement_evidence_upload_name",
-    "due_diligence_notes",
-    "ownership_info"
+  "addionl_info43014": [
+    "addtional_info",
+    "remittance_info",
+    "remittance_lbl"
   ],
-  "bcc2396df81b4407aa575e5e5700daac": {
-    "source": "review_submit",
-    "target": "review_submit",
-    "controlName": "review_submit"
+  "4eac108c38eb441db340aabdde898bbf": {
+    "source": "submit_ip",
+    "target": "submit_ip",
+    "controlName": "submit_ip"
   },
-  "3f2a7d23496e4900818ab2b8409e16fa": {
-    "source": "maker_remarks__notes",
-    "target": "maker_remarks__notes",
-    "controlName": "maker_remarks__notes"
-  },
-  "66583447f22e4a09a5fb12ac7375c5c1": {
-    "source": "preview_widget",
-    "target": "preview_widget",
-    "controlName": "preview_widget"
-  },
-  "0b66aa91c2f94ee2b7bdc434033b6e6e": {
-    "source": "submit",
-    "target": "submit",
-    "controlName": "submit"
-  },
-  "submission_group5af44": [
-    "review_submit",
-    "maker_remarks__notes",
-    "preview_widget",
-    "submit"
-  ],
-  "53a0b50cc299050dfdb8ddf441d9a276": {
-    "source": "btn_cancel",
-    "target": "btn_cancel",
-    "controlName": "btn_cancel"
-  },
-  "9ee35a4b4898354eae3bd288286344e4": {
-    "source": "btn_confirm",
-    "target": "btn_confirm",
-    "controlName": "btn_confirm"
-  },
-  "grp_overall_charge_setupe472c": [
-    "btn_cancel",
-    "btn_confirm"
-  ],
-  "29998d1d1f55f8578486ac3141ab06d9": {
-    "source": "process_category",
-    "target": "col_prcs_cat",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.process_category"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|29998d1d1f55f8578486ac3141ab06d9"
-      }
-    ],
-    "controlName": "col_prcs_cat"
-  },
-  "e8545e11309046ac8a326cf00f1e1eb3": {
-    "source": "charge_code",
-    "target": "col_charge_code",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_code"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|e8545e11309046ac8a326cf00f1e1eb3"
-      }
-    ],
-    "controlName": "col_charge_code"
-  },
-  "62fd569f03f056b456046dc6f737db5c": {
-    "source": "charge_name",
-    "target": "col_charge_name",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_name"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|62fd569f03f056b456046dc6f737db5c"
-      }
-    ],
-    "controlName": "col_charge_name"
-  },
-  "819b0b6f37c04e5f0784bde479d61564": {
-    "source": "charge_type",
-    "target": "charge_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_type"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|819b0b6f37c04e5f0784bde479d61564"
-      }
-    ],
-    "controlName": "charge_type"
-  },
-  "87fb4914318b27abba1b066b6cd3865d": {
-    "source": "charge_amount",
-    "target": "charge_amount",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.charge_amount"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|87fb4914318b27abba1b066b6cd3865d"
-      }
-    ],
-    "controlName": "charge_amount"
-  },
-  "65064cf3684e024175803f3272ab9ee4": {
-    "source": "tax_flag",
-    "target": "col_tax_flag",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.tax_flag"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|65064cf3684e024175803f3272ab9ee4"
-      }
-    ],
-    "controlName": "col_tax_flag"
-  },
-  "8b8a8dcb46a5c53a2259cddb0c205024": {
-    "source": "tax_percentage",
-    "target": "tax_percentage",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:VPP:AFGK:POB:AFK:chargeSetup:AFVK:v1|243a7d7f747e8f69612b4f193bb29cac|properties.tax_percentage"
-        ],
-        "targetKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:VPP:AFGK:POB:AFK:agentAddChargeSetUp:AFVK:v1|43ddf735a1703805bd2960a2113b1dfd|8b8a8dcb46a5c53a2259cddb0c205024"
-      }
-    ],
-    "controlName": "tax_percentage"
-  },
-  "tbl_charge_listb1dfd": [
-    "process_category",
-    "charge_code",
-    "charge_name",
-    "charge_type",
-    "charge_amount",
-    "tax_flag",
-    "tax_percentage"
+  "button_grp7b9b7": [
+    "submit_ip"
   ]
 }

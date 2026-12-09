@@ -3,16 +3,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ct005-pob-df-generator
-  namespace: ct005-pob-df-v1
+  name: ct005-rtgs-df-generator
+  namespace: ct005-rtgs-df-v1
   labels:
-    app: ct005-pob-df-generator
+    app: ct005-rtgs-df-generator
 spec:
   replicas: 1
   revisionHistoryLimit: 2
   selector:
     matchLabels:
-      app: ct005-pob-df-generator
+      app: ct005-rtgs-df-generator
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -21,11 +21,11 @@ spec:
   template:
     metadata:
       labels:
-        app: ct005-pob-df-generator
+        app: ct005-rtgs-df-generator
     spec:
       containers:
-      - name: ct005-pob-df-generator-backend-container
-        image: 192.168.2.164:5000/ct005-pob-df-v1:docker_tag
+      - name: ct005-rtgs-df-generator-backend-container
+        image: 192.168.2.164:5000/ct005-rtgs-df-v1:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
@@ -56,7 +56,7 @@ spec:
           - name: PO_PORT
             value: "3003"
           - name: DATABASE_URL
-            value: "postgresql://postgres:Torus@123@192.168.2.192:30032/torus9x?schema=ct005_vpp"
+            value: "postgresql://postgres:Torus@123@192.168.2.192:30032/torus9x?schema=ct005_vgph"
           - name: APP_PORT
             value: "3000"
           - name: AES_KEY
@@ -68,17 +68,17 @@ spec:
           - name: API_URL
             value: ""
           - name: BE_URL
-            value: "https://tgaprod1910.toruslowcode.com/ct005/vpp/pob/v1/api"
+            value: "https://tgaprod1910.toruslowcode.com/ct005/gss/rtgs/v1/api"
           - name: MONGODB_URL
             value: "mongodb://admin:Torus%40123@192.168.2.192:32017/Torus9x?authSource=admin&directConnection=true"
           - name: MONGODB_NAME
             value: "Torus9x"
           - name: OUTBOUND_HOST_ALLOWLIST
-            value: "tgaprod1910.toruslowcode.com,tdpfsdev.toruslowcode.com,vgphdev.toruslowcode.com"
+            value: "tgaprod1910.toruslowcode.com,tdpfsdev.toruslowcode.com,vgphdev.toruslowcode.com,dev3wp.tvlgss.com"
           - name: APPGROUPCODE
-            value: "VPP"
+            value: "GSS"
           - name: APPCODE
-            value: "POB"
+            value: "RTGS"
           - name: TENANT
             value: "CT005"
           - name: CLIENTCODE
@@ -92,9 +92,9 @@ spec:
           - name: MY_CRON
             value: "*/50 * * * * *"
           - name: TIMEZONE
-            value: "UTC"
+            value: "Asia/Kolkata"
           - name: DATEFORMAT
-            value: "YYYY-MM-DD HH:mm:ss"
+            value: "YYYY-MM-DD hh:mm:ss a"
           - name: TOURS_APP_API_BASE_URL
             value: "https://tgadev.toruslowcode.com/tt001/Torus20261/Torus202601/v1/api/"
           - name: PG_URL
@@ -134,13 +134,13 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: ct005-pob-df-generator
-  namespace: ct005-pob-df-v1
+  name: ct005-rtgs-df-generator
+  namespace: ct005-rtgs-df-v1
   labels:
-    app: ct005-pob-df-generator
+    app: ct005-rtgs-df-generator
 spec:
   selector:
-    app: ct005-pob-df-generator
+    app: ct005-rtgs-df-generator
   ports:
     - name: http
       protocol: TCP

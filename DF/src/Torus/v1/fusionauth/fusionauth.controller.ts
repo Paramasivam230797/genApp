@@ -1,0 +1,40 @@
+import { Body, Controller, Get, Post, Req } from '@nestjs/common';
+import { FusionAuthService } from './fusionauth.service';
+import { Public } from 'src/public.decorator';
+import { SendOtpDto, VerifyOtpDto } from './fusionauth.dto';
+
+@Controller('fusionauth')
+@Public()
+export class FusionAuthController {
+  constructor(private readonly fusionAuthService: FusionAuthService) {}
+
+  @Post('otp/send')
+  sendOtp(@Body() dto: SendOtpDto) {
+    return this.fusionAuthService.sendOtp(dto.phone_number);
+  }
+
+  @Post('otp/verify')
+  verifyOtp(@Body() dto: VerifyOtpDto) {
+    return this.fusionAuthService.verifyOtp(
+      dto.phone_number,
+      dto.otp,
+      dto.access_profile,
+    );
+  }
+
+  @Post('user/update')
+  createOrUpdateUser(@Body() payload: any) {
+    const { token, ...restElements } = payload;
+    return this.fusionAuthService.createOrUpdateUser(restElements, token);
+  }
+
+  @Post('savepin')
+  saveTPIN(@Body() body: any) {
+    return this.fusionAuthService.saveTPIN(body.pin, body.token);
+  }
+
+  @Post('verifypin')
+  verifyTPIN(@Body() body: any) {
+    return this.fusionAuthService.verifyTPIN(body.pin, body.token);
+  }
+}
