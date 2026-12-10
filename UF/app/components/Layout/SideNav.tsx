@@ -78,7 +78,9 @@ const SideNav = ({
   navBarItemsOrder: navBarItemsOrderProp,
   logo,
   appLogo,
-  appName
+  appName,
+  selectedAccessProfileForWallet,
+  setSelectedAccessProfileForWallet
 }: {
   navData: MenuStructure
   mode?: 'fluid' | 'closed' | 'detached'
@@ -98,6 +100,8 @@ const SideNav = ({
   logo?: string
   appLogo?: string
   appName: string
+  selectedAccessProfileForWallet?: string[]
+  setSelectedAccessProfileForWallet?: React.Dispatch<React.SetStateAction<string[]>>
 }) => {
   const router = useRouter()
   const tp_ps = getCookie('tp_ps')
@@ -112,7 +116,7 @@ const SideNav = ({
   const handleLogout = useCallback(() => {
     logout(token)
   }, [token])
-  const oprTemplate ="standard"
+  const oprTemplate : "standard"| "wallet" ="standard"
   // Always work with the 24 grid version of the saved order
   const navBarItemsOrder = useMemo(
     () => normalizeNavBarItems(navBarItemsOrderProp),
@@ -527,6 +531,8 @@ const SideNav = ({
             fullView={fullView && !isCompact}
             popupPlacement='bottom-start'
             className='flex-col justify-start content-start gap-2 pb-2 px-[unset] 2xl:px-4 [&>*]:h-auto [&>*]:flex-none'
+            selectedAccessProfileForWallet={selectedAccessProfileForWallet}
+            setSelectedAccessProfileForWallet={setSelectedAccessProfileForWallet}
         /> :
         <OPRTopNavSelector
           selectedAccessProfile={selectedAccessProfile}
@@ -552,6 +558,7 @@ const SideNav = ({
           fullView={fullView}
           userDetails={userDetails}
           selectedAccessProfile={selectedAccessProfile}
+          oprTemplate={oprTemplate}
         />
       ) : (
         <PartialViewAvatar
@@ -560,6 +567,7 @@ const SideNav = ({
           user={user}
           fullView={fullView}
           userDetails={userDetails}
+          oprTemplate={oprTemplate}
         />
       )}
     </div>
@@ -657,7 +665,8 @@ const FullViewAvatar = ({
   brandColor,
   fullView,
   userDetails,
-  selectedAccessProfile
+  selectedAccessProfile,
+  oprTemplate
 }: {
   fullView: boolean
   logout: () => void
@@ -665,6 +674,7 @@ const FullViewAvatar = ({
   brandColor: string
   userDetails: any
   selectedAccessProfile: string
+  oprTemplate: "standard" | "wallet"
 }) => {
   const router = useRouter()
   const [isPopoverOpen, setIsPopoverOpen] = useState(false)
@@ -799,7 +809,7 @@ const FullViewAvatar = ({
             <hr className={twMerge('mt-1 w-full border', borderColor)} />
 
             <div className='flex flex-col gap-2 pt-2'>
-              {pathname !== '/select-context' && (
+              {pathname !== '/select-context' && oprTemplate !== "wallet" && (
                 <div
                   onClick={() => router.push('/select-context')}
                   className='flex cursor-pointer items-center gap-2'
@@ -856,13 +866,15 @@ const PartialViewAvatar = ({
   user,
   brandColor,
   fullView,
-  userDetails
+  userDetails,
+  oprTemplate
 }: {
   fullView: boolean
   logout: () => void
   user: string
   brandColor: string
   userDetails: any
+  oprTemplate: "standard" | "wallet"
 }) => {
   const router = useRouter()
   const tp_ps = getCookie('tp_ps')
@@ -990,7 +1002,7 @@ const PartialViewAvatar = ({
             <hr className={twMerge('mt-1 w-full border', borderColor)} />
 
             <div className='flex flex-col gap-2 pt-2'>
-              {pathname !== '/select-context' && (
+              {pathname !== '/select-context' && oprTemplate !== "wallet" && (
                 <div
                   onClick={() => router.push('/select-context')}
                   className='flex cursor-pointer items-center gap-2'

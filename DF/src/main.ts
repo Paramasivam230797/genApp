@@ -140,7 +140,7 @@ async function bootstrap() {
   const config = new DocumentBuilder()
     .setTitle('Nest API')
     .setDescription('The Nestjs API documentation')
-    .setVersion('0.13')
+    .setVersion('0.14')
     .addTag('ERD API')
     .addTag('Torus API')
     .addTag('Scheduler API')
@@ -148,7 +148,7 @@ async function bootstrap() {
     { type: 'http', scheme: 'bearer', bearerFormat: 'JWT' }, 
     'JWT-auth',
     )
-    .addServer('http://192.168.2.94:3010','Production Server')
+    .addServer('http://192.168.2.94:3010/ct001/tgw01/tgw002/v14/api','Production Server')
     .build();
   const document = SwaggerModule.createDocument(app, config);
   const appService = app.get(AppService);

@@ -13,7 +13,7 @@ try {
 }
 
 const nextConfig = {
-  basePath: '/ct001/tgw01/tgw002/v13',
+  basePath: '/ct001/tgw01/tgw002/v14',
   reactStrictMode: false,
   output: 'standalone',  // Add this line to enable standalone builds,
   eslint: {

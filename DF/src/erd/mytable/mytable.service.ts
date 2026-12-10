@@ -11,7 +11,7 @@ import { parsePrismaCreateError } from 'src/prisma-error-handler';
 import { mytableEntity } from './entity/mytable.entity';
 import { CustomException, ForbiddenException, toHttpStatus } from 'src/customException';
 import { JwtServices } from 'src/jwt.services';
-import { UfService } from 'src/Torus/v13/uf/uf.service';
+import { UfService } from 'src/Torus/v14/uf/uf.service';
 import { LockRecordDto } from 'src/dto';
 import axios from 'axios';
 import { OptimisticLockService } from 'src/optimistic-lock.service';

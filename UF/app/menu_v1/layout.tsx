@@ -14,7 +14,7 @@ import { getServerPublicEnv } from '@/app/components/public-env';
 
 export const metadata: Metadata = {
   title: 'TGW2 | Menu',
-  description: 'Screen generated from Torus metadata key: CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1'
+  description: 'Screen generated from Torus metadata key: CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1'
 }
 
 export default async function RootLayout({

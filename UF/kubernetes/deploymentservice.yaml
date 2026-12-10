@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: ct001-tgw002-uf-generator
-  namespace: ct001-tgw002-uf-v13
+  namespace: ct001-tgw002-uf-v14
   labels:
     app: ct001-tgw002-uf-generator
 spec:
@@ -23,14 +23,14 @@ spec:
     spec:
       containers:
       - name: ct001-tgw002-uf-generator-frontend-container
-        image: 192.168.2.34:5000/ct001-tgw002-uf-v13:docker_tag
+        image: 192.168.2.34:5000/ct001-tgw002-uf-v14:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
           containerPort: 3000
         env:
           - name: NEXT_PUBLIC_API_BASE_URL
-            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v13/api"
+            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v14/api"
           - name: NEXT_PUBLIC_TENANT_CODE
             value: "CT001"
           - name: NEXT_PUBLIC_APPGROUPCODE
@@ -38,7 +38,7 @@ spec:
           - name: NEXT_PUBLIC_APPCODE
             value: "TGW002"
           - name: NEXT_PUBLIC_TORUS_API_URL
-            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v13/api/"
+            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v14/api/"
           - name: REDIS_HOST
             value: "192.168.2.27"
           - name: REDIS_PORT
@@ -52,13 +52,13 @@ spec:
           - name: NEXT_PUBLIC_FTP_OUTPUT_HOST
             value: "https://tfstests3.toruslowcode.com"
           - name: NEXT_PUBLIC_BASE_PATH
-            value: "/ct001/tgw01/tgw002/v13"
+            value: "/ct001/tgw01/tgw002/v14"
           - name: NEXT_PUBLIC_DFS_BUCKETNAME
             value: "torus9x-mobile-app-test"
           - name: NEXT_PUBLIC_DFS_PATH
-            value: "ct001/tgw01/tgw002/v13"
+            value: "ct001/tgw01/tgw002/v14"
           - name: AUTH_SECRET
-            value: "LmBSDIkIhfsmlXSW2EmbogbW/mFqugEBH5ZQkd/YOmGB"
+            value: "0K/122pJ2/68YmjWZtdg7ucnIYKtGyUbZEOV1tUJG0cI"
           - name: NEXT_PUBLIC_APP_URL
             value: "http://192.168.2.94:3010"
           - name: INTERNAL_SERVICE_KEY
@@ -68,7 +68,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: ct001-tgw002-uf-generator
-  namespace: ct001-tgw002-uf-v13
+  namespace: ct001-tgw002-uf-v14
   labels:
     app: ct001-tgw002-uf-generator
 spec:

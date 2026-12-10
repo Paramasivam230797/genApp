@@ -29,14 +29,12 @@ export class FusionAuthController {
   }
 
   @Post('savepin')
-  saveTPIN(@Body() body: any, @Req() req: any) {
-    const token = req.headers.authorization?.split(' ')?.[1];
-    return this.fusionAuthService.saveTPIN(body.pin, token);
+  saveTPIN(@Body() body: any) {
+    return this.fusionAuthService.saveTPIN(body.pin, body.token);
   }
 
   @Post('verifypin')
-  verifyTPIN(@Body() body: any, @Req() req: any) {
-    const token = req.headers.authorization?.split(' ')?.[1];
-    return this.fusionAuthService.verifyTPIN(body.pin, token);
+  verifyTPIN(@Body() body: any) {
+    return this.fusionAuthService.verifyTPIN(body.pin, body.token);
   }
 }

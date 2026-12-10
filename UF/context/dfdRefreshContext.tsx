@@ -131,19 +131,16 @@ export function useHandleDfdRefresh(){
     const { token } = useGlobal();
 
     return (nodename:any,page:any=1,count:any=10,dpdEncryption:any) => {
-            if("newtimeline6db17"==nodename){
+            if("advancesearchf7214"==nodename){
                 dfdRefreshContext("CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1",setdfd_mytable_dfd_v1Props,page,count,dpdEncryption,toast,token);
             }
-            if("name4a3e9"==nodename){
+            if("namea6f0e"==nodename){
                 dfdRefreshContext("CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1",setdfd_mytable_dfd_v1Props,page,count,dpdEncryption,toast,token);
             }
-            if("code2e798"==nodename){
+            if("code43d92"==nodename){
                 dfdRefreshContext("CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1",setdfd_mytable_dfd_v1Props,page,count,dpdEncryption,toast,token);
             }
-            if("dateb3b1f"==nodename){
-                dfdRefreshContext("CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1",setdfd_mytable_dfd_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("timeline975b0"==nodename){
+            if("date6e124"==nodename){
                 dfdRefreshContext("CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1",setdfd_mytable_dfd_v1Props,page,count,dpdEncryption,toast,token);
             }
     };

@@ -17,7 +17,7 @@ import { logout } from "@/app/components/utils";
 import { getPublicEnv } from "@/app/components/public-env";
 
 const Groupgroup = dynamic(() => import("./Groupgroup/Groupgroup"), { ssr: false });
-const Groupsecondgroup = dynamic(() => import("./Groupsecondgroup/Groupsecondgroup"), { ssr: false });
+const Groupmytable = dynamic(() => import("./Groupmytable/Groupmytable"), { ssr: false });
 
 export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
   const { isDark, isHighContrast, bgStyle, textStyle } : { isDark: boolean; isHighContrast: boolean; bgStyle: string; textStyle: string } = useTheme();
@@ -38,17 +38,11 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
   const [checkToAdd, setCheckToAdd] = useState<Record<string, any>>({});
   const allRuleData:any={
   "group": {
-    "newtimeline": {
-      "show": false
-    },
-    "name": {
-      "show": false
-    },
-    "save": {
+    "advancesearch": {
       "show": false
     }
   },
-  "table": {
+  "mytable": {
     "name": {
       "show": false
     },
@@ -56,11 +50,6 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
       "show": false
     },
     "date": {
-      "show": false
-    }
-  },
-  "secondgroup": {
-    "timeline": {
       "show": false
     }
   }
@@ -76,14 +65,12 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
   const [tableData, setTableData] = useState<any[]>([]);  
   const {accessProfile, setAccessProfile} = useContext(TotalContext) as TotalContextProps;
   const { eventEmitterData,setEventEmitterData}= useContext(TotalContext) as TotalContextProps;
-  const {processingtimeline_v1, setprocessingtimeline_v1} = useContext(TotalContext) as TotalContextProps;
-  const {processingtimeline_v1Props, setprocessingtimeline_v1Props} = useContext(TotalContext) as TotalContextProps;
+  const {advancesearch_v1, setadvancesearch_v1} = useContext(TotalContext) as TotalContextProps;
+  const {advancesearch_v1Props, setadvancesearch_v1Props} = useContext(TotalContext) as TotalContextProps;
   const [checkgroup,setCheckgroup,]=useState<boolean>(false);
-  const [checktable,setChecktable,]=useState<boolean>(false);
-  const [checksecondgroup,setChecksecondgroup,]=useState<boolean>(false);
-  const {group793ca, setgroup793ca} = useContext(TotalContext) as TotalContextProps;
-  const {table5c0fd, settable5c0fd} = useContext(TotalContext) as TotalContextProps;
-  const {secondgroupf9177, setsecondgroupf9177} = useContext(TotalContext) as TotalContextProps;
+  const [checkmytable,setCheckmytable,]=useState<boolean>(false);
+  const {groupb437a, setgroupb437a} = useContext(TotalContext) as TotalContextProps;
+  const {mytable51905, setmytable51905} = useContext(TotalContext) as TotalContextProps;
   const {dfd_mytable_dfd_v1Props, setdfd_mytable_dfd_v1Props} = useContext(TotalContext) as TotalContextProps;
   const [controlData, setControlData] = useState<any>({});
   const [groupData, setGroupData] = useState<any>({});
@@ -114,11 +101,11 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
           mytable_dfd_v1Body["dpdKey"] = encryptionDpd;
           mytable_dfd_v1Body["method"] = encryptionMethod;
         }
-        if(processingtimeline_v1Props.length > 0){
-          for(let i=0;i< processingtimeline_v1Props.length;i++){
-            if(processingtimeline_v1Props[i].DFDkey == "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1"){
-              // delete processingtimeline_v1Props[i].DFDkey;
-              let temp=structuredClone(processingtimeline_v1Props[i])
+        if(advancesearch_v1Props.length > 0){
+          for(let i=0;i< advancesearch_v1Props.length;i++){
+            if(advancesearch_v1Props[i].DFDkey == "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1"){
+              // delete advancesearch_v1Props[i].DFDkey;
+              let temp=structuredClone(advancesearch_v1Props[i])
               delete temp?.DFDkey
               filterData.push(temp)
             }           
@@ -214,7 +201,7 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
   const handleArtfactRule=async(rule:any,data:any={},allRuleData:any)=>{
     const { getAftfactLevelRule } = await import("../utils/evaluateDecisionTable");
     let result :any =await getAftfactLevelRule(rule,data,allRuleData)
-    setprocessingtimeline_v1({...result,_artfactPFRule_:rule})
+    setadvancesearch_v1({...result,_artfactPFRule_:rule})
   }
 
   async function securityCheck(): Promise<void> {
@@ -223,9 +210,9 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
       ? {
           dpdKey: encryptionDpd,
           method: encryptionMethod,
-          key: "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+          key: "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1"
         }
-      : { key: "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1" }
+      : { key: "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1" }
     const encryptionFlagPageData: EncryptionFlagPageData = {
       flag: encryptionFlagPage,
       dpd: encryptionDpd,
@@ -239,7 +226,7 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
     // on the first rejection otherwise).
     const [data, myAccountRes]: [any, any] = await Promise.all([
       fetchBatchData(
-        'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1',
+        'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1',
         [user],
         'pageMenuV1',
         token,
@@ -268,7 +255,7 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
     }
     if (token) {
       const basePath = getPublicEnv('NEXT_PUBLIC_BASE_PATH');
-      const res = await fetch(`${basePath}/next-api/auth/introspect?key=CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1`)
+      const res = await fetch(`${basePath}/next-api/auth/introspect?key=CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1`)
       if (!res.ok) {
         logout(token)
         return
@@ -288,13 +275,9 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
             {
               setCheckgroup(true)
             }
-            if(nodes?.groupName == 'table' && (nodes?.security== 'AA' || nodes?.security == 'ATO' || nodes?.security == 'RA'))
+            if(nodes?.groupName == 'mytable' && (nodes?.security== 'AA' || nodes?.security == 'ATO' || nodes?.security == 'RA'))
             {
-              setChecktable(true)
-            }
-            if(nodes?.groupName == 'secondgroup' && (nodes?.security== 'AA' || nodes?.security == 'ATO' || nodes?.security == 'RA'))
-            {
-              setChecksecondgroup(true)
+              setCheckmytable(true)
             }
           })
           }
@@ -309,12 +292,10 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
         //Code Execution
         if (code !="" ) {
           let codeStates: Record<string, any> = {}
-          codeStates['group'] = group793ca;
-          codeStates['setgroup'] = setgroup793ca;
-          codeStates['table'] = table5c0fd;
-          codeStates['settable'] = settable5c0fd;
-          codeStates['secondgroup'] = secondgroupf9177;
-          codeStates['setsecondgroup'] = setsecondgroupf9177;
+          codeStates['group'] = groupb437a;
+          codeStates['setgroup'] = setgroupb437a;
+          codeStates['mytable'] = mytable51905;
+          codeStates['setmytable'] = setmytable51905;
           const { codeExecution } = await import("../utils/codeExecution");
           codeExecution(code,codeStates);
         }   
@@ -340,17 +321,17 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
     }))
     securityCheck().finally(() => onReady?.());
     handleOnload();
-    setprocessingtimeline_v1((pre:any)=>({...pre,...allRuleData||{}}))
+    setadvancesearch_v1((pre:any)=>({...pre,...allRuleData||{}}))
   }, [])
 
   useEffect(()=>{
-    if(processingtimeline_v1?._artfactPFRule_)
+    if(advancesearch_v1?._artfactPFRule_)
     {
       let data:any ={
         ...decodedTokenObj,
         session:decodedTokenObj,
       }
-      handleArtfactRule(processingtimeline_v1?._artfactPFRule_,data,allRuleData)
+      handleArtfactRule(advancesearch_v1?._artfactPFRule_,data,allRuleData)
     }
   },[])
 
@@ -358,7 +339,7 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
   useEffect(() => {
     const handleClickOutside = (event:any) => {
       if (parentRef.current && !parentRef.current.contains(event.target)) {
-        setprocessingtimeline_v1((pre:any)=>({...pre,_selectedGroup_:""}))
+        setadvancesearch_v1((pre:any)=>({...pre,_selectedGroup_:""}))
       }
     };
       document.addEventListener("mousedown", handleClickOutside);
@@ -432,7 +413,7 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
           controlData={controlData} 
           groupData={groupData}        />}
         
-        {checksecondgroup && initialLoad &&<Groupsecondgroup
+        {checkmytable && initialLoad &&<Groupmytable
           lockedData={lockedData} 
           setLockedData={setLockedData} 
           primaryTableData={primaryTableData}

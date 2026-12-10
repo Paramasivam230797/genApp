@@ -10,64 +10,36 @@ export interface TotalContextProps {
   setCurrentToken: React.Dispatch<React.SetStateAction<any>>
   matchedAccessProfileData: any;
   setMatchedAccessProfileData: React.Dispatch<React.SetStateAction<any>>
-  group793ca: any 
-  setgroup793ca: React.Dispatch<React.SetStateAction<any>>
-  group793caProps: any 
-  setgroup793caProps: React.Dispatch<React.SetStateAction<any>>
-  table5c0fd: any 
-  settable5c0fd: React.Dispatch<React.SetStateAction<any>>
-  table5c0fdProps: any 
-  settable5c0fdProps: React.Dispatch<React.SetStateAction<any>>
-  secondgroupf9177: any 
-  setsecondgroupf9177: React.Dispatch<React.SetStateAction<any>>
-  secondgroupf9177Props: any 
-  setsecondgroupf9177Props: React.Dispatch<React.SetStateAction<any>>
-  groupe1869: any 
-  setgroupe1869: React.Dispatch<React.SetStateAction<any>>
-  groupe1869Props: any 
-  setgroupe1869Props: React.Dispatch<React.SetStateAction<any>>
-  newtimeline6db17: any,
-  setnewtimeline6db17:React.Dispatch<React.SetStateAction<any>>
-  newtimeline6db17Props: any 
-  setnewtimeline6db17Props: React.Dispatch<React.SetStateAction<any>>
-  nameedd7d: any,
-  setnameedd7d:React.Dispatch<React.SetStateAction<any>>
-  nameedd7dProps: any 
-  setnameedd7dProps: React.Dispatch<React.SetStateAction<any>>
-  saved0ff5: any,
-  setsaved0ff5:React.Dispatch<React.SetStateAction<any>>
-  saved0ff5Props: any 
-  setsaved0ff5Props: React.Dispatch<React.SetStateAction<any>>
-  name4a3e9: any,
-  setname4a3e9:React.Dispatch<React.SetStateAction<any>>
-  name4a3e9Props: any 
-  setname4a3e9Props: React.Dispatch<React.SetStateAction<any>>
-  code2e798: any,
-  setcode2e798:React.Dispatch<React.SetStateAction<any>>
-  code2e798Props: any 
-  setcode2e798Props: React.Dispatch<React.SetStateAction<any>>
-  dateb3b1f: any,
-  setdateb3b1f:React.Dispatch<React.SetStateAction<any>>
-  dateb3b1fProps: any 
-  setdateb3b1fProps: React.Dispatch<React.SetStateAction<any>>
-  timeline975b0: any,
-  settimeline975b0:React.Dispatch<React.SetStateAction<any>>
-  timeline975b0Props: any 
-  settimeline975b0Props: React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput6215c: any,
-  setmobilenumberinput6215c:React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput6215cProps: any 
-  setmobilenumberinput6215cProps: React.Dispatch<React.SetStateAction<any>>
+  groupb437a: any 
+  setgroupb437a: React.Dispatch<React.SetStateAction<any>>
+  groupb437aProps: any 
+  setgroupb437aProps: React.Dispatch<React.SetStateAction<any>>
+  mytable51905: any 
+  setmytable51905: React.Dispatch<React.SetStateAction<any>>
+  mytable51905Props: any 
+  setmytable51905Props: React.Dispatch<React.SetStateAction<any>>
+  advancesearchf7214: any,
+  setadvancesearchf7214:React.Dispatch<React.SetStateAction<any>>
+  advancesearchf7214Props: any 
+  setadvancesearchf7214Props: React.Dispatch<React.SetStateAction<any>>
+  namea6f0e: any,
+  setnamea6f0e:React.Dispatch<React.SetStateAction<any>>
+  namea6f0eProps: any 
+  setnamea6f0eProps: React.Dispatch<React.SetStateAction<any>>
+  code43d92: any,
+  setcode43d92:React.Dispatch<React.SetStateAction<any>>
+  code43d92Props: any 
+  setcode43d92Props: React.Dispatch<React.SetStateAction<any>>
+  date6e124: any,
+  setdate6e124:React.Dispatch<React.SetStateAction<any>>
+  date6e124Props: any 
+  setdate6e124Props: React.Dispatch<React.SetStateAction<any>>
 
 ////// screen states 
-  processingtimeline_v1: any 
-  setprocessingtimeline_v1: React.Dispatch<React.SetStateAction<any>>
-  processingtimeline_v1Props: any 
-  setprocessingtimeline_v1Props: React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput_v1: any 
-  setmobilenumberinput_v1: React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput_v1Props: any 
-  setmobilenumberinput_v1Props: React.Dispatch<React.SetStateAction<any>>
+  advancesearch_v1: any 
+  setadvancesearch_v1: React.Dispatch<React.SetStateAction<any>>
+  advancesearch_v1Props: any 
+  setadvancesearch_v1Props: React.Dispatch<React.SetStateAction<any>>
 
 ///////// dfd
   dfd_mytable_dfd_v1Props: any 
@@ -117,8 +89,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     const [matchedAccessProfileData, setMatchedAccessProfileData] = React.useState<any>({})
     const pathname = usePathname()
       //////////
-        const [group793ca, setgroup793ca ] = React.useState<any>({}) 
-    const [group793caProps, setgroup793caProps ] = React.useState<any>({
+        const [groupb437a, setgroupb437a ] = React.useState<any>({}) 
+    const [groupb437aProps, setgroupb437aProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -128,15 +100,12 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
-            "id",
             "name",
-            "save",
       ]
       }) 
     
-    const [table5c0fd, settable5c0fd ] = React.useState<any>([]) 
-    const [table5c0fdProps, settable5c0fdProps ] = React.useState<any>({
+    const [mytable51905, setmytable51905 ] = React.useState<any>([]) 
+    const [mytable51905Props, setmytable51905Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -147,35 +116,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       refresh:false,
       filterInitalLoad: false,
       }) 
-        const [secondgroupf9177, setsecondgroupf9177 ] = React.useState<any>({}) 
-    const [secondgroupf9177Props, setsecondgroupf9177Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "id",
-      ]
-      }) 
-        const [groupe1869, setgroupe1869 ] = React.useState<any>({}) 
-    const [groupe1869Props, setgroupe1869Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "mobilenumberinput",
-      ]
-      }) 
-   const [newtimeline6db17,setnewtimeline6db17] = React.useState<any>({
+   const [advancesearchf7214,setadvancesearchf7214] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -185,8 +126,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [newtimeline6db17Props,setnewtimeline6db17Props] = React.useState<any>({}) 
-   const [nameedd7d,setnameedd7d] = React.useState<any>({
+   const [advancesearchf7214Props,setadvancesearchf7214Props] = React.useState<any>({}) 
+   const [namea6f0e,setnamea6f0e] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -196,8 +137,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [nameedd7dProps,setnameedd7dProps] = React.useState<any>({}) 
-   const [saved0ff5,setsaved0ff5] = React.useState<any>({
+   const [namea6f0eProps,setnamea6f0eProps] = React.useState<any>({}) 
+   const [code43d92,setcode43d92] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -207,8 +148,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [saved0ff5Props,setsaved0ff5Props] = React.useState<any>({}) 
-   const [name4a3e9,setname4a3e9] = React.useState<any>({
+   const [code43d92Props,setcode43d92Props] = React.useState<any>({}) 
+   const [date6e124,setdate6e124] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -218,68 +159,18 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [name4a3e9Props,setname4a3e9Props] = React.useState<any>({}) 
-   const [code2e798,setcode2e798] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [code2e798Props,setcode2e798Props] = React.useState<any>({}) 
-   const [dateb3b1f,setdateb3b1f] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [dateb3b1fProps,setdateb3b1fProps] = React.useState<any>({}) 
-   const [timeline975b0,settimeline975b0] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [timeline975b0Props,settimeline975b0Props] = React.useState<any>({}) 
-   const [mobilenumberinput6215c,setmobilenumberinput6215c] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [mobilenumberinput6215cProps,setmobilenumberinput6215cProps] = React.useState<any>({}) 
+   const [date6e124Props,setdate6e124Props] = React.useState<any>({}) 
     ///////////
-    const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       processingtimelinenewtimeline6db17:false,
-       textinputnameedd7d:false,
-       buttonsaved0ff5:false,
-       columnname4a3e9:false,
-       columncode2e798:false,
-       columndateb3b1f:false,
-       timelinetimeline975b0:false,
-       mobilenumberinputmobilenumberinput6215c:false,
-       groupgroup793ca:false,
-       tabletable5c0fd:false,
-       groupsecondgroupf9177:false,
-       groupgroupe1869:false,
+    const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       advancesearchadvancesearchf7214:false,
+       columnnamea6f0e:false,
+       columncode43d92:false,
+       columndate6e124:false,
+       groupgroupb437a:false,
+       tablemytable51905:false,
       })
 
   ////// screen states 
-  const [processingtimeline_v1,setprocessingtimeline_v1] = React.useState<any>({
+  const [advancesearch_v1,setadvancesearch_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -287,16 +178,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [processingtimeline_v1Props,setprocessingtimeline_v1Props] = React.useState<any>({})
-  const [mobilenumberinput_v1,setmobilenumberinput_v1] = React.useState<any>({
-    _selectedGroup_:"",
-    _selectionColor_:"!bg-blue-200",
-    __data:[],
-    __index:0,
-    __currentIndex:0,
-    __editIndex:0
-    })
-  const [mobilenumberinput_v1Props,setmobilenumberinput_v1Props] = React.useState<any>({})
+  const [advancesearch_v1Props,setadvancesearch_v1Props] = React.useState<any>({})
 
 ///////// dfd
   const [dfd_mytable_dfd_v1Props,setdfd_mytable_dfd_v1Props] = React.useState<any>([])
@@ -328,7 +210,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       init:0
     })
     setValidate({})
-    setnewtimeline6db17(
+    setadvancesearchf7214(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -337,7 +219,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setnameedd7d(
+    setnamea6f0e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -346,7 +228,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsaved0ff5(
+    setcode43d92(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -355,43 +237,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setname4a3e9(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setcode2e798(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setdateb3b1f(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    settimeline975b0(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
-    setmobilenumberinput6215c(
+    setdate6e124(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -401,8 +247,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             trigger: false
                           }) 
 
-        setgroup793ca({}) 
-    setgroup793caProps({
+        setgroupb437a({}) 
+    setgroupb437aProps({
       validation:false,
       required:false,
       refetch:false,
@@ -412,15 +258,12 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
-            "id",
             "name",
-            "save",
       ]
       }) 
     
-    settable5c0fd([]) 
-    settable5c0fdProps({
+    setmytable51905([]) 
+    setmytable51905Props({
       validation:false,
       required:false,
       refetch:false,
@@ -431,34 +274,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       primaryColunm: '',
       refresh:false,
       filterInitalLoad: false,
-      }) 
-        setsecondgroupf9177({}) 
-    setsecondgroupf9177Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "id",
-      ]
-      }) 
-        setgroupe1869({}) 
-    setgroupe1869Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "mobilenumberinput",
-      ]
       }) 
   }
   useEffect(() => {
@@ -476,63 +291,35 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setCurrentToken,
         matchedAccessProfileData,
         setMatchedAccessProfileData,
-        group793ca, 
-        setgroup793ca,
-        group793caProps, 
-        setgroup793caProps,
-        table5c0fd, 
-        settable5c0fd,
-        table5c0fdProps, 
-        settable5c0fdProps,
-        secondgroupf9177, 
-        setsecondgroupf9177,
-        secondgroupf9177Props, 
-        setsecondgroupf9177Props,
-        groupe1869, 
-        setgroupe1869,
-        groupe1869Props, 
-        setgroupe1869Props,
-        newtimeline6db17,
-        setnewtimeline6db17, 
-        newtimeline6db17Props,
-        setnewtimeline6db17Props,
-        nameedd7d,
-        setnameedd7d, 
-        nameedd7dProps,
-        setnameedd7dProps,
-        saved0ff5,
-        setsaved0ff5, 
-        saved0ff5Props,
-        setsaved0ff5Props,
-        name4a3e9,
-        setname4a3e9, 
-        name4a3e9Props,
-        setname4a3e9Props,
-        code2e798,
-        setcode2e798, 
-        code2e798Props,
-        setcode2e798Props,
-        dateb3b1f,
-        setdateb3b1f, 
-        dateb3b1fProps,
-        setdateb3b1fProps,
-        timeline975b0,
-        settimeline975b0, 
-        timeline975b0Props,
-        settimeline975b0Props,
-        mobilenumberinput6215c,
-        setmobilenumberinput6215c, 
-        mobilenumberinput6215cProps,
-        setmobilenumberinput6215cProps,
+        groupb437a, 
+        setgroupb437a,
+        groupb437aProps, 
+        setgroupb437aProps,
+        mytable51905, 
+        setmytable51905,
+        mytable51905Props, 
+        setmytable51905Props,
+        advancesearchf7214,
+        setadvancesearchf7214, 
+        advancesearchf7214Props,
+        setadvancesearchf7214Props,
+        namea6f0e,
+        setnamea6f0e, 
+        namea6f0eProps,
+        setnamea6f0eProps,
+        code43d92,
+        setcode43d92, 
+        code43d92Props,
+        setcode43d92Props,
+        date6e124,
+        setdate6e124, 
+        date6e124Props,
+        setdate6e124Props,
         ////// screen states 
-          processingtimeline_v1,
-          setprocessingtimeline_v1,
-          processingtimeline_v1Props,
-          setprocessingtimeline_v1Props,
-          mobilenumberinput_v1,
-          setmobilenumberinput_v1,
-          mobilenumberinput_v1Props,
-          setmobilenumberinput_v1Props,
+          advancesearch_v1,
+          setadvancesearch_v1,
+          advancesearch_v1Props,
+          setadvancesearch_v1Props,
         //////////
 
         ///////// dfd

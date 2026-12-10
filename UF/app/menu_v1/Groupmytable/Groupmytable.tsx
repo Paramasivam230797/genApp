@@ -18,14 +18,14 @@ import { useHandleDfdRefresh } from '@/context/dfdRefreshContext';
 import evaluateDecisionTable,{ evaluateDecisionForDynamicActions,eventDecisionTable } from '@/app/utils/evaluateDecisionTable';
 import decodeToken from '@/app/components/decodeToken';
 import uoMapperData from '@/context/dfdmapperContolnames.json';
-import MobileNumberInputmobilenumberinput  from "./MobileNumberInputmobilenumberinput";
+import Tablemytable  from './Tablemytable';  
 import { useInfoMsg } from "@/app/components/infoMsgHandler";
 import { useGlobal } from '@/context/GlobalContext'
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
 import { useTheme } from '@/hooks/useTheme';
 
 
-const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[],setTableData, setPrimaryTableData,checkToAdd,setCheckToAdd,refetch,setRefetch,encryptionFlagPageData, nodeData, setNodeData,paginationDetails,isFormOpen=false,setIsProcessing, groupData: groupDataProp={}, controlData: controlDataProp={}}:any)=> {
+const Groupmytable = ({lockedData={},setLockedData,primaryTableData={},tableData=[],setTableData, setPrimaryTableData,checkToAdd,setCheckToAdd,refetch,setRefetch,encryptionFlagPageData, nodeData, setNodeData,paginationDetails,isFormOpen=false,setIsProcessing, groupData: groupDataProp={}, controlData: controlDataProp={}}:any)=> {
   const { token } = useGlobal();
   const decodedTokenObj:any = decodeToken(token);
   const user : string | undefined = decodedTokenObj?.selectedAccessProfile;
@@ -43,6 +43,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   let idx = "";
   let item = "";
   const { isDark, isHighContrast, bgStyle, textStyle } = useTheme();
+  const {dfd_mytable_dfd_v1Props, setdfd_mytable_dfd_v1Props} = useContext(TotalContext) as TotalContextProps;
   const encryptionFlagComp: boolean = encryptionFlagPageData?.flag || false;
   let encryptionDpd: string = "";
   encryptionDpd = encryptionDpd !=='' ? encryptionDpd: encryptionFlagPageData?.dpd;
@@ -57,22 +58,28 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   const securityData:any={
   "Template 2": {
     "allowedControls": [
-      "mobilenumberinput"
+      "name",
+      "code",
+      "date"
     ],
     "allowedGroups": [
       "canvas",
-      "group"
+      "group",
+      "mytable"
     ],
     "blockedControls": [],
     "readOnlyControls": []
   },
   "TGW2": {
     "allowedControls": [
-      "mobilenumberinput"
+      "name",
+      "code",
+      "date"
     ],
     "allowedGroups": [
       "canvas",
-      "group"
+      "group",
+      "mytable"
     ],
     "blockedControls": [],
     "readOnlyControls": []
@@ -93,23 +100,28 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
  /////////////
    //another screen
-  const {groupe1869, setgroupe1869}= useContext(TotalContext) as TotalContextProps;
-  console.log("groupe1869 ==> ", groupe1869);
-  const {groupe1869Props, setgroupe1869Props}= useContext(TotalContext) as TotalContextProps;
-  const {mobilenumberinput6215c, setmobilenumberinput6215c}= useContext(TotalContext) as TotalContextProps;
-  const {mobilenumberinput6215cProps, setmobilenumberinput6215cProps}= useContext(TotalContext) as TotalContextProps;
+  const {groupb437a, setgroupb437a}= useContext(TotalContext) as TotalContextProps;
+  const {groupb437aProps, setgroupb437aProps}= useContext(TotalContext) as TotalContextProps;
+  const {mytable51905, setmytable51905}= useContext(TotalContext) as TotalContextProps;
+  const {mytable51905Props, setmytable51905Props}= useContext(TotalContext) as TotalContextProps;
+  const {namea6f0e, setnamea6f0e}= useContext(TotalContext) as TotalContextProps;
+  const {namea6f0eProps, setnamea6f0eProps}= useContext(TotalContext) as TotalContextProps;
+  const {code43d92, setcode43d92}= useContext(TotalContext) as TotalContextProps;
+  const {code43d92Props, setcode43d92Props}= useContext(TotalContext) as TotalContextProps;
+  const {date6e124, setdate6e124}= useContext(TotalContext) as TotalContextProps;
+  const {date6e124Props, setdate6e124Props}= useContext(TotalContext) as TotalContextProps;
   //////////////
   const [ruleData,setRuleData]=useState<any>([])
   const [open, setOpen] = React.useState(false);
-  const {mobilenumberinput_v1, setmobilenumberinput_v1} = useContext(TotalContext) as TotalContextProps;
+  const {advancesearch_v1, setadvancesearch_v1} = useContext(TotalContext) as TotalContextProps;
   const checkOrchestrationData = async (): Promise<{ groupData: any; controlData: any }> => {
   if (Object.keys(groupData).length > 0) {
     return { groupData, controlData } 
   };
   const data: any = await fetchBatchData(
-    'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1',
+    'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1',
     [user],
-    'GroupGroup',
+    'GroupMytable',
     token
   );
     const resolved = { groupData: data.groupData || {}, controlData: data.controlData || {} };
@@ -119,7 +131,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   };
   async function securityCheck() {
   const { groupData: currentGroupData } = await checkOrchestrationData();
-  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "d274311775a4478fafa1c9a54d8e1869");
+  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "1fdcf93ad7fd482494996084d4f51905");
   code = orchestrationData?.data?.code;
   setAllCode(code)
   const security:any[] = orchestrationData?.data?.security;
@@ -132,7 +144,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   setAllowedComponent(allowedGroups) 
   if(orchestrationData?.data?.rule?.nodes?.length > 0){
     setRuleData(orchestrationData?.data?.rule?.nodes)
-    setgroupe1869Props((pre:any)=>({...pre,isHaveRule:true}))
+    setmytable51905Props((pre:any)=>({...pre,isHaveRule:true}))
     let schemaFlag:any = evaluateDecisionTable(orchestrationData?.data?.rule.nodes,{},{...decodedTokenObj});
     if (schemaFlag.output) {
       setShowFlag(schemaFlag.output.toLowerCase());
@@ -142,56 +154,67 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   }
     
   /////////////
-    if(orchestrationData?.data?.readableControls.includes("mobilenumberinput")){
-        setmobilenumberinput6215c((pre:any)=>({...pre,isDisabled:true}));
+    if(orchestrationData?.data?.readableControls.includes("name")){
+        setnamea6f0e((pre:any)=>({...pre,isDisabled:true}));
 
     }else
     {
-        if(mobilenumberinput6215c?.isDisabled==null)
+        if(namea6f0e?.isDisabled==null)
       {
-        setmobilenumberinput6215c((pre:any)=>({...pre,isDisabled:false}));
+        setnamea6f0e((pre:any)=>({...pre,isDisabled:false}));
+      }
+    }
+    if(orchestrationData?.data?.readableControls.includes("code")){
+        setcode43d92((pre:any)=>({...pre,isDisabled:true}));
+
+    }else
+    {
+        if(code43d92?.isDisabled==null)
+      {
+        setcode43d92((pre:any)=>({...pre,isDisabled:false}));
+      }
+    }
+    if(orchestrationData?.data?.readableControls.includes("date")){
+        setdate6e124((pre:any)=>({...pre,isDisabled:true}));
+
+    }else
+    {
+        if(date6e124?.isDisabled==null)
+      {
+        setdate6e124((pre:any)=>({...pre,isDisabled:false}));
       }
     }
   //////////////
-    if (code != '') {
-      let codeStates: any = {};
-        codeStates['group'] = groupe1869,
-        codeStates['setgroup'] = setgroupe1869,
-        codeStates['groupe1869'] = groupe1869Props,
-        codeStates['setgroupe1869'] = setgroupe1869Props,
-        codeStates['mobilenumberinput'] = mobilenumberinput6215c,
-        codeStates['setmobilenumberinput'] = setmobilenumberinput6215c,
-        codeStates['mobilenumberinput6215c'] = mobilenumberinput6215cProps,
-        codeStates['setmobilenumberinput6215c'] = setmobilenumberinput6215cProps,
-
-    codeExecution(code,codeStates);
-    } 
   }
 
   // Trigger value left over from a previous visit; it must not be re-applied on mount
-  const stateEnableDisableTriggerRef = useRef(groupe1869Props?.enableDisableTrigger);
+  const stateEnableDisableTriggerRef = useRef(mytable51905Props?.enableDisableTrigger);
 
   // Clear any enable/disable state left over from a previous visit (e.g. tab switch)
   useEffect(() => {
-    setgroupe1869Props((pre:any)=>({...pre, isDisabled:false, enableDisableTrigger:undefined}));
-       setmobilenumberinput6215c((pre:any)=>({...pre,isDisabled:null}));
+    setmytable51905Props((pre:any)=>({...pre, isDisabled:false, enableDisableTrigger:undefined}));
+      // setnamea6f0e((pre:any)=>({...pre,isDisabled:null}));
+      // setcode43d92((pre:any)=>({...pre,isDisabled:null}));
+      // setdate6e124((pre:any)=>({...pre,isDisabled:null}));
   }, []);
 
   //////////Disable/Enable controls based on Events
   useEffect(() => {
   // Skip when no enable or disable action has happened yet (keeps the security readOnly settings),
   // or when the trigger is the stale one from a previous visit (e.g. tab switch)
-  const trigger = groupe1869Props?.enableDisableTrigger;
+  const trigger = mytable51905Props?.enableDisableTrigger;
   if (trigger == null || trigger === stateEnableDisableTriggerRef.current) return;
 
-  const disabled = groupe1869Props?.isDisabled === true;
-      setmobilenumberinput6215c((pre:any)=>({...pre,isDisabled:disabled}));
-},[groupe1869Props?.isDisabled, groupe1869Props?.enableDisableTrigger])
+  const disabled = mytable51905Props?.isDisabled === true;
+      setnamea6f0e((pre:any)=>({...pre,isDisabled:disabled}));
+      setcode43d92((pre:any)=>({...pre,isDisabled:disabled}));
+      setdate6e124((pre:any)=>({...pre,isDisabled:disabled}));
+},[mytable51905Props?.isDisabled, mytable51905Props?.enableDisableTrigger])
 
 
   async function subscreenCheck() {
   const { groupData: currentGroupData } = await checkOrchestrationData();
-  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "d274311775a4478fafa1c9a54d8e1869");
+  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "1fdcf93ad7fd482494996084d4f51905");
   if(orchestrationData?.data?.error === true){
     toast(orchestrationData?.data?.errorDetails?.message, 'danger')
     return
@@ -221,14 +244,26 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
     let customCode:any=""
     if (allCode != '') {
       let codeStates: any = {};
-        codeStates['group'] = groupe1869,
-        codeStates['setgroup'] = setgroupe1869,
-        codeStates['groupe1869'] = groupe1869Props,
-        codeStates['setgroupe1869'] = setgroupe1869Props,
-        codeStates['mobilenumberinput'] = mobilenumberinput6215c,
-        codeStates['setmobilenumberinput'] = setmobilenumberinput6215c,
-        codeStates['mobilenumberinput6215c'] = mobilenumberinput6215cProps,
-        codeStates['setmobilenumberinput6215c'] = setmobilenumberinput6215cProps,
+        codeStates['group'] = groupb437a,
+        codeStates['setgroup'] = setgroupb437a,
+        codeStates['groupb437a'] = groupb437aProps,
+        codeStates['setgroupb437a'] = setgroupb437aProps,
+        codeStates['mytable'] = mytable51905,
+        codeStates['setmytable'] = setmytable51905,
+        codeStates['mytable51905'] = mytable51905Props,
+        codeStates['setmytable51905'] = setmytable51905Props,
+        codeStates['name'] = namea6f0e,
+        codeStates['setname'] = setnamea6f0e,
+        codeStates['namea6f0e'] = namea6f0eProps,
+        codeStates['setnamea6f0e'] = setnamea6f0eProps,
+        codeStates['code'] = code43d92,
+        codeStates['setcode'] = setcode43d92,
+        codeStates['code43d92'] = code43d92Props,
+        codeStates['setcode43d92'] = setcode43d92Props,
+        codeStates['date'] = date6e124,
+        codeStates['setdate'] = setdate6e124,
+        codeStates['date6e124'] = date6e124Props,
+        codeStates['setdate6e124'] = setdate6e124Props,
       customCode = codeExecution(allCode,codeStates);
       return customCode;
     }
@@ -236,10 +271,10 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   }
 
 
-  const groupe1869Ref = useRef<any>(null);
+  const mytable51905Ref = useRef<any>(null);
   const handleClearSearch = () => {
-    groupe1869Ref.current?.setSearchParams();
-    groupe1869Ref.current?.handleSearch({});
+    mytable51905Ref.current?.setSearchParams();
+    mytable51905Ref.current?.handleSearch({});
   };
 
   useEffect(() => {
@@ -256,14 +291,14 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
     }
     if (prevRefreshRef.current) {
       if (
-        !Array.isArray(groupe1869) &&
-        Object.keys(groupe1869)?.length > 0
+        !Array.isArray(mytable51905) &&
+        Object.keys(mytable51905)?.length > 0
       ) {
-        setgroupe1869({})
-        setgroupe1869Props((pre: any) => ({ ...pre, scanQueue: [], scanIndex: 0 }))
+        setmytable51905({})
+        setmytable51905Props((pre: any) => ({ ...pre, scanQueue: [], scanIndex: 0 }))
       }
     } else prevRefreshRef.current = true
-  }, [groupe1869Props?.refresh])
+  }, [mytable51905Props?.refresh])
 
 
   useEffect(() => {
@@ -273,23 +308,17 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
 
   const renderBUttons=()=>{
     return (
-      <></>
+          <></>
     )
   }
   return (
     <div 
       style={{          
-        gridColumn: '2 / 24',
-        gridRow: '5 / 198',
+        gridColumn: '1 / 25',
+        gridRow: '126 / 228',
       
         //rowGap: '0px',
-        display: 'grid',
-        gridTemplateColumns: 'repeat(24, 1fr)',
-        gridTemplateRows: 'repeat(auto-fill, minmax(4px, 1fr))',
-        height: '100%',
-        overflow: 'auto',
-        gridAutoRows: '4px',
-        columnGap: '0px',
+        overflow: 'visible',
         backgroundColor:'',
         backgroundImage:"url('')",
         backgroundPosition: '',
@@ -302,12 +331,17 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
       className={`flex flex-col overflow-auto rounded-md  ${isDark ? 'text-white' : 'text-black'}`}
        onClick={(e:any)=>{e.stopPropagation()
         handleOnClick({}, 0);
-          setmobilenumberinput_v1((pre:any)=>({...pre,_selectedGroup_:"group"}))
+          setadvancesearch_v1((pre:any)=>({...pre,_selectedGroup_:"mytable"}))
         }}
     >
-        {allowedControls.includes("mobilenumberinput") ?<MobileNumberInputmobilenumberinput   /* 6215c */ lockedData={lockedData} setLockedData={setLockedData} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
+      <div className='flex flex-col h-full w-full min-w-0 overflow-auto'>
+        <div className='flex flex-1 w-full min-h-0'>
+       {<Tablemytable headerButtonsRenders={renderBUttons}
+        tableData={tableData} setTableData={setTableData} lockedData={lockedData} setLockedData={setLockedData}  primaryTableData={primaryTableData} setPrimaryTableData={setPrimaryTableData}  refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} paginationDetails={paginationDetails} open={open} setOpen={setOpen} ref={mytable51905Ref} ButtonGoRuleData={ButtonGoRuleData} setButtonGoRuleData ={setButtonGoRuleData} setIsProcessing={setIsProcessing} groupData={groupData} controlData={controlData}/>}
+      </div>
+      </div>
     </div>
  )
 }
 
-export default Groupgroup
+export default Groupmytable

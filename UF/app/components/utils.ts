@@ -1,6 +1,7 @@
 import _ from "lodash";
 import { AxiosService } from "./axiosService";
 import { getPublicEnv } from '@/app/components/public-env'
+import { deleteAllCookies } from "./cookieMgment";
 
 export function isLightColor(hex:string) {
   hex = hex.replace("#", "");
@@ -53,4 +54,5 @@ export function hexWithOpacity(hex: string, opacity: number) {
     const basePath = getPublicEnv('NEXT_PUBLIC_BASE_PATH');
     const from = encodeURIComponent(`${basePath}/`);
     window.location.href = `${basePath}/next-api/auth/logout?from=${from}`;
+    deleteAllCookies()
   }

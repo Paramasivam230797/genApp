@@ -11,7 +11,7 @@ export class PrismaService extends PrismaClient implements OnModuleDestroy {
     // Postgres doesn't support it — see db-ssl.util.ts). Override with
     // DATABASE_SSL_MODE=require/verify-full once the DB is TLS-capable.
     applyPgSslMode(url, 'DATABASE_SSL_MODE');
-    url.searchParams.set('application_name', 'ct001_tgw01_tgw002_v13_df');
+    url.searchParams.set('application_name', 'ct001_tgw01_tgw002_v14_df');
     // lazy: true — Prisma will NOT open a connection until the first query
     super({ datasources: { db: { url: url.toString() } } });
   }

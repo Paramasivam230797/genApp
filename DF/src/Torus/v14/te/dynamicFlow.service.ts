@@ -417,7 +417,7 @@ export class DynamicFlowService {
 
                     if(ifoObj && codeObj){
                         if ( Object.keys(ifoObj).length > 0 && Object.keys(codeObj).length > 0) 
-                            ifoObj = await this.codeORifoAndInputparamAssign(ifoObj,codeObj)
+                            ifoObj = await this.codeORifoAndInputparamAssign(codeObj,ifoObj)
                     }
                        
                     if (inputparam && ifoObj)
@@ -6285,7 +6285,7 @@ export class DynamicFlowService {
 
 
                     await this.redisService.setJsonData(processedKey + upId + ':NPV:' + nodeName + '.PRO', JSON.stringify(status), collectionName, 'response')
-                    await this.CommonService.getTPL(processedKey, upId, poNode[j], 'Success', targetQueue, token, currentFabric, sourceStatus, inputparam, inputparam)
+                    await this.CommonService.getTPL(processedKey, upId, poNode[j], 'Success', targetQueue, token, currentFabric, sourceStatus, executecommand, status)
                     //await this.redisService.setStreamData(srcQueue, 'TASK - ' + upId, JSON.stringify({ "PID": upId, "TID": nodeId, "EVENT": targetStatus, data: { request: inputparam, response: status } }))
                    await this.redisService.setJsonData(processedKey + upId + ':rule',JSON.stringify(Array.isArray(status)?status[0]:status),collectionName,nodeName);
                     this.logger.log('functionnode node completed')

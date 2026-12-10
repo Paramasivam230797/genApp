@@ -31,19 +31,7 @@ export const navData: MenuItem[] = [
     "screenDetails": [
       {
         "name": "menu",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
-        "restrictedAccessProfile": [],
-        "static": false
-      }
-    ],
-    "items": []
-  },
-  {
-    "menuGroupLabel": "MobileNumberInput",
-    "screenDetails": [
-      {
-        "name": "mobilenumberinput",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }
@@ -69,6 +57,33 @@ export const findScreenByKey = (
         // Check nested menu items
         if (menu.items?.length) {
             const result = findScreenByKey(menu.items, searchKey);
+
+            if (result) {
+                return result;
+            }
+        }
+    }
+
+    return undefined;
+};
+
+export const findScreenByname = (
+    data: MenuItem[],
+    searchname: string
+): ScreenDetail | undefined => {
+    for (const menu of data) {
+        // Check current level
+        const matchedScreen = menu.screenDetails.find(
+            (screen) => screen.name === searchname
+        );
+
+        if (matchedScreen) {
+            return matchedScreen;
+        }
+
+        // Check nested menu items
+        if (menu.items?.length) {
+            const result = findScreenByKey(menu.items, searchname);
 
             if (result) {
                 return result;

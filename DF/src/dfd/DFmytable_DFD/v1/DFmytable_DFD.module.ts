@@ -10,7 +10,7 @@ import { RuleService } from "src/ruleService";
 import { CodeService } from "src/codeService";
 import { ConfigService } from "@nestjs/config";
 import { LockService } from "src/lock.service";
-import { TeModule } from "src/Torus/v13/te/te.module";
+import { TeModule } from "src/Torus/v14/te/te.module";
 import { EnvData } from 'src/envData/envData.service';
 
 

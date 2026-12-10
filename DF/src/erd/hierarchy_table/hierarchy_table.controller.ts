@@ -27,7 +27,7 @@ import { hierarchy_tableEntity } from './entity/hierarchy_table.entity';
 import { Createhierarchy_tableDto } from './dto/Createhierarchy_table.dto';
 import { Updatehierarchy_tableDto } from './dto/Updatehierarchy_table.dto';
 import { plainToInstance } from 'class-transformer';
-import { UfService } from 'src/Torus/v13/uf/uf.service';
+import { UfService } from 'src/Torus/v14/uf/uf.service';
 import { PrismaModelValidationPipe } from 'src/pipes/prisma-model-validation.pipe';
 import { JwtServices } from 'src/jwt.services';
 

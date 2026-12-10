@@ -73,7 +73,7 @@ let presentColumns:any=[]
 let defaultColumns:any = [
   {
     "id": "name",
-    "nodeid": "e5300cf0c77646e19f98c3a3c6f4a3e9",
+    "nodeid": "bd7b91b9ddaf4f3cbb7633a871fa6f0e",
     "name": "Name",
     "meta": {
       "sort": true
@@ -87,7 +87,7 @@ let defaultColumns:any = [
   },
   {
     "id": "code",
-    "nodeid": "dd33eb36168e4f949f8b51bc4252e798",
+    "nodeid": "ca46ccdc81a041609f09e4d231643d92",
     "name": "Code",
     "meta": {
       "sort": true
@@ -101,7 +101,7 @@ let defaultColumns:any = [
   },
   {
     "id": "date",
-    "nodeid": "9da0a29a60ca4113b257147fca8b3b1f",
+    "nodeid": "99757a505d424287ac8e427f8f16e124",
     "name": "Date",
     "meta": {
       "sort": true
@@ -122,7 +122,7 @@ for (let i = 0; i < defaultColumns.length; i++) {
 let mapperData:any;
 let schemaDataDFO:any;
 let filterPropsData:any;
-export const unlocktableRecord = async (id: number, token: string) => {
+export const unlockmytableRecord = async (id: number, token: string) => {
   try {
     await AxiosService.post(
       '/UF/unlock',
@@ -137,7 +137,7 @@ export const unlocktableRecord = async (id: number, token: string) => {
     console.error(error)
   }
 }
-const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",headerText="",lockedData,setLockedData,tableData, setTableData,primaryTableData, setPrimaryTableData,checkToAdd,setCheckToAdd,refetch, setRefetch,setData,encryptionFlagCompData,paginationDetails,open, setOpen, ref, ButtonGoRuleData, setButtonGoRuleData,setIsProcessing,groupData,controlData}: any)=>{
+const Tablemytable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",headerText="",lockedData,setLockedData,tableData, setTableData,primaryTableData, setPrimaryTableData,checkToAdd,setCheckToAdd,refetch, setRefetch,setData,encryptionFlagCompData,paginationDetails,open, setOpen, ref, ButtonGoRuleData, setButtonGoRuleData,setIsProcessing,groupData,controlData}: any)=>{
   const { token } = useGlobal();
   const tableName = "mytable"
   const decodedTokenObj: any = decodeToken(token);
@@ -148,8 +148,8 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
   const {validate , setValidate} = useContext(TotalContext) as TotalContextProps;
   const {validateRefetch , setValidateRefetch} = useContext(TotalContext) as TotalContextProps;
   const [disable,setDisable] = useState(false);
-  const {processingtimeline_v1, setprocessingtimeline_v1} = useContext(TotalContext) as TotalContextProps;
-  const {processingtimeline_v1Props, setprocessingtimeline_v1Props} = useContext(TotalContext) as TotalContextProps;
+  const {advancesearch_v1, setadvancesearch_v1} = useContext(TotalContext) as TotalContextProps;
+  const {advancesearch_v1Props, setadvancesearch_v1Props} = useContext(TotalContext) as TotalContextProps;
   const {accessProfile, setAccessProfile} = useContext(TotalContext) as TotalContextProps
   const [translatedColumns,setTranslatedColumns]= useState<any>([])
   const securityData:any={
@@ -219,15 +219,13 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
   })
  /////////////
    //another screen
-  const {group793ca, setgroup793ca}= useContext(TotalContext) as TotalContextProps  
-  const {group793caProps, setgroup793caProps}= useContext(TotalContext) as TotalContextProps  
-  const {table5c0fd, settable5c0fd}= useContext(TotalContext) as TotalContextProps  
-  const {table5c0fdProps, settable5c0fdProps}= useContext(TotalContext) as TotalContextProps  
-  const {name4a3e9, setname4a3e9}= useContext(TotalContext) as TotalContextProps  
-  const {code2e798, setcode2e798}= useContext(TotalContext) as TotalContextProps  
-  const {dateb3b1f, setdateb3b1f}= useContext(TotalContext) as TotalContextProps  
-  const {secondgroupf9177, setsecondgroupf9177}= useContext(TotalContext) as TotalContextProps  
-  const {secondgroupf9177Props, setsecondgroupf9177Props}= useContext(TotalContext) as TotalContextProps  
+  const {groupb437a, setgroupb437a}= useContext(TotalContext) as TotalContextProps  
+  const {groupb437aProps, setgroupb437aProps}= useContext(TotalContext) as TotalContextProps  
+  const {mytable51905, setmytable51905}= useContext(TotalContext) as TotalContextProps  
+  const {mytable51905Props, setmytable51905Props}= useContext(TotalContext) as TotalContextProps  
+  const {namea6f0e, setnamea6f0e}= useContext(TotalContext) as TotalContextProps  
+  const {code43d92, setcode43d92}= useContext(TotalContext) as TotalContextProps  
+  const {date6e124, setdate6e124}= useContext(TotalContext) as TotalContextProps  
   //////////////
   const [goruleData,setGoruleData]=useState<any>({})
   function getValueByPath(obj: any, path: string): any {
@@ -290,7 +288,7 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
   const GetTableDetails = async () => {
     const orchestrationData:any = getGroupOrchestrationData(
         groupData,
-        "937fdcf25e324536ab99bd0d7225c0fd",
+        "1fdcf93ad7fd482494996084d4f51905",
       );
 
     if (orchestrationData?.data) {
@@ -398,9 +396,9 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
   }
   const [SearchParams,setSearchParams] = useState<any>({})
 
-  const latestLockStateRef = useRef({ needLockingAndRule, lockedData, allData, table5c0fd })
+  const latestLockStateRef = useRef({ needLockingAndRule, lockedData, allData, mytable51905 })
   useEffect(() => {
-    latestLockStateRef.current = { needLockingAndRule, lockedData, allData, table5c0fd }
+    latestLockStateRef.current = { needLockingAndRule, lockedData, allData, mytable51905 }
   })
   useEffect(() => {
     lockedDataRef.current = lockedData
@@ -408,10 +406,10 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
 
     const setLockMode=async(ids:any)=>{
     const { needLockingAndRule, lockedData, allData } = latestLockStateRef.current
-    const table5c0fd: any[] = Array.isArray(latestLockStateRef.current.table5c0fd)
-      ? latestLockStateRef.current.table5c0fd
+    const mytable51905: any[] = Array.isArray(latestLockStateRef.current.mytable51905)
+      ? latestLockStateRef.current.mytable51905
       : []
-    /// settable5c0fdProps
+    /// setmytable51905Props
     let postIds: any = []
     let processIds: any = []
     let selectedData:any=[];
@@ -429,25 +427,7 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
         lastLockedDataRef.current = { primaryKeys: [] }
         myLockedIdsRef.current = []
         let keys:any
-        //bindtran
-        keys={}       
-        Object.keys(secondgroupf9177).map((item: any) => {
-          keys[item] = null
-        }) 
-        setsecondgroupf9177(keys)
-        //bindtran
-        keys={}       
-        Object.keys(group793ca).map((item: any) => {
-          keys[item] = null
-        }) 
-        setgroup793ca(keys)
-        settable5c0fdProps((pre:any)=>({...pre,selectedData:{}, selectedIds:[]}))
-                  //bindtran
-        setsecondgroupf9177({})
-        setsecondgroupf9177Props({...secondgroupf9177Props,presetValues:{}})
-                  //bindtran
-        setgroup793ca({})
-        setgroup793caProps({...group793caProps,presetValues:{}})
+        setmytable51905Props((pre:any)=>({...pre,selectedData:{}, selectedIds:[]}))
         setLockedData((pre:any)=>({...pre,data:[]}))
         return
       }
@@ -462,7 +442,7 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
           }
         })
 
-      table5c0fd.filter((item:any,id:number)=>{
+      mytable51905.filter((item:any,id:number)=>{
         if (ids.at(-1)==item.id){
           selectedData?.push(item)
           postIds.push(item.id)
@@ -471,21 +451,13 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
       })
 
       //////////
-                  //bindtran
-          let bindData2 = filterByKeys(flattenKeepInner(allData[index]),secondgroupf9177Props?.controls);
-          setsecondgroupf9177((pre:any)=>({...pre, ...bindData2}))
-          setsecondgroupf9177Props({...secondgroupf9177Props,presetValues:allData[index]})
-                  //bindtran
-          let bindData4 = filterByKeys(flattenKeepInner(allData[index]),group793caProps?.controls);
-          setgroup793ca((pre:any)=>({...pre, ...bindData4}))
-          setgroup793caProps({...group793caProps,presetValues:allData[index]})
       //////////
-        settable5c0fdProps((pre:any)=>({...pre,selectedData:{...row,...selectedData?.at(0)||{}}, selectedIds:[ids[ids.length-1]]}))
+        setmytable51905Props((pre:any)=>({...pre,selectedData:{...row,...selectedData?.at(0)||{}}, selectedIds:[ids[ids.length-1]]}))
     }
     else if(needLockingAndRule.lockMode==='Multi'){
       // its for ui level selected list show for multi select
       let selectedMultiData:any=[]
-      table5c0fd.filter((item:any,id:number)=>{
+      mytable51905.filter((item:any,id:number)=>{
         if (ids.includes(item.id)){
           selectedMultiData?.push(item)
           selectedData?.push(item)
@@ -503,30 +475,8 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
           }
         })
 
-      settable5c0fdProps((pre:any)=>({...pre, selectedIds:ids}))
+      setmytable51905Props((pre:any)=>({...pre, selectedIds:ids}))
    
-                  //bindtran
-                if(ids?.length>0)
-                {
-                  setsecondgroupf9177((pre:any)=>({...pre, __multiSelectedData:selectedMultiData}))
-                  setsecondgroupf9177Props({...secondgroupf9177Props,presetValues:selectedMultiData})
-                }else
-                {
-                  setsecondgroupf9177({__multiSelectedData:[]})
-                  setsecondgroupf9177Props({...secondgroupf9177Props,presetValues:[]})
-                
-                }
-                  //bindtran
-                if(ids?.length>0)
-                {
-                  setgroup793ca((pre:any)=>({...pre, __multiSelectedData:selectedMultiData}))
-                  setgroup793caProps({...group793caProps,presetValues:selectedMultiData})
-                }else
-                {
-                  setgroup793ca({__multiSelectedData:[]})
-                  setgroup793caProps({...group793caProps,presetValues:[]})
-                
-                }
                   
     }
     let index = Number(ids[ids.length - 1])
@@ -538,14 +488,6 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
           row=data
         }
       })
-                //bindtran
-          let bindData2 = filterByKeys(flattenKeepInner(allData[index]),secondgroupf9177Props?.controls);
-          setsecondgroupf9177((pre:any)=>({...pre, ...bindData2}))
-          setsecondgroupf9177Props({...secondgroupf9177Props,presetValues:allData[index]})
-                //bindtran
-          let bindData4 = filterByKeys(flattenKeepInner(allData[index]),group793caProps?.controls);
-          setgroup793ca((pre:any)=>({...pre, ...bindData4}))
-          setgroup793caProps({...group793caProps,presetValues:allData[index]})
     let checkedData: any = selectedPaginationData
     if (checkedData.length) {
       let itsAlreadyThere: boolean = false
@@ -593,24 +535,20 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
     let customCode:any=""
     if (allCode != '') {
       let codeStates: any = {};
-        codeStates['group'] = group793ca,
-        codeStates['setgroup'] = setgroup793ca,
-        codeStates['group793ca'] = group793caProps,
-        codeStates['setgroup793ca'] = setgroup793caProps,
-        codeStates['table'] = table5c0fd,
-        codeStates['settable'] = settable5c0fd,
-        codeStates['table5c0fd'] = table5c0fdProps,
-        codeStates['settable5c0fd'] = settable5c0fdProps,
-        codeStates['name'] = name4a3e9,
-        codeStates['setname'] = setname4a3e9,
-        codeStates['code'] = code2e798,
-        codeStates['setcode'] = setcode2e798,
-        codeStates['date'] = dateb3b1f,
-        codeStates['setdate'] = setdateb3b1f,
-        codeStates['secondgroup'] = secondgroupf9177,
-        codeStates['setsecondgroup'] = setsecondgroupf9177,
-        codeStates['secondgroupf9177'] = secondgroupf9177Props,
-        codeStates['setsecondgroupf9177'] = setsecondgroupf9177Props,
+        codeStates['group'] = groupb437a,
+        codeStates['setgroup'] = setgroupb437a,
+        codeStates['groupb437a'] = groupb437aProps,
+        codeStates['setgroupb437a'] = setgroupb437aProps,
+        codeStates['mytable'] = mytable51905,
+        codeStates['setmytable'] = setmytable51905,
+        codeStates['mytable51905'] = mytable51905Props,
+        codeStates['setmytable51905'] = setmytable51905Props,
+        codeStates['name'] = namea6f0e,
+        codeStates['setname'] = setnamea6f0e,
+        codeStates['code'] = code43d92,
+        codeStates['setcode'] = setcode43d92,
+        codeStates['date'] = date6e124,
+        codeStates['setdate'] = setdate6e124,
       customCode = codeExecution(allCode,codeStates);
       return customCode;
     }
@@ -622,28 +560,26 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
   const [settings, setSettings] = useState<any>();
   const handleUpdate = (page:any, pageSize:any) =>{
     let searchParams:any = nullFilter(SearchParams);
-    settable5c0fdProps((pre:any)=>({...pre, selectedIds:[]}))
+    setmytable51905Props((pre:any)=>({...pre, selectedIds:[]}))
     let checkedData: any = selectedPaginationData
     if (checkedData.length) {
       for (let i = 0; i < checkedData.length; i++) {
         if (checkedData[i].page == page) {
-          settable5c0fdProps((pre:any)=>({...pre, selectedIds:checkedData[i].data}))
+          setmytable51905Props((pre:any)=>({...pre, selectedIds:checkedData[i].data}))
         }
       }
     }
     setPaginationData(prevState => ({ ...prevState, page, pageSize }))
     fetchData(page, pageSize,searchParams,DFkeyAndRule,DFkeyAndRule?.isRulePresent,false,filterPropsData,filterPropsData?true:false)
   }
-  async function onSelectionChange(e:any) {
-    }
 
   async function fetchData(page:any = 1, pageSize:any = 10, searchParams = {},dfKey:any,isRulePresent:any=false,isOnLoad = false,filterProps?:any,itsFromRefreshHandler:any=false,sortingDetails:any={}){
     let filterData :any[] =[];
-    if(processingtimeline_v1Props.length > 0){
-      for(let i=0;i< processingtimeline_v1Props.length;i++){
-        if(processingtimeline_v1Props[i].DFDkey == "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1"){
-          // delete processingtimeline_v1Props[i].DFDkey;
-          let temp=structuredClone(processingtimeline_v1Props[i])
+    if(advancesearch_v1Props.length > 0){
+      for(let i=0;i< advancesearch_v1Props.length;i++){
+        if(advancesearch_v1Props[i].DFDkey == "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1"){
+          // delete advancesearch_v1Props[i].DFDkey;
+          let temp=structuredClone(advancesearch_v1Props[i])
           delete temp?.DFDkey
           filterData.push(temp)
         }           
@@ -702,9 +638,9 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
               count: parseInt(pageSize),
               searchFilter: searchParams,
               filterDetails: {
-                ufKey:'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1:UO', 
-                nodeId: '937fdcf25e324536ab99bd0d7225c0fd',
-                elementId: '937fdcf25e324536ab99bd0d7225c0fd'
+                ufKey:'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1:UO', 
+                nodeId: '1fdcf93ad7fd482494996084d4f51905',
+                elementId: '1fdcf93ad7fd482494996084d4f51905'
               },
               sortingDetails
             }
@@ -848,7 +784,7 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
         }))
         }
         if(api_pagination?.data?.records.length==0){ 
-          settable5c0fd([])
+          setmytable51905([])
           setAllDataObject([])
           return
         }
@@ -919,9 +855,9 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
           page: parseInt(page),
           count: parseInt(pageSize),
           filterDetails: {
-            ufKey:'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1:UO', 
-            nodeId: '937fdcf25e324536ab99bd0d7225c0fd',
-            elementId: '937fdcf25e324536ab99bd0d7225c0fd'
+            ufKey:'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1:UO', 
+            nodeId: '1fdcf93ad7fd482494996084d4f51905',
+            elementId: '1fdcf93ad7fd482494996084d4f51905'
           },
           searchFilter: searchParams,
           sortingDetails
@@ -973,16 +909,16 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
         }))
         }
         if(api_pagination?.data?.records.length==0){ 
-          settable5c0fd([])
+          setmytable51905([])
           setAllDataObject([])
           return
         }
       }
       
       if (api_pagination?.data?.records.length > 0) {
-        if(table5c0fdProps?.selectFirstRecord){
+        if(mytable51905Props?.selectFirstRecord){
           const firstRecordId = api_pagination?.data?.records?.[0]?.id
-          settable5c0fdProps((pre:any)=>(
+          setmytable51905Props((pre:any)=>(
             firstRecordId != null
               ? {...pre, selectFirstRecord:false, selectedIds:[firstRecordId]}
               : {...pre, selectFirstRecord:false, selectedIds:[]}
@@ -1025,7 +961,7 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
         uf_paginationDataFilter["data"] = mappedResult;
       // const uf_paginationDataFilterBody: uf_paginationDataFilterDto = {
       //   data: api_pagination.data.records,
-      //   key: 'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1',
+      //   key: 'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1',
       //   "dfdType":dfKey?.dfdType,
       //   "primaryKey":"id"
       // }
@@ -1048,11 +984,11 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
         let dataforexport:any=[]
       // CopyFromData (Parent table): use presetValues if present, else use pagination-filtered data
         
-        if ( table5c0fdProps?.presetValues&&Object.keys(table5c0fdProps?.presetValues).length > 0) {
-          filtertedData = [table5c0fdProps?.presetValues];
+        if ( mytable51905Props?.presetValues&&Object.keys(mytable51905Props?.presetValues).length > 0) {
+          filtertedData = [mytable51905Props?.presetValues];
         }else {
           filtertedData = structuredClone(uf_paginationDataFilter.data)||[]
-          settable5c0fd(api_pagination?.data?.records||[])
+          setmytable51905(api_pagination?.data?.records||[])
         }
         dataforexport = filtertedData?.map((record:any) => {
                         let obj:any = {};
@@ -1062,7 +998,7 @@ const Tabletable = ({ headerButtonsRenders=()=>{return<></>},headerPosition="",h
                         });
                         return obj;
                     });
-        settable5c0fdProps((pre:any)=>({...pre,dataforexport:dataforexport||[],selectedData:{}}))
+        setmytable51905Props((pre:any)=>({...pre,dataforexport:dataforexport||[],selectedData:{}}))
         defaultColumns.map((items:any)=>{
           if(items?.isColourIndicator==true)
           {
@@ -1218,16 +1154,16 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
   useEffect(() => {
     if (!DFkeyAndRule?.dfKey) return;
 
-    if (table5c0fdProps.filterInitalLoad) return;
+    if (mytable51905Props.filterInitalLoad) return;
 
-    const filterControllers = table5c0fdProps.filterControllers ?? {};
-    const jsonEntry = (filterData as any[]).find((e: any) => e['table5c0fd']);
+    const filterControllers = mytable51905Props.filterControllers ?? {};
+    const jsonEntry = (filterData as any[]).find((e: any) => e['mytable51905']);
     const requiredKeys: string[] = jsonEntry
-      ? Object.keys(jsonEntry['table5c0fd']).filter((k: string) => jsonEntry['table5c0fd'][k] === false)
+      ? Object.keys(jsonEntry['mytable51905']).filter((k: string) => jsonEntry['mytable51905'][k] === false)
       : [];
 
     if (requiredKeys.length === 0) {
-      UpdatedDataHandle(table5c0fdProps.filterProps);
+      UpdatedDataHandle(mytable51905Props.filterProps);
       return;
     }
 
@@ -1235,11 +1171,11 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     if (!allReady) return;
     
     skipNextFilterPropsRef.current = true;
-    settable5c0fdProps((prev: any) => ({ ...prev, filterInitalLoad: true }));
-    UpdatedDataHandle(table5c0fdProps.filterProps);
+    setmytable51905Props((prev: any) => ({ ...prev, filterInitalLoad: true }));
+    UpdatedDataHandle(mytable51905Props.filterProps);
 
   }, [
-    table5c0fdProps.filterControllers,
+    mytable51905Props.filterControllers,
     DFkeyAndRule
   ])
 
@@ -1248,25 +1184,25 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
       skipNextFilterPropsRef.current = false;
       return;
     }
-    if (!table5c0fdProps.filterInitalLoad) return;
+    if (!mytable51905Props.filterInitalLoad) return;
     if (!DFkeyAndRule?.dfKey) return;
-    UpdatedDataHandle(table5c0fdProps.filterProps);
+    UpdatedDataHandle(mytable51905Props.filterProps);
   }, [
-    table5c0fdProps.filterProps
+    mytable51905Props.filterProps
   ])
 
   useEffect(() => {
   console.log("search filter changed")
-  const payload = JSON.stringify(table5c0fdProps.searchFilter ?? {});
+  const payload = JSON.stringify(mytable51905Props.searchFilter ?? {});
   if (!refreshInitRef.current) {
     prevSearchFilterRef.current = payload;
     return;
   }
   // if (prevSearchFilterRef.current === payload) return;
   prevSearchFilterRef.current = payload;
-  const searchParams = nullFilter(table5c0fdProps.searchFilter) || {};
+  const searchParams = nullFilter(mytable51905Props.searchFilter) || {};
   fetchData(1, paginationData.pageSize || 10, searchParams, DFkeyAndRule, DFkeyAndRule?.isRulePresent, true, filterPropsData, filterPropsData ? true : false);
-}, [table5c0fdProps.searchFilter])
+}, [mytable51905Props.searchFilter])
 
   async function UpdatedDataHandle(filterProps?: any) { 
     setLoading(true)
@@ -1280,11 +1216,11 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     } else {
         effectiveFilterProps = filterPropsData;
     }
-    if(table5c0fdProps?.itsrefreshElementtriggered==true)
+    if(mytable51905Props?.itsrefreshElementtriggered==true)
     {
 
       effectiveFilterProps = []
-      settable5c0fdProps((pre:any)=>({
+      setmytable51905Props((pre:any)=>({
         ...pre,
         itsrefreshElementtriggered:false,
       }));
@@ -1295,16 +1231,16 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
   
   // Handle clearData flag - clears table without re-fetching
   useEffect(() => {
-    if (table5c0fdProps?.clearData === true) {
-      settable5c0fd([]);
+    if (mytable51905Props?.clearData === true) {
+      setmytable51905([]);
       setAllDataObject([]);
       setAllData([]);
       setSelectedPaginationData([]);
       setLockedData((pre:any) => ({...pre, data:[]}));
-      settable5c0fdProps((pre:any) => ({...pre, clearData: false, selectedIds: []}));
+      setmytable51905Props((pre:any) => ({...pre, clearData: false, selectedIds: []}));
       setPaginationData((pre:any) => ({...pre, total: 0}));
     }
-  }, [table5c0fdProps?.clearData])
+  }, [mytable51905Props?.clearData])
   useEffect(() => {
     if (!refreshInitRef.current) {
       refreshInitRef.current = true;
@@ -1313,10 +1249,10 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     if(paginationData?.page != 0 && paginationData?.pageSize != 0 && DFkeyAndRule?.dfKey!=''){
       (async () => {
       let filterData :any[] =[];
-      if(processingtimeline_v1Props.length > 0){
-        for(let i=0;i< processingtimeline_v1Props.length;i++){
-          if(processingtimeline_v1Props[i].DFDkey == "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1"){
-            let temp=structuredClone(processingtimeline_v1Props[i])
+      if(advancesearch_v1Props.length > 0){
+        for(let i=0;i< advancesearch_v1Props.length;i++){
+          if(advancesearch_v1Props[i].DFDkey == "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1"){
+            let temp=structuredClone(advancesearch_v1Props[i])
             delete temp?.DFDkey
             filterData.push(temp)
           }   
@@ -1342,17 +1278,17 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
       })();
     }
     setLockedData((pre:any)=>({...pre, data:[]}))
-    settable5c0fdProps((pre:any)=>({...pre, selectedIds:[]}))
+    setmytable51905Props((pre:any)=>({...pre, selectedIds:[]}))
     setSelectedPaginationData([])
     setAllDataObject([])
-  }, [table5c0fdProps?.refresh])
+  }, [mytable51905Props?.refresh])
 
 
   const handlePrimaryTable = () => {
-    let findData = table5c0fdProps?.selectedIds[table5c0fdProps?.selectedIds?.length-1]
-    if(Array.isArray(table5c0fd) && table5c0fd.length>0)
+    let findData = mytable51905Props?.selectedIds[mytable51905Props?.selectedIds?.length-1]
+    if(Array.isArray(mytable51905) && mytable51905.length>0)
     {
-      let data = table5c0fd.find((data:any)=>(data?.id==findData))||{}
+      let data = mytable51905.find((data:any)=>(data?.id==findData))||{}
       setPrimaryTableData({
         ...primaryTableData,
         primaryKey: "id",
@@ -1362,15 +1298,13 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     }
   }
   useEffect(() => {
-    if (table5c0fdProps?.selectedIds?.length != 0) handlePrimaryTable()
-    if (table5c0fdProps?.selectedIds?.length == 0){
-      handleOnRowClick({},table5c0fdProps?.selectedIds)
+    if (mytable51905Props?.selectedIds?.length != 0) handlePrimaryTable()
+    if (mytable51905Props?.selectedIds?.length == 0){
+      handleOnRowClick({},mytable51905Props?.selectedIds)
     }
-  }, [table5c0fdProps?.selectedIds])
+  }, [mytable51905Props?.selectedIds])
 
 
-  async function handleConfirmOnSelectionChange(){
-  }
   const handleAssetPageReady = () => {
     setAssetDataReady(true);
     setIsProcessing(false);
@@ -1395,7 +1329,7 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     if (!allData?.length || !allDataObject?.length || !translatedColumns?.length) return
     const row = allDataObject.find((item: any) => item?.id == pendingUuid)
     if (!row) return
-    const lockRows = latestLockStateRef.current?.table5c0fd
+    const lockRows = latestLockStateRef.current?.mytable51905
     if (!Array.isArray(lockRows) || !lockRows.some((item: any) => item?.id == pendingUuid)) return
     if (!latestLockStateRef.current?.allData?.some((item: any) => item?.id == pendingUuid)) return
     selectFirstRecordPendingRef.current = null
@@ -1428,46 +1362,46 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
     if(forEvent&&setData)
     {
       currectIndex=-1
-      if(table5c0fd?.length==0)
+      if(mytable51905?.length==0)
       {
         eventBus.emit(parentTrigger, { message: "no data" });
         return
       }
-      if(forEvent=="next"&&table5c0fd?.at((+currectIndex)+1))
+      if(forEvent=="next"&&mytable51905?.at((+currectIndex)+1))
       {
         const newIndex = (+currectIndex)+1;
-        allState[setData](table5c0fd?.at(newIndex))
-        eventBus.emit(parentTrigger, { index: newIndex, data: table5c0fd?.at(newIndex) ,currectPage:paginationData?.page});
+        allState[setData](mytable51905?.at(newIndex))
+        eventBus.emit(parentTrigger, { index: newIndex, data: mytable51905?.at(newIndex) ,currectPage:paginationData?.page});
         return newIndex
       }
-      if(forEvent=="previous"&&((+currectIndex)-1)>=0&&table5c0fd?.at((+currectIndex)-1))
+      if(forEvent=="previous"&&((+currectIndex)-1)>=0&&mytable51905?.at((+currectIndex)-1))
       {
         const newIndex = (+currectIndex)-1;
-        allState[setData](table5c0fd?.at(newIndex))
-        eventBus.emit(parentTrigger, { index: newIndex, data: table5c0fd?.at(newIndex) ,currectPage:paginationData?.page});
+        allState[setData](mytable51905?.at(newIndex))
+        eventBus.emit(parentTrigger, { index: newIndex, data: mytable51905?.at(newIndex) ,currectPage:paginationData?.page});
         return newIndex
       } 
     }
     }else{
     if(forEvent&&setData)
     {
-      if(table5c0fd?.length==0)
+      if(mytable51905?.length==0)
       {
         eventBus.emit(parentTrigger, { message: "no data" });
         return
       }
-      if(forEvent=="next"&&table5c0fd?.at((+currectIndex)+1))
+      if(forEvent=="next"&&mytable51905?.at((+currectIndex)+1))
       {
         const newIndex = (+currectIndex)+1;
-        allState[setData](table5c0fd?.at(newIndex))
-        eventBus.emit(parentTrigger, { index: newIndex, data: table5c0fd?.at(newIndex) ,currectPage:paginationData?.page});
+        allState[setData](mytable51905?.at(newIndex))
+        eventBus.emit(parentTrigger, { index: newIndex, data: mytable51905?.at(newIndex) ,currectPage:paginationData?.page});
         return newIndex
       }
-      if(forEvent=="previous"&&((+currectIndex)-1)>=0&&table5c0fd?.at((+currectIndex)-1))
+      if(forEvent=="previous"&&((+currectIndex)-1)>=0&&mytable51905?.at((+currectIndex)-1))
       {
         const newIndex = (+currectIndex)-1;
-        allState[setData](table5c0fd?.at(newIndex))
-        eventBus.emit(parentTrigger, { index: newIndex, data: table5c0fd?.at(newIndex) ,currectPage:paginationData?.page});
+        allState[setData](mytable51905?.at(newIndex))
+        eventBus.emit(parentTrigger, { index: newIndex, data: mytable51905?.at(newIndex) ,currectPage:paginationData?.page});
         return newIndex
       } 
     }
@@ -1477,14 +1411,14 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
 
   //////
   ////
-  if (table5c0fd?.isHidden) {
+  if (mytable51905?.isHidden) {
     return <></>
   }
   return(
     <div className='w-full h-full'>
           <div
             className=' w-full h-full flex flex-row'
-            id={"937fdcf25e324536ab99bd0d7225c0fd"}  onClick={(e:any) => {
+            id={"1fdcf93ad7fd482494996084d4f51905"}  onClick={(e:any) => {
               bindPreviousAndNext(e?.target?.dataset?.currectIndex,e?.target?.dataset?.forEvent,e?.target?.dataset?.setData,e?.target?.dataset?.parentTrigger,e?.target?.dataset?.currectPage)
             }}         
           >
@@ -1496,7 +1430,7 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
               edgePadding={true}
               tableSelection={true}
               disable={disable}
-              selectedIds={table5c0fdProps?.selectedIds}  
+              selectedIds={mytable51905Props?.selectedIds}  
               onSelectionChange={setLockMode} 
               selectionMode={needLockingAndRule?.lockMode || 'Single'}
               wordWrap={true}
@@ -1520,4 +1454,4 @@ const colurIndicator = (keyValue:any=[], comingValue:any,ColourIndicatorType:any
   )
 }
 
-export default Tabletable
+export default Tablemytable

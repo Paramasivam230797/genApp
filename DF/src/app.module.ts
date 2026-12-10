@@ -8,8 +8,8 @@ import { CodeService } from './codeService';
 import { RedisService } from './redisService';
 import { JwtService } from '@nestjs/jwt';
 import { JwtServices } from "src/jwt.services";
-import { UfModule } from './Torus/v13/uf/uf.module';
-import { TeModule } from './Torus/v13/te/te.module';
+import { UfModule } from './Torus/v14/uf/uf.module';
+import { TeModule } from './Torus/v14/te/te.module';
 import { ConfigService } from "@nestjs/config";
 import { ScheduleModule } from '@nestjs/schedule';
 import { ErdModule } from './erd/erd.module';
@@ -27,7 +27,7 @@ import { SwaggerGuard } from './swagger.guard';
 import { AuthGuard } from './auth.guard';
 import { ThrottlerModule, ThrottlerGuard } from '@nestjs/throttler';
 import { getRedisConnectionOptions } from './redis.config';
-import { FusionAuthModule } from './Torus/v13/fusionauth/fusionauth.module';
+import { FusionAuthModule } from './Torus/v14/fusionauth/fusionauth.module';
 
 @Module({
   imports: [

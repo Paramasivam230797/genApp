@@ -396,8 +396,10 @@ export class FusionAuthService {
 
   async saveTPIN(pin: string, token: string) {
     try {
-      if (!token) {
-        throw new UnauthorizedException('Authorization token is missing');
+      if (!token || !pin) {
+        throw new UnauthorizedException(
+          'Invalid request: Authorization token or pin is missing',
+        );
       }
       const decoded = await this.jwtService.verifyToken(token);
 
@@ -443,8 +445,10 @@ export class FusionAuthService {
 
   async verifyTPIN(pin: string, token: string) {
     try {
-      if (!token) {
-        throw new UnauthorizedException('Authorization token is missing');
+      if (!token || !pin) {
+        throw new UnauthorizedException(
+          'Invalid request: Authorization token or pin is missing',
+        );
       }
       const decoded = await this.jwtService.verifyToken(token);
 

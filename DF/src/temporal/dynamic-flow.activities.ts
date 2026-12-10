@@ -1,7 +1,7 @@
 import { ApplicationFailure } from '@temporalio/client';
 import type { pfDto, PoEvent } from 'src/dto';
-import type { DynamicFlowService } from 'src/Torus/v13/te/dynamicFlow.service';
-import type { TeService } from 'src/Torus/v13/te/te.service';
+import type { DynamicFlowService } from 'src/Torus/v14/te/dynamicFlow.service';
+import type { TeService } from 'src/Torus/v14/te/te.service';
 
 // te.service throws plain objects (e.g. `throw eventResponse` -> { statusCode: 503, message }) and HttpExceptions.
 // Temporal can't read a message from a plain object, so convert both into an ApplicationFailure that keeps

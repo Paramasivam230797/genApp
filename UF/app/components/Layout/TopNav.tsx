@@ -71,7 +71,9 @@ const TopNav = ({
   logo,
   appLogo,
   userDetails,
-  navBarItemsOrder: navBarItemsOrderProp
+  navBarItemsOrder: navBarItemsOrderProp,
+  selectedAccessProfileForWallet,
+  setSelectedAccessProfileForWallet
 }: {
   navData: MenuStructure
   listMenuItems?: boolean
@@ -83,6 +85,8 @@ const TopNav = ({
   appLogo?: string
   userDetails: any
   navBarItemsOrder?: NavBarOrderItem[]
+  selectedAccessProfileForWallet?: string[]
+  setSelectedAccessProfileForWallet?: React.Dispatch<React.SetStateAction<string[]>>
 }) => {
   const router = useRouter()
   const { token } = useGlobal()
@@ -106,7 +110,7 @@ const TopNav = ({
   const menuTextColor =""
   const menuSelectionBgColor =""
   const menuSelectionTextColor =""  
-  const oprTemplate ="standard"
+  const oprTemplate : "standard"| "wallet" ="standard"
   // Always work with the 24 grid version of the saved order
   const navBarItemsOrder = useMemo(
     () => normalizeNavBarItems(navBarItemsOrderProp),
@@ -732,6 +736,8 @@ const TopNav = ({
       {oprTemplate == "wallet" ?
         <OPRTemplate
             fullView
+            selectedAccessProfileForWallet={selectedAccessProfileForWallet}
+            setSelectedAccessProfileForWallet={setSelectedAccessProfileForWallet}
           /> :
           <OPRTopNavSelector
             selectedAccessProfile={selectedAccessProfile}
@@ -845,7 +851,7 @@ const TopNav = ({
           <hr className={twMerge('mt-1 w-full border', borderColor)} />
 
           <div className='flex flex-col gap-2 pt-2'>
-            {pathname !== '/select-context' && (
+            {pathname !== '/select-context' && oprTemplate !== "wallet" && (
               <div
                 onClick={() => router.push('/select-context')}
                 className='flex cursor-pointer items-center gap-2'

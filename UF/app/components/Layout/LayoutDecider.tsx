@@ -1,5 +1,6 @@
 
 
+
 'use client'
 import React, { useContext, useEffect, useMemo, useState } from 'react'
 import TopNav from './TopNav'
@@ -36,6 +37,7 @@ const LayoutDecider = ({
     | 'hidden'
   children: React.ReactNode
 }) => {
+  const oprTemplate : "standard"| "wallet" ="standard"  
   const [fullView, setFullView] = useState<boolean>(
     sidebarStyle == 'default' || sidebarStyle == 'condensed' ? true : false
   )
@@ -53,7 +55,7 @@ const LayoutDecider = ({
   const toast: Function = useInfoMsg()
   const [loading, setLoading] = useState<boolean>(true)
   const [updatedNavData, setUpdatedNavData] = useState<MenuItem[]>([])
-  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v13:bldc"
+  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v14:bldc"
   const [rawNavData, setRawNavData] = useState<MenuItem[] | null>(null);
   const navData: MenuItem[] = [
   {
@@ -85,19 +87,7 @@ const LayoutDecider = ({
     "screenDetails": [
       {
         "name": "menu",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
-        "restrictedAccessProfile": [],
-        "static": false
-      }
-    ],
-    "items": []
-  },
-  {
-    "menuGroupLabel": "MobileNumberInput",
-    "screenDetails": [
-      {
-        "name": "mobilenumberinput",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }
@@ -105,6 +95,7 @@ const LayoutDecider = ({
     "items": []
   }
 ]
+  const [selectedAccessProfileForWallet, setSelectedAccessProfileForWallet] = useState<string[]>([])
   const decodedTokenObj: DecodedToken = decodeToken(token)
   const user: string | undefined = decodedTokenObj?.selectedAccessProfile
   const getSideNavClassName = useMemo(() => {
@@ -186,7 +177,8 @@ const LayoutDecider = ({
         for (const screen of newItem.screenDetails) {
           if (screen.static) validScreens.push(screen)
           if (screen.key && !screen.static) {
-            const isValid: boolean = screen?.restrictedAccessProfile?.includes(user) ? false : true
+            const accessProfile = oprTemplate === 'wallet' ? selectedAccessProfileForWallet[0] : user
+            const isValid: boolean = screen?.restrictedAccessProfile?.includes(accessProfile) ? false : true
             if (isValid) validScreens.push(screen)
           }
         }
@@ -309,7 +301,7 @@ const LayoutDecider = ({
         checkAccessProfile(token, rawNavData)
       }
     }
-  }, [rawNavData])
+  }, [rawNavData, selectedAccessProfileForWallet])
 
   ///////////
   /* async function checkAccessProfile(token: string) {
@@ -404,6 +396,8 @@ const LayoutDecider = ({
           navigationStyles={navigationStyles}
           userDetails={userDetails}
           navBarItemsOrder={navBarItemsOrder}
+          selectedAccessProfileForWallet={selectedAccessProfileForWallet}
+          setSelectedAccessProfileForWallet={setSelectedAccessProfileForWallet}
         />
       </div>
       <div className='flex h-[90%] 2xl:h-[95%] flex-1'>
@@ -423,6 +417,8 @@ const LayoutDecider = ({
             appName={appName}
             logo={logo}
             appLogo={appLogo}
+            selectedAccessProfileForWallet={selectedAccessProfileForWallet}
+            setSelectedAccessProfileForWallet={setSelectedAccessProfileForWallet}
           />
         </div>
         <div
