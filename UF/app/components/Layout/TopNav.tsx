@@ -106,11 +106,11 @@ const TopNav = ({
   const brandTextColor = useMemo(() => {
     return isLightColor(brandColor)
   } , [brandColor])
-  const menuBgColor =""
+  const menuBgColor ="#ffffff"
   const menuTextColor =""
   const menuSelectionBgColor =""
   const menuSelectionTextColor =""  
-  const oprTemplate : "standard"| "wallet" ="wallet"
+  const oprTemplate : "standard"| "wallet" ="standard"
   // Always work with the 24 grid version of the saved order
   const navBarItemsOrder = useMemo(
     () => normalizeNavBarItems(navBarItemsOrderProp),

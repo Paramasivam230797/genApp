@@ -1,5 +1,5 @@
 let data:any ={
-  "Reimfast_dpd": {
+  "leapDPD": {
     "encryptionType": {
       "name": "encryptionType",
       "_type": "select",

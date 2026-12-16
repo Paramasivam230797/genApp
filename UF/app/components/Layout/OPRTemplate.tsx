@@ -186,46 +186,57 @@ const RenderProd = ({
     })
 
     useLayoutEffect(() => {
-        const GAP = 8
-        const MARGIN = 8
-
-        const recalc = () => {
-            const anchor = anchorRef.current
-            if (!anchor) return
-            const rect = anchor.getBoundingClientRect()
-            const width = Math.min(400, window.innerWidth - MARGIN * 2)
-
-            let left: number
-            if (String(placement).endsWith('-end')) {
-                left = rect.right - width
-            } else if (String(placement).endsWith('-start')) {
-                left = rect.left
-            } else {
-                left = rect.left + rect.width / 2 - width / 2
-            }
-            left = Math.max(MARGIN, Math.min(left, window.innerWidth - width - MARGIN))
-
-            const top = rect.bottom + GAP
-            const maxHeight = Math.max(200, window.innerHeight - top - MARGIN)
-
-            setPanelStyle({
-                position: 'fixed',
-                top,
-                left,
-                width,
-                maxHeight,
-                zIndex: 9999
-            })
+    const GAP = 8
+    const MARGIN = 8
+    
+    const recalc = () => {
+    const anchor = anchorRef.current
+    if (!anchor) return
+    const rect = anchor.getBoundingClientRect()
+    const vw = window.innerWidth
+    const vh = window.innerHeight
+    const width = Math.min(400, vw - MARGIN * 2)
+    const maxHeight = vh - MARGIN * 2
+    const panelHeight = Math.min(panelRef.current?.offsetHeight ?? 0, maxHeight)
+    
+    // always side-la: default right, idam illana left
+    const fitsRight = rect.right + GAP + width + MARGIN <= vw const fitsLeft=rect.left - GAP - width - MARGIN>= 0
+        const wantsLeft = String(placement).startsWith('left')
+    
+        let side: 'left' | 'right'
+        if (wantsLeft) side = fitsLeft || !fitsRight ? 'left' : 'right'
+        else side = fitsRight || !fitsLeft ? 'right' : 'left'
+    
+        let left = side === 'right' ? rect.right + GAP : rect.left - GAP - width
+        left = Math.max(MARGIN, Math.min(left, vw - width - MARGIN))
+    
+        // vertical: icon top-oda align, idam illana mela nokki shift
+        let top = rect.top
+        if (top + panelHeight > vh - MARGIN) {
+        top = vh - MARGIN - panelHeight
         }
-
+        top = Math.max(MARGIN, top)
+    
+        setPanelStyle({
+        position: 'fixed',
+        top,
+        left,
+        width,
+        maxHeight,
+        zIndex: 9999
+        })
+        }
+    
         recalc()
         window.addEventListener('resize', recalc)
         window.addEventListener('scroll', recalc, true)
         return () => {
-            window.removeEventListener('resize', recalc)
-            window.removeEventListener('scroll', recalc, true)
+        window.removeEventListener('resize', recalc)
+        window.removeEventListener('scroll', recalc, true)
         }
-    }, [anchorRef, placement])
+        }, [anchorRef, placement, searchTerm, prodGrpData])
+
+        
 
     useEffect(() => {
         const onMouseDown = (e: MouseEvent) => {
@@ -992,7 +1003,7 @@ const OPRTemplate = ({
                     onSelectProd={handleSelectProd}
                     closeModal={() => setIsProdOpen(false)}
                     anchorRef={prodPopupRef}
-                    placement={popupPlacement}
+                    placement={fullView ? popupPlacement : 'right-start'}
                 />
             )}
             {!fullView && isProfileOpen && (

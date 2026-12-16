@@ -28,6 +28,7 @@ import { AxiosService } from '@/app/components/axiosService'
 import { useGlobal } from '@/context/GlobalContext'
 import { logout } from "@/app/components/utils";
 import OPRTemplate from './OPRTemplate'
+import { IoIosArrowDown } from 'react-icons/io'
 
 /*
  * GRID CONFIG
@@ -104,6 +105,9 @@ const SideNav = ({
   setSelectedAccessProfileForWallet?: React.Dispatch<React.SetStateAction<string[]>>
 }) => {
   const router = useRouter()
+  const [openNested, setOpenNested] = useState<Record<string, boolean>>({})
+  const toggleNested = (key: string) =>
+  setOpenNested(prev => ({ ...prev, [key]: !prev[key] }))
   const tp_ps = getCookie('tp_ps')
   const { token } = useGlobal()
   const decodedTokenObj: any = decodeToken(token)
@@ -111,28 +115,57 @@ const SideNav = ({
   const selectedAccessProfile = decodedTokenObj?.selectedAccessProfile
   const pathname = usePathname()
   const { isDark } = useTheme()
+
+  // Close all nested groups when the page changes
+  useEffect(() => {
+    setOpenNested({})
+  }, [pathname])
+
   // Compact sidebar is a narrow rail (about 5% width): everything must be centered and fit inside it
   const isCompact = sidebarStyle === 'compact'
   const handleLogout = useCallback(() => {
     logout(token)
   }, [token])
-  const oprTemplate : "standard"| "wallet" ="wallet"
+  const oprTemplate : "standard"| "wallet" ="standard"
   // Always work with the 24 grid version of the saved order
   const navBarItemsOrder = useMemo(
     () => normalizeNavBarItems(navBarItemsOrderProp),
     [navBarItemsOrderProp]
   )
 
-  const getNestedMenu = (menu: MenuItem): any => {
+  const renderMenuIcon = (icon?: string) =>
+    icon ? (
+      <Image
+        className='h-[2vh] w-[1vw]'
+        width={100}
+        height={100}
+        alt='icon'
+        src={getCdnImage(icon)}
+        style={{
+          filter: isDark
+            ? 'invert(1) sepia(1) hue-rotate(180deg) saturate(3)'
+            : 'unset'
+        }}
+      />
+    ) : (
+      <span>
+        <FileGallery
+          height='20'
+          width='20'
+          fill={isDark ? '#ffffff' : '#000000'}
+        />
+      </span>
+    )
+
+  const getNestedMenu = (menu: MenuItem,  depth: number = 0): any => {
     const nestedMenu = []
-    for (const screen of menu.screenDetails) {
+    const indent = { paddingLeft: `${depth * 12}px` }
+    for (const screen of menu.screenDetails ?? []) {
       nestedMenu.push({
         text: (
           <p
             className='m-0 p-0'
-            style={{
-              transition: 'all 0.2s ease-in-out'
-            }}
+            style={indent}
           >
             {screen.label ?? screen.name}
           </p>
@@ -149,68 +182,41 @@ const SideNav = ({
             )
           }
         },
-        icon: screen.icon ? (
-          <Image
-            className='h-[2vh] w-[1vw]'
-            width={100}
-            height={100}
-            alt='icon'
-            src={getCdnImage(screen.icon)}
-            style={{
-              filter: isDark
-                ? 'invert(1) sepia(1) hue-rotate(180deg) saturate(3)'
-                : 'unset'
-            }}
-          />
-        ) : (
-          <span>
-            <FileGallery
-              height='20'
-              width='20'
-              fill={isDark ? '#ffffff' : '#000000'}
-            />
-          </span>
-        )
+        icon: renderMenuIcon(screen.icon)
       })
     }
 
-    if (menu.items) {
-      for (const item of menu.items) {
+    //if (menu.items) {
+      for (const item of menu.items ?? []) {
+        const key = item.menuGroup ?? item.menuGroupLabel
+        const isOpen = !!openNested[key]
         nestedMenu.push({
-          text: (
-            <p
-              style={{
-                transition: 'all 0.2s ease-in-out'
-              }}
-            >
-              {' '}
-              {item.menuGroupLabel}{' '}
-            </p>
-          ),
-          items: getNestedMenu(item),
-          icon: item.icon ? (
-            <Image
-              className='h-[2vh] w-[1vw]'
-              width={100}
-              height={100}
-              alt='icon'
-              src={getCdnImage(item.icon)}
-              style={{
-                filter: isDark
-                  ? 'invert(1) sepia(1) hue-rotate(180deg) saturate(3)'
-                  : 'unset'
-              }}
+        text: (
+          <div
+            className='m-0 flex w-full items-center justify-between gap-2 p-0 font-semibold'
+            style={indent}
+            onMouseDown={e => e.stopPropagation()}
+            onClick={e => {
+              e.stopPropagation() // keep the main menu open
+              e.preventDefault()
+              toggleNested(key)
+            }}
+          >
+            <span>{item.menuGroupLabel}</span>
+            <IoIosArrowDown
+              className={clsx('transition-transform duration-200', {
+                'rotate-180': isOpen
+              })}
             />
-          ) : (
-            <FileGallery
-              height='20'
-              width='20'
-              fill={isDark ? '#ffffff' : '#000000'}
-            />
-          )
-        })
+          </div>
+        ),
+        icon: renderMenuIcon(item.icon)
+      })
+      if (isOpen) {
+        nestedMenu.push(...getNestedMenu(item, depth + 1))
       }
-    }
+      }
+    //}
     return nestedMenu
   }
 
@@ -320,6 +326,10 @@ const SideNav = ({
                   renderSwitcher={(props: any) => (
                     <div
                       {...props}
+                      onClick={(e: any) => {
+                        setOpenNested({}) 
+                        props.onClick?.(e)
+                      }}
                       className={clsx('flex cursor-pointer items-center justify-center bg-transparent', { 'w-full min-w-0': isCompact })}
                     >
                       {fullView ? (
@@ -591,7 +601,7 @@ const SideNav = ({
         className={clsx("truncate font-semibold text-[var(--brand-color)] text-fsbase", {
           "w-[4vw]": !fullView && !isCompact,
           "w-[8vw]": fullView && !isCompact,
-          "w-full text-center": isCompact
+          "w-0 min-w-full text-center": isCompact
         })}
         title={appName}>
         {appName}

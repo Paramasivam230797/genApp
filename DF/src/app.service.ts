@@ -40,9 +40,9 @@ export class AppService {
       endPointData.type =  "json";
       let res =  await this.ufservice.getEndPoints(endPointData);
       erdDatas.endpoint = res;
-      erdDatas.tenant =  "CT003";
-      erdDatas.domain = "Torus";
-      erdDatas.collection = "Reimfast";
+      erdDatas.tenant =  "CT006";
+      erdDatas.domain = "Legal Automation Platform";
+      erdDatas.collection = "LEAP";
       erdDatas.data = preParedData?.erdWithData||{}
       erdDatas.fabric = 'API-APIPD';
       erdDatas.loginId = this.loginId;
