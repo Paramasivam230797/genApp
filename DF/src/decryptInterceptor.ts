@@ -40,7 +40,7 @@ export class DecryptInterceptor implements NestInterceptor {
         dpdKey,
         method,
         req.body,
-        'ct001_tgw01_tgw002_v14',
+        'ct005_gss_vgph_v1',
       );
       decryptedData = decryptedData.replace(/[\x00-\x1F\x7F]+/g, '').trim();
 

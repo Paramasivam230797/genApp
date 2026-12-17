@@ -25,7 +25,7 @@ async function bootstrap() {
 
   let configData = null;
   try {
-    const redisResult:any = await redis.call('JSON.GET', "CK:CT001:FNGK:AF:FNK:CDF-DPD:CATK:TGW01:AFGK:TGW002:AFK:tgw2_dpd:AFVK:v1:NDP");
+    const redisResult:any = await redis.call('JSON.GET', "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:GSS:AFGK:VGPH:AFK:VGPH_DPD:AFVK:v1:NDP");
     if (redisResult) {
       const parsed = JSON.parse(redisResult);
       const rootKey = Object.keys(parsed)[0];
@@ -140,7 +140,7 @@ async function bootstrap() {
   const config = new DocumentBuilder()
     .setTitle('Nest API')
     .setDescription('The Nestjs API documentation')
-    .setVersion('0.14')
+    .setVersion('0.1')
     .addTag('ERD API')
     .addTag('Torus API')
     .addTag('Scheduler API')
@@ -148,7 +148,7 @@ async function bootstrap() {
     { type: 'http', scheme: 'bearer', bearerFormat: 'JWT' }, 
     'JWT-auth',
     )
-    .addServer('http://192.168.2.94:3010/ct001/tgw01/tgw002/v14/api','Production Server')
+    .addServer('https://tgatest910.toruslowcode.com/ct005/gss/vgph/v1/api','Production Server')
     .build();
   const document = SwaggerModule.createDocument(app, config);
   const appService = app.get(AppService);

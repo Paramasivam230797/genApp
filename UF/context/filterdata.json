@@ -1,2 +1,93 @@
 
-[]
+[
+  {
+    "view_all_tablec9e87": {
+      "outbound_or_inbound5e076": false,
+      "search0e695": false
+    }
+  },
+  {
+    "failure_queue_tablea476f": {
+      "outbound_or_inbound5e076": false,
+      "search0e695": false
+    }
+  },
+  {
+    "success_queue_table63aae": {
+      "outbound_or_inbound5e076": false,
+      "search0e695": false
+    }
+  },
+  {
+    "return_queue_table267f0": {
+      "outbound_or_inbound5e076": false,
+      "search0e695": false
+    }
+  },
+  {
+    "transaction_countc3fd5": {
+      "product_combobox7ef64": true,
+      "channel_combobox95649": true,
+      "offline_online_combobox88add": true,
+      "currency_comboboxfbbfc": true,
+      "process_category_comboboxbb731": true
+    }
+  },
+  {
+    "piechart9dde7": {
+      "product_combobox7ef64": true,
+      "channel_combobox95649": true,
+      "offline_online_combobox88add": true,
+      "currency_comboboxfbbfc": true,
+      "process_category_comboboxbb731": true
+    }
+  },
+  {
+    "total_amount94c0b": {
+      "product_combobox7ef64": true,
+      "channel_combobox95649": true,
+      "offline_online_combobox88add": true,
+      "currency_comboboxfbbfc": true,
+      "process_category_comboboxbb731": true
+    }
+  },
+  {
+    "online_offline_process41265": {
+      "product_combobox7ef64": true,
+      "channel_combobox95649": true,
+      "offline_online_combobox88add": true,
+      "currency_comboboxfbbfc": true,
+      "process_category_comboboxbb731": true
+    }
+  },
+  {
+    "barchart84262": {
+      "product_combobox7ef64": true,
+      "channel_combobox95649": true,
+      "offline_online_combobox88add": true,
+      "currency_comboboxfbbfc": true,
+      "process_category_comboboxbb731": true
+    }
+  },
+  {
+    "transaction_tablef4f34": {
+      "product_combobox7ef64": true,
+      "channel_combobox95649": true,
+      "offline_online_combobox88add": true,
+      "currency_comboboxfbbfc": true,
+      "process_category_comboboxbb731": true,
+      "linechartdd99a": true,
+      "barchart84262": true,
+      "piechart9dde7": true
+    }
+  },
+  {
+    "linechartdd99a": {
+      "product_combobox7ef64": true,
+      "channel_combobox95649": true,
+      "offline_online_combobox88add": true,
+      "currency_comboboxfbbfc": true,
+      "process_category_comboboxbb731": true
+    }
+  }
+]

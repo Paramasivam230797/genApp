@@ -1,5 +1,5 @@
 let data:any ={
-  "tgw2_dpd": {
+  "VGPH_DPD": {
     "encryptionType": {
       "name": "encryptionType",
       "_type": "select",
@@ -19,15 +19,15 @@ let data:any ={
       "items": [
         {
           "type": "vault",
-          "url": "https://tpvault.toruslowcode.com/",
-          "key": "990fe57ab14535c22b59b4771a46edcd134e50eed3ae8d44f4082d578c18e162",
+          "url": "",
+          "key": "",
           "token": ""
         },
         {
           "type": "AESGCM",
           "mode": "aes-256-gcm",
-          "Key": "cSfpx7f167gAOV1kfQRgXx6r/iiPexSZZSTdanTdEh4=",
-          "IVlength": "xNG4GyMAVaNtgLkXQ4K0gw=="
+          "Key": "",
+          "IVlength": ""
         },
         {
           "type": "AESCTR",

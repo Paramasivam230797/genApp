@@ -34,7 +34,8 @@ COPY --from=builder /app/node_modules/@prisma ./node_modules/@prisma
 
 # Copy the built application
 COPY --from=builder /app/dist ./dist
-COPY src/erd/prisma ./prisma
+# Carry over schema + generated migration SQL from the builder stage
+COPY --from=builder /app/prisma ./prisma
 
 # Copy entrypoint
 COPY entrypoint.sh .

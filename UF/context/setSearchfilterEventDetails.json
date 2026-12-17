@@ -1,4 +1,342 @@
 
 {
-  "544191db7e3e4dc19d51c56d86cf7214": []
+  "ca12c2b73e5b4e6fb12328ecdb75e076": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.direction": "ca12c2b73e5b4e6fb12328ecdb75e076"
+      }
+    }
+  ],
+  "62eadfecd6d7401d8e04fc03b6dcc244": [],
+  "b7e783cb935e4e2c99233c9b3460e695": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f",
+        "properties.trs_status": "d9a26bb02dd843dbabb84b9db334bd75",
+        "properties.trs_process_status": "fb9f9c7eff1f4a9f9272cca158e134a1",
+        "properties.channel_name": "5f4484601ffc4dbe900b7d21d6226e83"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f",
+        "properties.trs_process_status": "fb9f9c7eff1f4a9f9272cca158e134a1",
+        "properties.channel_name": "5f4484601ffc4dbe900b7d21d6226e83",
+        "properties.trs_status": "d9a26bb02dd843dbabb84b9db334bd75"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f",
+        "properties.trs_status": "d9a26bb02dd843dbabb84b9db334bd75",
+        "properties.trs_process_status": "fb9f9c7eff1f4a9f9272cca158e134a1",
+        "properties.channel_name": "5f4484601ffc4dbe900b7d21d6226e83"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:transaction:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_created_date": "acf1d258656b47358f9b6d8a5a12cea8",
+        "properties.dr_account": "f2138b56e9f04f25b97ae414d73963e4",
+        "properties.dr_name": "02ea918896784a32a595a828d70e2d9f",
+        "properties.cr_account": "33aedd45e57047308cb6e699151ca692",
+        "properties.dr_currency": "6467c1c317e34e8fa69079e3b48703d2",
+        "properties.dr_amount": "9a3236945d3940fa946c124e7c7042b1",
+        "properties.uuid": "145647b72a0f4d5baea6bcf29cb29c9f",
+        "properties.channel_name": "5f4484601ffc4dbe900b7d21d6226e83",
+        "properties.trs_process_status": "fb9f9c7eff1f4a9f9272cca158e134a1",
+        "properties.trs_status": "d9a26bb02dd843dbabb84b9db334bd75"
+      }
+    }
+  ],
+  "b9986785ff9446e2b718d7866dbeddfa": [],
+  "200e102e93d34a0188219753cc0fe134": [],
+  "ff6f377f1e4e4a489691b00692e1602a": [],
+  "e82feb8c67d5445a847fbef21c9e6a88": [],
+  "941852ad6fce480eaf1b3aaf0ae5e840": [],
+  "93e0542e5f2347658e84247e2e19cd8c": [],
+  "438df3179fed48388c0f8daf6e37ef64": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "ccfeff99b47a41a1b1fc2a6a55c13247": {
+        "properties.trs_product_code": "438df3179fed48388c0f8daf6e37ef64"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.trs_product_code": "438df3179fed48388c0f8daf6e37ef64"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "4694b4cd0ea34d0db77992bbda019635": {
+        "properties.trs_product_code": "438df3179fed48388c0f8daf6e37ef64"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "99520ab4b2f84f5f9e5c57b59acb8bab": {
+        "properties.trs_product_code": "438df3179fed48388c0f8daf6e37ef64"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "0de07f85d9a444c5a3caae508fb938ae": {
+        "properties.trs_product_code": "438df3179fed48388c0f8daf6e37ef64"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_product_code": "438df3179fed48388c0f8daf6e37ef64"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.trs_product_code": "438df3179fed48388c0f8daf6e37ef64"
+      }
+    }
+  ],
+  "9dc2591b08b04b8c9d28963697b95649": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "4694b4cd0ea34d0db77992bbda019635": {
+        "properties.channel_name": "9dc2591b08b04b8c9d28963697b95649"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "ccfeff99b47a41a1b1fc2a6a55c13247": {
+        "properties.channel_name": "9dc2591b08b04b8c9d28963697b95649"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "99520ab4b2f84f5f9e5c57b59acb8bab": {
+        "properties.channel_name": "9dc2591b08b04b8c9d28963697b95649"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "0de07f85d9a444c5a3caae508fb938ae": {
+        "properties.channel_name": "9dc2591b08b04b8c9d28963697b95649"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.channel_name": "9dc2591b08b04b8c9d28963697b95649"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.channel_name": "9dc2591b08b04b8c9d28963697b95649"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.channel_name": "9dc2591b08b04b8c9d28963697b95649"
+      }
+    }
+  ],
+  "41ed6d8dc134490d9ccda05e05d88add": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "99520ab4b2f84f5f9e5c57b59acb8bab": {
+        "properties.transaction_process": "41ed6d8dc134490d9ccda05e05d88add"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "ccfeff99b47a41a1b1fc2a6a55c13247": {
+        "properties.transaction_process": "41ed6d8dc134490d9ccda05e05d88add"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "4694b4cd0ea34d0db77992bbda019635": {
+        "properties.transaction_process": "41ed6d8dc134490d9ccda05e05d88add"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "0de07f85d9a444c5a3caae508fb938ae": {
+        "properties.transaction_process": "41ed6d8dc134490d9ccda05e05d88add"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.transaction_process": "41ed6d8dc134490d9ccda05e05d88add"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.transaction_process": "41ed6d8dc134490d9ccda05e05d88add"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.transaction_process": "41ed6d8dc134490d9ccda05e05d88add"
+      }
+    }
+  ],
+  "a15a7f68c3bc49daa1aa666fe64fbbfc": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "ccfeff99b47a41a1b1fc2a6a55c13247": {
+        "properties.cr_currency": "a15a7f68c3bc49daa1aa666fe64fbbfc"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "4694b4cd0ea34d0db77992bbda019635": {
+        "properties.cr_currency": "a15a7f68c3bc49daa1aa666fe64fbbfc"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "4694b4cd0ea34d0db77992bbda019635": {
+        "properties.cr_currency": "a15a7f68c3bc49daa1aa666fe64fbbfc"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "0de07f85d9a444c5a3caae508fb938ae": {
+        "properties.cr_currency": "a15a7f68c3bc49daa1aa666fe64fbbfc"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.cr_currency": "a15a7f68c3bc49daa1aa666fe64fbbfc"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.cr_currency": "a15a7f68c3bc49daa1aa666fe64fbbfc"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.cr_currency": "a15a7f68c3bc49daa1aa666fe64fbbfc"
+      }
+    }
+  ],
+  "cb717ae102b04801b33b236b5e3bb731": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "ccfeff99b47a41a1b1fc2a6a55c13247": {
+        "properties.process_type": "cb717ae102b04801b33b236b5e3bb731"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "4694b4cd0ea34d0db77992bbda019635": {
+        "properties.process_type": "cb717ae102b04801b33b236b5e3bb731"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "99520ab4b2f84f5f9e5c57b59acb8bab": {
+        "properties.process_type": "cb717ae102b04801b33b236b5e3bb731"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "0de07f85d9a444c5a3caae508fb938ae": {
+        "properties.process_type": "cb717ae102b04801b33b236b5e3bb731"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.process_type": "cb717ae102b04801b33b236b5e3bb731"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.process_type": "cb717ae102b04801b33b236b5e3bb731"
+      }
+    },
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "96586de5c9854f02aee370579b276c2a": {
+        "properties.process_type": "cb717ae102b04801b33b236b5e3bb731"
+      }
+    }
+  ],
+  "48bd654c96fb412a91fa1349d94dd99a": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_product_code": "48bd654c96fb412a91fa1349d94dd99a"
+      }
+    }
+  ],
+  "7f8d444cae9d48e78e47188502b84262": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.channel_name": "7f8d444cae9d48e78e47188502b84262"
+      }
+    }
+  ],
+  "ae87fc1c45764459839c480c6e49dde7": [
+    {
+      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:VGPH:AFK:productDashboard:AFVK:v1",
+      "c2a320f6a30140a487ed20c46f1763dd": {
+        "properties.trs_product_code": "ae87fc1c45764459839c480c6e49dde7"
+      }
+    }
+  ]
 }

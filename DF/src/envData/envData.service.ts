@@ -7,10 +7,10 @@ export class EnvData {
 
   private config: any = null;
   private isLoaded: boolean = false;
-  private readonly TENANT_NAME: string = 'ct001';
-  private readonly APP_GROUP_NAME: string = 'tgw01';
-  private readonly APP_NAME: string = 'tgw002';
-  private readonly VERSION: string = 'v14';
+  private readonly TENANT_NAME: string = 'ct005';
+  private readonly APP_GROUP_NAME: string = 'gss';
+  private readonly APP_NAME: string = 'vgph';
+  private readonly VERSION: string = 'v1';
 
   constructor() {
     if (EnvData.staticLoaded && EnvData.staticConfig) {

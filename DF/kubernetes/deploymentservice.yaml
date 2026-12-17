@@ -3,16 +3,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ct001-tgw002-df-generator
-  namespace: ct001-tgw002-df-v14
+  name: ct005-vgph-df-generator
+  namespace: ct005-vgph-df-v1
   labels:
-    app: ct001-tgw002-df-generator
+    app: ct005-vgph-df-generator
 spec:
   replicas: 1
   revisionHistoryLimit: 2
   selector:
     matchLabels:
-      app: ct001-tgw002-df-generator
+      app: ct005-vgph-df-generator
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -21,11 +21,11 @@ spec:
   template:
     metadata:
       labels:
-        app: ct001-tgw002-df-generator
+        app: ct005-vgph-df-generator
     spec:
       containers:
-      - name: ct001-tgw002-df-generator-backend-container
-        image: 192.168.2.34:5000/ct001-tgw002-df-v14:docker_tag
+      - name: ct005-vgph-df-generator-backend-container
+        image: 192.168.2.34:5000/ct005-vgph-df-v1:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
@@ -50,13 +50,13 @@ spec:
           - name: REDIS_PASSWORD
             value: "Admin@123"
           - name: PKEY
-            value: ""
+            value: "81"
           - name: LOGTYPE
             value: "dfs"
           - name: PO_PORT
             value: "3003"
           - name: DATABASE_URL
-            value: "postgresql://postgres:Torus@123@192.168.2.27:30032/torus9x?schema=ct001_tgw2"
+            value: "postgresql://postgres:Torus@123@192.168.2.27:30032/torus9x?schema=ct005_vgph"
           - name: APP_PORT
             value: "3000"
           - name: AES_KEY
@@ -68,19 +68,19 @@ spec:
           - name: API_URL
             value: ""
           - name: BE_URL
-            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v14/api"
+            value: "https://tgatest910.toruslowcode.com/ct005/gss/vgph/v1/api"
           - name: MONGODB_URL
             value: "mongodb://admin:Torus%40123@192.168.2.27:32017/Torus9x?authSource=admin&directConnection=true"
           - name: MONGODB_NAME
             value: "Torus9x"
           - name: OUTBOUND_HOST_ALLOWLIST
-            value: "192.168.2.94,tfstest.toruslowcode.com"
+            value: "tgatest910.toruslowcode.com,tfstest.toruslowcode.com,vgphdev.toruslowcode.com,tgaprod1910.toruslowcode.com"
           - name: APPGROUPCODE
-            value: "TGW01"
+            value: "GSS"
           - name: APPCODE
-            value: "TGW002"
+            value: "VGPH"
           - name: TENANT
-            value: "CT001"
+            value: "CT005"
           - name: CLIENTCODE
             value: "CT001"
           - name: APPNAME
@@ -88,7 +88,41 @@ spec:
           - name: APPGROUPNAME
             value: ""
           - name: VERSION
-            value: "v14"
+            value: "v1"
+          - name: ACCESSPROFILE
+            value: ""
+          - name: ORGGRPCODE
+            value: ""
+          - name: ORGCODE
+            value: ""
+          - name: ORGGRPNAME
+            value: ""
+          - name: ORGNAME
+            value: ""
+          - name: ROLEGRPCODE
+            value: ""
+          - name: ROLECODE
+            value: ""
+          - name: ROLGRPNAME
+            value: ""
+          - name: ROLENAME
+            value: ""
+          - name: PSGRPCODE
+            value: ""
+          - name: PSCODE
+            value: ""
+          - name: PSGRPNAME
+            value: ""
+          - name: PSNAME
+            value: ""
+          - name: SUBORGGRPCODE
+            value: ""
+          - name: SUBORGCODE
+            value: ""
+          - name: SUBORGGRPNAME
+            value: ""
+          - name: SUBORGNAME
+            value: ""
           - name: MY_CRON
             value: "*/50 * * * * *"
           - name: TIMEZONE
@@ -106,7 +140,7 @@ spec:
           - name: LOGINID
             value: "madhu"
           - name: TOKENIZATION_BASE_URL
-            value: ""
+            value: "https://vgphdev.toruslowcode.com"
           - name: INTERNAL_SERVICE_KEY
             value: "torus_verified_server_credentials_call"
           - name: SURREAL_URL
@@ -125,7 +159,7 @@ spec:
           - name: TEMPORAL_FLOW_ENABLED
             value: "true"
           - name: TEMPORAL_ADDRESS
-            value: "temporal-frontend.temporal:7233"
+            value: ""
 
 
         
@@ -134,13 +168,13 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: ct001-tgw002-df-generator
-  namespace: ct001-tgw002-df-v14
+  name: ct005-vgph-df-generator
+  namespace: ct005-vgph-df-v1
   labels:
-    app: ct001-tgw002-df-generator
+    app: ct005-vgph-df-generator
 spec:
   selector:
-    app: ct001-tgw002-df-generator
+    app: ct005-vgph-df-generator
   ports:
     - name: http
       protocol: TCP
