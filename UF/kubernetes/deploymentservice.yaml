@@ -1,16 +1,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ct006-leap-uf-generator
-  namespace: ct006-leap-uf-v1
+  name: ct003-bg-uf-generator
+  namespace: ct003-bg-uf-v1
   labels:
-    app: ct006-leap-uf-generator
+    app: ct003-bg-uf-generator
 spec:
   replicas: 1
   revisionHistoryLimit: 2
   selector:
     matchLabels:
-      app: ct006-leap-uf-generator
+      app: ct003-bg-uf-generator
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -19,28 +19,28 @@ spec:
   template:
     metadata:
       labels:
-        app: ct006-leap-uf-generator
+        app: ct003-bg-uf-generator
     spec:
       containers:
-      - name: ct006-leap-uf-generator-frontend-container
-        image: 192.168.2.164:5000/ct006-leap-uf-v1:docker_tag
+      - name: ct003-bg-uf-generator-frontend-container
+        image: 192.168.2.164:5000/ct003-bg-uf-v1:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
           containerPort: 3000
         env:
           - name: NEXT_PUBLIC_API_BASE_URL
-            value: "https://tgaprod910.toruslowcode.com/ct006/lap/leap/v1/api"
+            value: "https://tgadev3.toruslowcode.com/ct003/bg/bg/v1/api"
           - name: NEXT_PUBLIC_TENANT_CODE
-            value: "CT006"
+            value: "CT003"
           - name: NEXT_PUBLIC_APPGROUPCODE
-            value: "LAP"
+            value: "BG"
           - name: NEXT_PUBLIC_APPCODE
-            value: "LEAP"
+            value: "BG"
           - name: NEXT_PUBLIC_TORUS_API_URL
-            value: "https://tgaprod910.toruslowcode.com/ct006/lap/leap/v1/api/"
+            value: "https://tgadev3.toruslowcode.com/ct003/bg/bg/v1/api/"
           - name: REDIS_HOST
-            value: "192.168.2.192"
+            value: "192.168.2.181"
           - name: REDIS_PORT
             value: "32055"
           - name: ENCRYPTIONKEY
@@ -52,28 +52,28 @@ spec:
           - name: NEXT_PUBLIC_FTP_OUTPUT_HOST
             value: "https://tdps3api.toruslowcode.com"
           - name: NEXT_PUBLIC_BASE_PATH
-            value: "/ct006/lap/leap/v1"
+            value: "/ct003/bg/bg/v1"
           - name: NEXT_PUBLIC_DFS_BUCKETNAME
             value: "torus9x-mobile-app-test"
           - name: NEXT_PUBLIC_DFS_PATH
-            value: "ct006/lap/leap/v1"
+            value: "ct003/bg/bg/v1"
           - name: AUTH_SECRET
-            value: "kBZ7cWuS7zBCyXawBnFHMZzP3s3ZrpyIlU2zQezUydBo"
+            value: "Gf9Lk+DjoQDJTjxy3IjV7ARv/LBhNhTSAP/PNY0uygBW"
           - name: NEXT_PUBLIC_APP_URL
-            value: "https://tgaprod910.toruslowcode.com"
+            value: "https://tgadev3.toruslowcode.com"
           - name: INTERNAL_SERVICE_KEY
             value: "torus_verified_server_credentials_call"
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: ct006-leap-uf-generator
-  namespace: ct006-leap-uf-v1
+  name: ct003-bg-uf-generator
+  namespace: ct003-bg-uf-v1
   labels:
-    app: ct006-leap-uf-generator
+    app: ct003-bg-uf-generator
 spec:
   selector:
-    app: ct006-leap-uf-generator
+    app: ct003-bg-uf-generator
   ports:
     - name: http
       protocol: TCP

@@ -42,7 +42,7 @@ const ContextSelector = () => {
   const tp_ps: any = getCookie('tp_ps')
   const toast = useInfoMsg()
   const basePath = getPublicEnv('NEXT_PUBLIC_BASE_PATH');
-  const appName = 'LEAP'
+  const appName = 'Bank Guarantee'
   const [accessProfiles, setAccessProfiles] = useState<any[]>([])
   const router = useRouter()
   const [loading, setLoading] = useState(false)
@@ -58,18 +58,13 @@ const ContextSelector = () => {
   const [selectedRole, setSelectedRole] = useState<Record<string, string>>({})
   const [orgGrpData, setOrgGrpData] = useState<any>([])
   const [isPending, startTransition] = useTransition();  
-  let landingScreen:string = 'CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1';
+  let landingScreen:string = 'CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1';
   let screenDetails: any = {
            keys:[
   {
-    "screenName": "oald",
-    "screensName": "oald-v1",
-    "ufKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1"
-  },
-  {
-    "screenName": "signature",
-    "screensName": "signature-v1",
-    "ufKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:test:AFVK:v1"
+    "screenName": "customer form",
+    "screensName": "customer_form-v1",
+    "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
   }
 ]
   }
@@ -340,26 +335,7 @@ const ContextSelector = () => {
     name: string
     'gridColumn'?: string
     'gridRow'?: string
-  }[] = [
-  {
-    "name": "opr matrix",
-    "gridColumn": "19/23",
-    "gridRow": "17/23",
-    "gridSize": 24
-  },
-  {
-    "name": "menu items",
-    "gridColumn": "2/17",
-    "gridRow": "1/17",
-    "gridSize": 24
-  },
-  {
-    "name": "profile",
-    "gridColumn": "23/25",
-    "gridRow": "23/25",
-    "gridSize": 24
-  }
-]
+  }[] = []
 
   const logo: string = ""
   const appLogo: string = ""

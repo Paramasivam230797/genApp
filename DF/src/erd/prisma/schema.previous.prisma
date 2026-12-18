@@ -3,7 +3,7 @@
 datasource db {
   provider = "postgresql"
   url      = env("DATABASE_URL")
-   schemas   = ["ct006_leap"]
+   schemas   = ["ct003_bg"]
 }
 
 generator client {

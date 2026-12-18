@@ -128,114 +128,21 @@ export async function dfdRefreshContext(dfdkey:any,setState:any,page:any,count:a
 export function useHandleDfdRefresh(){
 
 
-    const {dfd_accounttotalcount_v1Props,setdfd_accounttotalcount_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_statecodecombo_v1Props,setdfd_statecodecombo_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_countycodecombo_v1Props,setdfd_countycodecombo_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_venuenamecombo_v1Props,setdfd_venuenamecombo_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_originalbalancecombo_v1Props,setdfd_originalbalancecombo_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_filescombo_v1Props,setdfd_filescombo_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_dashboardlist_v1Props,setdfd_dashboardlist_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_attachment_v1Props,setdfd_attachment_v1Props} = useContext(TotalContext) as TotalContextProps;
-    const {dfd_validation_v1Props,setdfd_validation_v1Props} = useContext(TotalContext) as TotalContextProps;
+    const {dfd_guaranteetypedfd_v1Props,setdfd_guaranteetypedfd_v1Props} = useContext(TotalContext) as TotalContextProps;
+    const {dfd_currencydfd_v1Props,setdfd_currencydfd_v1Props} = useContext(TotalContext) as TotalContextProps;
+    const {dfd_countrydfd_v1Props,setdfd_countrydfd_v1Props} = useContext(TotalContext) as TotalContextProps;
     const toast=useInfoMsg();
     const { token } = useGlobal();
 
     return (nodename:any,page:any=1,count:any=10,dpdEncryption:any) => {
-            if("account_total_count4c2b7"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:accountTotalCount:AFVK:v1",setdfd_accounttotalcount_v1Props,page,count,dpdEncryption,toast,token);
+            if("guarantee_type9a8ee"==nodename){
+                dfdRefreshContext("CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:guaranteeTypeDfd:AFVK:v1",setdfd_guaranteetypedfd_v1Props,page,count,dpdEncryption,toast,token);
             }
-            if("state_combo84583"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1",setdfd_statecodecombo_v1Props,page,count,dpdEncryption,toast,token);
+            if("currency08044"==nodename){
+                dfdRefreshContext("CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:currencyDfd:AFVK:v1",setdfd_currencydfd_v1Props,page,count,dpdEncryption,toast,token);
             }
-            if("country_comboc9ba3"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:countyCodeCombo:AFVK:v1",setdfd_countycodecombo_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("venues_combo7938b"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:venueNameCombo:AFVK:v1",setdfd_venuenamecombo_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("balance_combo92d15"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:originalBalanceCombo:AFVK:v1",setdfd_originalbalancecombo_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("files_combo88b71"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:filesCombo:AFVK:v1",setdfd_filescombo_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("accounte4329"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("state4f128"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("country58ea0"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("venue54507"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("sellerb6a27"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("placed04252"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("task_duece6f9"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("sol2a240"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("balance7ece0"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("view_customwidget59e45"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1",setdfd_attachment_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("batch_idf1f0a"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("account_no272dc"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("batch_name5dc61"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("cust_ssn73570"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("seller_named7055"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("action_typeb8025"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1",setdfd_validation_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("action_code19c80"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1",setdfd_validation_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("commentsce9ff"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1",setdfd_validation_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("open_datedf731"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("placement_date6ad03"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("last_pay_date19171"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("sol_date68049"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("original_balance8c568"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("current_balfe72d"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("legal_state15786"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1",setdfd_statecodecombo_v1Props,page,count,dpdEncryption,toast,token);
-            }
-            if("court_code02ae6"==nodename){
-                dfdRefreshContext("CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1",setdfd_dashboardlist_v1Props,page,count,dpdEncryption,toast,token);
+            if("beneficiary_country9f7f7"==nodename){
+                dfdRefreshContext("CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:countryDfd:AFVK:v1",setdfd_countrydfd_v1Props,page,count,dpdEncryption,toast,token);
             }
     };
 }

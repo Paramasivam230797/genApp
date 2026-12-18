@@ -21,6 +21,13 @@ export function normalToDynamicArrayCopyFormData(copiedData:any,type:any,state:a
 export function useHandleGroupArrayCopyFormData(){
     const AllStates:any = useContext(TotalContext) as TotalContextProps;
     return(copiedData:any,type:any,arraygroupName:any)=>{
+
+        if(arraygroupName=="wordingd670b")
+        {
+            normalToDynamicArrayCopyFormData(copiedData,type,AllStates.wordingd670b_0,AllStates.setwordingd670b_0)
+            normalToDynamicArrayCopyFormData(copiedData,type,AllStates.wordingd670b_1,AllStates.setwordingd670b_1)
+            normalToDynamicArrayCopyFormData(copiedData,type,AllStates.wordingd670b_2,AllStates.setwordingd670b_2)
+        }
     }
 }
 

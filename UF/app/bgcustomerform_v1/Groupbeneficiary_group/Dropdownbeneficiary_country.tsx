@@ -1,0 +1,653 @@
+
+
+'use client'
+import React, { useState,useContext,useEffect,useRef } from 'react'
+import { TotalContext, TotalContextProps } from '@/app/globalContext';
+import i18n from '@/app/components/i18n';
+import { AxiosService } from "@/app/components/axiosService";
+import { useInfoMsg } from '@/app/components/infoMsgHandler';
+import { useRouter } from 'next/navigation';
+import UOmapperData from '@/context/dfdmapperContolnames.json'
+import { AppRouterInstance } from 'next/dist/shared/lib/app-router-context.shared-runtime';
+import { useGlobal } from '@/context/GlobalContext'
+import { getDropdownDetailsNew } from '@/app/utils/getMapperDetails';
+import { codeExecution } from '@/app/utils/codeExecution';
+import { eventBus } from '@/app/eventBus';
+import { Dropdown } from '@/components/Dropdown';
+import { Text } from '@/components/Text';
+import {Modal} from '@/components/Modal';
+import { Icon } from '@/components/Icon';
+import { getFilterProps,getRouteScreenDetails } from '@/app/utils/assemblerKeys';
+import { getMapperDetailsDto,uf_getPFDetailsDto,uf_initiatePfDto,te_eventEmitterDto,uf_ifoDto,te_updateDto, te_refreshDto } from '@/app/interfaces/interfaces';
+import * as v from 'valibot';
+import {commonSepareteDataFromTheObject, eventFunction } from '@/app/utils/eventFunction';
+import evaluateDecisionTable from '@/app/utils/evaluateDecisionTable';
+import decodeToken from '@/app/components/decodeToken';
+import { nullFilter } from '@/app/utils/nullDataFilter';
+import { eventDecisionTable } from '@/app/utils/evaluateDecisionTable';
+import { getGroupOrchestrationData, getControlOrchestrationData } from '@/app/utils/Orchestration';
+import { clearSetSarchFilterData } from '@/app/utils/commonfunctions';
+import { DecodedToken,PrimaryTableData,SecurityData,EncryptionFlagPageData,PaginationData,AllowedGroupNode,ActionDetails } from "@/types/global";
+import getErrorMessage from '@/app/utils/errorMessage';
+    function SourceIdFilter(eventProperty:any,matchingSequence?:string){
+    let ans : any[] = [];
+    let id : string = "";
+    if(eventProperty.name=='saveHandler' && eventProperty.sequence == matchingSequence)
+    {
+      return [eventProperty.id]
+    }
+    if(eventProperty.name=='eventEmitter' && eventProperty.sequence == matchingSequence)
+    {
+      return [eventProperty.id]
+    }
+    for(let i=0;i<eventProperty?.children?.length;i++)
+    {
+      let temp:any=SourceIdFilter(eventProperty?.children[i],matchingSequence)
+      if(temp.length)
+      {
+        ans.push(eventProperty?.children[i].id)
+        id=id+"|"+eventProperty?.children[i].id
+        ans.push(...temp)
+      }
+    }
+    return ans
+  }
+let dfData:any;
+let dfdFlag:boolean = false;
+let getMapperDetailsBindValues:Record<string, any> ={} ;
+const Dropdownbeneficiary_country = ({lockedData,setLockedData,checkToAdd,setCheckToAdd,refetch,setRefetch,encryptionFlagCompData,setIsProcessing,controlData}: any) => {
+  const { token } = useGlobal();
+  const decodedTokenObj: any = decodeToken(token);
+  const {accessProfile, setAccessProfile} = useContext(TotalContext) as TotalContextProps;
+  const {memoryVariables, setMemoryVariables} = useContext(TotalContext) as TotalContextProps;
+  const {dfd_countrydfd_v1Props, setdfd_countrydfd_v1Props} = useContext(TotalContext) as TotalContextProps; 
+  const { validate, setValidate } = useContext(
+    TotalContext
+  ) as TotalContextProps
+  const [isRequredData,setIsRequredData]=useState<boolean>(false)
+  const [error, setError] = useState<string>('')
+  const keyset:Function=i18n.keyset("language");
+  const [initialCount,setInitialCount]=useState<number>(0)
+  let getMapperDetails:string[];
+  let getMapperDetailsValues:string[];
+  const toast:Function=useInfoMsg();
+  const routes: AppRouterInstance = useRouter();
+  const encryptionFlagCont: boolean = encryptionFlagCompData.flag || false ;
+  let encryptionDpd: string = "";
+  encryptionDpd = encryptionDpd !=='' ? encryptionDpd: encryptionFlagCompData.dpd;
+  let encryptionMethod: string = "";
+  encryptionMethod  = encryptionMethod !=='' ? encryptionMethod: encryptionFlagCompData.method;
+  const prevRefreshRef = useRef<any>(false);
+  const loadingMoreRef = useRef<boolean>(false);    
+  const isUserSelectionRef = useRef<boolean>(false);
+  const [isDropdownDataReady, setIsDropdownDataReady] = useState<boolean>(false);
+  let customecode:string="";
+  const [allCode,setAllCode]=useState<string>("");
+  const [ruleCode,setRuleCode]=useState<string>("");  
+  const [dropdownValue, setdropdownValue] = useState<string | string[]>("");
+  const PAGE_SIZE = 10;
+  const [currentPage, setCurrentPage] = useState<number>(1);
+  const [hasMore, setHasMore] = useState<boolean>(true);
+  const [isLoadingMore, setIsLoadingMore] = useState<boolean>(false);
+  let items:any = [];
+  //showComponentAsPopup || showArtifactAsModal
+ /////////////
+   //another screen
+  const {overall_groupaf7ea, setoverall_groupaf7ea}= useContext(TotalContext) as TotalContextProps;
+  const {overall_groupaf7eaProps, setoverall_groupaf7eaProps}= useContext(TotalContext) as TotalContextProps;
+  const {overall_bgi_tab_group3c8b8, setoverall_bgi_tab_group3c8b8}= useContext(TotalContext) as TotalContextProps;
+  const {overall_bgi_tab_group3c8b8Props, setoverall_bgi_tab_group3c8b8Props}= useContext(TotalContext) as TotalContextProps;
+  const {your_details_tab_header7a800, setyour_details_tab_header7a800}= useContext(TotalContext) as TotalContextProps;
+  const {your_details_tab_header7a800Props, setyour_details_tab_header7a800Props}= useContext(TotalContext) as TotalContextProps;
+  const {your_details_overall_tab_group68f1c, setyour_details_overall_tab_group68f1c}= useContext(TotalContext) as TotalContextProps;
+  const {your_details_overall_tab_group68f1cProps, setyour_details_overall_tab_group68f1cProps}= useContext(TotalContext) as TotalContextProps;
+  const {your_details_group3132b, setyour_details_group3132b}= useContext(TotalContext) as TotalContextProps;
+  const {your_details_group3132bProps, setyour_details_group3132bProps}= useContext(TotalContext) as TotalContextProps;
+  const {about_the_guarentee_groupea51f, setabout_the_guarentee_groupea51f}= useContext(TotalContext) as TotalContextProps;
+  const {about_the_guarentee_groupea51fProps, setabout_the_guarentee_groupea51fProps}= useContext(TotalContext) as TotalContextProps;
+  const {guarantee_group70efb, setguarantee_group70efb}= useContext(TotalContext) as TotalContextProps;
+  const {guarantee_group70efbProps, setguarantee_group70efbProps}= useContext(TotalContext) as TotalContextProps;
+  const {who_its_for_tab_headerceedd, setwho_its_for_tab_headerceedd}= useContext(TotalContext) as TotalContextProps;
+  const {who_its_for_tab_headerceeddProps, setwho_its_for_tab_headerceeddProps}= useContext(TotalContext) as TotalContextProps;
+  const {who_its_for_overall_tab_group7daff, setwho_its_for_overall_tab_group7daff}= useContext(TotalContext) as TotalContextProps;
+  const {who_its_for_overall_tab_group7daffProps, setwho_its_for_overall_tab_group7daffProps}= useContext(TotalContext) as TotalContextProps;
+  const {beneficiary_group26db8, setbeneficiary_group26db8}= useContext(TotalContext) as TotalContextProps;
+  const {beneficiary_group26db8Props, setbeneficiary_group26db8Props}= useContext(TotalContext) as TotalContextProps;
+  const {beeficiary_header_textd5f91, setbeeficiary_header_textd5f91}= useContext(TotalContext) as TotalContextProps;
+  const {guarantee_sub_header_text52db0, setguarantee_sub_header_text52db0}= useContext(TotalContext) as TotalContextProps;
+  const {beneficiary_name3d657, setbeneficiary_name3d657}= useContext(TotalContext) as TotalContextProps;
+  const {beneficiary_address57279, setbeneficiary_address57279}= useContext(TotalContext) as TotalContextProps;
+  const {beneficiary_country9f7f7, setbeneficiary_country9f7f7}= useContext(TotalContext) as TotalContextProps;
+  const {beneficiary_account_no6932b, setbeneficiary_account_no6932b}= useContext(TotalContext) as TotalContextProps;
+  const {bank_groupcb2ee, setbank_groupcb2ee}= useContext(TotalContext) as TotalContextProps;
+  const {bank_groupcb2eeProps, setbank_groupcb2eeProps}= useContext(TotalContext) as TotalContextProps;
+  const {dates_and_security_tab_headerb3023, setdates_and_security_tab_headerb3023}= useContext(TotalContext) as TotalContextProps;
+  const {dates_and_security_tab_headerb3023Props, setdates_and_security_tab_headerb3023Props}= useContext(TotalContext) as TotalContextProps;
+  const {dates_sec_overall_tab_group7305b, setdates_sec_overall_tab_group7305b}= useContext(TotalContext) as TotalContextProps;
+  const {dates_sec_overall_tab_group7305bProps, setdates_sec_overall_tab_group7305bProps}= useContext(TotalContext) as TotalContextProps;
+  const {how_long_group6cc74, sethow_long_group6cc74}= useContext(TotalContext) as TotalContextProps;
+  const {how_long_group6cc74Props, sethow_long_group6cc74Props}= useContext(TotalContext) as TotalContextProps;
+  const {security_sub_group82dde, setsecurity_sub_group82dde}= useContext(TotalContext) as TotalContextProps;
+  const {security_sub_group82ddeProps, setsecurity_sub_group82ddeProps}= useContext(TotalContext) as TotalContextProps;
+  const {security_groupaa8f9, setsecurity_groupaa8f9}= useContext(TotalContext) as TotalContextProps;
+  const {security_groupaa8f9Props, setsecurity_groupaa8f9Props}= useContext(TotalContext) as TotalContextProps;
+  const {deposit_group473e9, setdeposit_group473e9}= useContext(TotalContext) as TotalContextProps;
+  const {deposit_group473e9Props, setdeposit_group473e9Props}= useContext(TotalContext) as TotalContextProps;
+  const {fd_group66329, setfd_group66329}= useContext(TotalContext) as TotalContextProps;
+  const {fd_group66329Props, setfd_group66329Props}= useContext(TotalContext) as TotalContextProps;
+  const {working_and_document_tab_header513ba, setworking_and_document_tab_header513ba}= useContext(TotalContext) as TotalContextProps;
+  const {working_and_document_tab_header513baProps, setworking_and_document_tab_header513baProps}= useContext(TotalContext) as TotalContextProps;
+  const {working_doc_overall_tab_groupaf67c, setworking_doc_overall_tab_groupaf67c}= useContext(TotalContext) as TotalContextProps;
+  const {working_doc_overall_tab_groupaf67cProps, setworking_doc_overall_tab_groupaf67cProps}= useContext(TotalContext) as TotalContextProps;
+  const {guarantee_docx_group5c825, setguarantee_docx_group5c825}= useContext(TotalContext) as TotalContextProps;
+  const {guarantee_docx_group5c825Props, setguarantee_docx_group5c825Props}= useContext(TotalContext) as TotalContextProps;
+  const {wordingd670b, setwordingd670b}= useContext(TotalContext) as TotalContextProps;
+  const {wordingd670bProps, setwordingd670bProps}= useContext(TotalContext) as TotalContextProps;
+  const {proof_group3fc79, setproof_group3fc79}= useContext(TotalContext) as TotalContextProps;
+  const {proof_group3fc79Props, setproof_group3fc79Props}= useContext(TotalContext) as TotalContextProps;
+  const {original_group2e3d4, setoriginal_group2e3d4}= useContext(TotalContext) as TotalContextProps;
+  const {original_group2e3d4Props, setoriginal_group2e3d4Props}= useContext(TotalContext) as TotalContextProps;
+  const {guarantee_doc_group5b8e7, setguarantee_doc_group5b8e7}= useContext(TotalContext) as TotalContextProps;
+  const {guarantee_doc_group5b8e7Props, setguarantee_doc_group5b8e7Props}= useContext(TotalContext) as TotalContextProps;
+  const {confirm_and_signs_tab_headere9b32, setconfirm_and_signs_tab_headere9b32}= useContext(TotalContext) as TotalContextProps;
+  const {confirm_and_signs_tab_headere9b32Props, setconfirm_and_signs_tab_headere9b32Props}= useContext(TotalContext) as TotalContextProps;
+  const {confirm_signs_overall_tab_groupf822f, setconfirm_signs_overall_tab_groupf822f}= useContext(TotalContext) as TotalContextProps;
+  const {confirm_signs_overall_tab_groupf822fProps, setconfirm_signs_overall_tab_groupf822fProps}= useContext(TotalContext) as TotalContextProps;
+  const {amount_groupcccc6, setamount_groupcccc6}= useContext(TotalContext) as TotalContextProps;
+  const {amount_groupcccc6Props, setamount_groupcccc6Props}= useContext(TotalContext) as TotalContextProps;
+  const {further_group17691, setfurther_group17691}= useContext(TotalContext) as TotalContextProps;
+  const {further_group17691Props, setfurther_group17691Props}= useContext(TotalContext) as TotalContextProps;
+  const {application_no_groupe3457, setapplication_no_groupe3457}= useContext(TotalContext) as TotalContextProps;
+  const {application_no_groupe3457Props, setapplication_no_groupe3457Props}= useContext(TotalContext) as TotalContextProps;
+  const {credit_group7e103, setcredit_group7e103}= useContext(TotalContext) as TotalContextProps;
+  const {credit_group7e103Props, setcredit_group7e103Props}= useContext(TotalContext) as TotalContextProps;
+  const {account_group104ca, setaccount_group104ca}= useContext(TotalContext) as TotalContextProps;
+  const {account_group104caProps, setaccount_group104caProps}= useContext(TotalContext) as TotalContextProps;
+  const {fd_open_groupb1133, setfd_open_groupb1133}= useContext(TotalContext) as TotalContextProps;
+  const {fd_open_groupb1133Props, setfd_open_groupb1133Props}= useContext(TotalContext) as TotalContextProps;
+  const {declaration_group74c14, setdeclaration_group74c14}= useContext(TotalContext) as TotalContextProps;
+  const {declaration_group74c14Props, setdeclaration_group74c14Props}= useContext(TotalContext) as TotalContextProps;
+  //////////////
+  let getMapperDetailsBody: getMapperDetailsDto;
+  const [beneficiary_countryOptions, setbeneficiary_countryOptions] = useState<string[]>([]);
+  let category : string
+  let bindtranValue:any;
+  let code:any;
+  let getSourceFilterColumn:string = "";
+  let copySourceFilterColumn:string = "";
+  category = "";
+
+  const getDropdownData = async(value?:any, page: number = 1, skipAutoSet: boolean = false)=>{
+    let mapperValue: string =  `lookup_value`
+    let mapperText: string =  `lookup_value`
+    bindtranValue = value;
+    let searchFilterData: Record<string, any> ={};
+    let dstKey:string = "";
+    const orchestrationData :any = getControlOrchestrationData(
+      controlData,
+      "53b243cbd3fd5eac73973f888c726db8",
+      "66866c04fef13daf21e6685c9b79f7f7"
+    );
+    if(orchestrationData?.data?.code)
+    {
+      setAllCode(orchestrationData?.data?.code)
+    }
+    if(dfd_countrydfd_v1Props.dstKey){
+      dstKey = dfd_countrydfd_v1Props.dstKey
+    }else{
+      dstKey=orchestrationData?.data?.dfdKey?.replace(":AFC:",":AFCP:").replace(":AF:",":AFP:").replace(":DF-DFD:",":DF-DST:");
+    }
+    if (!value && "hasLogicCenter" in dfd_countrydfd_v1Props && !dfd_countrydfd_v1Props.hasLogicCenter && !dfdFlag) {
+    const api_paginationData:any = await AxiosService.post(
+      '/UF/pagination',
+      {
+        key:dstKey,
+        page:page,
+        count:PAGE_SIZE,
+        searchFilter:searchFilterData
+      },
+      {
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`
+        }
+      }
+    )
+    if (api_paginationData?.data?.records.length === 0) {
+      dfdFlag = true
+    }
+    if (Array.isArray(dfData)) {
+      dfData = [...dfData, ...api_paginationData?.data?.records];
+    } else {
+      dfData = api_paginationData?.data?.records;
+    }
+    }else if(!value && !dfdFlag){
+    const api_paginationData:any = await AxiosService.post(
+      '/UF/pagination',
+      {
+        key:dstKey,
+        page:page,
+        count:PAGE_SIZE,
+        searchFilter:searchFilterData
+      },
+      {
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`
+        }
+      }
+    )
+    if (api_paginationData?.data?.records.length === 0) {
+      dfdFlag = true
+    }
+    if (Array.isArray(dfData)) {
+      dfData = [...dfData, ...api_paginationData?.data?.records];
+    } else {
+      dfData = api_paginationData?.data?.records;
+    }
+  }
+
+  try{
+    getMapperDetails = await getDropdownDetailsNew(dfData,mapperValue,mapperText, bindtranValue, code, getSourceFilterColumn,copySourceFilterColumn)
+    getMapperDetailsValues = await getDropdownDetailsNew(dfData,mapperText,mapperValue, bindtranValue, code, getSourceFilterColumn,copySourceFilterColumn)
+    if(!bindtranValue){
+      getMapperDetails.map((item: any) => {
+        getMapperDetailsBindValues[item] = getMapperDetailsValues[getMapperDetails.indexOf(item)];
+      })
+    }
+    if(!value){
+      let temp:any[] = getMapperDetails.filter((item:any, index:any) => getMapperDetails.indexOf(item) === index)
+      temp = temp.filter((ele:any)=>ele);
+      setbeneficiary_countryOptions(temp);
+      if (dfData.length < PAGE_SIZE) setHasMore(false);
+    }
+    } catch (error) {
+      console.error("Error fetching mapper details for dropdown:", error);
+    }
+  }
+
+  const loadMore = async () => {
+    if (!hasMore || loadingMoreRef.current) return;
+    loadingMoreRef.current = true;
+    setIsLoadingMore(true);
+    const nextPage = currentPage + 1;
+    setCurrentPage(nextPage);
+    await getDropdownData(undefined, nextPage);
+    setIsLoadingMore(false);
+    loadingMoreRef.current = false;
+  }
+
+
+  useEffect(() => {
+    const fetchGetDropdownData = async () => {
+    setCurrentPage(currentPage);
+    setHasMore(true);
+    setIsDropdownDataReady(false);
+    await getDropdownData(undefined, currentPage).then(() => {
+      setIsDropdownDataReady(true);
+    });
+    };
+  fetchGetDropdownData();
+  },[beneficiary_country9f7f7?.refresh])  
+
+  const handlechange = async(value: any) => {
+    isUserSelectionRef.current = true;
+    if(value.length>0){
+      await getDropdownData(value)
+      setbeneficiary_group26db8((prev: any) => ({ ...prev,beneficiary_country9f7f7: value }))
+      setIsRequredData(false)
+    }else{
+      let temp:any = beneficiary_group26db8;
+      delete temp.beneficiary_country;
+      delete temp.BENEFICIARY_COUNTRY;
+      delete temp.beneficiary_country9f7f7;
+      setbeneficiary_group26db8(temp);
+      getDropdownData(undefined, 1, true);
+      setIsRequredData(true);
+    }
+     setError('')
+    setValidate((pre:any)=>({...pre,bgCustomerForm_v1:{...pre?.bgCustomerForm_v1,beneficiary_country:undefined}}));
+    await handleClick(value);
+  };
+
+    const fetchDropdownData = async()=>{
+    let tempValue:any=""
+    if(beneficiary_group26db8.beneficiary_country){
+      if(Array.isArray(dfd_countrydfd_v1Props)){
+        if(dfd_countrydfd_v1Props?.find((item: any) => item.lookup_value === beneficiary_group26db8.beneficiary_country)){
+          setdropdownValue([dfd_countrydfd_v1Props?.find((item: any) => item.lookup_value === beneficiary_group26db8.beneficiary_country)?.lookup_value])
+          tempValue=dfd_countrydfd_v1Props?.find((item: any) => item.lookup_value === beneficiary_group26db8.beneficiary_country)?.lookup_value
+        }else{
+          setdropdownValue([beneficiary_group26db8.beneficiary_country])
+          tempValue=beneficiary_group26db8.beneficiary_country
+        }
+      }else{
+        let dstKey:string = dfd_countrydfd_v1Props.dstKey;
+        const api_paginationData:any = await AxiosService.post(
+        '/UF/pagination',
+        {
+          key:dstKey,
+          page:currentPage,
+          count:PAGE_SIZE,
+          searchFilter:{lookup_value:beneficiary_group26db8.beneficiary_country}
+        },
+        {
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${token}`
+          }
+        }
+      )
+      if (api_paginationData?.data?.error == true) {
+        toast(api_paginationData?.data?.errorDetails?.message, 'danger')
+        return
+      }
+      if(api_paginationData?.data?.records?.find((item: any) => item.lookup_value === beneficiary_group26db8.beneficiary_country)){
+        setdropdownValue([api_paginationData?.data?.records?.find((item: any) => item.lookup_value === beneficiary_group26db8.beneficiary_country)?.lookup_value ])
+        tempValue=api_paginationData?.data?.records?.find((item: any) => item.lookup_value === beneficiary_group26db8.beneficiary_country)?.lookup_value
+      }else{
+        setdropdownValue([beneficiary_group26db8.beneficiary_country])
+        tempValue=beneficiary_group26db8.beneficiary_country
+      }   
+      }
+    }
+    if(beneficiary_country9f7f7?.trigger == true)
+    {
+      await handlechange(tempValue)
+      setbeneficiary_country9f7f7((pre:any)=>({...pre,trigger:false}))
+      isUserSelectionRef.current = false;
+    }
+  }
+
+  useEffect(() => {
+    const fetchData = async () => {
+      if (!isDropdownDataReady) return;
+      if (isUserSelectionRef.current) {
+        isUserSelectionRef.current = false;
+        return;
+      }
+      await fetchDropdownData();
+    };
+    fetchData();
+  },[beneficiary_group26db8.beneficiary_country, isDropdownDataReady])
+
+  useEffect(() => {
+    if(Array.isArray(dfd_countrydfd_v1Props) && dfd_countrydfd_v1Props?.length == 1){
+    // setbeneficiary_group26db8((pre:any)=>({...pre,beneficiary_country:dfd_countrydfd_v1Props[0]?.beneficiary_country}))
+    }
+  },[dfd_countrydfd_v1Props])
+
+  const selected=useRef({})
+  const handleClick=async(value?:any)=>{
+    if (value.length > 0) {
+      let temp:any=[];
+      if(Array.isArray(value)){
+        for( let val of value){
+          if(Array.isArray(val)){
+            temp.push(val)
+          }else{
+            temp.push(val)
+          }        
+        }
+      }
+      setbeneficiary_group26db8((prev: any) => ({ ...prev, beneficiary_country: getMapperDetailsBindValues[value],BENEFICIARY_COUNTRY: getMapperDetails}))
+         setIsRequredData(false)
+    } else {
+       setbeneficiary_group26db8((prev: any) => ({ ...prev, beneficiary_country: '', beneficiary_country9f7f7: '' }))
+        setIsRequredData(true)
+    }
+    setError('')
+    setValidate((pre:any)=>({...pre,bgCustomerForm_v1:{...pre?.bgCustomerForm_v1,beneficiary_country:undefined}}));
+   
+    //dynamic 
+    let selectedObj=dfData?.find((items:any)=>(items?.lookup_value==getMapperDetailsBindValues[value] && items?.lookup_value==value)) || {}
+    selected.current={
+      ...selectedObj||{},
+      lookup_value:getMapperDetailsBindValues[value]
+    }
+    customecode = allCode
+    if (customecode != '') {
+      let codeStates: any = {}      
+        codeStates['overall_group'] = overall_groupaf7ea,
+        codeStates['setoverall_group'] = setoverall_groupaf7ea,
+        codeStates['overall_groupaf7ea'] = overall_groupaf7eaProps,
+        codeStates['setoverall_groupaf7ea'] = setoverall_groupaf7eaProps,
+        codeStates['overall_bgi_tab_group'] = overall_bgi_tab_group3c8b8,
+        codeStates['setoverall_bgi_tab_group'] = setoverall_bgi_tab_group3c8b8,
+        codeStates['overall_bgi_tab_group3c8b8'] = overall_bgi_tab_group3c8b8Props,
+        codeStates['setoverall_bgi_tab_group3c8b8'] = setoverall_bgi_tab_group3c8b8Props,
+        codeStates['your_details_tab_header'] = your_details_tab_header7a800,
+        codeStates['setyour_details_tab_header'] = setyour_details_tab_header7a800,
+        codeStates['your_details_tab_header7a800'] = your_details_tab_header7a800Props,
+        codeStates['setyour_details_tab_header7a800'] = setyour_details_tab_header7a800Props,
+        codeStates['your_details_overall_tab_group'] = your_details_overall_tab_group68f1c,
+        codeStates['setyour_details_overall_tab_group'] = setyour_details_overall_tab_group68f1c,
+        codeStates['your_details_overall_tab_group68f1c'] = your_details_overall_tab_group68f1cProps,
+        codeStates['setyour_details_overall_tab_group68f1c'] = setyour_details_overall_tab_group68f1cProps,
+        codeStates['your_details_group'] = your_details_group3132b,
+        codeStates['setyour_details_group'] = setyour_details_group3132b,
+        codeStates['your_details_group3132b'] = your_details_group3132bProps,
+        codeStates['setyour_details_group3132b'] = setyour_details_group3132bProps,
+        codeStates['about_the_guarentee_group'] = about_the_guarentee_groupea51f,
+        codeStates['setabout_the_guarentee_group'] = setabout_the_guarentee_groupea51f,
+        codeStates['about_the_guarentee_groupea51f'] = about_the_guarentee_groupea51fProps,
+        codeStates['setabout_the_guarentee_groupea51f'] = setabout_the_guarentee_groupea51fProps,
+        codeStates['guarantee_group'] = guarantee_group70efb,
+        codeStates['setguarantee_group'] = setguarantee_group70efb,
+        codeStates['guarantee_group70efb'] = guarantee_group70efbProps,
+        codeStates['setguarantee_group70efb'] = setguarantee_group70efbProps,
+        codeStates['who_its_for_tab_header'] = who_its_for_tab_headerceedd,
+        codeStates['setwho_its_for_tab_header'] = setwho_its_for_tab_headerceedd,
+        codeStates['who_its_for_tab_headerceedd'] = who_its_for_tab_headerceeddProps,
+        codeStates['setwho_its_for_tab_headerceedd'] = setwho_its_for_tab_headerceeddProps,
+        codeStates['who_its_for_overall_tab_group'] = who_its_for_overall_tab_group7daff,
+        codeStates['setwho_its_for_overall_tab_group'] = setwho_its_for_overall_tab_group7daff,
+        codeStates['who_its_for_overall_tab_group7daff'] = who_its_for_overall_tab_group7daffProps,
+        codeStates['setwho_its_for_overall_tab_group7daff'] = setwho_its_for_overall_tab_group7daffProps,
+        codeStates['beneficiary_group'] = beneficiary_group26db8,
+        codeStates['setbeneficiary_group'] = setbeneficiary_group26db8,
+        codeStates['beneficiary_group26db8'] = beneficiary_group26db8Props,
+        codeStates['setbeneficiary_group26db8'] = setbeneficiary_group26db8Props,
+        codeStates['beeficiary_header_text'] = beeficiary_header_textd5f91,
+        codeStates['setbeeficiary_header_text'] = setbeeficiary_header_textd5f91,
+        codeStates['guarantee_sub_header_text'] = guarantee_sub_header_text52db0,
+        codeStates['setguarantee_sub_header_text'] = setguarantee_sub_header_text52db0,
+        codeStates['beneficiary_name'] = beneficiary_name3d657,
+        codeStates['setbeneficiary_name'] = setbeneficiary_name3d657,
+        codeStates['beneficiary_address'] = beneficiary_address57279,
+        codeStates['setbeneficiary_address'] = setbeneficiary_address57279,
+        codeStates['beneficiary_country'] = beneficiary_country9f7f7,
+        codeStates['setbeneficiary_country'] = setbeneficiary_country9f7f7,
+        codeStates['beneficiary_account_no'] = beneficiary_account_no6932b,
+        codeStates['setbeneficiary_account_no'] = setbeneficiary_account_no6932b,
+        codeStates['bank_group'] = bank_groupcb2ee,
+        codeStates['setbank_group'] = setbank_groupcb2ee,
+        codeStates['bank_groupcb2ee'] = bank_groupcb2eeProps,
+        codeStates['setbank_groupcb2ee'] = setbank_groupcb2eeProps,
+        codeStates['dates_and_security_tab_header'] = dates_and_security_tab_headerb3023,
+        codeStates['setdates_and_security_tab_header'] = setdates_and_security_tab_headerb3023,
+        codeStates['dates_and_security_tab_headerb3023'] = dates_and_security_tab_headerb3023Props,
+        codeStates['setdates_and_security_tab_headerb3023'] = setdates_and_security_tab_headerb3023Props,
+        codeStates['dates_sec_overall_tab_group'] = dates_sec_overall_tab_group7305b,
+        codeStates['setdates_sec_overall_tab_group'] = setdates_sec_overall_tab_group7305b,
+        codeStates['dates_sec_overall_tab_group7305b'] = dates_sec_overall_tab_group7305bProps,
+        codeStates['setdates_sec_overall_tab_group7305b'] = setdates_sec_overall_tab_group7305bProps,
+        codeStates['how_long_group'] = how_long_group6cc74,
+        codeStates['sethow_long_group'] = sethow_long_group6cc74,
+        codeStates['how_long_group6cc74'] = how_long_group6cc74Props,
+        codeStates['sethow_long_group6cc74'] = sethow_long_group6cc74Props,
+        codeStates['security_sub_group'] = security_sub_group82dde,
+        codeStates['setsecurity_sub_group'] = setsecurity_sub_group82dde,
+        codeStates['security_sub_group82dde'] = security_sub_group82ddeProps,
+        codeStates['setsecurity_sub_group82dde'] = setsecurity_sub_group82ddeProps,
+        codeStates['security_group'] = security_groupaa8f9,
+        codeStates['setsecurity_group'] = setsecurity_groupaa8f9,
+        codeStates['security_groupaa8f9'] = security_groupaa8f9Props,
+        codeStates['setsecurity_groupaa8f9'] = setsecurity_groupaa8f9Props,
+        codeStates['deposit_group'] = deposit_group473e9,
+        codeStates['setdeposit_group'] = setdeposit_group473e9,
+        codeStates['deposit_group473e9'] = deposit_group473e9Props,
+        codeStates['setdeposit_group473e9'] = setdeposit_group473e9Props,
+        codeStates['fd_group'] = fd_group66329,
+        codeStates['setfd_group'] = setfd_group66329,
+        codeStates['fd_group66329'] = fd_group66329Props,
+        codeStates['setfd_group66329'] = setfd_group66329Props,
+        codeStates['working_and_document_tab_header'] = working_and_document_tab_header513ba,
+        codeStates['setworking_and_document_tab_header'] = setworking_and_document_tab_header513ba,
+        codeStates['working_and_document_tab_header513ba'] = working_and_document_tab_header513baProps,
+        codeStates['setworking_and_document_tab_header513ba'] = setworking_and_document_tab_header513baProps,
+        codeStates['working_doc_overall_tab_group'] = working_doc_overall_tab_groupaf67c,
+        codeStates['setworking_doc_overall_tab_group'] = setworking_doc_overall_tab_groupaf67c,
+        codeStates['working_doc_overall_tab_groupaf67c'] = working_doc_overall_tab_groupaf67cProps,
+        codeStates['setworking_doc_overall_tab_groupaf67c'] = setworking_doc_overall_tab_groupaf67cProps,
+        codeStates['guarantee_docx_group'] = guarantee_docx_group5c825,
+        codeStates['setguarantee_docx_group'] = setguarantee_docx_group5c825,
+        codeStates['guarantee_docx_group5c825'] = guarantee_docx_group5c825Props,
+        codeStates['setguarantee_docx_group5c825'] = setguarantee_docx_group5c825Props,
+        codeStates['wording'] = wordingd670b,
+        codeStates['setwording'] = setwordingd670b,
+        codeStates['wordingd670b'] = wordingd670bProps,
+        codeStates['setwordingd670b'] = setwordingd670bProps,
+        codeStates['proof_group'] = proof_group3fc79,
+        codeStates['setproof_group'] = setproof_group3fc79,
+        codeStates['proof_group3fc79'] = proof_group3fc79Props,
+        codeStates['setproof_group3fc79'] = setproof_group3fc79Props,
+        codeStates['original_group'] = original_group2e3d4,
+        codeStates['setoriginal_group'] = setoriginal_group2e3d4,
+        codeStates['original_group2e3d4'] = original_group2e3d4Props,
+        codeStates['setoriginal_group2e3d4'] = setoriginal_group2e3d4Props,
+        codeStates['guarantee_doc_group'] = guarantee_doc_group5b8e7,
+        codeStates['setguarantee_doc_group'] = setguarantee_doc_group5b8e7,
+        codeStates['guarantee_doc_group5b8e7'] = guarantee_doc_group5b8e7Props,
+        codeStates['setguarantee_doc_group5b8e7'] = setguarantee_doc_group5b8e7Props,
+        codeStates['confirm_and_signs_tab_header'] = confirm_and_signs_tab_headere9b32,
+        codeStates['setconfirm_and_signs_tab_header'] = setconfirm_and_signs_tab_headere9b32,
+        codeStates['confirm_and_signs_tab_headere9b32'] = confirm_and_signs_tab_headere9b32Props,
+        codeStates['setconfirm_and_signs_tab_headere9b32'] = setconfirm_and_signs_tab_headere9b32Props,
+        codeStates['confirm_signs_overall_tab_group'] = confirm_signs_overall_tab_groupf822f,
+        codeStates['setconfirm_signs_overall_tab_group'] = setconfirm_signs_overall_tab_groupf822f,
+        codeStates['confirm_signs_overall_tab_groupf822f'] = confirm_signs_overall_tab_groupf822fProps,
+        codeStates['setconfirm_signs_overall_tab_groupf822f'] = setconfirm_signs_overall_tab_groupf822fProps,
+        codeStates['amount_group'] = amount_groupcccc6,
+        codeStates['setamount_group'] = setamount_groupcccc6,
+        codeStates['amount_groupcccc6'] = amount_groupcccc6Props,
+        codeStates['setamount_groupcccc6'] = setamount_groupcccc6Props,
+        codeStates['further_group'] = further_group17691,
+        codeStates['setfurther_group'] = setfurther_group17691,
+        codeStates['further_group17691'] = further_group17691Props,
+        codeStates['setfurther_group17691'] = setfurther_group17691Props,
+        codeStates['application_no_group'] = application_no_groupe3457,
+        codeStates['setapplication_no_group'] = setapplication_no_groupe3457,
+        codeStates['application_no_groupe3457'] = application_no_groupe3457Props,
+        codeStates['setapplication_no_groupe3457'] = setapplication_no_groupe3457Props,
+        codeStates['credit_group'] = credit_group7e103,
+        codeStates['setcredit_group'] = setcredit_group7e103,
+        codeStates['credit_group7e103'] = credit_group7e103Props,
+        codeStates['setcredit_group7e103'] = setcredit_group7e103Props,
+        codeStates['account_group'] = account_group104ca,
+        codeStates['setaccount_group'] = setaccount_group104ca,
+        codeStates['account_group104ca'] = account_group104caProps,
+        codeStates['setaccount_group104ca'] = setaccount_group104caProps,
+        codeStates['fd_open_group'] = fd_open_groupb1133,
+        codeStates['setfd_open_group'] = setfd_open_groupb1133,
+        codeStates['fd_open_groupb1133'] = fd_open_groupb1133Props,
+        codeStates['setfd_open_groupb1133'] = setfd_open_groupb1133Props,
+        codeStates['declaration_group'] = declaration_group74c14,
+        codeStates['setdeclaration_group'] = setdeclaration_group74c14,
+        codeStates['declaration_group74c14'] = declaration_group74c14Props,
+        codeStates['setdeclaration_group74c14'] = setdeclaration_group74c14Props,
+      codeStates['selected']  = selected
+    codeExecution(customecode,codeStates)
+    }
+    
+    try{
+    setIsProcessing(true);
+    if(value.length==0){
+      return
+    }
+    let te_eventEmitter : any =  {};
+    let copyFormhandlerData :any = {}
+    }catch (err: any) {
+      setIsProcessing(false);
+      if(typeof err == 'string')
+        toast(getErrorMessage(err), 'danger');
+      else
+        toast(getErrorMessage(err), 'danger');
+    }finally{
+      setIsProcessing(false);
+    }
+  }
+   
+  const { validateRefetch, setValidateRefetch } = useContext(
+    TotalContext
+  ) as TotalContextProps
+  //validation
+  let schemaArray = [] ;
+  const handleBlur = async () => {
+    //validation
+  }
+  const beneficiary_group26db8Ref = useRef<any>(beneficiary_group26db8);
+  useEffect(() => { beneficiary_group26db8Ref.current = beneficiary_group26db8; }, [beneficiary_group26db8]);
+    useEffect(()=>{
+        handleBlur()
+       const handler = (id:any) => {
+          if (id === "66866c04fef13daf21e6685c9b79f7f7") {
+        handleClick(beneficiary_group26db8Ref?.current?.beneficiary_country9f7f7?beneficiary_group26db8Ref?.current?.beneficiary_country9f7f7:"");
+          }
+        };
+        eventBus.on("triggerElement|onClick", handler);
+        eventBus.emit("DropdownReady", "66866c04fef13daf21e6685c9b79f7f7");
+        return () => {
+          eventBus.off("triggerElement|onClick", handler);
+        };
+    },[validateRefetch.value])
+
+  useEffect(() => {
+    if(initialCount!=0)
+     setbeneficiary_group26db8((pre:any)=>({...pre,beneficiary_country:""}))
+    else
+      setInitialCount(1)
+  },[beneficiary_country9f7f7?.refresh])
+  
+
+  if (beneficiary_country9f7f7?.isHidden) {
+    return <></>
+  }
+
+  return (
+    <div
+      style={{
+        gridColumn: `1 / 13`,
+        gridRow: `44 / 58`,
+        gap:``, 
+        height: `100%`,
+        overflow: 'visible',
+        display: 'flex',
+        flexDirection: 'column'}} >
+      <Dropdown   
+        className=""    
+        disabled= {beneficiary_country9f7f7?.isDisabled ? true : false}
+        contentAlign={"left"}
+        headerPosition='top'
+        headerText={
+          <>
+            Country
+            {isRequredData && <span style={{ color: 'red' }}> *</span>}
+          </>
+        }
+        static={true}
+        staticProps={beneficiary_countryOptions}
+        onLoadMore={loadMore}
+        isLoadingMore={isLoadingMore}
+        placeholder={keyset("")} 
+        filterable={true} 
+        hasClear={true} 
+        onChange={handlechange} 
+        value={beneficiary_group26db8?.beneficiary_country9f7f7 ? [beneficiary_group26db8?.beneficiary_country9f7f7] : (beneficiary_group26db8?.beneficiary_country ? dropdownValue : [])}
+        validationState={validate?.bgCustomerForm_v1?.beneficiary_country ? "invalid" : undefined}
+        />
+    </div>
+  );
+};
+
+export default Dropdownbeneficiary_country;

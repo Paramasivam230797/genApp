@@ -1,5 +1,5 @@
 /* {
-  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT006:AFGK:LAP:AFK:LEAP:AFVK:v1:bldc",
+  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT003:AFGK:BG:AFK:BG:AFVK:v1:bldc",
   "ufKey": "Logs Screen",
   "screenName": "logs",
   "screenLabel": "logs",
@@ -14,7 +14,7 @@
           "key": "Logs Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
+          "icon": "https://tdpfs3dev.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
         },
         {
           "name": "user",
@@ -22,30 +22,18 @@
           "key": "User Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
+          "icon": "https://tdpfs3dev.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
         }
       ],
       "items": [],
-      "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
+      "icon": "https://tdpfs3dev.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
     },
     {
-      "menuGroupLabel": "OALD",
+      "menuGroupLabel": "Customer Form",
       "screenDetails": [
         {
-          "name": "oald",
-          "key": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1",
-          "restrictedAccessProfile": [],
-          "static": false
-        }
-      ],
-      "items": []
-    },
-    {
-      "menuGroupLabel": "Signature",
-      "screenDetails": [
-        {
-          "name": "signature",
-          "key": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:test:AFVK:v1",
+          "name": "customer form",
+          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
         }
@@ -56,45 +44,46 @@
   "setupData": {
     "appInfo": {
       "needAutoDbPush": true,
-      "name": "LEAP",
-      "code": "LEAP",
+      "name": "Bank Guarantee",
+      "code": "BG",
       "appTenants": [],
-      "applicationUniqueId": "b273d406-451b-406e-b8b6-65b302a66d71",
-      "appGrpName": "Legal Automation Platform",
-      "appGrpCode": "LAP",
-      "fusionAuthAppClientSecret": "NXRGuMfH4-FxN3SRBO7-Nwl3V2Eb0o7tk7FiGREm1W4"
+      "applicationUniqueId": "8291f326-206b-4e4e-89a6-01d9e96c6ca3",
+      "deploymentArtifactKey": "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:BG:AFGK:BG:AFK:bgDpd:AFVK:v1",
+      "appGrpName": "Bank Guarantee",
+      "appGrpCode": "BG",
+      "fusionAuthAppClientSecret": "gwSeq2xTYs-W7GmxpL9Gbr5vtZeto3RrkzR1S1TyIbU"
     },
-    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT006:AFK:PROFILE:AFVK:v1:appearance",
+    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT003:AFK:PROFILE:AFVK:v1:appearance",
     "selectedPresetKey": "default",
     "group-bg-color": "#ffffff",
     "fontSize": {
-      "minPx": "6",
-      "preferredVw": "0.85",
-      "maxPx": "12"
+      "preferredVw": "1",
+      "minPx": "12",
+      "maxPx": "16"
     },
     "direction": "LTR",
-    "brandColor": "#0736C4",
-    "selectionColor": "#579eff",
-    "hoverColor": "#d5eeff",
+    "brandColor": "#6462ea",
+    "selectionColor": "#5c8bbc",
+    "hoverColor": "#F1F2F7",
     "borderRadius": "s",
     "topbarColor": "#ffffff",
     "menubarColor": "#ffffff",
-    "sidebarStyle": "default",
+    "sidebarStyle": "compact",
     "navigationStyles": "vertical",
     "theme": "light",
-    "layoutMode": "fluid",
+    "layoutMode": "detached",
     "mobileAppearance": {
       "language": "English",
       "direction": "LTR",
       "theme": "light",
       "brandColors": {
-        "primary": "#4b39ef",
-        "secondary": "#39d2c0",
-        "tertiary": "#ee8b60"
+        "primary": "#062684",
+        "secondary": "#dad7d7",
+        "tertiary": "#000000"
       },
       "accentColors": {
-        "accentOne": "#4c4b39",
-        "accentTwo": "#4d39d2"
+        "accentOne": "#fafafa",
+        "accentTwo": "#646464"
       },
       "utilityColors": {
         "lightMode": {
@@ -134,12 +123,15 @@
     "page-bg-color": "#ffffff",
     "language": "English",
     "name": "default",
-    "appBackgroundImage": "torus/9.1/CT006/resources/images/Home (1).png"
+    "appBackgroundImage": "",
+    "fontFamily": [],
+    "text-body-font": "",
+    "text-header-font": "",
+    "text-display-font": ""
   },
-  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT006:AFGK:LAP:AFK:LEAP:AFVK:v1:appearance",
+  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT003:AFGK:BG:AFK:BG:AFVK:v1:appearance",
   "allKeys": [
-    "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1",
-    "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:test:AFVK:v1"
+    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
   ],
   "loginDetails": {
     "loginId": "madhu",
@@ -168,7 +160,7 @@
         }
       }
     },
-    "lastActive": "2026-12-03T18:41:19.020Z",
+    "lastActive": "2026-11-04T05:07:18.207Z",
     "client": "CT001",
     "users": "madhuMadhu Bala",
     "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
@@ -177,26 +169,7 @@
   },
   "webOnBoarding": {
     "navBarStyle": {
-      "activeItems": [
-        {
-          "name": "opr matrix",
-          "gridColumn": "19/23",
-          "gridRow": "17/23",
-          "gridSize": 24
-        },
-        {
-          "name": "menu items",
-          "gridColumn": "2/17",
-          "gridRow": "1/17",
-          "gridSize": 24
-        },
-        {
-          "name": "profile",
-          "gridColumn": "23/25",
-          "gridRow": "23/25",
-          "gridSize": 24
-        }
-      ],
+      "activeItems": [],
       "deletedItems": [
         {
           "name": "logo",
@@ -205,30 +178,42 @@
         },
         {
           "name": "app logo",
-          "gridSize": 24,
-          "gridRow": "1/3"
+          "gridColumn": "3/7",
+          "gridSize": 24
+        },
+        {
+          "name": "menu items",
+          "gridColumn": "7/17",
+          "gridRow": "1/11",
+          "gridSize": 24
+        },
+        {
+          "name": "opr matrix",
+          "gridColumn": "17/23",
+          "gridRow": "11/17",
+          "gridSize": 24
+        },
+        {
+          "name": "profile",
+          "gridColumn": "23/25",
+          "gridRow": "23/25",
+          "gridSize": 24
         }
       ]
     },
-    "landingScreen": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1",
-    "menuBgColor": "#ffffff"
+    "landingScreen": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
   },
   "allKeyswithScreenNames": [
     {
-      "screenName": "oald",
-      "screensName": "oald-v1",
-      "ufKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1"
-    },
-    {
-      "screenName": "signature",
-      "screensName": "signature-v1",
-      "ufKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:test:AFVK:v1"
+      "screenName": "customer form",
+      "screensName": "customer_form-v1",
+      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
     }
   ],
-  "deploymentArtifactKey": "CK:CT006:FNGK:AF:FNK:CDF-DPD:CATK:LAP:AFGK:LEAP:AFK:leapDPD:AFVK:v1",
-  "appGroupDesc": "Legal Automation Platform",
+  "deploymentArtifactKey": "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:BG:AFGK:BG:AFK:bgDpd:AFVK:v1",
+  "appGroupDesc": "Bank Guarantee",
   "logType": "dfs",
-  "appDesc": "LEAP",
+  "appDesc": "Bank Guarantee",
   "isOld": true,
   "clientCode": "CT001"
 } */
@@ -246,8 +231,8 @@ import { COOKIE_PREFIX } from '@/lib/cookies';
 import { getServerPublicEnv } from '@/app/components/public-env';
 
 export const metadata: Metadata = {
-  title: 'LEAP',
-  description: 'LEAP Generated by Torus'
+  title: 'Bank Guarantee',
+  description: 'Bank Guarantee Generated by Torus'
 }
 
 export default async function RootLayout({

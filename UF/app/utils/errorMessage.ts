@@ -7,3 +7,4 @@ const getErrorMessage = (err: any) =>
   ?? 'Something went wrong';
  
 export default getErrorMessage;
+ 

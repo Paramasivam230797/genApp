@@ -299,7 +299,7 @@ const RenderProd = ({
             role='dialog'
             style={panelStyle}
             className={clsx(
-                'flex flex-col gap-4 rounded-xl border p-4 shadow-xl bg-white',
+                'flex flex-col gap-4 rounded-xl border p-4 shadow-xl',
                 borderColor,
                 isDark ? 'text-white' : 'text-black'
             )}
@@ -477,7 +477,7 @@ const RenderAccessProfileMenu = ({
             role='listbox'
             style={panelStyle}
             className={clsx(
-                'flex flex-col gap-1 overflow-y-auto rounded-xl border bg-white p-2 shadow-xl scrollbar-hide',
+                'flex flex-col gap-1 overflow-y-auto rounded-xl border p-2 shadow-xl scrollbar-hide',
                 borderColor,
                 isDark ? 'text-white' : 'text-black'
             )}

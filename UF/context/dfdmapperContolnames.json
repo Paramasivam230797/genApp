@@ -1,775 +1,997 @@
 
 {
   "Canvasroot": [],
-  "oald_groupa89e9": [],
-  "7914f2bf950c437f82b3185adc7aadd5": {
-    "source": "oald_text",
-    "target": "oald_text",
-    "controlName": "oald_text"
+  "create_new_group211a5": [],
+  "a95e9f88ecf04ba89a0f32fa98e46264": {
+    "source": "new_bg_text",
+    "target": "new_bg_text",
+    "controlName": "new_bg_text"
   },
-  "c083e40eacb946be89f626844d14c2b7": {
-    "source": "total_count",
-    "target": "account_total_count",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:accountTotalCount:AFVK:v1|2a15668096a04bb0ba11d16c4edf0105|properties.total_count"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|346ecb2c3eaf496e976d18ddf35bf18c|c083e40eacb946be89f626844d14c2b7"
-      }
-    ],
-    "controlName": "account_total_count"
+  "79c0d7d8676c48359ec17fc0acfc9282": {
+    "source": "create_bt",
+    "target": "create_bt",
+    "controlName": "create_bt"
   },
-  "fa73113a1028417491dcbb0385f23f93": {
-    "source": "account_content",
-    "target": "account_content",
-    "controlName": "account_content"
-  },
-  "oald_card_groupbf18c": [
-    "oald_text",
-    "total_count",
-    "account_content"
+  "group05eb6": [
+    "new_bg_text",
+    "create_bt"
   ],
-  "21ca20d22db64667be63b70d99482047": {
-    "source": "export_btn",
-    "target": "export_btn",
-    "controlName": "export_btn"
+  "overall_groupaf7ea": [],
+  "overall_bgi_tab_group3c8b8": [],
+  "your_details_tab_header7a800": [],
+  "b0f1313b2cd21285dbb903937dff963a": {
+    "source": "about_header_text",
+    "target": "about_header_text",
+    "controlName": "about_header_text"
   },
-  "baf3086cceca4596ab2b7e7114b02faf": {
-    "source": "upload_files_btn",
-    "target": "upload_files_btn",
-    "controlName": "upload_files_btn"
+  "551076a2bcc73a89aea7577365c969a8": {
+    "source": "about_sub_header_text",
+    "target": "about_sub_header_text",
+    "controlName": "about_sub_header_text"
   },
-  "dynamicactions942d2": [
-    "export_btn",
-    "upload_files_btn"
+  "def899ceb97b5a25a8a56164dad00ff8": {
+    "source": "bt_back",
+    "target": "bt_back",
+    "controlName": "bt_back"
+  },
+  "8d6a6dffa3d97a5be925fd2245677fca": {
+    "source": "bt_next_who_its_for",
+    "target": "bt_next_who_its_for",
+    "controlName": "bt_next_who_its_for"
+  },
+  "66623a511d50b3271f37b447eff68b40": {
+    "source": "hand_back_text",
+    "target": "hand_back_text",
+    "controlName": "hand_back_text"
+  },
+  "54d34f26e32bcabfd2b9cad40a203a4f": {
+    "source": "step_one_text",
+    "target": "step_one_text",
+    "controlName": "step_one_text"
+  },
+  "your_details_overall_tab_group68f1c": [
+    "about_header_text",
+    "about_sub_header_text",
+    "bt_back",
+    "bt_next_who_its_for",
+    "hand_back_text",
+    "step_one_text"
   ],
-  "537d034ba71844ea8cbd7c8e63784583": {
-    "source": "state_combo",
-    "target": "state_combo",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.code"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|537d034ba71844ea8cbd7c8e63784583|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|537d034ba71844ea8cbd7c8e63784583|value"
-      }
-    ],
-    "controlName": "state_combo",
-    "text": "code",
-    "value": "name"
+  "cb5a00cbd51c52239ae91cf7705a6124": {
+    "source": "about_header_text",
+    "target": "about_header_text",
+    "controlName": "about_header_text"
   },
-  "e50826a50b96401496d6a03bed6c9ba3": {
-    "source": "country_combo",
-    "target": "country_combo",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:countyCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e50826a50b96401496d6a03bed6c9ba3|value"
-      },
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:countyCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e50826a50b96401496d6a03bed6c9ba3|text"
-      }
-    ],
-    "controlName": "country_combo",
-    "value": "name",
-    "text": "name"
+  "23a6e7a0812f4dcea0d6e85120ea07c1": {
+    "source": "agealert_customwidget",
+    "target": "agealert_customwidget",
+    "controlName": "agealert_customwidget"
   },
-  "e29d256f141d4436a1eb0cb30467938b": {
-    "source": "venues_combo",
-    "target": "venues_combo",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:venueNameCombo:AFVK:v1|29167d8491f05796997c4844dfd22a00|properties.name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e29d256f141d4436a1eb0cb30467938b|value"
-      },
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:venueNameCombo:AFVK:v1|29167d8491f05796997c4844dfd22a00|properties.name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|e29d256f141d4436a1eb0cb30467938b|text"
-      }
-    ],
-    "controlName": "venues_combo",
-    "value": "name",
-    "text": "name"
+  "ffeedf3d38c5abc88febdbf3ed516fcf": {
+    "source": "details_sub_header_text",
+    "target": "details_sub_header_text",
+    "controlName": "details_sub_header_text"
   },
-  "03ebecc61d48495b96fde9658dd92d15": {
-    "source": "balance_combo",
-    "target": "balance_combo",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:originalBalanceCombo:AFVK:v1|296864519fb638c252f90a3c4d5870ec|properties.original_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|03ebecc61d48495b96fde9658dd92d15|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:originalBalanceCombo:AFVK:v1|296864519fb638c252f90a3c4d5870ec|properties.original_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|03ebecc61d48495b96fde9658dd92d15|value"
-      }
-    ],
-    "controlName": "balance_combo",
-    "text": "original_balance",
-    "value": "original_balance"
+  "27abaa23afbaa727bad665d564064e7a": {
+    "source": "full_name",
+    "target": "full_name",
+    "controlName": "full_name"
   },
-  "877bc15c74c64c239e911c1089188b71": {
-    "source": "files_combo",
-    "target": "files_combo",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:filesCombo:AFVK:v1|5c7f1a98ecd95f369db70dd21aa3607c|properties.trs_status"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|877bc15c74c64c239e911c1089188b71|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:filesCombo:AFVK:v1|5c7f1a98ecd95f369db70dd21aa3607c|properties.trs_status"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|cc65acc885ce46ff9845392e51da2429|877bc15c74c64c239e911c1089188b71|value"
-      }
-    ],
-    "controlName": "files_combo",
-    "text": "trs_status",
-    "value": "trs_status"
+  "d17670912ada4c8580d5dcaa4cbe614b": {
+    "source": "new_text",
+    "target": "new_text",
+    "controlName": "new_text"
   },
-  "bd6d137a1063409bbb7d3031e0e212ea": {
-    "source": "account_no_search",
-    "target": "account_no_search",
-    "controlName": "account_no_search"
+  "38db13dcb4b07844d722324d4836b515": {
+    "source": "date_of_birth",
+    "target": "date_of_birth",
+    "controlName": "date_of_birth"
   },
-  "a3d1845b082b44cebecfbeabe72d8f9a": {
-    "source": "search_btn",
-    "target": "search_btn",
-    "controlName": "search_btn"
+  "9fc26a67c03641092b2dbf5195e3d3ba": {
+    "source": "pan_enc",
+    "target": "pan_enc",
+    "controlName": "pan_enc"
   },
-  "main_groupa2429": [
-    "state_combo",
-    "state_combo",
-    "country_combo",
-    "country_combo",
-    "venues_combo",
-    "venues_combo",
-    "balance_combo",
-    "balance_combo",
-    "files_combo",
-    "files_combo",
-    "account_no_search",
-    "search_btn"
+  "ce51212756bf4a09912886010dd99cc3": {
+    "source": "apply_text",
+    "target": "apply_text",
+    "controlName": "apply_text"
+  },
+  "7f9237d9838c405b3dddaca3461c9968": {
+    "source": "mobile_no",
+    "target": "mobile_no",
+    "controlName": "mobile_no"
+  },
+  "2f692374f378b721c629c96cad3602f0": {
+    "source": "email",
+    "target": "email",
+    "controlName": "email"
+  },
+  "4e414f426b104e7c86f4e28c96752771": {
+    "source": "sms_update_text",
+    "target": "sms_update_text",
+    "controlName": "sms_update_text"
+  },
+  "685cfa6b4af84d409d81e43c726bac73": {
+    "source": "email_update_text",
+    "target": "email_update_text",
+    "controlName": "email_update_text"
+  },
+  "f3f439f9cff0179b27c866dd58d8a389": {
+    "source": "address_dtl",
+    "target": "address_dtl",
+    "controlName": "address_dtl"
+  },
+  "your_details_group3132b": [
+    "about_header_text",
+    "agealert_customwidget",
+    "details_sub_header_text",
+    "full_name",
+    "new_text",
+    "date_of_birth",
+    "pan_enc",
+    "apply_text",
+    "mobile_no",
+    "email",
+    "sms_update_text",
+    "email_update_text",
+    "address_dtl"
   ],
-  "fd7c2b47e0544b948ca82f67f34e4329": {
-    "source": "account_no",
-    "target": "account",
+  "about_the_guarentee_groupea51f": [],
+  "ccaecdbff625c63b92de54996d39372e": {
+    "source": "guarantee_text",
+    "target": "guarantee_text",
+    "controlName": "guarantee_text"
+  },
+  "021a97c6cde24b82b2fae0058b120afe": {
+    "source": "for_what_text",
+    "target": "for_what_text",
+    "controlName": "for_what_text"
+  },
+  "44d32eca0d584ab19271f7cc108797c9": {
+    "source": "guarantee_new_text",
+    "target": "guarantee_new_text",
+    "controlName": "guarantee_new_text"
+  },
+  "974ab675ca987c18f4b1b8cdd5a9a8ee": {
+    "source": "guarantee_type",
+    "target": "guarantee_type",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.account_no"
+          "CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:guaranteeTypeDfd:AFVK:v1|f166c408be8748e285527406ea58360a|properties.lookup_value"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|fd7c2b47e0544b948ca82f67f34e4329"
+        "targetKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCustomerForm:AFVK:v1|123dfdf939f54742490fa642c7b70efb|974ab675ca987c18f4b1b8cdd5a9a8ee|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:guaranteeTypeDfd:AFVK:v1|f166c408be8748e285527406ea58360a|properties.lookup_value"
+        ],
+        "targetKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCustomerForm:AFVK:v1|123dfdf939f54742490fa642c7b70efb|974ab675ca987c18f4b1b8cdd5a9a8ee|value"
       }
     ],
-    "controlName": "account"
+    "controlName": "guarantee_type"
   },
-  "ffd4a8746284415c993127471874f128": {
-    "source": "state_code",
-    "target": "state",
+  "ff26fc194021c8c90602c6090e008044": {
+    "source": "currency",
+    "target": "currency",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.state_code"
+          "CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:currencyDfd:AFVK:v1|53e0cd803fa74dcead5e691d08c73128|properties.lookup_code"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|ffd4a8746284415c993127471874f128"
-      }
-    ],
-    "controlName": "state"
-  },
-  "8219a34e2ca842ff969433edcfa58ea0": {
-    "source": "county_code",
-    "target": "country",
-    "mapper": [
+        "targetKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCustomerForm:AFVK:v1|123dfdf939f54742490fa642c7b70efb|ff26fc194021c8c90602c6090e008044|value"
+      },
       {
         "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.county_code"
+          "CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:currencyDfd:AFVK:v1|53e0cd803fa74dcead5e691d08c73128|properties.lookup_code"
         ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|8219a34e2ca842ff969433edcfa58ea0"
+        "targetKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCustomerForm:AFVK:v1|123dfdf939f54742490fa642c7b70efb|ff26fc194021c8c90602c6090e008044|text"
       }
     ],
-    "controlName": "country"
+    "controlName": "currency"
   },
-  "0588e27c9e3642b484ab3b4cfea54507": {
-    "source": "venue_name",
-    "target": "venue",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.venue_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|0588e27c9e3642b484ab3b4cfea54507"
-      }
-    ],
-    "controlName": "venue"
+  "b762196f68ea90d4e8fed04d7c15257e": {
+    "source": "bg_amount",
+    "target": "bg_amount",
+    "controlName": "bg_amount"
   },
-  "07ef9460ff21481c9a87649b0afb6a27": {
-    "source": "seller_name",
-    "target": "seller",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.seller_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|07ef9460ff21481c9a87649b0afb6a27"
-      }
-    ],
-    "controlName": "seller"
+  "f76c605990514fb8c7fce8fb4519925b": {
+    "source": "purpose",
+    "target": "purpose",
+    "controlName": "purpose"
   },
-  "8c1a852c60bc4719a64f3e8bced04252": {
-    "source": "trs_created_date",
-    "target": "placed",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.trs_created_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|8c1a852c60bc4719a64f3e8bced04252"
-      }
-    ],
-    "controlName": "placed"
+  "ac39219a745a0d0192caf6b3e324120b": {
+    "source": "contract_no",
+    "target": "contract_no",
+    "controlName": "contract_no"
   },
-  "5a7e1cfaef324acb9ac590a9d08ce6f9": {
-    "source": "action_due_date",
-    "target": "task_due",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.action_due_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|5a7e1cfaef324acb9ac590a9d08ce6f9"
-      }
-    ],
-    "controlName": "task_due"
+  "23b8d195225bfa164e84600225f59c07": {
+    "source": "contract_date",
+    "target": "contract_date",
+    "controlName": "contract_date"
   },
-  "c4fb0730ec0649d39626c9b21ed2a240": {
-    "source": "sol_date",
-    "target": "sol",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.sol_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|c4fb0730ec0649d39626c9b21ed2a240"
-      }
-    ],
-    "controlName": "sol"
-  },
-  "7ea5cda5154c48708018a9f03db7ece0": {
-    "source": "original_balance",
-    "target": "balance",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.original_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:dashboard:AFVK:v1|decc493cb89b41f88b4535bfb40678d4|7ea5cda5154c48708018a9f03db7ece0"
-      }
-    ],
-    "controlName": "balance"
-  },
-  "56d81a3a84f643ff8cb099586ebffa9b": {
-    "source": "notes",
-    "target": "notes",
-    "controlName": "notes"
-  },
-  "1357382df7e34530be1aad4bea72daba": {
-    "source": "validate_btn",
-    "target": "validate_btn",
-    "controlName": "validate_btn"
-  },
-  "1ea8c29f7f214e5d8385dbd7b2717b7e": {
-    "source": "action_btn",
-    "target": "action_btn",
-    "controlName": "action_btn"
-  },
-  "7d74e9baed4649909bce3e2cf932095e": {
-    "source": "doc_upload_btn",
-    "target": "doc_upload_btn",
-    "controlName": "doc_upload_btn"
-  },
-  "leap_transaction_list678d4": [
-    "account_no",
-    "state_code",
-    "county_code",
-    "venue_name",
-    "seller_name",
-    "trs_created_date",
-    "action_due_date",
-    "sol_date",
-    "original_balance",
-    "notes",
-    "validate_btn",
-    "action_btn",
-    "doc_upload_btn"
+  "guarantee_group70efb": [
+    "guarantee_text",
+    "for_what_text",
+    "guarantee_new_text",
+    "guarantee_type",
+    "guarantee_type",
+    "currency",
+    "currency",
+    "bg_amount",
+    "purpose",
+    "contract_no",
+    "contract_date"
   ],
-  "2a85892d99d74b2f81eec2801c3c6b0a": {
-    "source": "divider_top",
-    "target": "divider_top",
-    "controlName": "divider_top"
+  "who_its_for_tab_headerceedd": [],
+  "6037d9650ffd96be6746166f84a5d136": {
+    "source": "guarantee_header_text",
+    "target": "guarantee_header_text",
+    "controlName": "guarantee_header_text"
   },
-  "d17db01fdaad47d88ccffccd93d7c7b2": {
-    "source": "documentuploader",
-    "target": "documentuploader",
-    "controlName": "documentuploader"
+  "43510d23fa194e35bc33d3dbe9dd3e07": {
+    "source": "bt_back_yours_details",
+    "target": "bt_back_yours_details",
+    "controlName": "bt_back_yours_details"
   },
-  "34edaf0cdfa24c3db4d679e85ac7e940": {
+  "a46afe11b0fd4c44b5fe7a3d5c67c51f": {
+    "source": "bt_next_dates_and_security",
+    "target": "bt_next_dates_and_security",
+    "controlName": "bt_next_dates_and_security"
+  },
+  "5428f0ff738e4aea90bb93b16434606e": {
+    "source": "whos_hand_back_text",
+    "target": "whos_hand_back_text",
+    "controlName": "whos_hand_back_text"
+  },
+  "bfb0320addec4bbdb9c0a5ac12527387": {
+    "source": "step_two_text",
+    "target": "step_two_text",
+    "controlName": "step_two_text"
+  },
+  "who_its_for_overall_tab_group7daff": [
+    "guarantee_header_text",
+    "bt_back_yours_details",
+    "bt_next_dates_and_security",
+    "whos_hand_back_text",
+    "step_two_text"
+  ],
+  "d5527658b2188af014bf7326447d5f91": {
+    "source": "beeficiary_header_text",
+    "target": "beeficiary_header_text",
+    "controlName": "beeficiary_header_text"
+  },
+  "50e52de561c6a46fc484f724fe152db0": {
+    "source": "guarantee_sub_header_text",
+    "target": "guarantee_sub_header_text",
+    "controlName": "guarantee_sub_header_text"
+  },
+  "951fa6e8883bd3e297838fb68593d657": {
+    "source": "beneficiary_name",
+    "target": "beneficiary_name",
+    "controlName": "beneficiary_name"
+  },
+  "3f8df9ccb24f8ca45e411771eaf57279": {
+    "source": "beneficiary_address",
+    "target": "beneficiary_address",
+    "controlName": "beneficiary_address"
+  },
+  "66866c04fef13daf21e6685c9b79f7f7": {
+    "source": "beneficiary_country",
+    "target": "beneficiary_country",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:countryDfd:AFVK:v1|00d6d4dc7680434c8039c07f24989dd3|properties.lookup_value"
+        ],
+        "targetKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCustomerForm:AFVK:v1|53b243cbd3fd5eac73973f888c726db8|66866c04fef13daf21e6685c9b79f7f7|text"
+      },
+      {
+        "sourceKey": [
+          "CK:CT003:FNGK:AF:FNK:DF-DFD:CATK:BG:AFGK:BG:AFK:countryDfd:AFVK:v1|00d6d4dc7680434c8039c07f24989dd3|properties.lookup_value"
+        ],
+        "targetKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCustomerForm:AFVK:v1|53b243cbd3fd5eac73973f888c726db8|66866c04fef13daf21e6685c9b79f7f7|value"
+      }
+    ],
+    "controlName": "beneficiary_country"
+  },
+  "c82ad45d7c7e8847221b649b7016932b": {
+    "source": "beneficiary_account_no",
+    "target": "beneficiary_account_no",
+    "controlName": "beneficiary_account_no"
+  },
+  "beneficiary_group26db8": [
+    "beeficiary_header_text",
+    "guarantee_sub_header_text",
+    "beneficiary_name",
+    "beneficiary_address",
+    "beneficiary_country",
+    "beneficiary_country",
+    "beneficiary_account_no"
+  ],
+  "48053e5e08d61862a5f7c56646ca8e02": {
+    "source": "bank_header_text",
+    "target": "bank_header_text",
+    "controlName": "bank_header_text"
+  },
+  "e1180514c98f9b25e9bcff9b55f47d44": {
+    "source": "bank_sub_header_text",
+    "target": "bank_sub_header_text",
+    "controlName": "bank_sub_header_text"
+  },
+  "ea5286d7c875970b974fd2b617165462": {
+    "source": "beneficiary_bank_name",
+    "target": "beneficiary_bank_name",
+    "controlName": "beneficiary_bank_name"
+  },
+  "952cf3181c09a87909d3239ac50a6127": {
+    "source": "bank_code_type",
+    "target": "bank_code_type",
+    "controlName": "bank_code_type"
+  },
+  "682f3419905344d68db5d9a4848008ff": {
+    "source": "code_text",
+    "target": "code_text",
+    "controlName": "code_text"
+  },
+  "04d1d6a6054550bc1a3d1daf5c038b88": {
+    "source": "beneficiary_bank_address",
+    "target": "beneficiary_bank_address",
+    "controlName": "beneficiary_bank_address"
+  },
+  "bank_groupcb2ee": [
+    "bank_header_text",
+    "bank_sub_header_text",
+    "beneficiary_bank_name",
+    "bank_code_type",
+    "code_text",
+    "beneficiary_bank_address"
+  ],
+  "dates_and_security_tab_headerb3023": [],
+  "091b812edb059c41caf62a1b9c3607a8": {
+    "source": "how_long_header_text",
+    "target": "how_long_header_text",
+    "controlName": "how_long_header_text"
+  },
+  "65fdf53e832d41b2b60258db5d1bb2c9": {
+    "source": "bt_back_dates_and_security",
+    "target": "bt_back_dates_and_security",
+    "controlName": "bt_back_dates_and_security"
+  },
+  "f70f79393f4f47039035b2d71afa5e88": {
+    "source": "bt_next_working_and_documents",
+    "target": "bt_next_working_and_documents",
+    "controlName": "bt_next_working_and_documents"
+  },
+  "c69b09f4079b4b4aa3c7fb90f5784a5e": {
+    "source": "date_hand_back",
+    "target": "date_hand_back",
+    "controlName": "date_hand_back"
+  },
+  "8eaec39c74514b108d51bcd77160118b": {
+    "source": "step_three_text",
+    "target": "step_three_text",
+    "controlName": "step_three_text"
+  },
+  "dates_sec_overall_tab_group7305b": [
+    "how_long_header_text",
+    "bt_back_dates_and_security",
+    "bt_next_working_and_documents",
+    "date_hand_back",
+    "step_three_text"
+  ],
+  "a82529d6136c07155765d02d4e1dbe14": {
+    "source": "duration_header_text",
+    "target": "duration_header_text",
+    "controlName": "duration_header_text"
+  },
+  "a223d09336d8c79965cf25e432b8cd07": {
+    "source": "duration_sub_header_text",
+    "target": "duration_sub_header_text",
+    "controlName": "duration_sub_header_text"
+  },
+  "0cf3aed8e2af439aa26a5761f4e4d583": {
+    "source": "valid_new_text",
+    "target": "valid_new_text",
+    "controlName": "valid_new_text"
+  },
+  "cd7e092fab83c82abecb25c382074033": {
+    "source": "valid_until_date",
+    "target": "valid_until_date",
+    "controlName": "valid_until_date"
+  },
+  "9ea24e160361f42a5a28f4946562e963": {
+    "source": "claim_date",
+    "target": "claim_date",
+    "controlName": "claim_date"
+  },
+  "539514376bd648ca92d8f2b09e9405c5": {
+    "source": "expiry_text",
+    "target": "expiry_text",
+    "controlName": "expiry_text"
+  },
+  "ac0d5076c8ff4042a1d8b1eb65a66db3": {
+    "source": "valid_text",
+    "target": "valid_text",
+    "controlName": "valid_text"
+  },
+  "7e2140a1219117a566596b17ff6927c8": {
+    "source": "place_of_expiry",
+    "target": "place_of_expiry",
+    "controlName": "place_of_expiry"
+  },
+  "how_long_group6cc74": [
+    "duration_header_text",
+    "duration_sub_header_text",
+    "valid_new_text",
+    "valid_until_date",
+    "claim_date",
+    "expiry_text",
+    "valid_text",
+    "place_of_expiry"
+  ],
+  "b7ef586013de408ba25df30ee31b301a": {
+    "source": "new_text",
+    "target": "new_text",
+    "controlName": "new_text"
+  },
+  "83915b808ef2e8610ab058c5157adedb": {
+    "source": "security_text",
+    "target": "security_text",
+    "controlName": "security_text"
+  },
+  "5e42e7a783074f1fbbea1a114dbafe62": {
+    "source": "security_sub_header_text",
+    "target": "security_sub_header_text",
+    "controlName": "security_sub_header_text"
+  },
+  "security_sub_group82dde": [
+    "new_text",
+    "security_text",
+    "security_sub_header_text"
+  ],
+  "c6d91652c361114c691d06969cc6c346": {
+    "source": "savings_current_text",
+    "target": "savings_current_text",
+    "controlName": "savings_current_text"
+  },
+  "886bb95598a8f6eb945d144338c519e5": {
+    "source": "savings_current_sub_text",
+    "target": "savings_current_sub_text",
+    "controlName": "savings_current_sub_text"
+  },
+  "security_groupaa8f9": [
+    "savings_current_text",
+    "savings_current_sub_text"
+  ],
+  "80693e7febfe8ee0d76f1ef956bec5d9": {
+    "source": "deposit_text",
+    "target": "deposit_text",
+    "controlName": "deposit_text"
+  },
+  "80070489627074976f05cc804d561ded": {
+    "source": "deposit_sub_text",
+    "target": "deposit_sub_text",
+    "controlName": "deposit_sub_text"
+  },
+  "deposit_group473e9": [
+    "deposit_text",
+    "deposit_sub_text"
+  ],
+  "9918f9dd5f1304fea62560fc96c2317e": {
+    "source": "fd_text",
+    "target": "fd_text",
+    "controlName": "fd_text"
+  },
+  "96c2257fd19fc2ad34622564d4bd69c6": {
+    "source": "fd_sub_text",
+    "target": "fd_sub_text",
+    "controlName": "fd_sub_text"
+  },
+  "fd_group66329": [
+    "fd_text",
+    "fd_sub_text"
+  ],
+  "working_and_document_tab_header513ba": [],
+  "3738290b9a504dd298788d317d262c6e": {
+    "source": "guarantee_docx",
+    "target": "guarantee_docx",
+    "controlName": "guarantee_docx"
+  },
+  "5a098faefa39448da5a19ca72705f44a": {
+    "source": "bt_back_working_and_documents",
+    "target": "bt_back_working_and_documents",
+    "controlName": "bt_back_working_and_documents"
+  },
+  "76c1b38b0931458d9348d82351659038": {
+    "source": "bt_next_confirm_and_sign",
+    "target": "bt_next_confirm_and_sign",
+    "controlName": "bt_next_confirm_and_sign"
+  },
+  "3535383b44794dd595fdd07227bcb4ee": {
+    "source": "step_four_text",
+    "target": "step_four_text",
+    "controlName": "step_four_text"
+  },
+  "a4f26a1c2a0548ad9840062c6cde7135": {
+    "source": "work_hand_back_text",
+    "target": "work_hand_back_text",
+    "controlName": "work_hand_back_text"
+  },
+  "working_doc_overall_tab_groupaf67c": [
+    "guarantee_docx",
+    "bt_back_working_and_documents",
+    "bt_next_confirm_and_sign",
+    "step_four_text",
+    "work_hand_back_text"
+  ],
+  "dfcffbfb2e944ec382406d26ea2782d6": {
+    "source": "guarantee_wording",
+    "target": "guarantee_wording",
+    "controlName": "guarantee_wording"
+  },
+  "efcf806e8846454fa1265d62004aba3e": {
+    "source": "guarantee_word",
+    "target": "guarantee_word",
+    "controlName": "guarantee_word"
+  },
+  "33c3cf1012254193a8911c351a265271": {
+    "source": "additional_info",
+    "target": "additional_info",
+    "controlName": "additional_info"
+  },
+  "guarantee_docx_group5c825": [
+    "guarantee_wording",
+    "guarantee_word",
+    "additional_info"
+  ],
+  "11608a0c07cf4c6b9081c2fb49ef8f20": {
+    "source": "guarantee_wording",
+    "target": "guarantee_wording",
+    "controlName": "guarantee_wording"
+  },
+  "wordingd670b": [
+    "guarantee_wording"
+  ],
+  "2cebf3c64f074831989320594af5f993": {
+    "source": "your_id_text",
+    "target": "your_id_text",
+    "controlName": "your_id_text"
+  },
+  "f5f83e96214d4c06bc15ce064c39e637": {
+    "source": "id_doc_sub_text",
+    "target": "id_doc_sub_text",
+    "controlName": "id_doc_sub_text"
+  },
+  "8dc5d2cd5ec942afb175ee8f2208b7fe": {
+    "source": "pan_new_text",
+    "target": "pan_new_text",
+    "controlName": "pan_new_text"
+  },
+  "85f6cfe33c9b4e699e051e9d3521ecbe": {
+    "source": "pan_card_text",
+    "target": "pan_card_text",
+    "controlName": "pan_card_text"
+  },
+  "8581533a83154d399047218f5ab4bb37": {
+    "source": "pan_doc_upload_panel",
+    "target": "pan_doc_upload_panel",
+    "controlName": "pan_doc_upload_panel"
+  },
+  "9b09a47d899c4d3290e1a21ccbff4635": {
+    "source": "mb_text",
+    "target": "mb_text",
+    "controlName": "mb_text"
+  },
+  "cf2c01c10da24a0a92e5751f9e846e9e": {
+    "source": "aadhar_new_text",
+    "target": "aadhar_new_text",
+    "controlName": "aadhar_new_text"
+  },
+  "f3d458dcbd5c4be2a6f32c7252953f1b": {
+    "source": "aadhaar_text",
+    "target": "aadhaar_text",
+    "controlName": "aadhaar_text"
+  },
+  "bcf0869bc2e14a8cae61a9acc8379c2b": {
+    "source": "aadhaar_doc_upload_panel",
+    "target": "aadhaar_doc_upload_panel",
+    "controlName": "aadhaar_doc_upload_panel"
+  },
+  "4a1ff9adf1444009986cb17216f0224d": {
+    "source": "aadhaar_mb_text",
+    "target": "aadhaar_mb_text",
+    "controlName": "aadhaar_mb_text"
+  },
+  "790562a76e674dfd83840630d1edd5ab": {
+    "source": "proof_text",
+    "target": "proof_text",
+    "controlName": "proof_text"
+  },
+  "fe97ef14204946af9ec1bca9903c07a6": {
+    "source": "photo_text",
+    "target": "photo_text",
+    "controlName": "photo_text"
+  },
+  "eebe13ad32da436f8e768599062d584d": {
+    "source": "photo_doc_upload_panel",
+    "target": "photo_doc_upload_panel",
+    "controlName": "photo_doc_upload_panel"
+  },
+  "57d1e27754b6420b9c1883fd4b137da8": {
+    "source": "photo_mb_text",
+    "target": "photo_mb_text",
+    "controlName": "photo_mb_text"
+  },
+  "proof_group3fc79": [
+    "your_id_text",
+    "id_doc_sub_text",
+    "pan_new_text",
+    "pan_card_text",
+    "pan_doc_upload_panel",
+    "mb_text",
+    "aadhar_new_text",
+    "aadhaar_text",
+    "aadhaar_doc_upload_panel",
+    "aadhaar_mb_text",
+    "proof_text",
+    "photo_text",
+    "photo_doc_upload_panel",
+    "photo_mb_text"
+  ],
+  "aab8e1eaf5894b6a96e15f2ebf617869": {
+    "source": "original_text",
+    "target": "original_text",
+    "controlName": "original_text"
+  },
+  "df2a76ebf09f40718c832c0034bc6c2b": {
+    "source": "original_sub_text",
+    "target": "original_sub_text",
+    "controlName": "original_sub_text"
+  },
+  "original_group2e3d4": [
+    "original_text",
+    "original_sub_text"
+  ],
+  "e270da202c95466a902805fd9e6661b0": {
+    "source": "guarantee_text",
+    "target": "guarantee_text",
+    "controlName": "guarantee_text"
+  },
+  "db5112ffb66d4fc29608629659b5a8ce": {
+    "source": "contract_text",
+    "target": "contract_text",
+    "controlName": "contract_text"
+  },
+  "8e9848eaa8ed4ce58acc6d97adb444dc": {
+    "source": "tender_text",
+    "target": "tender_text",
+    "controlName": "tender_text"
+  },
+  "2be0822b258e43d686fcd8e5143a1735": {
+    "source": "contract_doc_upload_panel",
+    "target": "contract_doc_upload_panel",
+    "controlName": "contract_doc_upload_panel"
+  },
+  "e7e9e594384a4b2cb4cf6c46ca1d5a36": {
+    "source": "tender_mb_text",
+    "target": "tender_mb_text",
+    "controlName": "tender_mb_text"
+  },
+  "a07d16ed7ecc4d7b81b470c2475ea68f": {
+    "source": "format_text",
+    "target": "format_text",
+    "controlName": "format_text"
+  },
+  "3ad5300316bd48e883a3f96c95bb6feb": {
+    "source": "beneficiary_doc_upload_panel",
+    "target": "beneficiary_doc_upload_panel",
+    "controlName": "beneficiary_doc_upload_panel"
+  },
+  "725f3016b774431da812385ee56bab22": {
+    "source": "format_mb_text",
+    "target": "format_mb_text",
+    "controlName": "format_mb_text"
+  },
+  "guarantee_doc_group5b8e7": [
+    "guarantee_text",
+    "contract_text",
+    "tender_text",
+    "contract_doc_upload_panel",
+    "tender_mb_text",
+    "format_text",
+    "beneficiary_doc_upload_panel",
+    "format_mb_text"
+  ],
+  "confirm_and_signs_tab_headere9b32": [],
+  "d1d68d302caaa0c127a0c4a9df11b681": {
+    "source": "check_text",
+    "target": "check_text",
+    "controlName": "check_text"
+  },
+  "381558987b7e4764976d3d32c958d26d": {
+    "source": "bt_back_confirm_and_sign",
+    "target": "bt_back_confirm_and_sign",
+    "controlName": "bt_back_confirm_and_sign"
+  },
+  "9670069940f241eab30e3332ce386151": {
+    "source": "bt_next_finish",
+    "target": "bt_next_finish",
+    "controlName": "bt_next_finish"
+  },
+  "0417197683f94908a51cbd27a0da31f5": {
+    "source": "hand_back_staff_text",
+    "target": "hand_back_staff_text",
+    "controlName": "hand_back_staff_text"
+  },
+  "381e1364e20444baaa07e11dfe620a06": {
+    "source": "step_five_five",
+    "target": "step_five_five",
+    "controlName": "step_five_five"
+  },
+  "confirm_signs_overall_tab_groupf822f": [
+    "check_text",
+    "bt_back_confirm_and_sign",
+    "bt_next_finish",
+    "hand_back_staff_text",
+    "step_five_five"
+  ],
+  "72daedd66a394da0b3c2c171711cbd22": {
+    "source": "amount_new_text",
+    "target": "amount_new_text",
+    "controlName": "amount_new_text"
+  },
+  "7b18b6e8f3c3bf0ddbdcec89be1824ab": {
+    "source": "amount_header_text",
+    "target": "amount_header_text",
+    "controlName": "amount_header_text"
+  },
+  "b62f1650a46f657d3f834620f1c56a2d": {
+    "source": "amount_sub_text",
+    "target": "amount_sub_text",
+    "controlName": "amount_sub_text"
+  },
+  "2b09d100ae04c177ed5115ef259fa614": {
+    "source": "margin_text",
+    "target": "margin_text",
+    "controlName": "margin_text"
+  },
+  "03e8aaa06f01d1e18c0bed396e92bca4": {
+    "source": "margin_percentage",
+    "target": "margin_percentage",
+    "controlName": "margin_percentage"
+  },
+  "00e1646ae26e9815c657db08530e4cee": {
+    "source": "margin_amount_inr",
+    "target": "margin_amount_inr",
+    "controlName": "margin_amount_inr"
+  },
+  "da9c506361dcede5125cce4e009669ed": {
     "source": "divider",
     "target": "divider",
     "controlName": "divider"
   },
-  "4270d28aef6f43f099a84988da38f797": {
-    "source": "cancel_btn",
-    "target": "cancel_btn",
-    "controlName": "cancel_btn"
+  "35eef3c9219e2c8fd7f17f5263228096": {
+    "source": "bg_commission_text",
+    "target": "bg_commission_text",
+    "controlName": "bg_commission_text"
   },
-  "01572c95e541458e967dfa8d7fcedd0d": {
-    "source": "submit_btn",
-    "target": "submit_btn",
-    "controlName": "submit_btn"
+  "6cb43682521a04659631f0b9f1657e84": {
+    "source": "bg_sub_text",
+    "target": "bg_sub_text",
+    "controlName": "bg_sub_text"
   },
-  "file_upload_main_group69914": [
-    "divider_top",
-    "documentuploader",
+  "40fff916cd21011c5d5036cbccca6d1e": {
+    "source": "est_commission_inr",
+    "target": "est_commission_inr",
+    "controlName": "est_commission_inr"
+  },
+  "fe0551b14cb98776c3f8c2bd427c519f": {
+    "source": "sub_divider",
+    "target": "sub_divider",
+    "controlName": "sub_divider"
+  },
+  "01bd98666ef77be980de468386e09f95": {
+    "source": "total_deposit_text",
+    "target": "total_deposit_text",
+    "controlName": "total_deposit_text"
+  },
+  "067bb736f23a40e9b6074dbb56bc44cf": {
+    "source": "example_text",
+    "target": "example_text",
+    "controlName": "example_text"
+  },
+  "c8ad165dda32471fac3587d6ebc84a00": {
+    "source": "est_total_deposit_inr",
+    "target": "est_total_deposit_inr",
+    "controlName": "est_total_deposit_inr"
+  },
+  "cfa709e660c29f936033c5ee93fb7194": {
+    "source": "confirmation",
+    "target": "confirmation",
+    "controlName": "confirmation"
+  },
+  "amount_groupcccc6": [
+    "amount_new_text",
+    "amount_header_text",
+    "amount_sub_text",
+    "margin_text",
+    "margin_percentage",
+    "margin_amount_inr",
     "divider",
-    "cancel_btn",
-    "submit_btn"
+    "bg_commission_text",
+    "bg_sub_text",
+    "est_commission_inr",
+    "sub_divider",
+    "total_deposit_text",
+    "example_text",
+    "est_total_deposit_inr",
+    "confirmation"
   ],
-  "c0bd58d38e214092a099aa1908e59e45": {
-    "source": "doc_url",
-    "target": "view_customwidget",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:attachment:AFVK:v1|ebc0fc671a43488a9403bf13df127145|properties.doc_url",
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:activityCheckListItem:AFVK:v1|c11ab378bb5d4d21bb5f3dbb52eb2efd|properties.type",
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:decisionLog:AFVK:v1|52b3e4dbd0a6495ab6b36d8e73a39ab2|items.properties.outputs"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:review:AFVK:v1|8ce043161255474e8f0341136925c4b1|c0bd58d38e214092a099aa1908e59e45"
-      }
-    ],
-    "controlName": "view_customwidget"
+  "c79d30f4bfd04ee79c3022066f362bdf": {
+    "source": "what_happens_text",
+    "target": "what_happens_text",
+    "controlName": "what_happens_text"
   },
-  "89a924a87bf64af8a82bd2214970b100": {
-    "source": "mock_api_btn",
-    "target": "mock_api_btn",
-    "controlName": "mock_api_btn"
+  "83521cabff8a423aa912c385a6786b45": {
+    "source": "what_happens_sub_header_text",
+    "target": "what_happens_sub_header_text",
+    "controlName": "what_happens_sub_header_text"
   },
-  "review_mani_group5c4b1": [
-    "doc_url",
-    "mock_api_btn"
+  "further_group17691": [
+    "what_happens_text",
+    "what_happens_sub_header_text"
   ],
-  "1df9b6485a7c46b4893cb379f1adab38": {
-    "source": "divider_top",
-    "target": "divider_top",
-    "controlName": "divider_top"
+  "b526dede559d467394286aac6d555453": {
+    "source": "application_no_text",
+    "target": "application_no_text",
+    "controlName": "application_no_text"
   },
-  "785243aa68b44e77a958a3f4f32394d5": {
-    "source": "divider",
-    "target": "divider",
-    "controlName": "divider"
+  "27d1585d779643648220ae86e3bb54c5": {
+    "source": "application_no_sub_text",
+    "target": "application_no_sub_text",
+    "controlName": "application_no_sub_text"
   },
-  "view_account_details_maingroupee853": [
-    "divider_top",
-    "divider"
+  "application_no_groupe3457": [
+    "application_no_text",
+    "application_no_sub_text"
   ],
-  "caef3cbd7ddc4b37ae021141def562c1": {
-    "source": "account_batch_identification_text",
-    "target": "account_batch_identification_text",
-    "controlName": "account_batch_identification_text"
+  "3636bfb8eecd4fe8a6805ef8f493f805": {
+    "source": "credit_text",
+    "target": "credit_text",
+    "controlName": "credit_text"
   },
-  "ebc4715afb604490ae513de9b99b4d70": {
-    "source": "batch_id_btn",
-    "target": "batch_id_btn",
-    "controlName": "batch_id_btn"
+  "b84f3fa3dd2247348519237fafe5f581": {
+    "source": "credit_sub_text",
+    "target": "credit_sub_text",
+    "controlName": "credit_sub_text"
   },
-  "cc4bea24c4f54b2d814131e1055f1f0a": {
-    "source": "batch_id",
-    "target": "batch_id",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.batch_id"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|cc4bea24c4f54b2d814131e1055f1f0a"
-      }
-    ],
-    "controlName": "batch_id"
-  },
-  "d33ebcbc777b415387e1654565f272dc": {
-    "source": "account_no",
-    "target": "account_no",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.account_no"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|d33ebcbc777b415387e1654565f272dc"
-      }
-    ],
-    "controlName": "account_no"
-  },
-  "7f5b523659cb472ea37e8209eba5dc61": {
-    "source": "batch_name",
-    "target": "batch_name",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.batch_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|7f5b523659cb472ea37e8209eba5dc61"
-      }
-    ],
-    "controlName": "batch_name"
-  },
-  "18e64181d9314cc98857ddf4a5773570": {
-    "source": "cust_ssn",
-    "target": "cust_ssn",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.cust_ssn"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|18e64181d9314cc98857ddf4a5773570"
-      }
-    ],
-    "controlName": "cust_ssn"
-  },
-  "859ddcb6b63245bc993d861a66cd7055": {
-    "source": "seller_name",
-    "target": "seller_name",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.seller_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|d395d5fead2742879d60406f5b8ab61d|859ddcb6b63245bc993d861a66cd7055"
-      }
-    ],
-    "controlName": "seller_name"
-  },
-  "account_batch_identification_groupab61d": [
-    "account_batch_identification_text",
-    "batch_id_btn",
-    "batch_id",
-    "account_no",
-    "batch_name",
-    "cust_ssn",
-    "seller_name"
+  "credit_group7e103": [
+    "credit_text",
+    "credit_sub_text"
   ],
-  "validation_group43a27": [],
-  "8d700363fb9943719db524cadabaec29": {
-    "source": "icon",
-    "target": "icon",
-    "controlName": "icon"
+  "a444bc79348543c3bcb4872e0d2e6669": {
+    "source": "accoun_text",
+    "target": "accoun_text",
+    "controlName": "accoun_text"
   },
-  "fb154238fdda4d5d92641471d99febbe": {
-    "source": "action_type_text",
-    "target": "action_type_text",
-    "controlName": "action_type_text"
+  "d9f4e5b130924264b437c35b01281ca0": {
+    "source": "account_sub_text",
+    "target": "account_sub_text",
+    "controlName": "account_sub_text"
   },
-  "a8e279504d034e25ad1ec263924b8025": {
-    "source": "action_type",
-    "target": "action_type",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1|8ef59d6b7e15459f9c5b036ca4de2802|properties.action_type"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|4ad145c79ccc4a508bc42df4babc1319|a8e279504d034e25ad1ec263924b8025"
-      }
-    ],
-    "controlName": "action_type"
-  },
-  "245def8286d4484890685c25735541f8": {
-    "source": "action_code_text",
-    "target": "action_code_text",
-    "controlName": "action_code_text"
-  },
-  "873d183b283a46d1ae287506fbf19c80": {
-    "source": "action_code",
-    "target": "action_code",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1|8ef59d6b7e15459f9c5b036ca4de2802|properties.action_code"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|4ad145c79ccc4a508bc42df4babc1319|873d183b283a46d1ae287506fbf19c80"
-      }
-    ],
-    "controlName": "action_code"
-  },
-  "213c4d64372a455d97e2a1f5d22ce9ff": {
-    "source": "comments",
-    "target": "comments",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:Validation:AFVK:v1|8ef59d6b7e15459f9c5b036ca4de2802|properties.comments"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|4ad145c79ccc4a508bc42df4babc1319|213c4d64372a455d97e2a1f5d22ce9ff"
-      }
-    ],
-    "controlName": "comments"
-  },
-  "dynamic_groupc1319": [
-    "icon",
-    "action_type_text",
-    "action_type",
-    "action_code_text",
-    "action_code",
-    "comments"
+  "account_group104ca": [
+    "accoun_text",
+    "account_sub_text"
   ],
-  "b380ac2c0777493abb123e724aecd651": {
-    "source": "timeline_compliance_dates_text",
-    "target": "timeline_compliance_dates_text",
-    "controlName": "timeline_compliance_dates_text"
+  "0ea0689b75ec4524977b10b57168af86": {
+    "source": "fd_open_text",
+    "target": "fd_open_text",
+    "controlName": "fd_open_text"
   },
-  "93b5d8b0be1447b4a0cc7b4b304df731": {
-    "source": "original_balance_date",
-    "target": "open_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.original_balance_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|93b5d8b0be1447b4a0cc7b4b304df731"
-      }
-    ],
-    "controlName": "open_date"
+  "63fbb602f1b146a4b5c3db6cd11db604": {
+    "source": "fd_open_sub_text",
+    "target": "fd_open_sub_text",
+    "controlName": "fd_open_sub_text"
   },
-  "dd20526964f7443aac7adfde28e6ad03": {
-    "source": "placement_date",
-    "target": "placement_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.additional_info.properties.placement_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|dd20526964f7443aac7adfde28e6ad03"
-      }
-    ],
-    "controlName": "placement_date"
-  },
-  "c837e6d321314a03ba164770e3d19171": {
-    "source": "last_pay_date",
-    "target": "last_pay_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.additional_info.properties.last_pay_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|c837e6d321314a03ba164770e3d19171"
-      }
-    ],
-    "controlName": "last_pay_date"
-  },
-  "a5cfd2b845aa4ec4a34e3ba9c9868049": {
-    "source": "sol_date",
-    "target": "sol_date",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.sol_date"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|5f0206a692a445059fc833e8f658109b|a5cfd2b845aa4ec4a34e3ba9c9868049"
-      }
-    ],
-    "controlName": "sol_date"
-  },
-  "timeline_compliance_dates_group8109b": [
-    "timeline_compliance_dates_text",
-    "original_balance_date",
-    "placement_date",
-    "last_pay_date",
-    "sol_date"
+  "fd_open_groupb1133": [
+    "fd_open_text",
+    "fd_open_sub_text"
   ],
-  "f3f26659b714446c9d0b8e890e1a9aff": {
-    "source": "financial_ledger_balances_text",
-    "target": "financial_ledger_balances_text",
-    "controlName": "financial_ledger_balances_text"
+  "8d5c57e23c1f4fbc89184acd48bc6334": {
+    "source": "declaration_text",
+    "target": "declaration_text",
+    "controlName": "declaration_text"
   },
-  "e507595444af4e77a291032539e8c568": {
-    "source": "original_balance",
-    "target": "original_balance",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.original_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|95e3057d074943c78485e82928c3ab6e|e507595444af4e77a291032539e8c568"
-      }
-    ],
-    "controlName": "original_balance"
+  "c90892c2cbec433e917fb9a82f9e488d": {
+    "source": "on_screen_r_text",
+    "target": "on_screen_r_text",
+    "controlName": "on_screen_r_text"
   },
-  "85de57762e03413d907f3bb28a4fe72d": {
-    "source": "current_date_balance",
-    "target": "current_bal",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.current_date_balance"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|95e3057d074943c78485e82928c3ab6e|85de57762e03413d907f3bb28a4fe72d"
-      }
-    ],
-    "controlName": "current_bal"
+  "a19bd8613564452282ea574f30d73d90": {
+    "source": "terms_accepted",
+    "target": "terms_accepted",
+    "controlName": "terms_accepted"
   },
-  "financial_ledger_balances_group3ab6e": [
-    "financial_ledger_balances_text",
-    "original_balance",
-    "current_date_balance"
-  ],
-  "8995d07c95af4374a8f12787a83b57ee": {
-    "source": "legal_jurisdiction_venue_text",
-    "target": "legal_jurisdiction_venue_text",
-    "controlName": "legal_jurisdiction_venue_text"
+  "d61f63574d514b00add9402019782050": {
+    "source": "confirm_new_text",
+    "target": "confirm_new_text",
+    "controlName": "confirm_new_text"
   },
-  "0ad4b3b322d848be9ac79532b9c15786": {
-    "source": "state_code",
-    "target": "legal_state",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.code"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|0ad4b3b322d848be9ac79532b9c15786|text"
-      },
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:stateCodeCombo:AFVK:v1|263cdf87c06c45469360efecef512290|properties.name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|0ad4b3b322d848be9ac79532b9c15786|value"
-      },
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.state_code"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|0ad4b3b322d848be9ac79532b9c15786"
-      }
-    ],
-    "controlName": "legal_state"
+  "c03f21394cf448ca93b057d1dbc84250": {
+    "source": "confirm_text",
+    "target": "confirm_text",
+    "controlName": "confirm_text"
   },
-  "3237e669317844d987a13b9a36602ae6": {
-    "source": "venue_name",
-    "target": "court_code",
-    "mapper": [
-      {
-        "sourceKey": [
-          "CK:CT006:FNGK:AF:FNK:DF-DFD:CATK:LAP:AFGK:LEAP:AFK:dashboardList:AFVK:v1|382527e362094581a566f8d240c11a7c|properties.venue_name"
-        ],
-        "targetKey": "CK:CT006:FNGK:AF:FNK:UF-UFW:CATK:LAP:AFGK:LEAP:AFK:viewAccountDetails:AFVK:v1|c8cfd32ff3974f30b02a7b435c39cf8a|3237e669317844d987a13b9a36602ae6"
-      }
-    ],
-    "controlName": "court_code"
+  "472fdb31e1d4490d93bd845c873224b0": {
+    "source": "agree_text",
+    "target": "agree_text",
+    "controlName": "agree_text"
   },
-  "legal_jurisdiction_venue_group9cf8a": [
-    "legal_jurisdiction_venue_text",
-    "legal_state",
-    "legal_state",
-    "state_code",
-    "venue_name"
-  ],
-  "1850e80777374e5db79cb4d739747d53": {
-    "source": "comments",
-    "target": "comments",
-    "controlName": "comments"
+  "893f612bbcf24e7abf757e260abbe83f": {
+    "source": "account_consent",
+    "target": "account_consent",
+    "controlName": "account_consent"
   },
-  "comments_group105ef": [
-    "comments"
-  ],
-  "44d8dd320622420caddfd89106ef451f": {
-    "source": "cancel_btn",
-    "target": "cancel_btn",
-    "controlName": "cancel_btn"
+  "8894d05daa77442688dd19f07f6b09fb": {
+    "source": "agree_new_text",
+    "target": "agree_new_text",
+    "controlName": "agree_new_text"
   },
-  "7ac19f949c3345998c8c9cbc043d20e3": {
-    "source": "update_account_number",
-    "target": "update_account_number",
-    "controlName": "update_account_number"
+  "a8e0c02ba37848459f26d94bb91d6bfd": {
+    "source": "sign_txt",
+    "target": "sign_txt",
+    "controlName": "sign_txt"
   },
-  "c2f87e80284546b28209b96f89a703a5": {
-    "source": "submit_btn",
-    "target": "submit_btn",
-    "controlName": "submit_btn"
+  "e099c0aa45f54dfbbf6d9b5f6ffd3623": {
+    "source": "bt_clear",
+    "target": "bt_clear",
+    "controlName": "bt_clear"
   },
-  "dynamicactionsf109a": [
-    "cancel_btn",
-    "update_account_number",
-    "submit_btn"
-  ],
-  "92e97d20cd8fbb18d75ea1a186f04ea6": {
-    "source": "divider_top",
-    "target": "divider_top",
-    "controlName": "divider_top"
-  },
-  "eed81a072de343b09b682ee0937deb05": {
-    "source": "documentuploadpanel",
-    "target": "documentuploadpanel",
-    "controlName": "documentuploadpanel"
-  },
-  "89dd6ceff9a5d15589dac73e86dbfe2d": {
-    "source": "divider",
-    "target": "divider",
-    "controlName": "divider"
-  },
-  "cd50f11ac6b366120ead58a1fb001d0f": {
-    "source": "cancel_btn",
-    "target": "cancel_btn",
-    "controlName": "cancel_btn"
-  },
-  "ffb6e9a7b5c8e4270de6ff095cd63ec5": {
-    "source": "submit_btn",
-    "target": "submit_btn",
-    "controlName": "submit_btn"
-  },
-  "file_upload_main_group7f67b": [
-    "divider_top",
-    "documentuploadpanel",
-    "divider",
-    "cancel_btn",
-    "submit_btn"
-  ],
-  "fe2eea88f8ae4a778db2881ad90bddc4": {
-    "source": "signature_text",
-    "target": "signature_text",
-    "controlName": "signature_text"
-  },
-  "943eaa87ab99403f9e595acc023593af": {
+  "51a23fe8acda40c4abd3a7314645d7ae": {
     "source": "signature",
     "target": "signature",
     "controlName": "signature"
   },
-  "a8765881677f408483d99d8f5a1e4cd2": {
-    "source": "submit_btn",
-    "target": "submit_btn",
-    "controlName": "submit_btn"
+  "declaration_group74c14": [
+    "declaration_text",
+    "on_screen_r_text",
+    "terms_accepted",
+    "confirm_new_text",
+    "confirm_text",
+    "agree_text",
+    "account_consent",
+    "agree_new_text",
+    "sign_txt",
+    "bt_clear",
+    "signature"
+  ],
+  "overall_groupb4628": [],
+  "a34834013cf94b459e2fff408d730518": {
+    "source": "text",
+    "target": "text",
+    "controlName": "text"
   },
-  "groupe75e6": [
-    "signature_text",
-    "signature",
-    "submit_btn"
+  "be35440510b9404da8e5e881de0682da": {
+    "source": "app_pdf_text",
+    "target": "app_pdf_text",
+    "controlName": "app_pdf_text"
+  },
+  "055a22faf780427a86a177ee275cea3d": {
+    "source": "application_no",
+    "target": "application_no",
+    "controlName": "application_no"
+  },
+  "615f906aa8b14130ad59724cae4b0195": {
+    "source": "sms_email_text",
+    "target": "sms_email_text",
+    "controlName": "sms_email_text"
+  },
+  "hand_back_group2fa28": [
+    "text",
+    "app_pdf_text",
+    "application_no",
+    "sms_email_text"
   ]
 }

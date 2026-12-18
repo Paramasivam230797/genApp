@@ -106,7 +106,7 @@ const TopNav = ({
   const brandTextColor = useMemo(() => {
     return isLightColor(brandColor)
   } , [brandColor])
-  const menuBgColor ="#ffffff"
+  const menuBgColor =""
   const menuTextColor =""
   const menuSelectionBgColor =""
   const menuSelectionTextColor =""  

@@ -3,16 +3,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ct006-leap-df-generator
-  namespace: ct006-leap-df-v1
+  name: ct003-bg-df-generator
+  namespace: ct003-bg-df-v1
   labels:
-    app: ct006-leap-df-generator
+    app: ct003-bg-df-generator
 spec:
   replicas: 1
   revisionHistoryLimit: 2
   selector:
     matchLabels:
-      app: ct006-leap-df-generator
+      app: ct003-bg-df-generator
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -21,18 +21,18 @@ spec:
   template:
     metadata:
       labels:
-        app: ct006-leap-df-generator
+        app: ct003-bg-df-generator
     spec:
       containers:
-      - name: ct006-leap-df-generator-backend-container
-        image: 192.168.2.164:5000/ct006-leap-df-v1:docker_tag
+      - name: ct003-bg-df-generator-backend-container
+        image: 192.168.2.164:5000/ct003-bg-df-v1:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
           containerPort: 3000
         env:
           - name: HOST
-            value: "192.168.2.192"
+            value: "192.168.2.181"
           - name: PORT
             value: "32055"
           - name: REDISUSER
@@ -56,7 +56,7 @@ spec:
           - name: PO_PORT
             value: "3003"
           - name: DATABASE_URL
-            value: "postgresql://postgres:Torus@123@192.168.2.192:30032/torus9x?schema=ct006_leap"
+            value: "postgresql://postgres:Torus@123@192.168.2.181:30032/torus9x?schema=ct003_bg"
           - name: APP_PORT
             value: "3000"
           - name: AES_KEY
@@ -68,19 +68,19 @@ spec:
           - name: API_URL
             value: ""
           - name: BE_URL
-            value: "https://tgaprod910.toruslowcode.com/ct006/lap/leap/v1/api"
+            value: "https://tgadev3.toruslowcode.com/ct003/bg/bg/v1/api"
           - name: MONGODB_URL
-            value: "mongodb://admin:Torus%40123@192.168.2.192:32017/Torus9x?authSource=admin&directConnection=true"
+            value: "mongodb://admin:Torus@123@192.168.2.181:32017/Torus9x?authSource=admin&directConnection=true"
           - name: MONGODB_NAME
             value: "Torus9x"
           - name: OUTBOUND_HOST_ALLOWLIST
-            value: "tgaprod910.toruslowcode.com,tdpfsdev.toruslowcode.com,vgphdev.toruslowcode.com,dev3wp.tvlgss.com,192.168.2.217"
+            value: "tgadev3.toruslowcode.com,tdpfsdev.toruslowcode.com"
           - name: APPGROUPCODE
-            value: "LAP"
+            value: "BG"
           - name: APPCODE
-            value: "LEAP"
+            value: "BG"
           - name: TENANT
-            value: "CT006"
+            value: "CT003"
           - name: CLIENTCODE
             value: "CT001"
           - name: APPNAME
@@ -98,11 +98,11 @@ spec:
           - name: TOURS_APP_API_BASE_URL
             value: "https://tgadev.toruslowcode.com/tt001/Torus20261/Torus202601/v1/api/"
           - name: PG_URL
-            value: "postgresql://postgres:Torus@123@192.168.2.192:30032/torus9x?schema=tam"
+            value: "postgresql://postgres:Torus@123@192.168.2.181:30032/torus9x?schema=tam"
           - name: PG_SCHEMANAME
             value: "tam"
           - name: APP_MANAGER_URL
-            value: "https://tamprod910api.toruslowcode.com"
+            value: "https://tamdev3api.toruslowcode.com "
           - name: LOGINID
             value: "madhu"
           - name: TOKENIZATION_BASE_URL
@@ -134,13 +134,13 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: ct006-leap-df-generator
-  namespace: ct006-leap-df-v1
+  name: ct003-bg-df-generator
+  namespace: ct003-bg-df-v1
   labels:
-    app: ct006-leap-df-generator
+    app: ct003-bg-df-generator
 spec:
   selector:
-    app: ct006-leap-df-generator
+    app: ct003-bg-df-generator
   ports:
     - name: http
       protocol: TCP

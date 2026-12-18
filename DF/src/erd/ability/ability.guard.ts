@@ -30,7 +30,7 @@ export class AbilitiesGuard implements CanActivate {
     }
 
     const request: any = context.switchToHttp().getRequest();
-    const dfKey:string = 'CK:CT006:FNGK:AF:FNK:API-ERD:CATK:LAP:AFGK:LEAP:AFK:transaction:AFVK:v1';
+    const dfKey:string = 'CK:CT003:FNGK:AF:FNK:API-ERD:CATK:BG:AFGK:BG:AFK:bgErd:AFVK:v1';
     const source: string = 'redis';
     const target: string = 'redis';
     const artifact : string = dfKey.split(':')[11];

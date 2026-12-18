@@ -3,21 +3,31 @@
 datasource db {
   provider = "postgresql"
   url      = env("DATABASE_URL")
-   schemas   = ["ct006_leap"]
+   schemas   = ["ct003_bg"]
 }
 
 generator client {
 provider = "prisma-client-js"
 }
 
-model leap_case_template {
-case_template_id  BigInt @default(autoincrement())
-record_type  String? 
-doc_type  String?  @db.VarChar(length: 8)
-is_required  Boolean? 
-doc_name  String?  @db.VarChar(length: 64)
-review_code  String?  @db.VarChar(length: 16)
-trs_created_date  DateTime? @default(now())
+model bg_customer {
+bgcu_id  BigInt @default(autoincrement())
+full_name  String? 
+date_of_birth  DateTime? 
+pan_masked  String? 
+mobile_no  String? 
+email  String? 
+address_dtl Json? @db.JsonB
+customer_type  String? 
+pan_check_status  String? 
+pan_checked_at  DateTime? 
+kyc_status  String? 
+cif_id  String? 
+cif_status  String? 
+casa_account_no  String? 
+casa_account_status  String? 
+additional_dtl Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -33,38 +43,37 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-leap_case_template_dtl   leap_case_template_dtl[]    
+bg_application   bg_application[]    
+bg_document   bg_document[]    
+bg_notification   bg_notification[]    
 
-@@id([case_template_id])
-@@schema("ct006_leap")
+@@id([bgcu_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_case_template_dtl {
-case_template_dtl_id  BigInt @default(autoincrement())
-state_code  String?  @db.VarChar(length: 8)
-case_type  String?  @db.VarChar(length: 8)
-check_code  String?  @db.VarChar(length: 32)
-check_label  String?  @db.VarChar(length: 64)
-check_order  Int? 
-is_required  Boolean? 
-trs_created_date  DateTime? @default(now())
+model bg_application {
+bgap_id  BigInt @default(autoincrement())
+application_no  String? 
+tf_case_no  String? 
+bg_number  String? 
+date_received  DateTime? 
+applicant_age  Int? 
+terms_accepted  Boolean? 
+account_consent  Boolean? 
+signed_at  DateTime? 
+signed_place  String? 
+submitted_at  DateTime? 
+remarks  String? 
+additional_dtl Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -80,37 +89,36 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-case_template_id   BigInt? 
-leap_case_template   leap_case_template?  @relation(fields: [case_template_id], references: [case_template_id])  
+bgcu_id   BigInt? 
+bg_customer   bg_customer?  @relation(fields: [bgcu_id], references: [bgcu_id])  
+bg_document   bg_document[]    
+bg_audit_log   bg_audit_log[]    
+bg_error_log   bg_error_log[]    
+bg_notification   bg_notification[]    
+bg_application_dtl   bg_application_dtl[]    
+bgbr_id   BigInt? 
+bg_branch   bg_branch?  @relation(fields: [bgbr_id], references: [bgbr_id])  
+bgsm_id   BigInt? 
+bg_status_master   bg_status_master?  @relation(fields: [bgsm_id], references: [bgsm_id])  
 
-@@id([case_template_dtl_id])
-@@schema("ct006_leap")
+@@id([bgap_id])
+@@schema("ct003_bg")
 }
 
 
-model activity_check_list {
-active_id  BigInt @default(autoincrement())
-name  String? 
-account_no  String? 
-case_action_id  BigInt? 
-doc_url  String[] 
-trs_created_date  DateTime? 
+model bg_document {
+bgdc_id  BigInt @default(autoincrement())
+file_name  String? 
+is_password_protected  Boolean? 
+url  String?  @db.VarChar(length: 256)
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -126,26 +134,38 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
+bgcu_id   BigInt? 
+bg_customer   bg_customer?  @relation(fields: [bgcu_id], references: [bgcu_id])  
+bgap_id   BigInt? 
+bg_application   bg_application?  @relation(fields: [bgap_id], references: [bgap_id])  
 
-@@id([active_id])
-@@schema("ct006_leap")
+@@id([bgdc_id])
+@@schema("ct003_bg")
 }
 
 
-model activity_check_list_item {
-active_cli_id  BigInt @default(autoincrement())
-active_id  BigInt? 
-type  String?  @db.VarChar(length: 64)
-additional_info Json? @db.JsonB
-account_no  String?  @db.VarChar(length: 32)
-trs_created_date  DateTime? 
+model bg_notification {
+bgnt_id  BigInt @default(autoincrement())
+event_code  String? 
+channel  String? 
+recipient  String? 
+template_code  String? 
+message_payload Json? @db.JsonB
+attachment_bgdc_id  BigInt? 
+status  String? 
+provider_ref_id  String? 
+retry_count  Int? 
+sent_at  DateTime? 
+delivered_at  DateTime? 
+additional_dtl Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -161,27 +181,33 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
+bgcu_id   BigInt? 
+bg_customer   bg_customer?  @relation(fields: [bgcu_id], references: [bgcu_id])  
+bgap_id   BigInt? 
+bg_application   bg_application?  @relation(fields: [bgap_id], references: [bgap_id])  
 
-@@id([active_cli_id])
-@@schema("ct006_leap")
+@@id([bgnt_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_batch {
-batch_id  BigInt @default(autoincrement())
-batch_name  String?  @db.VarChar(length: 32)
-batch_total_count  Int? 
-batch_total_amount  Float? 
-source_reference  String?  @db.VarChar(length: 64)
-additional_info Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_audit_log {
+bgal_id  BigInt @default(autoincrement())
+process_stage  String? 
+process_step  String? 
+action  String? 
+from_bgsm_id  BigInt? 
+to_bgsm_id  BigInt? 
+remarks  String? 
+additional_dtl Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -197,40 +223,31 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-leap_customer   leap_customer[]    
-leap_customer_case   leap_customer_case[]    
-leap_case_action   leap_case_action[]    
-leap_case_log   leap_case_log[]    
-leap_case_rule_log   leap_case_rule_log[]    
-leap_batch_dtl   leap_batch_dtl[]    
-leap_customer_accounts   leap_customer_accounts[]    
+bgap_id   BigInt? 
+bg_application   bg_application?  @relation(fields: [bgap_id], references: [bgap_id])  
 
-@@id([batch_id])
-@@schema("ct006_leap")
+@@id([bgal_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_batch_dtl {
-batch_dtl_id  BigInt @default(autoincrement())
-record_type  String?  @db.VarChar(length: 8)
-record_content Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_error_log {
+bgel_id  BigInt @default(autoincrement())
+error_category  String? 
+error_source  String? 
+error_code  String? 
+error_message  String? 
+severity  String? 
+request_data Json? @db.JsonB
+response_data Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -246,43 +263,34 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-batch_id   BigInt? 
-leap_batch   leap_batch?  @relation(fields: [batch_id], references: [batch_id])  
-leap_customer_accounts   leap_customer_accounts[]    
+bgap_id   BigInt? 
+bg_application   bg_application?  @relation(fields: [bgap_id], references: [bgap_id])  
 
-@@id([batch_dtl_id])
-@@schema("ct006_leap")
+@@id([bgel_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_customer {
-cust_id  BigInt @default(autoincrement())
-cust_name  String?  @db.VarChar(length: 64)
-cust_ssn  String?  @db.VarChar(length: 32)
-account_no  String?  @db.VarChar(length: 32)
-seller_name  String?  @db.VarChar(length: 32)
-state_code  String?  @db.VarChar(length: 32)
-county_code  String?  @db.VarChar(length: 32)
-venue_name  String?  @db.VarChar(length: 32)
-original_balance  Float? 
-additional_info Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_branch {
+bgbr_id  BigInt @default(autoincrement())
+branch_code  String? 
+branch_name  String? 
+ifsc_code  String? 
+city  String? 
+state  String? 
+address_dtl Json? @db.JsonB
+contact_email  String? 
+contact_phone  String? 
+is_active  Boolean? 
+additional_dtl Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -298,37 +306,31 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-batch_id   BigInt? 
-leap_batch   leap_batch?  @relation(fields: [batch_id], references: [batch_id])  
-leap_customer_accounts   leap_customer_accounts[]    
+bg_application   bg_application[]    
 
-@@id([cust_id])
-@@unique(fields: [cust_ssn], map: "leap_customer_cust_ssn_ukey_ukey")
-@@schema("ct006_leap")
+@@id([bgbr_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_customer_case {
-cust_case_id  BigInt @default(autoincrement())
-account_no  String?  @db.VarChar(length: 32)
-additional_info Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_status_master {
+bgsm_id  BigInt @default(autoincrement())
+status_code  String? 
+status_name  String? 
+stage_code  String? 
+module  String? 
+is_terminal  Boolean? 
+customer_display_text  String? 
+is_active  Boolean? 
+additional_dtl Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -344,46 +346,30 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-batch_id   BigInt? 
-leap_batch   leap_batch?  @relation(fields: [batch_id], references: [batch_id])  
-leap_case_action   leap_case_action[]    
-leap_case_rule_log   leap_case_rule_log[]    
-cust_accounts_id   BigInt? 
-leap_customer_accounts   leap_customer_accounts?  @relation(fields: [cust_accounts_id], references: [cust_accounts_id])  
+bg_application   bg_application[]    
 
-@@id([cust_case_id])
-@@schema("ct006_leap")
+@@id([bgsm_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_case_action {
-case_action_id  BigInt @default(autoincrement())
-account_no  String?  @db.VarChar(length: 32)
-action_type  String?  @db.VarChar(length: 16)
-action_code  String? 
-comments  String?  @db.VarChar(length: 64)
-action_due_date  DateTime? 
-action_start_time  DateTime? 
-action_end_time  DateTime? 
-action_by  String?  @db.VarChar(length: 16)
-additional_info Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_system_setup {
+bgss_id  BigInt @default(autoincrement())
+setup_code  String? 
+category  String? 
+description  String? 
+setup_value Json? @db.JsonB
+effective_from  DateTime? 
+effective_to  DateTime? 
+is_active  Boolean? 
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -399,41 +385,30 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-batch_id   BigInt? 
-leap_batch   leap_batch?  @relation(fields: [batch_id], references: [batch_id])  
-cust_case_id   BigInt? 
-leap_customer_case   leap_customer_case?  @relation(fields: [cust_case_id], references: [cust_case_id])  
-leap_case_rule_log   leap_case_rule_log[]    
 
-@@id([case_action_id])
-@@schema("ct006_leap")
+@@id([bgss_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_case_log {
-case_log_id  BigInt @default(autoincrement())
-account_no  String?  @db.VarChar(length: 32)
-action_type  String?  @db.VarChar(length: 16)
-action_code  String?  @db.VarChar(length: 16)
-comments  String?  @db.VarChar(length: 64)
-additional_info Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_lookup_master {
+bglk_id  BigInt @default(autoincrement())
+lookup_type  String? 
+lookup_code  String? 
+lookup_value  String? 
+lookup_value_local  String? 
+parent_bglk_id  Int? 
+display_order  Int? 
+attributes Json? @db.JsonB
+is_active  Boolean? 
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -449,40 +424,28 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-batch_id   BigInt? 
-leap_batch   leap_batch?  @relation(fields: [batch_id], references: [batch_id])  
-cust_accounts_id   BigInt? 
-leap_customer_accounts   leap_customer_accounts?  @relation(fields: [cust_accounts_id], references: [cust_accounts_id])  
 
-@@id([case_log_id])
-@@schema("ct006_leap")
+@@id([bglk_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_case_rule_log {
-case_rule_log_id  BigInt @default(autoincrement())
-account_no  String?  @db.VarChar(length: 32)
-action_code  String?  @db.VarChar(length: 16)
-rule_type  String?  @db.VarChar(length: 16)
-rule_code  String?  @db.VarChar(length: 16)
-additional_info Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_sequence_control {
+bgsq_id  BigInt @default(autoincrement())
+sequence_type  String? 
+prefix  String? 
+reset_frequency  String? 
+period_key  String? 
+last_value  Int? 
+padding_length  Int? 
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -498,51 +461,50 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-batch_id   BigInt? 
-leap_batch   leap_batch?  @relation(fields: [batch_id], references: [batch_id])  
-cust_case_id   BigInt? 
-leap_customer_case   leap_customer_case?  @relation(fields: [cust_case_id], references: [cust_case_id])  
-case_action_id   BigInt? 
-leap_case_action   leap_case_action?  @relation(fields: [case_action_id], references: [case_action_id])  
-cust_accounts_id   BigInt? 
-leap_customer_accounts   leap_customer_accounts?  @relation(fields: [cust_accounts_id], references: [cust_accounts_id])  
 
-@@id([case_rule_log_id])
-@@schema("ct006_leap")
+@@id([bgsq_id])
+@@schema("ct003_bg")
 }
 
 
-model leap_customer_accounts {
-cust_accounts_id  BigInt @default(autoincrement())
-cust_name  String?  @db.VarChar(length: 64)
-cust_ssn  String?  @db.VarChar(length: 32)
-account_no  String?  @db.VarChar(length: 32)
-seller_name  String?  @db.VarChar(length: 32)
-state_code  String?  @db.VarChar(length: 32)
-county_code  String?  @db.VarChar(length: 32)
-venue_name  String?  @db.VarChar(length: 32)
-sol_date  DateTime? 
-original_balance_date  DateTime? 
-original_balance  Float? 
-current_date_balance  Float? 
-additional_info Json? @db.JsonB
-trs_created_date  DateTime? @default(now())
+model bg_application_dtl {
+bgad_id  BigInt @default(autoincrement())
+guarantee_type  Int? 
+guarantee_type_other  String? 
+currency_id  Int? 
+bg_amount  Decimal? 
+contract_no  String? 
+contract_date  DateTime? 
+purpose  String? 
+beneficiary_name  String? 
+beneficiary_address  String? 
+beneficiary_country_id  Int? 
+beneficiary_account_no  String? 
+beneficiary_bank_name  String? 
+bank_code_type  String? 
+beneficiary_bank_code  String? 
+beneficiary_bank_address  String? 
+valid_until_date  DateTime? 
+claim_date  DateTime? 
+place_of_expiry  String? 
+guarantee_wording Json? @db.JsonB
+margin_percentage  Decimal? 
+exchange_rate  Decimal? 
+margin_amount_inr  Decimal? 
+commission_rate_pa  Decimal? 
+est_tenor_days  Int? 
+est_commission_inr  Decimal? 
+est_total_deposit_inr  Decimal? 
+charges_dtl Json? @db.JsonB
+additional_dtl Json? @db.JsonB
+trs_created_date  DateTime @default(now())
 trs_created_by  String?  @db.VarChar(length: 64)
 trs_modified_date  DateTime? 
 trs_modified_by  String?  @db.VarChar(length: 64)
@@ -558,34 +520,18 @@ trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
 trs_sub_org_code  String?  @db.VarChar(length: 16)
 trs_locked_by  String?  @db.VarChar(length: 64)
 trs_locked_time  DateTime? 
-trs_tenant_id  String?  @db.VarChar(length: 16)
-trs_app_code  String?  @db.VarChar(length: 16)
-trs_product_code  String?  @db.VarChar(length: 16)
+trs_tenant_id  String  @db.VarChar(length: 16)
+trs_app_code  String  @db.VarChar(length: 16)
+trs_product_code  String  @db.VarChar(length: 16)
 trs_event_process_status  String?  @db.VarChar(length: 64)
 trs_event_status  String?  @db.VarChar(length: 64)
 trs_token_id  String?  @db.VarChar(length: 64)
 trs_version  String?  @db.VarChar(length: 16)
-trs_prev_process_code  String?  @db.VarChar(length: 128)
-trs_prev_status  String?  @db.VarChar(length: 64)
-trs_prev_process_status  String?  @db.VarChar(length: 32)
-trs_process_code  String?  @db.VarChar(length: 128)
-trs_status  String?  @db.VarChar(length: 64)
-trs_process_status  String?  @db.VarChar(length: 32)
-trs_next_process_code  String?  @db.VarChar(length: 128)
-trs_next_status  String?  @db.VarChar(length: 64)
-trs_next_process_status  String?  @db.VarChar(length: 32)
-batch_id   BigInt? 
-leap_batch   leap_batch?  @relation(fields: [batch_id], references: [batch_id])  
-batch_dtl_id   BigInt? 
-leap_batch_dtl   leap_batch_dtl?  @relation(fields: [batch_dtl_id], references: [batch_dtl_id])  
-cust_id   BigInt? 
-leap_customer   leap_customer?  @relation(fields: [cust_id], references: [cust_id])  
-leap_customer_case   leap_customer_case[]    
-leap_case_rule_log   leap_case_rule_log[]    
-leap_case_log   leap_case_log[]    
+bgap_id   BigInt? 
+bg_application   bg_application?  @relation(fields: [bgap_id], references: [bgap_id])  
 
-@@id([cust_accounts_id])
-@@schema("ct006_leap")
+@@id([bgad_id])
+@@schema("ct003_bg")
 }
 
 

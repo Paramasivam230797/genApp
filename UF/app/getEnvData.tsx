@@ -1,5 +1,5 @@
 let data:any ={
-  "leapDPD": {
+  "bgDpd": {
     "encryptionType": {
       "name": "encryptionType",
       "_type": "select",
