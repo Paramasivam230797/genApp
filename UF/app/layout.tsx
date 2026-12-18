@@ -54,24 +54,24 @@
       "fusionAuthAppClientSecret": "gwSeq2xTYs-W7GmxpL9Gbr5vtZeto3RrkzR1S1TyIbU"
     },
     "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT003:AFK:PROFILE:AFVK:v1:appearance",
-    "selectedPresetKey": "default",
+    "selectedPresetKey": "1789190852729",
     "group-bg-color": "#ffffff",
     "fontSize": {
       "preferredVw": "1",
-      "minPx": "12",
-      "maxPx": "16"
+      "minPx": "6",
+      "maxPx": "12"
     },
     "direction": "LTR",
-    "brandColor": "#6462ea",
-    "selectionColor": "#5c8bbc",
-    "hoverColor": "#F1F2F7",
+    "brandColor": "#635BFF",
+    "selectionColor": "#c2caff",
+    "hoverColor": "#cfd2e2",
     "borderRadius": "s",
     "topbarColor": "#ffffff",
     "menubarColor": "#ffffff",
-    "sidebarStyle": "compact",
-    "navigationStyles": "vertical",
+    "sidebarStyle": "",
+    "navigationStyles": "horizontal",
     "theme": "light",
-    "layoutMode": "detached",
+    "layoutMode": "fluid",
     "mobileAppearance": {
       "language": "English",
       "direction": "LTR",
@@ -122,12 +122,17 @@
     },
     "page-bg-color": "#ffffff",
     "language": "English",
-    "name": "default",
+    "name": "TAG",
     "appBackgroundImage": "",
-    "fontFamily": [],
-    "text-body-font": "",
-    "text-header-font": "",
-    "text-display-font": ""
+    "fontFamily": [
+      {
+        "label": "Google Sans",
+        "fontUrl": "https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      }
+    ],
+    "text-body-font": "Google Sans",
+    "text-header-font": "Google Sans",
+    "text-display-font": "Google Sans"
   },
   "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT003:AFGK:BG:AFK:BG:AFVK:v1:appearance",
   "allKeys": [

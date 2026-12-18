@@ -110,7 +110,7 @@ const Textstep_five_five = ({encryptionFlagCompData,isDynamic,item,index,setIsPr
   }
 
 return (
-  <div className="" style={{gridColumn: `18 / 21`,gridRow: `268 / 274`, gap:``, height: `100%`}} >
+  <div className="" style={{gridColumn: `18 / 21`,gridRow: `283 / 289`, gap:``, height: `100%`}} >
 <Text
   contentAlign={"center"}
   className=""

@@ -27,7 +27,6 @@ import Textagree_text  from "./Textagree_text";
 import Checkboxaccount_consent  from "./Checkboxaccount_consent";
 import Textagree_new_text  from "./Textagree_new_text";
 import Textsign_txt  from "./Textsign_txt";
-import Buttonbt_clear  from "./Buttonbt_clear";
 import Signaturesignature  from "./Signaturesignature";
 import { useInfoMsg } from "@/app/components/infoMsgHandler";
 import { useGlobal } from '@/context/GlobalContext'
@@ -79,7 +78,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -133,7 +131,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -187,7 +184,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -241,7 +237,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -295,7 +290,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -349,7 +343,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -403,7 +396,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -457,7 +449,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -511,7 +502,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -565,7 +555,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       "account_consent",
       "agree_new_text",
       "sign_txt",
-      "bt_clear",
       "signature"
     ],
     "allowedGroups": [
@@ -710,8 +699,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
   const {agree_new_textb09fbProps, setagree_new_textb09fbProps}= useContext(TotalContext) as TotalContextProps;
   const {sign_txtd6bfd, setsign_txtd6bfd}= useContext(TotalContext) as TotalContextProps;
   const {sign_txtd6bfdProps, setsign_txtd6bfdProps}= useContext(TotalContext) as TotalContextProps;
-  const {bt_cleard3623, setbt_cleard3623}= useContext(TotalContext) as TotalContextProps;
-  const {bt_cleard3623Props, setbt_cleard3623Props}= useContext(TotalContext) as TotalContextProps;
   const {signature5d7ae, setsignature5d7ae}= useContext(TotalContext) as TotalContextProps;
   const {signature5d7aeProps, setsignature5d7aeProps}= useContext(TotalContext) as TotalContextProps;
   //////////////
@@ -846,16 +833,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
         if(sign_txtd6bfd?.isDisabled==null)
       {
         setsign_txtd6bfd((pre:any)=>({...pre,isDisabled:false}));
-      }
-    }
-    if(orchestrationData?.data?.readableControls.includes("bt_clear")){
-        setbt_cleard3623((pre:any)=>({...pre,isDisabled:true}));
-
-    }else
-    {
-        if(bt_cleard3623?.isDisabled==null)
-      {
-        setbt_cleard3623((pre:any)=>({...pre,isDisabled:false}));
       }
     }
     if(orchestrationData?.data?.readableControls.includes("signature")){
@@ -1043,10 +1020,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
         codeStates['setsign_txt'] = setsign_txtd6bfd,
         codeStates['sign_txtd6bfd'] = sign_txtd6bfdProps,
         codeStates['setsign_txtd6bfd'] = setsign_txtd6bfdProps,
-        codeStates['bt_clear'] = bt_cleard3623,
-        codeStates['setbt_clear'] = setbt_cleard3623,
-        codeStates['bt_cleard3623'] = bt_cleard3623Props,
-        codeStates['setbt_cleard3623'] = setbt_cleard3623Props,
         codeStates['signature'] = signature5d7ae,
         codeStates['setsignature'] = setsignature5d7ae,
         codeStates['signature5d7ae'] = signature5d7aeProps,
@@ -1071,7 +1044,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       // setaccount_consentbe83f((pre:any)=>({...pre,isDisabled:null}));
       // setagree_new_textb09fb((pre:any)=>({...pre,isDisabled:null}));
       // setsign_txtd6bfd((pre:any)=>({...pre,isDisabled:null}));
-      // setbt_cleard3623((pre:any)=>({...pre,isDisabled:null}));
       // setsignature5d7ae((pre:any)=>({...pre,isDisabled:null}));
   }, []);
 
@@ -1092,7 +1064,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
       setaccount_consentbe83f((pre:any)=>({...pre,isDisabled:disabled}));
       setagree_new_textb09fb((pre:any)=>({...pre,isDisabled:disabled}));
       setsign_txtd6bfd((pre:any)=>({...pre,isDisabled:disabled}));
-      setbt_cleard3623((pre:any)=>({...pre,isDisabled:disabled}));
       setsignature5d7ae((pre:any)=>({...pre,isDisabled:disabled}));
 },[declaration_group74c14Props?.isDisabled, declaration_group74c14Props?.enableDisableTrigger])
 
@@ -1301,10 +1272,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
         codeStates['setsign_txt'] = setsign_txtd6bfd,
         codeStates['sign_txtd6bfd'] = sign_txtd6bfdProps,
         codeStates['setsign_txtd6bfd'] = setsign_txtd6bfdProps,
-        codeStates['bt_clear'] = bt_cleard3623,
-        codeStates['setbt_clear'] = setbt_cleard3623,
-        codeStates['bt_cleard3623'] = bt_cleard3623Props,
-        codeStates['setbt_cleard3623'] = setbt_cleard3623Props,
         codeStates['signature'] = signature5d7ae,
         codeStates['setsignature'] = setsignature5d7ae,
         codeStates['signature5d7ae'] = signature5d7aeProps,
@@ -1360,7 +1327,7 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
     <div 
       style={{          
         gridColumn: '1 / 25',
-        gridRow: '189 / 263',
+        gridRow: '189 / 276',
       
         //rowGap: '0px',
         display: 'grid',
@@ -1394,8 +1361,6 @@ const Groupdeclaration_group = ({lockedData={},setLockedData,primaryTableData={}
         {allowedControls.includes("account_consent") ?<Checkboxaccount_consent   /* be83f */ lockedData={lockedData} setLockedData={setLockedData}checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
           {allowedControls.includes("agree_new_text") ?<Textagree_new_text   /* b09fb */ isDynamic={false } index={idx} item={item} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
           {allowedControls.includes("sign_txt") ?<Textsign_txt   /* d6bfd */ isDynamic={false } index={idx} item={item} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
-        {        ((ruleData?.length>0 && "bt_clear" in ButtonGoRuleData)?ButtonGoRuleData["bt_clear"]:true) && 
-          allowedControls.includes("bt_clear")  ?            <Buttonbt_clear tableData={tableData} setTableData={setTableData} lockedData={lockedData} setLockedData={setLockedData} primaryTableData={primaryTableData} setPrimaryTableData={setPrimaryTableData} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} controlData={controlData} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing}/>: <div></div>} 
           {allowedControls.includes("signature") ?<Signaturesignature   /* 5d7ae */ checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
     </div>
  )

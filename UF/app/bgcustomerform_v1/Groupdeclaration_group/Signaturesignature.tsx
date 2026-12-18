@@ -90,7 +90,6 @@ const Signaturesignature = ({checkToAdd,setCheckToAdd,refetch,setRefetch,setIsPr
   const {account_consentbe83f, setaccount_consentbe83f}= useContext(TotalContext) as TotalContextProps;
   const {agree_new_textb09fb, setagree_new_textb09fb}= useContext(TotalContext) as TotalContextProps;
   const {sign_txtd6bfd, setsign_txtd6bfd}= useContext(TotalContext) as TotalContextProps;
-  const {bt_cleard3623, setbt_cleard3623}= useContext(TotalContext) as TotalContextProps;
   const {signature5d7ae, setsignature5d7ae}= useContext(TotalContext) as TotalContextProps;
   //////////////
 
@@ -177,7 +176,7 @@ const Signaturesignature = ({checkToAdd,setCheckToAdd,refetch,setRefetch,setIsPr
   
   return (
     <div 
-      style={{gridColumn: `1 / 25`,gridRow: `48 / 70`, gap:``, height: `100%`, overflow: 'auto'}} >
+      style={{gridColumn: `1 / 25`,gridRow: `48 / 81`, gap:``, height: `100%`, overflow: 'auto'}} >
    
     <Signature
       className="!font-bold  !rounded-xl !border !border-[#4B5563]"

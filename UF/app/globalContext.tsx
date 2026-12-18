@@ -166,6 +166,18 @@ export interface TotalContextProps {
   setdeclaration_group74c14: React.Dispatch<React.SetStateAction<any>>
   declaration_group74c14Props: any 
   setdeclaration_group74c14Props: React.Dispatch<React.SetStateAction<any>>
+  overall_age_alert_groupf8d22: any 
+  setoverall_age_alert_groupf8d22: React.Dispatch<React.SetStateAction<any>>
+  overall_age_alert_groupf8d22Props: any 
+  setoverall_age_alert_groupf8d22Props: React.Dispatch<React.SetStateAction<any>>
+  age_group3d30d: any 
+  setage_group3d30d: React.Dispatch<React.SetStateAction<any>>
+  age_group3d30dProps: any 
+  setage_group3d30dProps: React.Dispatch<React.SetStateAction<any>>
+  condition_text_groupe8388: any 
+  setcondition_text_groupe8388: React.Dispatch<React.SetStateAction<any>>
+  condition_text_groupe8388Props: any 
+  setcondition_text_groupe8388Props: React.Dispatch<React.SetStateAction<any>>
   overall_groupb4628: any 
   setoverall_groupb4628: React.Dispatch<React.SetStateAction<any>>
   overall_groupb4628Props: any 
@@ -722,10 +734,6 @@ export interface TotalContextProps {
   setsign_txtd6bfd:React.Dispatch<React.SetStateAction<any>>
   sign_txtd6bfdProps: any 
   setsign_txtd6bfdProps: React.Dispatch<React.SetStateAction<any>>
-  bt_cleard3623: any,
-  setbt_cleard3623:React.Dispatch<React.SetStateAction<any>>
-  bt_cleard3623Props: any 
-  setbt_cleard3623Props: React.Dispatch<React.SetStateAction<any>>
   signature5d7ae: any,
   setsignature5d7ae:React.Dispatch<React.SetStateAction<any>>
   signature5d7aeProps: any 
@@ -746,6 +754,22 @@ export interface TotalContextProps {
   setstep_five_five20a06:React.Dispatch<React.SetStateAction<any>>
   step_five_five20a06Props: any 
   setstep_five_five20a06Props: React.Dispatch<React.SetStateAction<any>>
+  new_text20b05: any,
+  setnew_text20b05:React.Dispatch<React.SetStateAction<any>>
+  new_text20b05Props: any 
+  setnew_text20b05Props: React.Dispatch<React.SetStateAction<any>>
+  age_condition_text4ba0d: any,
+  setage_condition_text4ba0d:React.Dispatch<React.SetStateAction<any>>
+  age_condition_text4ba0dProps: any 
+  setage_condition_text4ba0dProps: React.Dispatch<React.SetStateAction<any>>
+  age_limit_texte13dd: any,
+  setage_limit_texte13dd:React.Dispatch<React.SetStateAction<any>>
+  age_limit_texte13ddProps: any 
+  setage_limit_texte13ddProps: React.Dispatch<React.SetStateAction<any>>
+  dob_condition_textf5c3d: any,
+  setdob_condition_textf5c3d:React.Dispatch<React.SetStateAction<any>>
+  dob_condition_textf5c3dProps: any 
+  setdob_condition_textf5c3dProps: React.Dispatch<React.SetStateAction<any>>
   text30518: any,
   settext30518:React.Dispatch<React.SetStateAction<any>>
   text30518Props: any 
@@ -772,6 +796,10 @@ export interface TotalContextProps {
   setbgcustomerform_v1: React.Dispatch<React.SetStateAction<any>>
   bgcustomerform_v1Props: any 
   setbgcustomerform_v1Props: React.Dispatch<React.SetStateAction<any>>
+  agealert_v1: any 
+  setagealert_v1: React.Dispatch<React.SetStateAction<any>>
+  agealert_v1Props: any 
+  setagealert_v1Props: React.Dispatch<React.SetStateAction<any>>
   bghandbackscreen_v1: any 
   setbghandbackscreen_v1: React.Dispatch<React.SetStateAction<any>>
   bghandbackscreen_v1Props: any 
@@ -1480,8 +1508,50 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
             "account_consent",
             "agree_new_text",
             "sign_txt",
-            "bt_clear",
             "signature",
+      ]
+      }) 
+        const [overall_age_alert_groupf8d22, setoverall_age_alert_groupf8d22 ] = React.useState<any>({}) 
+    const [overall_age_alert_groupf8d22Props, setoverall_age_alert_groupf8d22Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [age_group3d30d, setage_group3d30d ] = React.useState<any>({}) 
+    const [age_group3d30dProps, setage_group3d30dProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "new_text",
+            "age_condition_text",
+      ]
+      }) 
+        const [condition_text_groupe8388, setcondition_text_groupe8388 ] = React.useState<any>({}) 
+    const [condition_text_groupe8388Props, setcondition_text_groupe8388Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "age_limit_text",
+            "dob_condition_text",
       ]
       }) 
         const [overall_groupb4628, setoverall_groupb4628 ] = React.useState<any>({}) 
@@ -3021,17 +3091,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     totalFiles: 0
     }) 
    const [sign_txtd6bfdProps,setsign_txtd6bfdProps] = React.useState<any>({}) 
-   const [bt_cleard3623,setbt_cleard3623] = React.useState<any>({
-    isDisabled: null,
-    presetValues: '',
-    isHidden: false,
-    refetch:false,
-    refresh:false,
-    trigger: null,
-    currentIndex: 0,
-    totalFiles: 0
-    }) 
-   const [bt_cleard3623Props,setbt_cleard3623Props] = React.useState<any>({}) 
    const [signature5d7ae,setsignature5d7ae] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
@@ -3087,6 +3146,50 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     totalFiles: 0
     }) 
    const [step_five_five20a06Props,setstep_five_five20a06Props] = React.useState<any>({}) 
+   const [new_text20b05,setnew_text20b05] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [new_text20b05Props,setnew_text20b05Props] = React.useState<any>({}) 
+   const [age_condition_text4ba0d,setage_condition_text4ba0d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [age_condition_text4ba0dProps,setage_condition_text4ba0dProps] = React.useState<any>({}) 
+   const [age_limit_texte13dd,setage_limit_texte13dd] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [age_limit_texte13ddProps,setage_limit_texte13ddProps] = React.useState<any>({}) 
+   const [dob_condition_textf5c3d,setdob_condition_textf5c3d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dob_condition_textf5c3dProps,setdob_condition_textf5c3dProps] = React.useState<any>({}) 
    const [text30518,settext30518] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
@@ -3269,12 +3372,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        checkboxaccount_consentbe83f:false,
        textagree_new_textb09fb:false,
        textsign_txtd6bfd:false,
-       buttonbt_cleard3623:false,
        signaturesignature5d7ae:false,
        buttonbt_back_confirm_and_sign8d26d:false,
        buttonbt_next_finish86151:false,
        texthand_back_staff_texta31f5:false,
        textstep_five_five20a06:false,
+       textnew_text20b05:false,
+       textage_condition_text4ba0d:false,
+       textage_limit_texte13dd:false,
+       textdob_condition_textf5c3d:false,
        texttext30518:false,
        textapp_pdf_text682da:false,
        textapplication_nocea3d:false,
@@ -3318,6 +3424,9 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        groupaccount_group104ca:false,
        groupfd_open_groupb1133:false,
        groupdeclaration_group74c14:false,
+       groupoverall_age_alert_groupf8d22:false,
+       groupage_group3d30d:false,
+       groupcondition_text_groupe8388:false,
        groupoverall_groupb4628:false,
        grouphand_back_group2fa28:false,
       })
@@ -3341,6 +3450,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __editIndex:0
     })
   const [bgcustomerform_v1Props,setbgcustomerform_v1Props] = React.useState<any>({})
+  const [agealert_v1,setagealert_v1] = React.useState<any>({
+    _selectedGroup_:"",
+    _selectionColor_:"!bg-blue-200",
+    __data:[],
+    __index:0,
+    __currentIndex:0,
+    __editIndex:0
+    })
+  const [agealert_v1Props,setagealert_v1Props] = React.useState<any>({})
   const [bghandbackscreen_v1,setbghandbackscreen_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
@@ -4616,15 +4734,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_cleard3623(
-                          {
-                            isDisabled: null,
-                            presetValues: '',
-                            isHidden: false,
-                            refetch:false,
-                            refresh:false,
-                            trigger: false
-                          }) 
     setsignature5d7ae(
                           {
                             isDisabled: null,
@@ -4662,6 +4771,42 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             trigger: false
                           }) 
     setstep_five_five20a06(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setnew_text20b05(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setage_condition_text4ba0d(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setage_limit_texte13dd(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdob_condition_textf5c3d(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -5358,8 +5503,50 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
             "account_consent",
             "agree_new_text",
             "sign_txt",
-            "bt_clear",
             "signature",
+      ]
+      }) 
+        setoverall_age_alert_groupf8d22({}) 
+    setoverall_age_alert_groupf8d22Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setage_group3d30d({}) 
+    setage_group3d30dProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "new_text",
+            "age_condition_text",
+      ]
+      }) 
+        setcondition_text_groupe8388({}) 
+    setcondition_text_groupe8388Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "age_limit_text",
+            "dob_condition_text",
       ]
       }) 
         setoverall_groupb4628({}) 
@@ -5564,6 +5751,18 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setdeclaration_group74c14,
         declaration_group74c14Props, 
         setdeclaration_group74c14Props,
+        overall_age_alert_groupf8d22, 
+        setoverall_age_alert_groupf8d22,
+        overall_age_alert_groupf8d22Props, 
+        setoverall_age_alert_groupf8d22Props,
+        age_group3d30d, 
+        setage_group3d30d,
+        age_group3d30dProps, 
+        setage_group3d30dProps,
+        condition_text_groupe8388, 
+        setcondition_text_groupe8388,
+        condition_text_groupe8388Props, 
+        setcondition_text_groupe8388Props,
         overall_groupb4628, 
         setoverall_groupb4628,
         overall_groupb4628Props, 
@@ -6120,10 +6319,6 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setsign_txtd6bfd, 
         sign_txtd6bfdProps,
         setsign_txtd6bfdProps,
-        bt_cleard3623,
-        setbt_cleard3623, 
-        bt_cleard3623Props,
-        setbt_cleard3623Props,
         signature5d7ae,
         setsignature5d7ae, 
         signature5d7aeProps,
@@ -6144,6 +6339,22 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setstep_five_five20a06, 
         step_five_five20a06Props,
         setstep_five_five20a06Props,
+        new_text20b05,
+        setnew_text20b05, 
+        new_text20b05Props,
+        setnew_text20b05Props,
+        age_condition_text4ba0d,
+        setage_condition_text4ba0d, 
+        age_condition_text4ba0dProps,
+        setage_condition_text4ba0dProps,
+        age_limit_texte13dd,
+        setage_limit_texte13dd, 
+        age_limit_texte13ddProps,
+        setage_limit_texte13ddProps,
+        dob_condition_textf5c3d,
+        setdob_condition_textf5c3d, 
+        dob_condition_textf5c3dProps,
+        setdob_condition_textf5c3dProps,
         text30518,
         settext30518, 
         text30518Props,
@@ -6169,6 +6380,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
           setbgcustomerform_v1,
           bgcustomerform_v1Props,
           setbgcustomerform_v1Props,
+          agealert_v1,
+          setagealert_v1,
+          agealert_v1Props,
+          setagealert_v1Props,
           bghandbackscreen_v1,
           setbghandbackscreen_v1,
           bghandbackscreen_v1Props,

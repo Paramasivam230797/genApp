@@ -375,7 +375,7 @@ const Buttonbt_next_finish = ({ lockedData, setLockedData, tableData, setTableDa
   const handleMapper=async (data?:any) => {
     try{     
       data = {...confirm_signs_overall_tab_groupf822fRef.current,...data};
-      let parentRowSpan = 286;
+      let parentRowSpan = 297;
       const orchestrationData : any = getControlOrchestrationData(
         controlData,
         "14ac6374d3a2383a34ff9155928f822f",
@@ -1432,7 +1432,7 @@ toast('Customer Data Saved Successfully', 'success',true,'');
 
   return (
     <div
-      style={{gridColumn: `21 / 25`,gridRow: `264 / 278`, gap:``, height: `100%`, overflow: 'auto'}} 
+      style={{gridColumn: `21 / 25`,gridRow: `278 / 292`, gap:``, height: `100%`, overflow: 'auto'}} 
       >
         {showFlag && <Button 
           ref={buttonRef}

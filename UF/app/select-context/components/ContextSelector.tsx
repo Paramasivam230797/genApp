@@ -35,7 +35,7 @@ const ContextSelector = () => {
   const [selectedAccessProfile, setSelectedAccessProfile] = useState<string[]>(
     []
   )
-  const [navigationStyles] = useState<'vertical' | 'horizontal'>("vertical");
+  const [navigationStyles] = useState<'vertical' | 'horizontal'>("horizontal");
   const { userDetails, setUserDetails , setMatchedAccessProfileData, setLockedData } = useContext(
     TotalContext
   ) as TotalContextProps

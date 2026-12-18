@@ -110,7 +110,7 @@ const Texthand_back_staff_text = ({encryptionFlagCompData,isDynamic,item,index,s
   }
 
 return (
-  <div className="" style={{gridColumn: `3 / 6`,gridRow: `268 / 274`, gap:``, height: `100%`}} >
+  <div className="" style={{gridColumn: `3 / 6`,gridRow: `283 / 289`, gap:``, height: `100%`}} >
 <Text
   contentAlign={"center"}
   className=""

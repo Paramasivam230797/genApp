@@ -536,9 +536,6 @@ export default function PageBgcustomerformV1({ onReady }: { onReady?: () => void
     "sign_txt": {
       "show": false
     },
-    "bt_clear": {
-      "show": false
-    },
     "signature": {
       "show": false
     }

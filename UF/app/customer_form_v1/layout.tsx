@@ -34,9 +34,8 @@ export default async function RootLayout({
         <GetSetupKey>
         <div className=''>
           <LayoutDecider 
-            mode='detached' 
-            navigationStyles='vertical' 
-            sidebarStyle='compact'
+            mode='fluid' 
+            navigationStyles='horizontal' 
             >
             <div>
               <main>{children}</main>    

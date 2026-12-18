@@ -944,11 +944,6 @@
     "target": "sign_txt",
     "controlName": "sign_txt"
   },
-  "e099c0aa45f54dfbbf6d9b5f6ffd3623": {
-    "source": "bt_clear",
-    "target": "bt_clear",
-    "controlName": "bt_clear"
-  },
   "51a23fe8acda40c4abd3a7314645d7ae": {
     "source": "signature",
     "target": "signature",
@@ -964,8 +959,36 @@
     "account_consent",
     "agree_new_text",
     "sign_txt",
-    "bt_clear",
     "signature"
+  ],
+  "overall_age_alert_groupf8d22": [],
+  "d4ab83e632014224b6b53b9d04820b05": {
+    "source": "new_text",
+    "target": "new_text",
+    "controlName": "new_text"
+  },
+  "ace5fc62bc094bd08b8247e17a14ba0d": {
+    "source": "age_condition_text",
+    "target": "age_condition_text",
+    "controlName": "age_condition_text"
+  },
+  "age_group3d30d": [
+    "new_text",
+    "age_condition_text"
+  ],
+  "4ed6a8cea8f04fe4a6dae0c99bce13dd": {
+    "source": "age_limit_text",
+    "target": "age_limit_text",
+    "controlName": "age_limit_text"
+  },
+  "f1ceccaa10314ae49453f94a56ff5c3d": {
+    "source": "dob_condition_text",
+    "target": "dob_condition_text",
+    "controlName": "dob_condition_text"
+  },
+  "condition_text_groupe8388": [
+    "age_limit_text",
+    "dob_condition_text"
   ],
   "overall_groupb4628": [],
   "a34834013cf94b459e2fff408d730518": {

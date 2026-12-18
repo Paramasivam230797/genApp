@@ -20,9 +20,8 @@ export default function RootLayout({
       <div className=' relative h-[100vh] w-[100vw]  overflow-hidden'>
         <ThemeWrapper>
           <LayoutDecider
-            mode='detached' 
-            navigationStyles='vertical' 
-            sidebarStyle='compact'
+            mode='fluid' 
+            navigationStyles='horizontal' 
           >
             <main className="h-full w-full">{children}</main>
             <ToastContainer />

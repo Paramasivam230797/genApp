@@ -20,6 +20,7 @@ import decodeToken from '@/app/components/decodeToken';
 import UOmapperData from '@/context/dfdmapperContolnames.json';
 import { getGroupOrchestrationData, getControlOrchestrationData } from '@/app/utils/Orchestration';
 import getErrorMessage from '@/app/utils/errorMessage';
+import PageAgealertpage2 from '@/app/agealert_v1/agealert_v1page';
 import * as v from 'valibot';
 
 
@@ -43,6 +44,7 @@ const DatePickerdate_of_birth = ({lockedData,setLockedData,checkToAdd,setCheckTo
   let encryptionMethod: string = "";
   encryptionMethod  = encryptionMethod !=='' ? encryptionMethod: encryptionFlagCompData.method;
   //showComponentAsPopup || showArtifactAsModal
+  const [showProfileAsModalOpen2, setShowProfileAsModalOpen2] = React.useState<boolean>(false);
     
   /////////////
    //another screen
@@ -127,6 +129,7 @@ const DatePickerdate_of_birth = ({lockedData,setLockedData,checkToAdd,setCheckTo
   const {fd_open_groupb1133Props, setfd_open_groupb1133Props}= useContext(TotalContext) as TotalContextProps  
   const {declaration_group74c14, setdeclaration_group74c14}= useContext(TotalContext) as TotalContextProps  
   const {declaration_group74c14Props, setdeclaration_group74c14Props}= useContext(TotalContext) as TotalContextProps  
+  const {agealert_v1Props, setagealert_v1Props}= useContext(TotalContext) as TotalContextProps  
   //////////////
 
 
@@ -160,6 +163,11 @@ const handleUpdate = async(date: any) => {
   const combined = new Date(Date.UTC(year, month - 1, day, now.getUTCHours(), now.getUTCMinutes(), now.getUTCSeconds(), now.getUTCMilliseconds()));
   const isoDate = combined.toISOString();
   setyour_details_group3132b((prev: any) => ({ ...prev, date_of_birth: isoDate }))
+  // showProfileAsModal
+  let filterProps2:any =  [];
+  let filterData2 = await getFilterProps(filterProps2,{...overall_groupaf7ea,...overall_bgi_tab_group3c8b8,...your_details_tab_header7a800,...your_details_overall_tab_group68f1c,...about_the_guarentee_groupea51f,...guarantee_group70efb,...who_its_for_tab_headerceedd,...who_its_for_overall_tab_group7daff,...beneficiary_group26db8,...bank_groupcb2ee,...dates_and_security_tab_headerb3023,...dates_sec_overall_tab_group7305b,...how_long_group6cc74,...security_sub_group82dde,...security_groupaa8f9,...deposit_group473e9,...fd_group66329,...working_and_document_tab_header513ba,...working_doc_overall_tab_groupaf67c,...guarantee_docx_group5c825,...wordingd670b,...proof_group3fc79,...original_group2e3d4,...guarantee_doc_group5b8e7,...confirm_and_signs_tab_headere9b32,...confirm_signs_overall_tab_groupf822f,...amount_groupcccc6,...further_group17691,...application_no_groupe3457,...credit_group7e103,...account_group104ca,...fd_open_groupb1133,...declaration_group74c14,...your_details_group3132b});
+  setagealert_v1Props([...filterData2 ]);
+  setShowProfileAsModalOpen2(true);
   }catch (err: any) {
     //setIsProcessing(false);
     if(typeof err == 'string')
@@ -172,6 +180,8 @@ const handleUpdate = async(date: any) => {
 }
 
 
+async function handleConfirmonUpdate(){
+} 
 
 const handleBlur=async () => {
     //validation
@@ -363,6 +373,8 @@ const handleBlur=async () => {
     codeStates['setdeclaration_group'] = setdeclaration_group74c14,
     codeStates['declaration_group74c14'] = declaration_group74c14Props,
     codeStates['setdeclaration_group74c14'] = setdeclaration_group74c14Props,
+    codeStates['agealert_v1'] = agealert_v1Props,
+    codeStates['setagealert_v1'] = setagealert_v1Props,
     codeStates['toast'] = toast;
     codeExecution(code,codeStates);
   }
@@ -388,6 +400,20 @@ if (date_of_birth6b515?.isHidden) {
 return (
   <div 
   style={{gridColumn: `2 / 13`,gridRow: `28 / 42`, gap:``, height: `100%`, overflow: 'auto'}} >
+    <Modal 
+      open={showProfileAsModalOpen2} 
+      onClose={() => {
+        setShowProfileAsModalOpen2(false);
+        setValidate({});
+        setValidateRefetch({ value: false, init: 0 });
+      }}
+      showOverlay = {true}
+      position = {"center"}
+      modalName='agealert'
+      className='w-[] h-[] bg-gray-50 overflow-auto'
+    >
+      <PageAgealertpage2/>
+    </Modal>
     <DatePicker
       className="!rounded-l"
       //label={keyset("")}

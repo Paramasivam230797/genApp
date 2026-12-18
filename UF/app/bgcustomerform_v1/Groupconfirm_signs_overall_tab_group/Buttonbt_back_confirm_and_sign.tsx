@@ -372,7 +372,7 @@ const Buttonbt_back_confirm_and_sign = ({ lockedData, setLockedData, tableData, 
   const handleMapper=async (data?:any) => {
     try{     
       data = {...confirm_signs_overall_tab_groupf822fRef.current,...data};
-      let parentRowSpan = 286;
+      let parentRowSpan = 297;
       const orchestrationData : any = getControlOrchestrationData(
         controlData,
         "14ac6374d3a2383a34ff9155928f822f",
@@ -529,7 +529,7 @@ const Buttonbt_back_confirm_and_sign = ({ lockedData, setLockedData, tableData, 
 
   return (
     <div
-      style={{gridColumn: `1 / 3`,gridRow: `264 / 278`, gap:``, height: `100%`, overflow: 'auto'}} 
+      style={{gridColumn: `1 / 3`,gridRow: `278 / 292`, gap:``, height: `100%`, overflow: 'auto'}} 
       >
         {showFlag && <Button 
           ref={buttonRef}

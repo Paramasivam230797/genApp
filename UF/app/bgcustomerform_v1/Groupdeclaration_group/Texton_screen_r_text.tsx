@@ -99,7 +99,6 @@ const Texton_screen_r_text = ({encryptionFlagCompData,isDynamic,item,index,setIs
   const {account_consentbe83f, setaccount_consentbe83f}= useContext(TotalContext) as TotalContextProps;
   const {agree_new_textb09fb, setagree_new_textb09fb}= useContext(TotalContext) as TotalContextProps;
   const {sign_txtd6bfd, setsign_txtd6bfd}= useContext(TotalContext) as TotalContextProps;
-  const {bt_cleard3623, setbt_cleard3623}= useContext(TotalContext) as TotalContextProps;
   const {signature5d7ae, setsignature5d7ae}= useContext(TotalContext) as TotalContextProps;
   const {on_screen_r_texte488dProps, seton_screen_r_texte488dProps} = useContext(TotalContext) as TotalContextProps;
   //////////////
