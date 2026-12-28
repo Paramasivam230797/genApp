@@ -42,7 +42,7 @@ const ContextSelector = () => {
   const tp_ps: any = getCookie('tp_ps')
   const toast = useInfoMsg()
   const basePath = getPublicEnv('NEXT_PUBLIC_BASE_PATH');
-  const appName = 'Bank Guarantee'
+  const appName = 'CCS'
   const [accessProfiles, setAccessProfiles] = useState<any[]>([])
   const router = useRouter()
   const [loading, setLoading] = useState(false)
@@ -58,13 +58,13 @@ const ContextSelector = () => {
   const [selectedRole, setSelectedRole] = useState<Record<string, string>>({})
   const [orgGrpData, setOrgGrpData] = useState<any>([])
   const [isPending, startTransition] = useTransition();  
-  let landingScreen:string = 'CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1';
+  let landingScreen:string = 'CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1';
   let screenDetails: any = {
            keys:[
   {
-    "screenName": "customer form",
-    "screensName": "customer_form-v1",
-    "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
+    "screenName": "transaction",
+    "screensName": "transaction-v1",
+    "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1"
   }
 ]
   }

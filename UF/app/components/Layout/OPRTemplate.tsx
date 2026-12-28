@@ -21,6 +21,8 @@ import { Dropdown } from '@/components/Dropdown'
 import { findScreenByKey, findScreenByname, navData } from '@/lib/navDetails'
 import decodeToken from '../decodeToken'
 
+export type OprPopup = 'product' | 'access' | 'profile' | null
+
 interface Role {
     roleCode: string
     roleName: string
@@ -199,8 +201,8 @@ const RenderProd = ({
     const maxHeight = vh - MARGIN * 2
     const panelHeight = Math.min(panelRef.current?.offsetHeight ?? 0, maxHeight)
     
-    // always side-la: default right, idam illana left
-    const fitsRight = rect.right + GAP + width + MARGIN <= vw const fitsLeft=rect.left - GAP - width - MARGIN>= 0
+    const fitsRight = rect.right + GAP + width + MARGIN <= vw 
+    const fitsLeft=rect.left - GAP - width - MARGIN>= 0
         const wantsLeft = String(placement).startsWith('left')
     
         let side: 'left' | 'right'
@@ -210,7 +212,6 @@ const RenderProd = ({
         let left = side === 'right' ? rect.right + GAP : rect.left - GAP - width
         left = Math.max(MARGIN, Math.min(left, vw - width - MARGIN))
     
-        // vertical: icon top-oda align, idam illana mela nokki shift
         let top = rect.top
         if (top + panelHeight > vh - MARGIN) {
         top = vh - MARGIN - panelHeight
@@ -301,7 +302,8 @@ const RenderProd = ({
             className={clsx(
                 'flex flex-col gap-4 rounded-xl border p-4 shadow-xl',
                 borderColor,
-                isDark ? 'text-white' : 'text-black'
+                //isDark ? 'text-white' : 'text-black'
+                isDark ? 'bg-gray-800 text-white' : 'bg-white text-black'
             )}
         >
             <div className='flex w-full items-center justify-between'>
@@ -479,7 +481,8 @@ const RenderAccessProfileMenu = ({
             className={clsx(
                 'flex flex-col gap-1 overflow-y-auto rounded-xl border p-2 shadow-xl scrollbar-hide',
                 borderColor,
-                isDark ? 'text-white' : 'text-black'
+                //isDark ? 'text-white' : 'text-black'
+                isDark ? 'bg-gray-800 text-white' : 'bg-white text-black'
             )}
         >
             <div className='px-2 py-1'>
@@ -515,17 +518,35 @@ const OPRTemplate = ({
     fullView = true,
     popupPlacement = 'bottom',
     selectedAccessProfileForWallet,
-    setSelectedAccessProfileForWallet
+    setSelectedAccessProfileForWallet,
+    activePopup: activePopupProp,
+    setActivePopup: setActivePopupProp
+    //closeSignal
 }: {
     fullView: boolean
     className?: string
     popupPlacement?: string
     selectedAccessProfileForWallet?: string[]
     setSelectedAccessProfileForWallet?: React.Dispatch<React.SetStateAction<string[]>>
+    activePopup?: OprPopup
+    setActivePopup?: React.Dispatch<React.SetStateAction<OprPopup>>   
+    //closeSignal?: number
 }) => {
     const router = useRouter()
-    const [isProdOpen, setIsProdOpen] = React.useState(false)
-    const [isProfileOpen, setIsProfileOpen] = React.useState(false)
+    const [internalPopup, setInternalPopup] = React.useState<OprPopup>(null)
+    const isControlled = !!setActivePopupProp
+    const activePopup = isControlled ? activePopupProp ?? null : internalPopup
+    const setActivePopup = setActivePopupProp ?? setInternalPopup
+    const isProdOpen = activePopup === 'product'
+    const isProfileOpen = activePopup === 'access'
+    //const [isProdOpen, setIsProdOpen] = React.useState(false)
+    //const [isProfileOpen, setIsProfileOpen] = React.useState(false)
+     const togglePopup = (name: Exclude<OprPopup, null>) =>
+        setActivePopup(prev => (prev === name ? null : name))
+    
+    const closePopup = (name: Exclude<OprPopup, null>) =>
+        setActivePopup(prev => (prev === name ? null : prev))
+    
     const prodPopupRef = React.useRef<HTMLButtonElement>(null)
     const profileBtnRef = React.useRef<HTMLButtonElement>(null)
     const { matchedAccessProfileData, setMatchedAccessProfileData } = useContext(
@@ -548,6 +569,11 @@ const OPRTemplate = ({
         }
     }, [brandColor])
     let landingScreenFromAccembler: string = 'CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:SMX:AFK:transactionProduct:AFVK:v1';
+
+    //useEffect(() => {
+     //   setIsProdOpen(false)
+    //    setIsProfileOpen(false)
+   // }, [closeSignal])
 
     const navigateToWebScreen = (webScreen?: string) => {
         //for productChange to navigate
@@ -575,8 +601,9 @@ const OPRTemplate = ({
 
         setMatchedAccessProfileData(profile)
         setSelectedAccessProfileForWallet?.([profile.accessProfile])
-        setIsProdOpen(false)
-        setIsProfileOpen(false)
+        //setIsProdOpen(false)
+        //setIsProfileOpen(false)
+        setActivePopup(prev => (prev === 'profile' ? prev : null))
 
         if (!combo) {
             setSelectedOrg(null)
@@ -685,7 +712,7 @@ const OPRTemplate = ({
         getSecurityTemplate()
     }, [])
 
-    const handleAccessProfileChange = (val: string | string[]) => {
+    const handleAccessProfileChange:any = (val: string | string[]) => {
         const name = Array.isArray(val) ? val[0] : val
         const profile = accessProfiles.find(item => item.accessProfile === name)
         applyAccessProfile(profile)
@@ -863,10 +890,7 @@ const OPRTemplate = ({
             <>
                 <button
                     ref={prodPopupRef}
-                    onClick={() => {
-                        setIsProfileOpen(false)
-                        setIsProdOpen(prev => !prev)
-                    }}
+                    onClick={() => togglePopup('product')}
                     className={clsx(
                         'flex items-center justify-center gap-2 rounded-full bg-[var(--brand-color)]',
                         {
@@ -955,7 +979,7 @@ const OPRTemplate = ({
             </> */}
 
             {fullView ? (
-                <div title={selectedAccessProfileForWallet?.length ? selectedAccessProfileForWallet?.[0] : "Select Access Profile"} className='w-[8vw]'>
+                <div onClickCapture={() => setActivePopup(null)} title={selectedAccessProfileForWallet?.length ? selectedAccessProfileForWallet?.[0] : "Select Access Profile"} className='w-[8vw]'>
                     <Dropdown
                         placeholder='Select Access Profile'
                         value={selectedAccessProfileForWallet?.[0]}
@@ -967,10 +991,7 @@ const OPRTemplate = ({
             ) : (
                 <button
                     ref={profileBtnRef}
-                    onClick={() => {
-                        setIsProdOpen(false)
-                        setIsProfileOpen(prev => !prev)
-                    }}
+                    onClick={() => togglePopup('access')}
                     className='flex w-[unset] items-center justify-center gap-2 rounded-full bg-[var(--brand-color)] px-3 py-1'
                     style={{
                         color: brandTextColor
@@ -1001,7 +1022,7 @@ const OPRTemplate = ({
                     prodGrpData={products}
                     selectedProd={selectedProd}
                     onSelectProd={handleSelectProd}
-                    closeModal={() => setIsProdOpen(false)}
+                    closeModal={() => closePopup('product')}
                     anchorRef={prodPopupRef}
                     placement={fullView ? popupPlacement : 'right-start'}
                 />
@@ -1011,7 +1032,7 @@ const OPRTemplate = ({
                     profiles={accessProfiles.map(item => item.accessProfile)}
                     selectedProfile={selectedAccessProfileForWallet?.[0]}
                     onSelect={name => handleAccessProfileChange(name)}
-                    closeMenu={() => setIsProfileOpen(false)}
+                    closeMenu={() => closePopup('access')}
                     anchorRef={profileBtnRef}
                 />
             )}

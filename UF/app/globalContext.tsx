@@ -10,808 +10,1658 @@ export interface TotalContextProps {
   setCurrentToken: React.Dispatch<React.SetStateAction<any>>
   matchedAccessProfileData: any;
   setMatchedAccessProfileData: React.Dispatch<React.SetStateAction<any>>
-  create_new_group211a5: any 
-  setcreate_new_group211a5: React.Dispatch<React.SetStateAction<any>>
-  create_new_group211a5Props: any 
-  setcreate_new_group211a5Props: React.Dispatch<React.SetStateAction<any>>
-  group05eb6: any 
-  setgroup05eb6: React.Dispatch<React.SetStateAction<any>>
-  group05eb6Props: any 
-  setgroup05eb6Props: React.Dispatch<React.SetStateAction<any>>
-  overall_groupaf7ea: any 
-  setoverall_groupaf7ea: React.Dispatch<React.SetStateAction<any>>
-  overall_groupaf7eaProps: any 
-  setoverall_groupaf7eaProps: React.Dispatch<React.SetStateAction<any>>
-  overall_bgi_tab_group3c8b8: any 
-  setoverall_bgi_tab_group3c8b8: React.Dispatch<React.SetStateAction<any>>
-  overall_bgi_tab_group3c8b8Props: any 
-  setoverall_bgi_tab_group3c8b8Props: React.Dispatch<React.SetStateAction<any>>
-  your_details_tab_header7a800: any 
-  setyour_details_tab_header7a800: React.Dispatch<React.SetStateAction<any>>
-  your_details_tab_header7a800Props: any 
-  setyour_details_tab_header7a800Props: React.Dispatch<React.SetStateAction<any>>
-  your_details_overall_tab_group68f1c: any 
-  setyour_details_overall_tab_group68f1c: React.Dispatch<React.SetStateAction<any>>
-  your_details_overall_tab_group68f1cProps: any 
-  setyour_details_overall_tab_group68f1cProps: React.Dispatch<React.SetStateAction<any>>
-  your_details_group3132b: any 
-  setyour_details_group3132b: React.Dispatch<React.SetStateAction<any>>
-  your_details_group3132bProps: any 
-  setyour_details_group3132bProps: React.Dispatch<React.SetStateAction<any>>
-  about_the_guarentee_groupea51f: any 
-  setabout_the_guarentee_groupea51f: React.Dispatch<React.SetStateAction<any>>
-  about_the_guarentee_groupea51fProps: any 
-  setabout_the_guarentee_groupea51fProps: React.Dispatch<React.SetStateAction<any>>
-  guarantee_group70efb: any 
-  setguarantee_group70efb: React.Dispatch<React.SetStateAction<any>>
-  guarantee_group70efbProps: any 
-  setguarantee_group70efbProps: React.Dispatch<React.SetStateAction<any>>
-  who_its_for_tab_headerceedd: any 
-  setwho_its_for_tab_headerceedd: React.Dispatch<React.SetStateAction<any>>
-  who_its_for_tab_headerceeddProps: any 
-  setwho_its_for_tab_headerceeddProps: React.Dispatch<React.SetStateAction<any>>
-  who_its_for_overall_tab_group7daff: any 
-  setwho_its_for_overall_tab_group7daff: React.Dispatch<React.SetStateAction<any>>
-  who_its_for_overall_tab_group7daffProps: any 
-  setwho_its_for_overall_tab_group7daffProps: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_group26db8: any 
-  setbeneficiary_group26db8: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_group26db8Props: any 
-  setbeneficiary_group26db8Props: React.Dispatch<React.SetStateAction<any>>
-  bank_groupcb2ee: any 
-  setbank_groupcb2ee: React.Dispatch<React.SetStateAction<any>>
-  bank_groupcb2eeProps: any 
-  setbank_groupcb2eeProps: React.Dispatch<React.SetStateAction<any>>
-  dates_and_security_tab_headerb3023: any 
-  setdates_and_security_tab_headerb3023: React.Dispatch<React.SetStateAction<any>>
-  dates_and_security_tab_headerb3023Props: any 
-  setdates_and_security_tab_headerb3023Props: React.Dispatch<React.SetStateAction<any>>
-  dates_sec_overall_tab_group7305b: any 
-  setdates_sec_overall_tab_group7305b: React.Dispatch<React.SetStateAction<any>>
-  dates_sec_overall_tab_group7305bProps: any 
-  setdates_sec_overall_tab_group7305bProps: React.Dispatch<React.SetStateAction<any>>
-  how_long_group6cc74: any 
-  sethow_long_group6cc74: React.Dispatch<React.SetStateAction<any>>
-  how_long_group6cc74Props: any 
-  sethow_long_group6cc74Props: React.Dispatch<React.SetStateAction<any>>
-  security_sub_group82dde: any 
-  setsecurity_sub_group82dde: React.Dispatch<React.SetStateAction<any>>
-  security_sub_group82ddeProps: any 
-  setsecurity_sub_group82ddeProps: React.Dispatch<React.SetStateAction<any>>
-  security_groupaa8f9: any 
-  setsecurity_groupaa8f9: React.Dispatch<React.SetStateAction<any>>
-  security_groupaa8f9Props: any 
-  setsecurity_groupaa8f9Props: React.Dispatch<React.SetStateAction<any>>
-  deposit_group473e9: any 
-  setdeposit_group473e9: React.Dispatch<React.SetStateAction<any>>
-  deposit_group473e9Props: any 
-  setdeposit_group473e9Props: React.Dispatch<React.SetStateAction<any>>
-  fd_group66329: any 
-  setfd_group66329: React.Dispatch<React.SetStateAction<any>>
-  fd_group66329Props: any 
-  setfd_group66329Props: React.Dispatch<React.SetStateAction<any>>
-  working_and_document_tab_header513ba: any 
-  setworking_and_document_tab_header513ba: React.Dispatch<React.SetStateAction<any>>
-  working_and_document_tab_header513baProps: any 
-  setworking_and_document_tab_header513baProps: React.Dispatch<React.SetStateAction<any>>
-  working_doc_overall_tab_groupaf67c: any 
-  setworking_doc_overall_tab_groupaf67c: React.Dispatch<React.SetStateAction<any>>
-  working_doc_overall_tab_groupaf67cProps: any 
-  setworking_doc_overall_tab_groupaf67cProps: React.Dispatch<React.SetStateAction<any>>
-  guarantee_docx_group5c825: any 
-  setguarantee_docx_group5c825: React.Dispatch<React.SetStateAction<any>>
-  guarantee_docx_group5c825Props: any 
-  setguarantee_docx_group5c825Props: React.Dispatch<React.SetStateAction<any>>
-  wordingd670b: any 
-  setwordingd670b: React.Dispatch<React.SetStateAction<any>>
-  wordingd670bProps: any 
-  setwordingd670bProps: React.Dispatch<React.SetStateAction<any>>
-  wordingd670b_0: any 
-  setwordingd670b_0: React.Dispatch<React.SetStateAction<any>>
-  wordingd670b_0Props: any 
-  setwordingd670b_0Props: React.Dispatch<React.SetStateAction<any>>
-  wordingd670b_1: any 
-  setwordingd670b_1: React.Dispatch<React.SetStateAction<any>>
-  wordingd670b_1Props: any 
-  setwordingd670b_1Props: React.Dispatch<React.SetStateAction<any>>
-  wordingd670b_2: any 
-  setwordingd670b_2: React.Dispatch<React.SetStateAction<any>>
-  wordingd670b_2Props: any 
-  setwordingd670b_2Props: React.Dispatch<React.SetStateAction<any>>
-  proof_group3fc79: any 
-  setproof_group3fc79: React.Dispatch<React.SetStateAction<any>>
-  proof_group3fc79Props: any 
-  setproof_group3fc79Props: React.Dispatch<React.SetStateAction<any>>
-  original_group2e3d4: any 
-  setoriginal_group2e3d4: React.Dispatch<React.SetStateAction<any>>
-  original_group2e3d4Props: any 
-  setoriginal_group2e3d4Props: React.Dispatch<React.SetStateAction<any>>
-  guarantee_doc_group5b8e7: any 
-  setguarantee_doc_group5b8e7: React.Dispatch<React.SetStateAction<any>>
-  guarantee_doc_group5b8e7Props: any 
-  setguarantee_doc_group5b8e7Props: React.Dispatch<React.SetStateAction<any>>
-  confirm_and_signs_tab_headere9b32: any 
-  setconfirm_and_signs_tab_headere9b32: React.Dispatch<React.SetStateAction<any>>
-  confirm_and_signs_tab_headere9b32Props: any 
-  setconfirm_and_signs_tab_headere9b32Props: React.Dispatch<React.SetStateAction<any>>
-  confirm_signs_overall_tab_groupf822f: any 
-  setconfirm_signs_overall_tab_groupf822f: React.Dispatch<React.SetStateAction<any>>
-  confirm_signs_overall_tab_groupf822fProps: any 
-  setconfirm_signs_overall_tab_groupf822fProps: React.Dispatch<React.SetStateAction<any>>
-  amount_groupcccc6: any 
-  setamount_groupcccc6: React.Dispatch<React.SetStateAction<any>>
-  amount_groupcccc6Props: any 
-  setamount_groupcccc6Props: React.Dispatch<React.SetStateAction<any>>
-  further_group17691: any 
-  setfurther_group17691: React.Dispatch<React.SetStateAction<any>>
-  further_group17691Props: any 
-  setfurther_group17691Props: React.Dispatch<React.SetStateAction<any>>
-  application_no_groupe3457: any 
-  setapplication_no_groupe3457: React.Dispatch<React.SetStateAction<any>>
-  application_no_groupe3457Props: any 
-  setapplication_no_groupe3457Props: React.Dispatch<React.SetStateAction<any>>
-  credit_group7e103: any 
-  setcredit_group7e103: React.Dispatch<React.SetStateAction<any>>
-  credit_group7e103Props: any 
-  setcredit_group7e103Props: React.Dispatch<React.SetStateAction<any>>
-  account_group104ca: any 
-  setaccount_group104ca: React.Dispatch<React.SetStateAction<any>>
-  account_group104caProps: any 
-  setaccount_group104caProps: React.Dispatch<React.SetStateAction<any>>
-  fd_open_groupb1133: any 
-  setfd_open_groupb1133: React.Dispatch<React.SetStateAction<any>>
-  fd_open_groupb1133Props: any 
-  setfd_open_groupb1133Props: React.Dispatch<React.SetStateAction<any>>
-  declaration_group74c14: any 
-  setdeclaration_group74c14: React.Dispatch<React.SetStateAction<any>>
-  declaration_group74c14Props: any 
-  setdeclaration_group74c14Props: React.Dispatch<React.SetStateAction<any>>
-  overall_age_alert_groupf8d22: any 
-  setoverall_age_alert_groupf8d22: React.Dispatch<React.SetStateAction<any>>
-  overall_age_alert_groupf8d22Props: any 
-  setoverall_age_alert_groupf8d22Props: React.Dispatch<React.SetStateAction<any>>
-  age_group3d30d: any 
-  setage_group3d30d: React.Dispatch<React.SetStateAction<any>>
-  age_group3d30dProps: any 
-  setage_group3d30dProps: React.Dispatch<React.SetStateAction<any>>
-  condition_text_groupe8388: any 
-  setcondition_text_groupe8388: React.Dispatch<React.SetStateAction<any>>
-  condition_text_groupe8388Props: any 
-  setcondition_text_groupe8388Props: React.Dispatch<React.SetStateAction<any>>
-  overall_groupb4628: any 
-  setoverall_groupb4628: React.Dispatch<React.SetStateAction<any>>
-  overall_groupb4628Props: any 
-  setoverall_groupb4628Props: React.Dispatch<React.SetStateAction<any>>
-  hand_back_group2fa28: any 
-  sethand_back_group2fa28: React.Dispatch<React.SetStateAction<any>>
-  hand_back_group2fa28Props: any 
-  sethand_back_group2fa28Props: React.Dispatch<React.SetStateAction<any>>
-  new_bg_text46264: any,
-  setnew_bg_text46264:React.Dispatch<React.SetStateAction<any>>
-  new_bg_text46264Props: any 
-  setnew_bg_text46264Props: React.Dispatch<React.SetStateAction<any>>
-  create_btc9282: any,
-  setcreate_btc9282:React.Dispatch<React.SetStateAction<any>>
-  create_btc9282Props: any 
-  setcreate_btc9282Props: React.Dispatch<React.SetStateAction<any>>
-  about_header_textf963a: any,
-  setabout_header_textf963a:React.Dispatch<React.SetStateAction<any>>
-  about_header_textf963aProps: any 
-  setabout_header_textf963aProps: React.Dispatch<React.SetStateAction<any>>
-  about_sub_header_text969a8: any,
-  setabout_sub_header_text969a8:React.Dispatch<React.SetStateAction<any>>
-  about_sub_header_text969a8Props: any 
-  setabout_sub_header_text969a8Props: React.Dispatch<React.SetStateAction<any>>
-  about_header_texta6124: any,
-  setabout_header_texta6124:React.Dispatch<React.SetStateAction<any>>
-  about_header_texta6124Props: any 
-  setabout_header_texta6124Props: React.Dispatch<React.SetStateAction<any>>
-  agealert_customwidgeta07c1: any,
-  setagealert_customwidgeta07c1:React.Dispatch<React.SetStateAction<any>>
-  agealert_customwidgeta07c1Props: any 
-  setagealert_customwidgeta07c1Props: React.Dispatch<React.SetStateAction<any>>
-  details_sub_header_text16fcf: any,
-  setdetails_sub_header_text16fcf:React.Dispatch<React.SetStateAction<any>>
-  details_sub_header_text16fcfProps: any 
-  setdetails_sub_header_text16fcfProps: React.Dispatch<React.SetStateAction<any>>
-  full_name64e7a: any,
-  setfull_name64e7a:React.Dispatch<React.SetStateAction<any>>
-  full_name64e7aProps: any 
-  setfull_name64e7aProps: React.Dispatch<React.SetStateAction<any>>
-  new_texte614b: any,
-  setnew_texte614b:React.Dispatch<React.SetStateAction<any>>
-  new_texte614bProps: any 
-  setnew_texte614bProps: React.Dispatch<React.SetStateAction<any>>
-  date_of_birth6b515: any,
-  setdate_of_birth6b515:React.Dispatch<React.SetStateAction<any>>
-  date_of_birth6b515Props: any 
-  setdate_of_birth6b515Props: React.Dispatch<React.SetStateAction<any>>
-  pan_enc3d3ba: any,
-  setpan_enc3d3ba:React.Dispatch<React.SetStateAction<any>>
-  pan_enc3d3baProps: any 
-  setpan_enc3d3baProps: React.Dispatch<React.SetStateAction<any>>
-  apply_text99cc3: any,
-  setapply_text99cc3:React.Dispatch<React.SetStateAction<any>>
-  apply_text99cc3Props: any 
-  setapply_text99cc3Props: React.Dispatch<React.SetStateAction<any>>
-  mobile_noc9968: any,
-  setmobile_noc9968:React.Dispatch<React.SetStateAction<any>>
-  mobile_noc9968Props: any 
-  setmobile_noc9968Props: React.Dispatch<React.SetStateAction<any>>
-  email602f0: any,
-  setemail602f0:React.Dispatch<React.SetStateAction<any>>
-  email602f0Props: any 
-  setemail602f0Props: React.Dispatch<React.SetStateAction<any>>
-  sms_update_text52771: any,
-  setsms_update_text52771:React.Dispatch<React.SetStateAction<any>>
-  sms_update_text52771Props: any 
-  setsms_update_text52771Props: React.Dispatch<React.SetStateAction<any>>
-  email_update_textbac73: any,
-  setemail_update_textbac73:React.Dispatch<React.SetStateAction<any>>
-  email_update_textbac73Props: any 
-  setemail_update_textbac73Props: React.Dispatch<React.SetStateAction<any>>
-  address_dtl8a389: any,
-  setaddress_dtl8a389:React.Dispatch<React.SetStateAction<any>>
-  address_dtl8a389Props: any 
-  setaddress_dtl8a389Props: React.Dispatch<React.SetStateAction<any>>
-  guarantee_text9372e: any,
-  setguarantee_text9372e:React.Dispatch<React.SetStateAction<any>>
-  guarantee_text9372eProps: any 
-  setguarantee_text9372eProps: React.Dispatch<React.SetStateAction<any>>
-  for_what_text20afe: any,
-  setfor_what_text20afe:React.Dispatch<React.SetStateAction<any>>
-  for_what_text20afeProps: any 
-  setfor_what_text20afeProps: React.Dispatch<React.SetStateAction<any>>
-  guarantee_new_text797c9: any,
-  setguarantee_new_text797c9:React.Dispatch<React.SetStateAction<any>>
-  guarantee_new_text797c9Props: any 
-  setguarantee_new_text797c9Props: React.Dispatch<React.SetStateAction<any>>
-  guarantee_type9a8ee: any,
-  setguarantee_type9a8ee:React.Dispatch<React.SetStateAction<any>>
-  guarantee_type9a8eeProps: any 
-  setguarantee_type9a8eeProps: React.Dispatch<React.SetStateAction<any>>
-  currency08044: any,
-  setcurrency08044:React.Dispatch<React.SetStateAction<any>>
-  currency08044Props: any 
-  setcurrency08044Props: React.Dispatch<React.SetStateAction<any>>
-  bg_amount5257e: any,
-  setbg_amount5257e:React.Dispatch<React.SetStateAction<any>>
-  bg_amount5257eProps: any 
-  setbg_amount5257eProps: React.Dispatch<React.SetStateAction<any>>
-  purpose9925b: any,
-  setpurpose9925b:React.Dispatch<React.SetStateAction<any>>
-  purpose9925bProps: any 
-  setpurpose9925bProps: React.Dispatch<React.SetStateAction<any>>
-  contract_no4120b: any,
-  setcontract_no4120b:React.Dispatch<React.SetStateAction<any>>
-  contract_no4120bProps: any 
-  setcontract_no4120bProps: React.Dispatch<React.SetStateAction<any>>
-  contract_date59c07: any,
-  setcontract_date59c07:React.Dispatch<React.SetStateAction<any>>
-  contract_date59c07Props: any 
-  setcontract_date59c07Props: React.Dispatch<React.SetStateAction<any>>
-  bt_back00ff8: any,
-  setbt_back00ff8:React.Dispatch<React.SetStateAction<any>>
-  bt_back00ff8Props: any 
-  setbt_back00ff8Props: React.Dispatch<React.SetStateAction<any>>
-  bt_next_who_its_for77fca: any,
-  setbt_next_who_its_for77fca:React.Dispatch<React.SetStateAction<any>>
-  bt_next_who_its_for77fcaProps: any 
-  setbt_next_who_its_for77fcaProps: React.Dispatch<React.SetStateAction<any>>
-  hand_back_text68b40: any,
-  sethand_back_text68b40:React.Dispatch<React.SetStateAction<any>>
-  hand_back_text68b40Props: any 
-  sethand_back_text68b40Props: React.Dispatch<React.SetStateAction<any>>
-  step_one_text03a4f: any,
-  setstep_one_text03a4f:React.Dispatch<React.SetStateAction<any>>
-  step_one_text03a4fProps: any 
-  setstep_one_text03a4fProps: React.Dispatch<React.SetStateAction<any>>
-  guarantee_header_text5d136: any,
-  setguarantee_header_text5d136:React.Dispatch<React.SetStateAction<any>>
-  guarantee_header_text5d136Props: any 
-  setguarantee_header_text5d136Props: React.Dispatch<React.SetStateAction<any>>
-  beeficiary_header_textd5f91: any,
-  setbeeficiary_header_textd5f91:React.Dispatch<React.SetStateAction<any>>
-  beeficiary_header_textd5f91Props: any 
-  setbeeficiary_header_textd5f91Props: React.Dispatch<React.SetStateAction<any>>
-  guarantee_sub_header_text52db0: any,
-  setguarantee_sub_header_text52db0:React.Dispatch<React.SetStateAction<any>>
-  guarantee_sub_header_text52db0Props: any 
-  setguarantee_sub_header_text52db0Props: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_name3d657: any,
-  setbeneficiary_name3d657:React.Dispatch<React.SetStateAction<any>>
-  beneficiary_name3d657Props: any 
-  setbeneficiary_name3d657Props: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_address57279: any,
-  setbeneficiary_address57279:React.Dispatch<React.SetStateAction<any>>
-  beneficiary_address57279Props: any 
-  setbeneficiary_address57279Props: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_country9f7f7: any,
-  setbeneficiary_country9f7f7:React.Dispatch<React.SetStateAction<any>>
-  beneficiary_country9f7f7Props: any 
-  setbeneficiary_country9f7f7Props: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_account_no6932b: any,
-  setbeneficiary_account_no6932b:React.Dispatch<React.SetStateAction<any>>
-  beneficiary_account_no6932bProps: any 
-  setbeneficiary_account_no6932bProps: React.Dispatch<React.SetStateAction<any>>
-  bank_header_texta8e02: any,
-  setbank_header_texta8e02:React.Dispatch<React.SetStateAction<any>>
-  bank_header_texta8e02Props: any 
-  setbank_header_texta8e02Props: React.Dispatch<React.SetStateAction<any>>
-  bank_sub_header_text47d44: any,
-  setbank_sub_header_text47d44:React.Dispatch<React.SetStateAction<any>>
-  bank_sub_header_text47d44Props: any 
-  setbank_sub_header_text47d44Props: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_bank_name65462: any,
-  setbeneficiary_bank_name65462:React.Dispatch<React.SetStateAction<any>>
-  beneficiary_bank_name65462Props: any 
-  setbeneficiary_bank_name65462Props: React.Dispatch<React.SetStateAction<any>>
-  bank_code_typea6127: any,
-  setbank_code_typea6127:React.Dispatch<React.SetStateAction<any>>
-  bank_code_typea6127Props: any 
-  setbank_code_typea6127Props: React.Dispatch<React.SetStateAction<any>>
-  code_text008ff: any,
-  setcode_text008ff:React.Dispatch<React.SetStateAction<any>>
-  code_text008ffProps: any 
-  setcode_text008ffProps: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_bank_address38b88: any,
-  setbeneficiary_bank_address38b88:React.Dispatch<React.SetStateAction<any>>
-  beneficiary_bank_address38b88Props: any 
-  setbeneficiary_bank_address38b88Props: React.Dispatch<React.SetStateAction<any>>
-  bt_back_yours_detailsd3e07: any,
-  setbt_back_yours_detailsd3e07:React.Dispatch<React.SetStateAction<any>>
-  bt_back_yours_detailsd3e07Props: any 
-  setbt_back_yours_detailsd3e07Props: React.Dispatch<React.SetStateAction<any>>
-  bt_next_dates_and_security7c51f: any,
-  setbt_next_dates_and_security7c51f:React.Dispatch<React.SetStateAction<any>>
-  bt_next_dates_and_security7c51fProps: any 
-  setbt_next_dates_and_security7c51fProps: React.Dispatch<React.SetStateAction<any>>
-  whos_hand_back_text4606e: any,
-  setwhos_hand_back_text4606e:React.Dispatch<React.SetStateAction<any>>
-  whos_hand_back_text4606eProps: any 
-  setwhos_hand_back_text4606eProps: React.Dispatch<React.SetStateAction<any>>
-  step_two_text27387: any,
-  setstep_two_text27387:React.Dispatch<React.SetStateAction<any>>
-  step_two_text27387Props: any 
-  setstep_two_text27387Props: React.Dispatch<React.SetStateAction<any>>
-  how_long_header_text607a8: any,
-  sethow_long_header_text607a8:React.Dispatch<React.SetStateAction<any>>
-  how_long_header_text607a8Props: any 
-  sethow_long_header_text607a8Props: React.Dispatch<React.SetStateAction<any>>
-  duration_header_textdbe14: any,
-  setduration_header_textdbe14:React.Dispatch<React.SetStateAction<any>>
-  duration_header_textdbe14Props: any 
-  setduration_header_textdbe14Props: React.Dispatch<React.SetStateAction<any>>
-  duration_sub_header_text8cd07: any,
-  setduration_sub_header_text8cd07:React.Dispatch<React.SetStateAction<any>>
-  duration_sub_header_text8cd07Props: any 
-  setduration_sub_header_text8cd07Props: React.Dispatch<React.SetStateAction<any>>
-  valid_new_text4d583: any,
-  setvalid_new_text4d583:React.Dispatch<React.SetStateAction<any>>
-  valid_new_text4d583Props: any 
-  setvalid_new_text4d583Props: React.Dispatch<React.SetStateAction<any>>
-  valid_until_date74033: any,
-  setvalid_until_date74033:React.Dispatch<React.SetStateAction<any>>
-  valid_until_date74033Props: any 
-  setvalid_until_date74033Props: React.Dispatch<React.SetStateAction<any>>
-  claim_date2e963: any,
-  setclaim_date2e963:React.Dispatch<React.SetStateAction<any>>
-  claim_date2e963Props: any 
-  setclaim_date2e963Props: React.Dispatch<React.SetStateAction<any>>
-  expiry_text405c5: any,
-  setexpiry_text405c5:React.Dispatch<React.SetStateAction<any>>
-  expiry_text405c5Props: any 
-  setexpiry_text405c5Props: React.Dispatch<React.SetStateAction<any>>
-  valid_text66db3: any,
-  setvalid_text66db3:React.Dispatch<React.SetStateAction<any>>
-  valid_text66db3Props: any 
-  setvalid_text66db3Props: React.Dispatch<React.SetStateAction<any>>
-  place_of_expiry927c8: any,
-  setplace_of_expiry927c8:React.Dispatch<React.SetStateAction<any>>
-  place_of_expiry927c8Props: any 
-  setplace_of_expiry927c8Props: React.Dispatch<React.SetStateAction<any>>
-  new_textb301a: any,
-  setnew_textb301a:React.Dispatch<React.SetStateAction<any>>
-  new_textb301aProps: any 
-  setnew_textb301aProps: React.Dispatch<React.SetStateAction<any>>
-  security_textadedb: any,
-  setsecurity_textadedb:React.Dispatch<React.SetStateAction<any>>
-  security_textadedbProps: any 
-  setsecurity_textadedbProps: React.Dispatch<React.SetStateAction<any>>
-  security_sub_header_textafe62: any,
-  setsecurity_sub_header_textafe62:React.Dispatch<React.SetStateAction<any>>
-  security_sub_header_textafe62Props: any 
-  setsecurity_sub_header_textafe62Props: React.Dispatch<React.SetStateAction<any>>
-  savings_current_text6c346: any,
-  setsavings_current_text6c346:React.Dispatch<React.SetStateAction<any>>
-  savings_current_text6c346Props: any 
-  setsavings_current_text6c346Props: React.Dispatch<React.SetStateAction<any>>
-  savings_current_sub_text519e5: any,
-  setsavings_current_sub_text519e5:React.Dispatch<React.SetStateAction<any>>
-  savings_current_sub_text519e5Props: any 
-  setsavings_current_sub_text519e5Props: React.Dispatch<React.SetStateAction<any>>
-  deposit_textec5d9: any,
-  setdeposit_textec5d9:React.Dispatch<React.SetStateAction<any>>
-  deposit_textec5d9Props: any 
-  setdeposit_textec5d9Props: React.Dispatch<React.SetStateAction<any>>
-  deposit_sub_text61ded: any,
-  setdeposit_sub_text61ded:React.Dispatch<React.SetStateAction<any>>
-  deposit_sub_text61dedProps: any 
-  setdeposit_sub_text61dedProps: React.Dispatch<React.SetStateAction<any>>
-  fd_text2317e: any,
-  setfd_text2317e:React.Dispatch<React.SetStateAction<any>>
-  fd_text2317eProps: any 
-  setfd_text2317eProps: React.Dispatch<React.SetStateAction<any>>
-  fd_sub_textd69c6: any,
-  setfd_sub_textd69c6:React.Dispatch<React.SetStateAction<any>>
-  fd_sub_textd69c6Props: any 
-  setfd_sub_textd69c6Props: React.Dispatch<React.SetStateAction<any>>
-  bt_back_dates_and_securitybb2c9: any,
-  setbt_back_dates_and_securitybb2c9:React.Dispatch<React.SetStateAction<any>>
-  bt_back_dates_and_securitybb2c9Props: any 
-  setbt_back_dates_and_securitybb2c9Props: React.Dispatch<React.SetStateAction<any>>
-  bt_next_working_and_documentsa5e88: any,
-  setbt_next_working_and_documentsa5e88:React.Dispatch<React.SetStateAction<any>>
-  bt_next_working_and_documentsa5e88Props: any 
-  setbt_next_working_and_documentsa5e88Props: React.Dispatch<React.SetStateAction<any>>
-  date_hand_back84a5e: any,
-  setdate_hand_back84a5e:React.Dispatch<React.SetStateAction<any>>
-  date_hand_back84a5eProps: any 
-  setdate_hand_back84a5eProps: React.Dispatch<React.SetStateAction<any>>
-  step_three_text0118b: any,
-  setstep_three_text0118b:React.Dispatch<React.SetStateAction<any>>
-  step_three_text0118bProps: any 
-  setstep_three_text0118bProps: React.Dispatch<React.SetStateAction<any>>
-  guarantee_docx62c6e: any,
-  setguarantee_docx62c6e:React.Dispatch<React.SetStateAction<any>>
-  guarantee_docx62c6eProps: any 
-  setguarantee_docx62c6eProps: React.Dispatch<React.SetStateAction<any>>
-  guarantee_wording782d6: any,
-  setguarantee_wording782d6:React.Dispatch<React.SetStateAction<any>>
-  guarantee_wording782d6Props: any 
-  setguarantee_wording782d6Props: React.Dispatch<React.SetStateAction<any>>
-  guarantee_wordaba3e: any,
-  setguarantee_wordaba3e:React.Dispatch<React.SetStateAction<any>>
-  guarantee_wordaba3eProps: any 
-  setguarantee_wordaba3eProps: React.Dispatch<React.SetStateAction<any>>
-  guarantee_wordingf8f20: any,
-  setguarantee_wordingf8f20:React.Dispatch<React.SetStateAction<any>>
-  guarantee_wordingf8f20Props: any 
-  setguarantee_wordingf8f20Props: React.Dispatch<React.SetStateAction<any>>
-  additional_info65271: any,
-  setadditional_info65271:React.Dispatch<React.SetStateAction<any>>
-  additional_info65271Props: any 
-  setadditional_info65271Props: React.Dispatch<React.SetStateAction<any>>
-  your_id_text5f993: any,
-  setyour_id_text5f993:React.Dispatch<React.SetStateAction<any>>
-  your_id_text5f993Props: any 
-  setyour_id_text5f993Props: React.Dispatch<React.SetStateAction<any>>
-  id_doc_sub_text9e637: any,
-  setid_doc_sub_text9e637:React.Dispatch<React.SetStateAction<any>>
-  id_doc_sub_text9e637Props: any 
-  setid_doc_sub_text9e637Props: React.Dispatch<React.SetStateAction<any>>
-  original_text17869: any,
-  setoriginal_text17869:React.Dispatch<React.SetStateAction<any>>
-  original_text17869Props: any 
-  setoriginal_text17869Props: React.Dispatch<React.SetStateAction<any>>
-  original_sub_textc6c2b: any,
-  setoriginal_sub_textc6c2b:React.Dispatch<React.SetStateAction<any>>
-  original_sub_textc6c2bProps: any 
-  setoriginal_sub_textc6c2bProps: React.Dispatch<React.SetStateAction<any>>
-  pan_new_text8b7fe: any,
-  setpan_new_text8b7fe:React.Dispatch<React.SetStateAction<any>>
-  pan_new_text8b7feProps: any 
-  setpan_new_text8b7feProps: React.Dispatch<React.SetStateAction<any>>
-  pan_card_text1ecbe: any,
-  setpan_card_text1ecbe:React.Dispatch<React.SetStateAction<any>>
-  pan_card_text1ecbeProps: any 
-  setpan_card_text1ecbeProps: React.Dispatch<React.SetStateAction<any>>
-  pan_doc_upload_panel4bb37: any,
-  setpan_doc_upload_panel4bb37:React.Dispatch<React.SetStateAction<any>>
-  pan_doc_upload_panel4bb37Props: any 
-  setpan_doc_upload_panel4bb37Props: React.Dispatch<React.SetStateAction<any>>
-  mb_textf4635: any,
-  setmb_textf4635:React.Dispatch<React.SetStateAction<any>>
-  mb_textf4635Props: any 
-  setmb_textf4635Props: React.Dispatch<React.SetStateAction<any>>
-  aadhar_new_text46e9e: any,
-  setaadhar_new_text46e9e:React.Dispatch<React.SetStateAction<any>>
-  aadhar_new_text46e9eProps: any 
-  setaadhar_new_text46e9eProps: React.Dispatch<React.SetStateAction<any>>
-  aadhaar_text53f1b: any,
-  setaadhaar_text53f1b:React.Dispatch<React.SetStateAction<any>>
-  aadhaar_text53f1bProps: any 
-  setaadhaar_text53f1bProps: React.Dispatch<React.SetStateAction<any>>
-  aadhaar_doc_upload_panel79c2b: any,
-  setaadhaar_doc_upload_panel79c2b:React.Dispatch<React.SetStateAction<any>>
-  aadhaar_doc_upload_panel79c2bProps: any 
-  setaadhaar_doc_upload_panel79c2bProps: React.Dispatch<React.SetStateAction<any>>
-  aadhaar_mb_text0224d: any,
-  setaadhaar_mb_text0224d:React.Dispatch<React.SetStateAction<any>>
-  aadhaar_mb_text0224dProps: any 
-  setaadhaar_mb_text0224dProps: React.Dispatch<React.SetStateAction<any>>
-  proof_textdd5ab: any,
-  setproof_textdd5ab:React.Dispatch<React.SetStateAction<any>>
-  proof_textdd5abProps: any 
-  setproof_textdd5abProps: React.Dispatch<React.SetStateAction<any>>
-  photo_textc07a6: any,
-  setphoto_textc07a6:React.Dispatch<React.SetStateAction<any>>
-  photo_textc07a6Props: any 
-  setphoto_textc07a6Props: React.Dispatch<React.SetStateAction<any>>
-  photo_doc_upload_paneld584d: any,
-  setphoto_doc_upload_paneld584d:React.Dispatch<React.SetStateAction<any>>
-  photo_doc_upload_paneld584dProps: any 
-  setphoto_doc_upload_paneld584dProps: React.Dispatch<React.SetStateAction<any>>
-  photo_mb_text37da8: any,
-  setphoto_mb_text37da8:React.Dispatch<React.SetStateAction<any>>
-  photo_mb_text37da8Props: any 
-  setphoto_mb_text37da8Props: React.Dispatch<React.SetStateAction<any>>
-  guarantee_text661b0: any,
-  setguarantee_text661b0:React.Dispatch<React.SetStateAction<any>>
-  guarantee_text661b0Props: any 
-  setguarantee_text661b0Props: React.Dispatch<React.SetStateAction<any>>
-  contract_text5a8ce: any,
-  setcontract_text5a8ce:React.Dispatch<React.SetStateAction<any>>
-  contract_text5a8ceProps: any 
-  setcontract_text5a8ceProps: React.Dispatch<React.SetStateAction<any>>
-  tender_text444dc: any,
-  settender_text444dc:React.Dispatch<React.SetStateAction<any>>
-  tender_text444dcProps: any 
-  settender_text444dcProps: React.Dispatch<React.SetStateAction<any>>
-  contract_doc_upload_panela1735: any,
-  setcontract_doc_upload_panela1735:React.Dispatch<React.SetStateAction<any>>
-  contract_doc_upload_panela1735Props: any 
-  setcontract_doc_upload_panela1735Props: React.Dispatch<React.SetStateAction<any>>
-  tender_mb_textd5a36: any,
-  settender_mb_textd5a36:React.Dispatch<React.SetStateAction<any>>
-  tender_mb_textd5a36Props: any 
-  settender_mb_textd5a36Props: React.Dispatch<React.SetStateAction<any>>
-  format_textea68f: any,
-  setformat_textea68f:React.Dispatch<React.SetStateAction<any>>
-  format_textea68fProps: any 
-  setformat_textea68fProps: React.Dispatch<React.SetStateAction<any>>
-  beneficiary_doc_upload_panelb6feb: any,
-  setbeneficiary_doc_upload_panelb6feb:React.Dispatch<React.SetStateAction<any>>
-  beneficiary_doc_upload_panelb6febProps: any 
-  setbeneficiary_doc_upload_panelb6febProps: React.Dispatch<React.SetStateAction<any>>
-  format_mb_textbab22: any,
-  setformat_mb_textbab22:React.Dispatch<React.SetStateAction<any>>
-  format_mb_textbab22Props: any 
-  setformat_mb_textbab22Props: React.Dispatch<React.SetStateAction<any>>
-  bt_back_working_and_documents5f44a: any,
-  setbt_back_working_and_documents5f44a:React.Dispatch<React.SetStateAction<any>>
-  bt_back_working_and_documents5f44aProps: any 
-  setbt_back_working_and_documents5f44aProps: React.Dispatch<React.SetStateAction<any>>
-  bt_next_confirm_and_sign59038: any,
-  setbt_next_confirm_and_sign59038:React.Dispatch<React.SetStateAction<any>>
-  bt_next_confirm_and_sign59038Props: any 
-  setbt_next_confirm_and_sign59038Props: React.Dispatch<React.SetStateAction<any>>
-  step_four_textcb4ee: any,
-  setstep_four_textcb4ee:React.Dispatch<React.SetStateAction<any>>
-  step_four_textcb4eeProps: any 
-  setstep_four_textcb4eeProps: React.Dispatch<React.SetStateAction<any>>
-  work_hand_back_texte7135: any,
-  setwork_hand_back_texte7135:React.Dispatch<React.SetStateAction<any>>
-  work_hand_back_texte7135Props: any 
-  setwork_hand_back_texte7135Props: React.Dispatch<React.SetStateAction<any>>
-  check_text1b681: any,
-  setcheck_text1b681:React.Dispatch<React.SetStateAction<any>>
-  check_text1b681Props: any 
-  setcheck_text1b681Props: React.Dispatch<React.SetStateAction<any>>
-  amount_new_textcbd22: any,
-  setamount_new_textcbd22:React.Dispatch<React.SetStateAction<any>>
-  amount_new_textcbd22Props: any 
-  setamount_new_textcbd22Props: React.Dispatch<React.SetStateAction<any>>
-  amount_header_text824ab: any,
-  setamount_header_text824ab:React.Dispatch<React.SetStateAction<any>>
-  amount_header_text824abProps: any 
-  setamount_header_text824abProps: React.Dispatch<React.SetStateAction<any>>
-  amount_sub_text56a2d: any,
-  setamount_sub_text56a2d:React.Dispatch<React.SetStateAction<any>>
-  amount_sub_text56a2dProps: any 
-  setamount_sub_text56a2dProps: React.Dispatch<React.SetStateAction<any>>
-  margin_textfa614: any,
-  setmargin_textfa614:React.Dispatch<React.SetStateAction<any>>
-  margin_textfa614Props: any 
-  setmargin_textfa614Props: React.Dispatch<React.SetStateAction<any>>
-  margin_percentage2bca4: any,
-  setmargin_percentage2bca4:React.Dispatch<React.SetStateAction<any>>
-  margin_percentage2bca4Props: any 
-  setmargin_percentage2bca4Props: React.Dispatch<React.SetStateAction<any>>
-  margin_amount_inre4cee: any,
-  setmargin_amount_inre4cee:React.Dispatch<React.SetStateAction<any>>
-  margin_amount_inre4ceeProps: any 
-  setmargin_amount_inre4ceeProps: React.Dispatch<React.SetStateAction<any>>
-  divider669ed: any,
-  setdivider669ed:React.Dispatch<React.SetStateAction<any>>
-  divider669edProps: any 
-  setdivider669edProps: React.Dispatch<React.SetStateAction<any>>
-  bg_commission_text28096: any,
-  setbg_commission_text28096:React.Dispatch<React.SetStateAction<any>>
-  bg_commission_text28096Props: any 
-  setbg_commission_text28096Props: React.Dispatch<React.SetStateAction<any>>
-  bg_sub_text57e84: any,
-  setbg_sub_text57e84:React.Dispatch<React.SetStateAction<any>>
-  bg_sub_text57e84Props: any 
-  setbg_sub_text57e84Props: React.Dispatch<React.SetStateAction<any>>
-  est_commission_inra6d1e: any,
-  setest_commission_inra6d1e:React.Dispatch<React.SetStateAction<any>>
-  est_commission_inra6d1eProps: any 
-  setest_commission_inra6d1eProps: React.Dispatch<React.SetStateAction<any>>
-  sub_dividerc519f: any,
-  setsub_dividerc519f:React.Dispatch<React.SetStateAction<any>>
-  sub_dividerc519fProps: any 
-  setsub_dividerc519fProps: React.Dispatch<React.SetStateAction<any>>
-  total_deposit_text09f95: any,
-  settotal_deposit_text09f95:React.Dispatch<React.SetStateAction<any>>
-  total_deposit_text09f95Props: any 
-  settotal_deposit_text09f95Props: React.Dispatch<React.SetStateAction<any>>
-  example_textc44cf: any,
-  setexample_textc44cf:React.Dispatch<React.SetStateAction<any>>
-  example_textc44cfProps: any 
-  setexample_textc44cfProps: React.Dispatch<React.SetStateAction<any>>
-  est_total_deposit_inr84a00: any,
-  setest_total_deposit_inr84a00:React.Dispatch<React.SetStateAction<any>>
-  est_total_deposit_inr84a00Props: any 
-  setest_total_deposit_inr84a00Props: React.Dispatch<React.SetStateAction<any>>
-  confirmationb7194: any,
-  setconfirmationb7194:React.Dispatch<React.SetStateAction<any>>
-  confirmationb7194Props: any 
-  setconfirmationb7194Props: React.Dispatch<React.SetStateAction<any>>
-  what_happens_text62bdf: any,
-  setwhat_happens_text62bdf:React.Dispatch<React.SetStateAction<any>>
-  what_happens_text62bdfProps: any 
-  setwhat_happens_text62bdfProps: React.Dispatch<React.SetStateAction<any>>
-  what_happens_sub_header_text86b45: any,
-  setwhat_happens_sub_header_text86b45:React.Dispatch<React.SetStateAction<any>>
-  what_happens_sub_header_text86b45Props: any 
-  setwhat_happens_sub_header_text86b45Props: React.Dispatch<React.SetStateAction<any>>
-  application_no_text55453: any,
-  setapplication_no_text55453:React.Dispatch<React.SetStateAction<any>>
-  application_no_text55453Props: any 
-  setapplication_no_text55453Props: React.Dispatch<React.SetStateAction<any>>
-  application_no_sub_textb54c5: any,
-  setapplication_no_sub_textb54c5:React.Dispatch<React.SetStateAction<any>>
-  application_no_sub_textb54c5Props: any 
-  setapplication_no_sub_textb54c5Props: React.Dispatch<React.SetStateAction<any>>
-  credit_text3f805: any,
-  setcredit_text3f805:React.Dispatch<React.SetStateAction<any>>
-  credit_text3f805Props: any 
-  setcredit_text3f805Props: React.Dispatch<React.SetStateAction<any>>
-  credit_sub_text5f581: any,
-  setcredit_sub_text5f581:React.Dispatch<React.SetStateAction<any>>
-  credit_sub_text5f581Props: any 
-  setcredit_sub_text5f581Props: React.Dispatch<React.SetStateAction<any>>
-  accoun_texte6669: any,
-  setaccoun_texte6669:React.Dispatch<React.SetStateAction<any>>
-  accoun_texte6669Props: any 
-  setaccoun_texte6669Props: React.Dispatch<React.SetStateAction<any>>
-  account_sub_text81ca0: any,
-  setaccount_sub_text81ca0:React.Dispatch<React.SetStateAction<any>>
-  account_sub_text81ca0Props: any 
-  setaccount_sub_text81ca0Props: React.Dispatch<React.SetStateAction<any>>
-  fd_open_text8af86: any,
-  setfd_open_text8af86:React.Dispatch<React.SetStateAction<any>>
-  fd_open_text8af86Props: any 
-  setfd_open_text8af86Props: React.Dispatch<React.SetStateAction<any>>
-  fd_open_sub_textdb604: any,
-  setfd_open_sub_textdb604:React.Dispatch<React.SetStateAction<any>>
-  fd_open_sub_textdb604Props: any 
-  setfd_open_sub_textdb604Props: React.Dispatch<React.SetStateAction<any>>
-  declaration_textc6334: any,
-  setdeclaration_textc6334:React.Dispatch<React.SetStateAction<any>>
-  declaration_textc6334Props: any 
-  setdeclaration_textc6334Props: React.Dispatch<React.SetStateAction<any>>
-  on_screen_r_texte488d: any,
-  seton_screen_r_texte488d:React.Dispatch<React.SetStateAction<any>>
-  on_screen_r_texte488dProps: any 
-  seton_screen_r_texte488dProps: React.Dispatch<React.SetStateAction<any>>
-  terms_accepted73d90: any,
-  setterms_accepted73d90:React.Dispatch<React.SetStateAction<any>>
-  terms_accepted73d90Props: any 
-  setterms_accepted73d90Props: React.Dispatch<React.SetStateAction<any>>
-  confirm_new_text82050: any,
-  setconfirm_new_text82050:React.Dispatch<React.SetStateAction<any>>
-  confirm_new_text82050Props: any 
-  setconfirm_new_text82050Props: React.Dispatch<React.SetStateAction<any>>
-  confirm_text84250: any,
-  setconfirm_text84250:React.Dispatch<React.SetStateAction<any>>
-  confirm_text84250Props: any 
-  setconfirm_text84250Props: React.Dispatch<React.SetStateAction<any>>
-  agree_text224b0: any,
-  setagree_text224b0:React.Dispatch<React.SetStateAction<any>>
-  agree_text224b0Props: any 
-  setagree_text224b0Props: React.Dispatch<React.SetStateAction<any>>
-  account_consentbe83f: any,
-  setaccount_consentbe83f:React.Dispatch<React.SetStateAction<any>>
-  account_consentbe83fProps: any 
-  setaccount_consentbe83fProps: React.Dispatch<React.SetStateAction<any>>
-  agree_new_textb09fb: any,
-  setagree_new_textb09fb:React.Dispatch<React.SetStateAction<any>>
-  agree_new_textb09fbProps: any 
-  setagree_new_textb09fbProps: React.Dispatch<React.SetStateAction<any>>
-  sign_txtd6bfd: any,
-  setsign_txtd6bfd:React.Dispatch<React.SetStateAction<any>>
-  sign_txtd6bfdProps: any 
-  setsign_txtd6bfdProps: React.Dispatch<React.SetStateAction<any>>
-  signature5d7ae: any,
-  setsignature5d7ae:React.Dispatch<React.SetStateAction<any>>
-  signature5d7aeProps: any 
-  setsignature5d7aeProps: React.Dispatch<React.SetStateAction<any>>
-  bt_back_confirm_and_sign8d26d: any,
-  setbt_back_confirm_and_sign8d26d:React.Dispatch<React.SetStateAction<any>>
-  bt_back_confirm_and_sign8d26dProps: any 
-  setbt_back_confirm_and_sign8d26dProps: React.Dispatch<React.SetStateAction<any>>
-  bt_next_finish86151: any,
-  setbt_next_finish86151:React.Dispatch<React.SetStateAction<any>>
-  bt_next_finish86151Props: any 
-  setbt_next_finish86151Props: React.Dispatch<React.SetStateAction<any>>
-  hand_back_staff_texta31f5: any,
-  sethand_back_staff_texta31f5:React.Dispatch<React.SetStateAction<any>>
-  hand_back_staff_texta31f5Props: any 
-  sethand_back_staff_texta31f5Props: React.Dispatch<React.SetStateAction<any>>
-  step_five_five20a06: any,
-  setstep_five_five20a06:React.Dispatch<React.SetStateAction<any>>
-  step_five_five20a06Props: any 
-  setstep_five_five20a06Props: React.Dispatch<React.SetStateAction<any>>
-  new_text20b05: any,
-  setnew_text20b05:React.Dispatch<React.SetStateAction<any>>
-  new_text20b05Props: any 
-  setnew_text20b05Props: React.Dispatch<React.SetStateAction<any>>
-  age_condition_text4ba0d: any,
-  setage_condition_text4ba0d:React.Dispatch<React.SetStateAction<any>>
-  age_condition_text4ba0dProps: any 
-  setage_condition_text4ba0dProps: React.Dispatch<React.SetStateAction<any>>
-  age_limit_texte13dd: any,
-  setage_limit_texte13dd:React.Dispatch<React.SetStateAction<any>>
-  age_limit_texte13ddProps: any 
-  setage_limit_texte13ddProps: React.Dispatch<React.SetStateAction<any>>
-  dob_condition_textf5c3d: any,
-  setdob_condition_textf5c3d:React.Dispatch<React.SetStateAction<any>>
-  dob_condition_textf5c3dProps: any 
-  setdob_condition_textf5c3dProps: React.Dispatch<React.SetStateAction<any>>
-  text30518: any,
-  settext30518:React.Dispatch<React.SetStateAction<any>>
-  text30518Props: any 
-  settext30518Props: React.Dispatch<React.SetStateAction<any>>
-  app_pdf_text682da: any,
-  setapp_pdf_text682da:React.Dispatch<React.SetStateAction<any>>
-  app_pdf_text682daProps: any 
-  setapp_pdf_text682daProps: React.Dispatch<React.SetStateAction<any>>
-  application_nocea3d: any,
-  setapplication_nocea3d:React.Dispatch<React.SetStateAction<any>>
-  application_nocea3dProps: any 
-  setapplication_nocea3dProps: React.Dispatch<React.SetStateAction<any>>
-  sms_email_textb0195: any,
-  setsms_email_textb0195:React.Dispatch<React.SetStateAction<any>>
-  sms_email_textb0195Props: any 
-  setsms_email_textb0195Props: React.Dispatch<React.SetStateAction<any>>
+  tran_main_group1dc7f: any 
+  settran_main_group1dc7f: React.Dispatch<React.SetStateAction<any>>
+  tran_main_group1dc7fProps: any 
+  settran_main_group1dc7fProps: React.Dispatch<React.SetStateAction<any>>
+  tran_tab_group08b64: any 
+  settran_tab_group08b64: React.Dispatch<React.SetStateAction<any>>
+  tran_tab_group08b64Props: any 
+  settran_tab_group08b64Props: React.Dispatch<React.SetStateAction<any>>
+  view_all_tab4a963: any 
+  setview_all_tab4a963: React.Dispatch<React.SetStateAction<any>>
+  view_all_tab4a963Props: any 
+  setview_all_tab4a963Props: React.Dispatch<React.SetStateAction<any>>
+  view_all_tablec9e87: any 
+  setview_all_tablec9e87: React.Dispatch<React.SetStateAction<any>>
+  view_all_tablec9e87Props: any 
+  setview_all_tablec9e87Props: React.Dispatch<React.SetStateAction<any>>
+  view_all_journey_group67ce4: any 
+  setview_all_journey_group67ce4: React.Dispatch<React.SetStateAction<any>>
+  view_all_journey_group67ce4Props: any 
+  setview_all_journey_group67ce4Props: React.Dispatch<React.SetStateAction<any>>
+  failure_queue_tab69f01: any 
+  setfailure_queue_tab69f01: React.Dispatch<React.SetStateAction<any>>
+  failure_queue_tab69f01Props: any 
+  setfailure_queue_tab69f01Props: React.Dispatch<React.SetStateAction<any>>
+  failure_queue_tablea476f: any 
+  setfailure_queue_tablea476f: React.Dispatch<React.SetStateAction<any>>
+  failure_queue_tablea476fProps: any 
+  setfailure_queue_tablea476fProps: React.Dispatch<React.SetStateAction<any>>
+  failure_queue_journey_group36aba: any 
+  setfailure_queue_journey_group36aba: React.Dispatch<React.SetStateAction<any>>
+  failure_queue_journey_group36abaProps: any 
+  setfailure_queue_journey_group36abaProps: React.Dispatch<React.SetStateAction<any>>
+  success_queue_tabef582: any 
+  setsuccess_queue_tabef582: React.Dispatch<React.SetStateAction<any>>
+  success_queue_tabef582Props: any 
+  setsuccess_queue_tabef582Props: React.Dispatch<React.SetStateAction<any>>
+  success_queue_table63aae: any 
+  setsuccess_queue_table63aae: React.Dispatch<React.SetStateAction<any>>
+  success_queue_table63aaeProps: any 
+  setsuccess_queue_table63aaeProps: React.Dispatch<React.SetStateAction<any>>
+  success_queue_journey_group755eb: any 
+  setsuccess_queue_journey_group755eb: React.Dispatch<React.SetStateAction<any>>
+  success_queue_journey_group755ebProps: any 
+  setsuccess_queue_journey_group755ebProps: React.Dispatch<React.SetStateAction<any>>
+  return_queue_tab5611e: any 
+  setreturn_queue_tab5611e: React.Dispatch<React.SetStateAction<any>>
+  return_queue_tab5611eProps: any 
+  setreturn_queue_tab5611eProps: React.Dispatch<React.SetStateAction<any>>
+  return_queue_table267f0: any 
+  setreturn_queue_table267f0: React.Dispatch<React.SetStateAction<any>>
+  return_queue_table267f0Props: any 
+  setreturn_queue_table267f0Props: React.Dispatch<React.SetStateAction<any>>
+  return_queue_journey_group92c55: any 
+  setreturn_queue_journey_group92c55: React.Dispatch<React.SetStateAction<any>>
+  return_queue_journey_group92c55Props: any 
+  setreturn_queue_journey_group92c55Props: React.Dispatch<React.SetStateAction<any>>
+  operational_pending_tab67331: any 
+  setoperational_pending_tab67331: React.Dispatch<React.SetStateAction<any>>
+  operational_pending_tab67331Props: any 
+  setoperational_pending_tab67331Props: React.Dispatch<React.SetStateAction<any>>
+  tran_tablebf33f: any 
+  settran_tablebf33f: React.Dispatch<React.SetStateAction<any>>
+  tran_tablebf33fProps: any 
+  settran_tablebf33fProps: React.Dispatch<React.SetStateAction<any>>
+  vgph_source_main4eeb1: any 
+  setvgph_source_main4eeb1: React.Dispatch<React.SetStateAction<any>>
+  vgph_source_main4eeb1Props: any 
+  setvgph_source_main4eeb1Props: React.Dispatch<React.SetStateAction<any>>
+  operational_pending_journey_group63667: any 
+  setoperational_pending_journey_group63667: React.Dispatch<React.SetStateAction<any>>
+  operational_pending_journey_group63667Props: any 
+  setoperational_pending_journey_group63667Props: React.Dispatch<React.SetStateAction<any>>
+  prepare_btn_groupc141e: any 
+  setprepare_btn_groupc141e: React.Dispatch<React.SetStateAction<any>>
+  prepare_btn_groupc141eProps: any 
+  setprepare_btn_groupc141eProps: React.Dispatch<React.SetStateAction<any>>
+  dynamicactionseb6b1: any 
+  setdynamicactionseb6b1: React.Dispatch<React.SetStateAction<any>>
+  dynamicactionseb6b1Props: any 
+  setdynamicactionseb6b1Props: React.Dispatch<React.SetStateAction<any>>
+  operational_pending_table0a253: any 
+  setoperational_pending_table0a253: React.Dispatch<React.SetStateAction<any>>
+  operational_pending_table0a253Props: any 
+  setoperational_pending_table0a253Props: React.Dispatch<React.SetStateAction<any>>
+  technical_pending_tab0b23f: any 
+  settechnical_pending_tab0b23f: React.Dispatch<React.SetStateAction<any>>
+  technical_pending_tab0b23fProps: any 
+  settechnical_pending_tab0b23fProps: React.Dispatch<React.SetStateAction<any>>
+  technical_pending_table84f30: any 
+  settechnical_pending_table84f30: React.Dispatch<React.SetStateAction<any>>
+  technical_pending_table84f30Props: any 
+  settechnical_pending_table84f30Props: React.Dispatch<React.SetStateAction<any>>
+  technical_pending_journey_groupe4f03: any 
+  settechnical_pending_journey_groupe4f03: React.Dispatch<React.SetStateAction<any>>
+  technical_pending_journey_groupe4f03Props: any 
+  settechnical_pending_journey_groupe4f03Props: React.Dispatch<React.SetStateAction<any>>
+  notification_pending_tabac197: any 
+  setnotification_pending_tabac197: React.Dispatch<React.SetStateAction<any>>
+  notification_pending_tabac197Props: any 
+  setnotification_pending_tabac197Props: React.Dispatch<React.SetStateAction<any>>
+  notification_pending_tablebf98e: any 
+  setnotification_pending_tablebf98e: React.Dispatch<React.SetStateAction<any>>
+  notification_pending_tablebf98eProps: any 
+  setnotification_pending_tablebf98eProps: React.Dispatch<React.SetStateAction<any>>
+  notification_pending_journey_group85aa9: any 
+  setnotification_pending_journey_group85aa9: React.Dispatch<React.SetStateAction<any>>
+  notification_pending_journey_group85aa9Props: any 
+  setnotification_pending_journey_group85aa9Props: React.Dispatch<React.SetStateAction<any>>
+  main_group2004e: any 
+  setmain_group2004e: React.Dispatch<React.SetStateAction<any>>
+  main_group2004eProps: any 
+  setmain_group2004eProps: React.Dispatch<React.SetStateAction<any>>
+  retrieval_req_admi006_maingroupb3001: any 
+  setretrieval_req_admi006_maingroupb3001: React.Dispatch<React.SetStateAction<any>>
+  retrieval_req_admi006_maingroupb3001Props: any 
+  setretrieval_req_admi006_maingroupb3001Props: React.Dispatch<React.SetStateAction<any>>
+  retrievalrequestsubgroup93f48: any 
+  setretrievalrequestsubgroup93f48: React.Dispatch<React.SetStateAction<any>>
+  retrievalrequestsubgroup93f48Props: any 
+  setretrievalrequestsubgroup93f48Props: React.Dispatch<React.SetStateAction<any>>
+  dynamicactions3e91b: any 
+  setdynamicactions3e91b: React.Dispatch<React.SetStateAction<any>>
+  dynamicactions3e91bProps: any 
+  setdynamicactions3e91bProps: React.Dispatch<React.SetStateAction<any>>
+  groupb130a: any 
+  setgroupb130a: React.Dispatch<React.SetStateAction<any>>
+  groupb130aProps: any 
+  setgroupb130aProps: React.Dispatch<React.SetStateAction<any>>
+  header_group6dfa8: any 
+  setheader_group6dfa8: React.Dispatch<React.SetStateAction<any>>
+  header_group6dfa8Props: any 
+  setheader_group6dfa8Props: React.Dispatch<React.SetStateAction<any>>
+  transaction_tab_group0425e: any 
+  settransaction_tab_group0425e: React.Dispatch<React.SetStateAction<any>>
+  transaction_tab_group0425eProps: any 
+  settransaction_tab_group0425eProps: React.Dispatch<React.SetStateAction<any>>
+  dynamic_button_group6b08b: any 
+  setdynamic_button_group6b08b: React.Dispatch<React.SetStateAction<any>>
+  dynamic_button_group6b08bProps: any 
+  setdynamic_button_group6b08bProps: React.Dispatch<React.SetStateAction<any>>
+  cheque_infof6f5d: any 
+  setcheque_infof6f5d: React.Dispatch<React.SetStateAction<any>>
+  cheque_infof6f5dProps: any 
+  setcheque_infof6f5dProps: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_grp7d02f: any 
+  setcheque_info_grp7d02f: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_grp7d02fProps: any 
+  setcheque_info_grp7d02fProps: React.Dispatch<React.SetStateAction<any>>
+  check_scan_group32fc0: any 
+  setcheck_scan_group32fc0: React.Dispatch<React.SetStateAction<any>>
+  check_scan_group32fc0Props: any 
+  setcheck_scan_group32fc0Props: React.Dispatch<React.SetStateAction<any>>
+  details_groupbe5be: any 
+  setdetails_groupbe5be: React.Dispatch<React.SetStateAction<any>>
+  details_groupbe5beProps: any 
+  setdetails_groupbe5beProps: React.Dispatch<React.SetStateAction<any>>
+  details_info325a6: any 
+  setdetails_info325a6: React.Dispatch<React.SetStateAction<any>>
+  details_info325a6Props: any 
+  setdetails_info325a6Props: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_groupf9709: any 
+  setcheque_info_groupf9709: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_groupf9709Props: any 
+  setcheque_info_groupf9709Props: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_tab_groupe95c3: any 
+  setcheque_info_tab_groupe95c3: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_tab_groupe95c3Props: any 
+  setcheque_info_tab_groupe95c3Props: React.Dispatch<React.SetStateAction<any>>
+  failuers_tab_headerc581d: any 
+  setfailuers_tab_headerc581d: React.Dispatch<React.SetStateAction<any>>
+  failuers_tab_headerc581dProps: any 
+  setfailuers_tab_headerc581dProps: React.Dispatch<React.SetStateAction<any>>
+  failuers_tableeb197: any 
+  setfailuers_tableeb197: React.Dispatch<React.SetStateAction<any>>
+  failuers_tableeb197Props: any 
+  setfailuers_tableeb197Props: React.Dispatch<React.SetStateAction<any>>
+  vaildation_list64677: any 
+  setvaildation_list64677: React.Dispatch<React.SetStateAction<any>>
+  vaildation_list64677Props: any 
+  setvaildation_list64677Props: React.Dispatch<React.SetStateAction<any>>
+  vaildation_table6a149: any 
+  setvaildation_table6a149: React.Dispatch<React.SetStateAction<any>>
+  vaildation_table6a149Props: any 
+  setvaildation_table6a149Props: React.Dispatch<React.SetStateAction<any>>
+  comment_ist501b2: any 
+  setcomment_ist501b2: React.Dispatch<React.SetStateAction<any>>
+  comment_ist501b2Props: any 
+  setcomment_ist501b2Props: React.Dispatch<React.SetStateAction<any>>
+  comment_table9febb: any 
+  setcomment_table9febb: React.Dispatch<React.SetStateAction<any>>
+  comment_table9febbProps: any 
+  setcomment_table9febbProps: React.Dispatch<React.SetStateAction<any>>
+  tran_info0d144: any 
+  settran_info0d144: React.Dispatch<React.SetStateAction<any>>
+  tran_info0d144Props: any 
+  settran_info0d144Props: React.Dispatch<React.SetStateAction<any>>
+  tran_info_group8208b: any 
+  settran_info_group8208b: React.Dispatch<React.SetStateAction<any>>
+  tran_info_group8208bProps: any 
+  settran_info_group8208bProps: React.Dispatch<React.SetStateAction<any>>
+  tran_info_tablefb8c4: any 
+  settran_info_tablefb8c4: React.Dispatch<React.SetStateAction<any>>
+  tran_info_tablefb8c4Props: any 
+  settran_info_tablefb8c4Props: React.Dispatch<React.SetStateAction<any>>
+  rejected_info2a86d: any 
+  setrejected_info2a86d: React.Dispatch<React.SetStateAction<any>>
+  rejected_info2a86dProps: any 
+  setrejected_info2a86dProps: React.Dispatch<React.SetStateAction<any>>
+  reject_info31645: any 
+  setreject_info31645: React.Dispatch<React.SetStateAction<any>>
+  reject_info31645Props: any 
+  setreject_info31645Props: React.Dispatch<React.SetStateAction<any>>
+  rejected_info_listbfa34: any 
+  setrejected_info_listbfa34: React.Dispatch<React.SetStateAction<any>>
+  rejected_info_listbfa34Props: any 
+  setrejected_info_listbfa34Props: React.Dispatch<React.SetStateAction<any>>
+  beneficiary_list_group01b7b: any 
+  setbeneficiary_list_group01b7b: React.Dispatch<React.SetStateAction<any>>
+  beneficiary_list_group01b7bProps: any 
+  setbeneficiary_list_group01b7bProps: React.Dispatch<React.SetStateAction<any>>
+  ben_list_groupeba87: any 
+  setben_list_groupeba87: React.Dispatch<React.SetStateAction<any>>
+  ben_list_groupeba87Props: any 
+  setben_list_groupeba87Props: React.Dispatch<React.SetStateAction<any>>
+  benc_group01484: any 
+  setbenc_group01484: React.Dispatch<React.SetStateAction<any>>
+  benc_group01484Props: any 
+  setbenc_group01484Props: React.Dispatch<React.SetStateAction<any>>
+  group56f6c: any 
+  setgroup56f6c: React.Dispatch<React.SetStateAction<any>>
+  group56f6cProps: any 
+  setgroup56f6cProps: React.Dispatch<React.SetStateAction<any>>
+  transaction_tab_group281e7: any 
+  settransaction_tab_group281e7: React.Dispatch<React.SetStateAction<any>>
+  transaction_tab_group281e7Props: any 
+  settransaction_tab_group281e7Props: React.Dispatch<React.SetStateAction<any>>
+  dynamic_button_group08eab: any 
+  setdynamic_button_group08eab: React.Dispatch<React.SetStateAction<any>>
+  dynamic_button_group08eabProps: any 
+  setdynamic_button_group08eabProps: React.Dispatch<React.SetStateAction<any>>
+  cheque_infoa32be: any 
+  setcheque_infoa32be: React.Dispatch<React.SetStateAction<any>>
+  cheque_infoa32beProps: any 
+  setcheque_infoa32beProps: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_grp6197e: any 
+  setcheque_info_grp6197e: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_grp6197eProps: any 
+  setcheque_info_grp6197eProps: React.Dispatch<React.SetStateAction<any>>
+  check_scan_groupfd764: any 
+  setcheck_scan_groupfd764: React.Dispatch<React.SetStateAction<any>>
+  check_scan_groupfd764Props: any 
+  setcheck_scan_groupfd764Props: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_group81049: any 
+  setcheque_info_group81049: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_group81049Props: any 
+  setcheque_info_group81049Props: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_tab_group0db8b: any 
+  setcheque_info_tab_group0db8b: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_tab_group0db8bProps: any 
+  setcheque_info_tab_group0db8bProps: React.Dispatch<React.SetStateAction<any>>
+  tran_ist1bee3: any 
+  settran_ist1bee3: React.Dispatch<React.SetStateAction<any>>
+  tran_ist1bee3Props: any 
+  settran_ist1bee3Props: React.Dispatch<React.SetStateAction<any>>
+  tran_table31382: any 
+  settran_table31382: React.Dispatch<React.SetStateAction<any>>
+  tran_table31382Props: any 
+  settran_table31382Props: React.Dispatch<React.SetStateAction<any>>
+  comment_list0c406: any 
+  setcomment_list0c406: React.Dispatch<React.SetStateAction<any>>
+  comment_list0c406Props: any 
+  setcomment_list0c406Props: React.Dispatch<React.SetStateAction<any>>
+  comment_table44dab: any 
+  setcomment_table44dab: React.Dispatch<React.SetStateAction<any>>
+  comment_table44dabProps: any 
+  setcomment_table44dabProps: React.Dispatch<React.SetStateAction<any>>
+  validation_list36586: any 
+  setvalidation_list36586: React.Dispatch<React.SetStateAction<any>>
+  validation_list36586Props: any 
+  setvalidation_list36586Props: React.Dispatch<React.SetStateAction<any>>
+  validation_tablea1518: any 
+  setvalidation_tablea1518: React.Dispatch<React.SetStateAction<any>>
+  validation_tablea1518Props: any 
+  setvalidation_tablea1518Props: React.Dispatch<React.SetStateAction<any>>
+  tran_infoc1a60: any 
+  settran_infoc1a60: React.Dispatch<React.SetStateAction<any>>
+  tran_infoc1a60Props: any 
+  settran_infoc1a60Props: React.Dispatch<React.SetStateAction<any>>
+  tran_info_group1842f: any 
+  settran_info_group1842f: React.Dispatch<React.SetStateAction<any>>
+  tran_info_group1842fProps: any 
+  settran_info_group1842fProps: React.Dispatch<React.SetStateAction<any>>
+  tran_info_table1bad5: any 
+  settran_info_table1bad5: React.Dispatch<React.SetStateAction<any>>
+  tran_info_table1bad5Props: any 
+  settran_info_table1bad5Props: React.Dispatch<React.SetStateAction<any>>
+  comment_info3a34a: any 
+  setcomment_info3a34a: React.Dispatch<React.SetStateAction<any>>
+  comment_info3a34aProps: any 
+  setcomment_info3a34aProps: React.Dispatch<React.SetStateAction<any>>
+  cmt_info_group83d20: any 
+  setcmt_info_group83d20: React.Dispatch<React.SetStateAction<any>>
+  cmt_info_group83d20Props: any 
+  setcmt_info_group83d20Props: React.Dispatch<React.SetStateAction<any>>
+  cmt_info_table23e1f: any 
+  setcmt_info_table23e1f: React.Dispatch<React.SetStateAction<any>>
+  cmt_info_table23e1fProps: any 
+  setcmt_info_table23e1fProps: React.Dispatch<React.SetStateAction<any>>
+  rejected_info005b2: any 
+  setrejected_info005b2: React.Dispatch<React.SetStateAction<any>>
+  rejected_info005b2Props: any 
+  setrejected_info005b2Props: React.Dispatch<React.SetStateAction<any>>
+  reject_info89772: any 
+  setreject_info89772: React.Dispatch<React.SetStateAction<any>>
+  reject_info89772Props: any 
+  setreject_info89772Props: React.Dispatch<React.SetStateAction<any>>
+  rejected_info_list54c06: any 
+  setrejected_info_list54c06: React.Dispatch<React.SetStateAction<any>>
+  rejected_info_list54c06Props: any 
+  setrejected_info_list54c06Props: React.Dispatch<React.SetStateAction<any>>
+  group0a16c: any 
+  setgroup0a16c: React.Dispatch<React.SetStateAction<any>>
+  group0a16cProps: any 
+  setgroup0a16cProps: React.Dispatch<React.SetStateAction<any>>
+  transaction_tab_group55713: any 
+  settransaction_tab_group55713: React.Dispatch<React.SetStateAction<any>>
+  transaction_tab_group55713Props: any 
+  settransaction_tab_group55713Props: React.Dispatch<React.SetStateAction<any>>
+  dynamic_button_group023b8: any 
+  setdynamic_button_group023b8: React.Dispatch<React.SetStateAction<any>>
+  dynamic_button_group023b8Props: any 
+  setdynamic_button_group023b8Props: React.Dispatch<React.SetStateAction<any>>
+  cheque_infof37da: any 
+  setcheque_infof37da: React.Dispatch<React.SetStateAction<any>>
+  cheque_infof37daProps: any 
+  setcheque_infof37daProps: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_grpaf3b6: any 
+  setcheque_info_grpaf3b6: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_grpaf3b6Props: any 
+  setcheque_info_grpaf3b6Props: React.Dispatch<React.SetStateAction<any>>
+  check_scan_groupb3bc5: any 
+  setcheck_scan_groupb3bc5: React.Dispatch<React.SetStateAction<any>>
+  check_scan_groupb3bc5Props: any 
+  setcheck_scan_groupb3bc5Props: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_group6a981: any 
+  setcheque_info_group6a981: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_group6a981Props: any 
+  setcheque_info_group6a981Props: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_tab_groupb732b: any 
+  setcheque_info_tab_groupb732b: React.Dispatch<React.SetStateAction<any>>
+  cheque_info_tab_groupb732bProps: any 
+  setcheque_info_tab_groupb732bProps: React.Dispatch<React.SetStateAction<any>>
+  tran_tabdce41: any 
+  settran_tabdce41: React.Dispatch<React.SetStateAction<any>>
+  tran_tabdce41Props: any 
+  settran_tabdce41Props: React.Dispatch<React.SetStateAction<any>>
+  tran_table1e1a3: any 
+  settran_table1e1a3: React.Dispatch<React.SetStateAction<any>>
+  tran_table1e1a3Props: any 
+  settran_table1e1a3Props: React.Dispatch<React.SetStateAction<any>>
+  comment_ist49399: any 
+  setcomment_ist49399: React.Dispatch<React.SetStateAction<any>>
+  comment_ist49399Props: any 
+  setcomment_ist49399Props: React.Dispatch<React.SetStateAction<any>>
+  vaildation_table15c4a: any 
+  setvaildation_table15c4a: React.Dispatch<React.SetStateAction<any>>
+  vaildation_table15c4aProps: any 
+  setvaildation_table15c4aProps: React.Dispatch<React.SetStateAction<any>>
+  tran_infobe732: any 
+  settran_infobe732: React.Dispatch<React.SetStateAction<any>>
+  tran_infobe732Props: any 
+  settran_infobe732Props: React.Dispatch<React.SetStateAction<any>>
+  tran_info_groupf89c3: any 
+  settran_info_groupf89c3: React.Dispatch<React.SetStateAction<any>>
+  tran_info_groupf89c3Props: any 
+  settran_info_groupf89c3Props: React.Dispatch<React.SetStateAction<any>>
+  tran_info_tablea99c0: any 
+  settran_info_tablea99c0: React.Dispatch<React.SetStateAction<any>>
+  tran_info_tablea99c0Props: any 
+  settran_info_tablea99c0Props: React.Dispatch<React.SetStateAction<any>>
+  rejected_infode532: any 
+  setrejected_infode532: React.Dispatch<React.SetStateAction<any>>
+  rejected_infode532Props: any 
+  setrejected_infode532Props: React.Dispatch<React.SetStateAction<any>>
+  reject_infoefea4: any 
+  setreject_infoefea4: React.Dispatch<React.SetStateAction<any>>
+  reject_infoefea4Props: any 
+  setreject_infoefea4Props: React.Dispatch<React.SetStateAction<any>>
+  rejected_info_list2143b: any 
+  setrejected_info_list2143b: React.Dispatch<React.SetStateAction<any>>
+  rejected_info_list2143bProps: any 
+  setrejected_info_list2143bProps: React.Dispatch<React.SetStateAction<any>>
+  comment_groupdc9af: any 
+  setcomment_groupdc9af: React.Dispatch<React.SetStateAction<any>>
+  comment_groupdc9afProps: any 
+  setcomment_groupdc9afProps: React.Dispatch<React.SetStateAction<any>>
+  dynamicactionsaac7b: any 
+  setdynamicactionsaac7b: React.Dispatch<React.SetStateAction<any>>
+  dynamicactionsaac7bProps: any 
+  setdynamicactionsaac7bProps: React.Dispatch<React.SetStateAction<any>>
+  outbound_or_inbound5e076: any,
+  setoutbound_or_inbound5e076:React.Dispatch<React.SetStateAction<any>>
+  outbound_or_inbound5e076Props: any 
+  setoutbound_or_inbound5e076Props: React.Dispatch<React.SetStateAction<any>>
+  search14cf0: any,
+  setsearch14cf0:React.Dispatch<React.SetStateAction<any>>
+  search14cf0Props: any 
+  setsearch14cf0Props: React.Dispatch<React.SetStateAction<any>>
+  refresh313d0: any,
+  setrefresh313d0:React.Dispatch<React.SetStateAction<any>>
+  refresh313d0Props: any 
+  setrefresh313d0Props: React.Dispatch<React.SetStateAction<any>>
+  downloadcb505: any,
+  setdownloadcb505:React.Dispatch<React.SetStateAction<any>>
+  downloadcb505Props: any 
+  setdownloadcb505Props: React.Dispatch<React.SetStateAction<any>>
+  new_payment7f5db: any,
+  setnew_payment7f5db:React.Dispatch<React.SetStateAction<any>>
+  new_payment7f5dbProps: any 
+  setnew_payment7f5dbProps: React.Dispatch<React.SetStateAction<any>>
+  value_date_view_all3cde3: any,
+  setvalue_date_view_all3cde3:React.Dispatch<React.SetStateAction<any>>
+  value_date_view_all3cde3Props: any 
+  setvalue_date_view_all3cde3Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account_view_all54da6: any,
+  setdr_account_view_all54da6:React.Dispatch<React.SetStateAction<any>>
+  dr_account_view_all54da6Props: any 
+  setdr_account_view_all54da6Props: React.Dispatch<React.SetStateAction<any>>
+  dr_name_view_all4fb9e: any,
+  setdr_name_view_all4fb9e:React.Dispatch<React.SetStateAction<any>>
+  dr_name_view_all4fb9eProps: any 
+  setdr_name_view_all4fb9eProps: React.Dispatch<React.SetStateAction<any>>
+  dr_currency_view_all25d70: any,
+  setdr_currency_view_all25d70:React.Dispatch<React.SetStateAction<any>>
+  dr_currency_view_all25d70Props: any 
+  setdr_currency_view_all25d70Props: React.Dispatch<React.SetStateAction<any>>
+  dr_amount_view_all88d6b: any,
+  setdr_amount_view_all88d6b:React.Dispatch<React.SetStateAction<any>>
+  dr_amount_view_all88d6bProps: any 
+  setdr_amount_view_all88d6bProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account_view_all19d14: any,
+  setcr_account_view_all19d14:React.Dispatch<React.SetStateAction<any>>
+  cr_account_view_all19d14Props: any 
+  setcr_account_view_all19d14Props: React.Dispatch<React.SetStateAction<any>>
+  cr_name_view_all4c6e6: any,
+  setcr_name_view_all4c6e6:React.Dispatch<React.SetStateAction<any>>
+  cr_name_view_all4c6e6Props: any 
+  setcr_name_view_all4c6e6Props: React.Dispatch<React.SetStateAction<any>>
+  cr_currency_view_allf383c: any,
+  setcr_currency_view_allf383c:React.Dispatch<React.SetStateAction<any>>
+  cr_currency_view_allf383cProps: any 
+  setcr_currency_view_allf383cProps: React.Dispatch<React.SetStateAction<any>>
+  cr_amount_view_allf1723: any,
+  setcr_amount_view_allf1723:React.Dispatch<React.SetStateAction<any>>
+  cr_amount_view_allf1723Props: any 
+  setcr_amount_view_allf1723Props: React.Dispatch<React.SetStateAction<any>>
+  uuid_view_allc0a46: any,
+  setuuid_view_allc0a46:React.Dispatch<React.SetStateAction<any>>
+  uuid_view_allc0a46Props: any 
+  setuuid_view_allc0a46Props: React.Dispatch<React.SetStateAction<any>>
+  channel_name_view_all33724: any,
+  setchannel_name_view_all33724:React.Dispatch<React.SetStateAction<any>>
+  channel_name_view_all33724Props: any 
+  setchannel_name_view_all33724Props: React.Dispatch<React.SetStateAction<any>>
+  remittance_info_view_all82afd: any,
+  setremittance_info_view_all82afd:React.Dispatch<React.SetStateAction<any>>
+  remittance_info_view_all82afdProps: any 
+  setremittance_info_view_all82afdProps: React.Dispatch<React.SetStateAction<any>>
+  status_view_all47e6b: any,
+  setstatus_view_all47e6b:React.Dispatch<React.SetStateAction<any>>
+  status_view_all47e6bProps: any 
+  setstatus_view_all47e6bProps: React.Dispatch<React.SetStateAction<any>>
+  product_code_view_allb0df6: any,
+  setproduct_code_view_allb0df6:React.Dispatch<React.SetStateAction<any>>
+  product_code_view_allb0df6Props: any 
+  setproduct_code_view_allb0df6Props: React.Dispatch<React.SetStateAction<any>>
+  view_all_journeyd3ae9: any,
+  setview_all_journeyd3ae9:React.Dispatch<React.SetStateAction<any>>
+  view_all_journeyd3ae9Props: any 
+  setview_all_journeyd3ae9Props: React.Dispatch<React.SetStateAction<any>>
+  value_date_failure_queue97022: any,
+  setvalue_date_failure_queue97022:React.Dispatch<React.SetStateAction<any>>
+  value_date_failure_queue97022Props: any 
+  setvalue_date_failure_queue97022Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account_failure_queuef9d2d: any,
+  setdr_account_failure_queuef9d2d:React.Dispatch<React.SetStateAction<any>>
+  dr_account_failure_queuef9d2dProps: any 
+  setdr_account_failure_queuef9d2dProps: React.Dispatch<React.SetStateAction<any>>
+  dr_name_failure_queue0af07: any,
+  setdr_name_failure_queue0af07:React.Dispatch<React.SetStateAction<any>>
+  dr_name_failure_queue0af07Props: any 
+  setdr_name_failure_queue0af07Props: React.Dispatch<React.SetStateAction<any>>
+  dr_currency_failure_queue1f621: any,
+  setdr_currency_failure_queue1f621:React.Dispatch<React.SetStateAction<any>>
+  dr_currency_failure_queue1f621Props: any 
+  setdr_currency_failure_queue1f621Props: React.Dispatch<React.SetStateAction<any>>
+  dr_amount_failure_queue95d4e: any,
+  setdr_amount_failure_queue95d4e:React.Dispatch<React.SetStateAction<any>>
+  dr_amount_failure_queue95d4eProps: any 
+  setdr_amount_failure_queue95d4eProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account_failure_queuea7246: any,
+  setcr_account_failure_queuea7246:React.Dispatch<React.SetStateAction<any>>
+  cr_account_failure_queuea7246Props: any 
+  setcr_account_failure_queuea7246Props: React.Dispatch<React.SetStateAction<any>>
+  cr_name_failure_queued2c9d: any,
+  setcr_name_failure_queued2c9d:React.Dispatch<React.SetStateAction<any>>
+  cr_name_failure_queued2c9dProps: any 
+  setcr_name_failure_queued2c9dProps: React.Dispatch<React.SetStateAction<any>>
+  cr_currency_failure_queue2bbd0: any,
+  setcr_currency_failure_queue2bbd0:React.Dispatch<React.SetStateAction<any>>
+  cr_currency_failure_queue2bbd0Props: any 
+  setcr_currency_failure_queue2bbd0Props: React.Dispatch<React.SetStateAction<any>>
+  cr_amount_failure_queue57c4d: any,
+  setcr_amount_failure_queue57c4d:React.Dispatch<React.SetStateAction<any>>
+  cr_amount_failure_queue57c4dProps: any 
+  setcr_amount_failure_queue57c4dProps: React.Dispatch<React.SetStateAction<any>>
+  uuid_failure_queue03c86: any,
+  setuuid_failure_queue03c86:React.Dispatch<React.SetStateAction<any>>
+  uuid_failure_queue03c86Props: any 
+  setuuid_failure_queue03c86Props: React.Dispatch<React.SetStateAction<any>>
+  product_code_failure_queue12297: any,
+  setproduct_code_failure_queue12297:React.Dispatch<React.SetStateAction<any>>
+  product_code_failure_queue12297Props: any 
+  setproduct_code_failure_queue12297Props: React.Dispatch<React.SetStateAction<any>>
+  channel_name_failure_queue42953: any,
+  setchannel_name_failure_queue42953:React.Dispatch<React.SetStateAction<any>>
+  channel_name_failure_queue42953Props: any 
+  setchannel_name_failure_queue42953Props: React.Dispatch<React.SetStateAction<any>>
+  remittance_info_failure_queue09d7a: any,
+  setremittance_info_failure_queue09d7a:React.Dispatch<React.SetStateAction<any>>
+  remittance_info_failure_queue09d7aProps: any 
+  setremittance_info_failure_queue09d7aProps: React.Dispatch<React.SetStateAction<any>>
+  status_failure_queue0aef8: any,
+  setstatus_failure_queue0aef8:React.Dispatch<React.SetStateAction<any>>
+  status_failure_queue0aef8Props: any 
+  setstatus_failure_queue0aef8Props: React.Dispatch<React.SetStateAction<any>>
+  failure_queue_journeyc8638: any,
+  setfailure_queue_journeyc8638:React.Dispatch<React.SetStateAction<any>>
+  failure_queue_journeyc8638Props: any 
+  setfailure_queue_journeyc8638Props: React.Dispatch<React.SetStateAction<any>>
+  value_date_success_queue7b672: any,
+  setvalue_date_success_queue7b672:React.Dispatch<React.SetStateAction<any>>
+  value_date_success_queue7b672Props: any 
+  setvalue_date_success_queue7b672Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account_operational_pending10a49: any,
+  setdr_account_operational_pending10a49:React.Dispatch<React.SetStateAction<any>>
+  dr_account_operational_pending10a49Props: any 
+  setdr_account_operational_pending10a49Props: React.Dispatch<React.SetStateAction<any>>
+  dr_name_success_queue867c6: any,
+  setdr_name_success_queue867c6:React.Dispatch<React.SetStateAction<any>>
+  dr_name_success_queue867c6Props: any 
+  setdr_name_success_queue867c6Props: React.Dispatch<React.SetStateAction<any>>
+  dr_currency_success_queuebed59: any,
+  setdr_currency_success_queuebed59:React.Dispatch<React.SetStateAction<any>>
+  dr_currency_success_queuebed59Props: any 
+  setdr_currency_success_queuebed59Props: React.Dispatch<React.SetStateAction<any>>
+  dr_amount_success_queueda254: any,
+  setdr_amount_success_queueda254:React.Dispatch<React.SetStateAction<any>>
+  dr_amount_success_queueda254Props: any 
+  setdr_amount_success_queueda254Props: React.Dispatch<React.SetStateAction<any>>
+  cr_account_success_queue60480: any,
+  setcr_account_success_queue60480:React.Dispatch<React.SetStateAction<any>>
+  cr_account_success_queue60480Props: any 
+  setcr_account_success_queue60480Props: React.Dispatch<React.SetStateAction<any>>
+  cr_name_success_queueaaeca: any,
+  setcr_name_success_queueaaeca:React.Dispatch<React.SetStateAction<any>>
+  cr_name_success_queueaaecaProps: any 
+  setcr_name_success_queueaaecaProps: React.Dispatch<React.SetStateAction<any>>
+  cr_currency_success_queuef8e88: any,
+  setcr_currency_success_queuef8e88:React.Dispatch<React.SetStateAction<any>>
+  cr_currency_success_queuef8e88Props: any 
+  setcr_currency_success_queuef8e88Props: React.Dispatch<React.SetStateAction<any>>
+  cr_amount_success_queueb80d4: any,
+  setcr_amount_success_queueb80d4:React.Dispatch<React.SetStateAction<any>>
+  cr_amount_success_queueb80d4Props: any 
+  setcr_amount_success_queueb80d4Props: React.Dispatch<React.SetStateAction<any>>
+  uuid_success_queuec805b: any,
+  setuuid_success_queuec805b:React.Dispatch<React.SetStateAction<any>>
+  uuid_success_queuec805bProps: any 
+  setuuid_success_queuec805bProps: React.Dispatch<React.SetStateAction<any>>
+  product_code_success_queue7c209: any,
+  setproduct_code_success_queue7c209:React.Dispatch<React.SetStateAction<any>>
+  product_code_success_queue7c209Props: any 
+  setproduct_code_success_queue7c209Props: React.Dispatch<React.SetStateAction<any>>
+  channel_name_success_queueeddaf: any,
+  setchannel_name_success_queueeddaf:React.Dispatch<React.SetStateAction<any>>
+  channel_name_success_queueeddafProps: any 
+  setchannel_name_success_queueeddafProps: React.Dispatch<React.SetStateAction<any>>
+  remittance_info_success_queue2f950: any,
+  setremittance_info_success_queue2f950:React.Dispatch<React.SetStateAction<any>>
+  remittance_info_success_queue2f950Props: any 
+  setremittance_info_success_queue2f950Props: React.Dispatch<React.SetStateAction<any>>
+  status_success_queue019a2: any,
+  setstatus_success_queue019a2:React.Dispatch<React.SetStateAction<any>>
+  status_success_queue019a2Props: any 
+  setstatus_success_queue019a2Props: React.Dispatch<React.SetStateAction<any>>
+  success_queue_journey68ac9: any,
+  setsuccess_queue_journey68ac9:React.Dispatch<React.SetStateAction<any>>
+  success_queue_journey68ac9Props: any 
+  setsuccess_queue_journey68ac9Props: React.Dispatch<React.SetStateAction<any>>
+  value_date_return_queued2ef4: any,
+  setvalue_date_return_queued2ef4:React.Dispatch<React.SetStateAction<any>>
+  value_date_return_queued2ef4Props: any 
+  setvalue_date_return_queued2ef4Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account_return_queue49935: any,
+  setdr_account_return_queue49935:React.Dispatch<React.SetStateAction<any>>
+  dr_account_return_queue49935Props: any 
+  setdr_account_return_queue49935Props: React.Dispatch<React.SetStateAction<any>>
+  dr_name_return_queue9bc38: any,
+  setdr_name_return_queue9bc38:React.Dispatch<React.SetStateAction<any>>
+  dr_name_return_queue9bc38Props: any 
+  setdr_name_return_queue9bc38Props: React.Dispatch<React.SetStateAction<any>>
+  dr_currency_return_queue13566: any,
+  setdr_currency_return_queue13566:React.Dispatch<React.SetStateAction<any>>
+  dr_currency_return_queue13566Props: any 
+  setdr_currency_return_queue13566Props: React.Dispatch<React.SetStateAction<any>>
+  dr_amount_return_queue2f324: any,
+  setdr_amount_return_queue2f324:React.Dispatch<React.SetStateAction<any>>
+  dr_amount_return_queue2f324Props: any 
+  setdr_amount_return_queue2f324Props: React.Dispatch<React.SetStateAction<any>>
+  cr_account_return_queue21a57: any,
+  setcr_account_return_queue21a57:React.Dispatch<React.SetStateAction<any>>
+  cr_account_return_queue21a57Props: any 
+  setcr_account_return_queue21a57Props: React.Dispatch<React.SetStateAction<any>>
+  cr_name_return_queuec8b2c: any,
+  setcr_name_return_queuec8b2c:React.Dispatch<React.SetStateAction<any>>
+  cr_name_return_queuec8b2cProps: any 
+  setcr_name_return_queuec8b2cProps: React.Dispatch<React.SetStateAction<any>>
+  cr_currency_return_queue238cd: any,
+  setcr_currency_return_queue238cd:React.Dispatch<React.SetStateAction<any>>
+  cr_currency_return_queue238cdProps: any 
+  setcr_currency_return_queue238cdProps: React.Dispatch<React.SetStateAction<any>>
+  cr_amount_return_queue13fec: any,
+  setcr_amount_return_queue13fec:React.Dispatch<React.SetStateAction<any>>
+  cr_amount_return_queue13fecProps: any 
+  setcr_amount_return_queue13fecProps: React.Dispatch<React.SetStateAction<any>>
+  uuid_return_queue958c9: any,
+  setuuid_return_queue958c9:React.Dispatch<React.SetStateAction<any>>
+  uuid_return_queue958c9Props: any 
+  setuuid_return_queue958c9Props: React.Dispatch<React.SetStateAction<any>>
+  product_code_return_queuee5e11: any,
+  setproduct_code_return_queuee5e11:React.Dispatch<React.SetStateAction<any>>
+  product_code_return_queuee5e11Props: any 
+  setproduct_code_return_queuee5e11Props: React.Dispatch<React.SetStateAction<any>>
+  channel_name_return_queuebdabb: any,
+  setchannel_name_return_queuebdabb:React.Dispatch<React.SetStateAction<any>>
+  channel_name_return_queuebdabbProps: any 
+  setchannel_name_return_queuebdabbProps: React.Dispatch<React.SetStateAction<any>>
+  remittance_info_return_queuef37f7: any,
+  setremittance_info_return_queuef37f7:React.Dispatch<React.SetStateAction<any>>
+  remittance_info_return_queuef37f7Props: any 
+  setremittance_info_return_queuef37f7Props: React.Dispatch<React.SetStateAction<any>>
+  status_return_queue95903: any,
+  setstatus_return_queue95903:React.Dispatch<React.SetStateAction<any>>
+  status_return_queue95903Props: any 
+  setstatus_return_queue95903Props: React.Dispatch<React.SetStateAction<any>>
+  return_queue_journeycc9d3: any,
+  setreturn_queue_journeycc9d3:React.Dispatch<React.SetStateAction<any>>
+  return_queue_journeycc9d3Props: any 
+  setreturn_queue_journeycc9d3Props: React.Dispatch<React.SetStateAction<any>>
+  batch_name4ab83: any,
+  setbatch_name4ab83:React.Dispatch<React.SetStateAction<any>>
+  batch_name4ab83Props: any 
+  setbatch_name4ab83Props: React.Dispatch<React.SetStateAction<any>>
+  uuid11477: any,
+  setuuid11477:React.Dispatch<React.SetStateAction<any>>
+  uuid11477Props: any 
+  setuuid11477Props: React.Dispatch<React.SetStateAction<any>>
+  trs_status26fe6: any,
+  settrs_status26fe6:React.Dispatch<React.SetStateAction<any>>
+  trs_status26fe6Props: any 
+  settrs_status26fe6Props: React.Dispatch<React.SetStateAction<any>>
+  count59dc8: any,
+  setcount59dc8:React.Dispatch<React.SetStateAction<any>>
+  count59dc8Props: any 
+  setcount59dc8Props: React.Dispatch<React.SetStateAction<any>>
+  validate1f480: any,
+  setvalidate1f480:React.Dispatch<React.SetStateAction<any>>
+  validate1f480Props: any 
+  setvalidate1f480Props: React.Dispatch<React.SetStateAction<any>>
+  operational_pending_journey1a1a5: any,
+  setoperational_pending_journey1a1a5:React.Dispatch<React.SetStateAction<any>>
+  operational_pending_journey1a1a5Props: any 
+  setoperational_pending_journey1a1a5Props: React.Dispatch<React.SetStateAction<any>>
+  repair_button2845b: any,
+  setrepair_button2845b:React.Dispatch<React.SetStateAction<any>>
+  repair_button2845bProps: any 
+  setrepair_button2845bProps: React.Dispatch<React.SetStateAction<any>>
+  verify_button78aaf: any,
+  setverify_button78aaf:React.Dispatch<React.SetStateAction<any>>
+  verify_button78aafProps: any 
+  setverify_button78aafProps: React.Dispatch<React.SetStateAction<any>>
+  prepare_button7760e: any,
+  setprepare_button7760e:React.Dispatch<React.SetStateAction<any>>
+  prepare_button7760eProps: any 
+  setprepare_button7760eProps: React.Dispatch<React.SetStateAction<any>>
+  hold_all_button5cbf0: any,
+  sethold_all_button5cbf0:React.Dispatch<React.SetStateAction<any>>
+  hold_all_button5cbf0Props: any 
+  sethold_all_button5cbf0Props: React.Dispatch<React.SetStateAction<any>>
+  value_date_operational_pendingc6e1e: any,
+  setvalue_date_operational_pendingc6e1e:React.Dispatch<React.SetStateAction<any>>
+  value_date_operational_pendingc6e1eProps: any 
+  setvalue_date_operational_pendingc6e1eProps: React.Dispatch<React.SetStateAction<any>>
+  dr_account_operational_pending5146b: any,
+  setdr_account_operational_pending5146b:React.Dispatch<React.SetStateAction<any>>
+  dr_account_operational_pending5146bProps: any 
+  setdr_account_operational_pending5146bProps: React.Dispatch<React.SetStateAction<any>>
+  dr_name_operational_pendingcd5d0: any,
+  setdr_name_operational_pendingcd5d0:React.Dispatch<React.SetStateAction<any>>
+  dr_name_operational_pendingcd5d0Props: any 
+  setdr_name_operational_pendingcd5d0Props: React.Dispatch<React.SetStateAction<any>>
+  dr_currency_operational_pending34b99: any,
+  setdr_currency_operational_pending34b99:React.Dispatch<React.SetStateAction<any>>
+  dr_currency_operational_pending34b99Props: any 
+  setdr_currency_operational_pending34b99Props: React.Dispatch<React.SetStateAction<any>>
+  dr_amount_operational_pending70e3f: any,
+  setdr_amount_operational_pending70e3f:React.Dispatch<React.SetStateAction<any>>
+  dr_amount_operational_pending70e3fProps: any 
+  setdr_amount_operational_pending70e3fProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account_operational_pendingf9a9c: any,
+  setcr_account_operational_pendingf9a9c:React.Dispatch<React.SetStateAction<any>>
+  cr_account_operational_pendingf9a9cProps: any 
+  setcr_account_operational_pendingf9a9cProps: React.Dispatch<React.SetStateAction<any>>
+  cr_name_operational_pending108f5: any,
+  setcr_name_operational_pending108f5:React.Dispatch<React.SetStateAction<any>>
+  cr_name_operational_pending108f5Props: any 
+  setcr_name_operational_pending108f5Props: React.Dispatch<React.SetStateAction<any>>
+  cr_currency_operational_pending2726a: any,
+  setcr_currency_operational_pending2726a:React.Dispatch<React.SetStateAction<any>>
+  cr_currency_operational_pending2726aProps: any 
+  setcr_currency_operational_pending2726aProps: React.Dispatch<React.SetStateAction<any>>
+  cr_amount_operational_pendingbce21: any,
+  setcr_amount_operational_pendingbce21:React.Dispatch<React.SetStateAction<any>>
+  cr_amount_operational_pendingbce21Props: any 
+  setcr_amount_operational_pendingbce21Props: React.Dispatch<React.SetStateAction<any>>
+  uuid_operational_pendinga8ff6: any,
+  setuuid_operational_pendinga8ff6:React.Dispatch<React.SetStateAction<any>>
+  uuid_operational_pendinga8ff6Props: any 
+  setuuid_operational_pendinga8ff6Props: React.Dispatch<React.SetStateAction<any>>
+  product_code_operational_pending6ecd4: any,
+  setproduct_code_operational_pending6ecd4:React.Dispatch<React.SetStateAction<any>>
+  product_code_operational_pending6ecd4Props: any 
+  setproduct_code_operational_pending6ecd4Props: React.Dispatch<React.SetStateAction<any>>
+  channel_name_operational_pending2ab87: any,
+  setchannel_name_operational_pending2ab87:React.Dispatch<React.SetStateAction<any>>
+  channel_name_operational_pending2ab87Props: any 
+  setchannel_name_operational_pending2ab87Props: React.Dispatch<React.SetStateAction<any>>
+  remittance_info_operational_pending282bc: any,
+  setremittance_info_operational_pending282bc:React.Dispatch<React.SetStateAction<any>>
+  remittance_info_operational_pending282bcProps: any 
+  setremittance_info_operational_pending282bcProps: React.Dispatch<React.SetStateAction<any>>
+  status_operational_pending0df81: any,
+  setstatus_operational_pending0df81:React.Dispatch<React.SetStateAction<any>>
+  status_operational_pending0df81Props: any 
+  setstatus_operational_pending0df81Props: React.Dispatch<React.SetStateAction<any>>
+  process_typee99d4: any,
+  setprocess_typee99d4:React.Dispatch<React.SetStateAction<any>>
+  process_typee99d4Props: any 
+  setprocess_typee99d4Props: React.Dispatch<React.SetStateAction<any>>
+  trs_process_statusc050f: any,
+  settrs_process_statusc050f:React.Dispatch<React.SetStateAction<any>>
+  trs_process_statusc050fProps: any 
+  settrs_process_statusc050fProps: React.Dispatch<React.SetStateAction<any>>
+  value_date_technical_pendinge0800: any,
+  setvalue_date_technical_pendinge0800:React.Dispatch<React.SetStateAction<any>>
+  value_date_technical_pendinge0800Props: any 
+  setvalue_date_technical_pendinge0800Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account_technical_pendingbc856: any,
+  setdr_account_technical_pendingbc856:React.Dispatch<React.SetStateAction<any>>
+  dr_account_technical_pendingbc856Props: any 
+  setdr_account_technical_pendingbc856Props: React.Dispatch<React.SetStateAction<any>>
+  dr_name_failure_queuec1013: any,
+  setdr_name_failure_queuec1013:React.Dispatch<React.SetStateAction<any>>
+  dr_name_failure_queuec1013Props: any 
+  setdr_name_failure_queuec1013Props: React.Dispatch<React.SetStateAction<any>>
+  dr_currency_failure_queue6e6de: any,
+  setdr_currency_failure_queue6e6de:React.Dispatch<React.SetStateAction<any>>
+  dr_currency_failure_queue6e6deProps: any 
+  setdr_currency_failure_queue6e6deProps: React.Dispatch<React.SetStateAction<any>>
+  dr_amount_technical_pending5e6cc: any,
+  setdr_amount_technical_pending5e6cc:React.Dispatch<React.SetStateAction<any>>
+  dr_amount_technical_pending5e6ccProps: any 
+  setdr_amount_technical_pending5e6ccProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account_technical_pending3c4aa: any,
+  setcr_account_technical_pending3c4aa:React.Dispatch<React.SetStateAction<any>>
+  cr_account_technical_pending3c4aaProps: any 
+  setcr_account_technical_pending3c4aaProps: React.Dispatch<React.SetStateAction<any>>
+  cr_name_technical_pending3e2c9: any,
+  setcr_name_technical_pending3e2c9:React.Dispatch<React.SetStateAction<any>>
+  cr_name_technical_pending3e2c9Props: any 
+  setcr_name_technical_pending3e2c9Props: React.Dispatch<React.SetStateAction<any>>
+  cr_currency_failure_queuec41e5: any,
+  setcr_currency_failure_queuec41e5:React.Dispatch<React.SetStateAction<any>>
+  cr_currency_failure_queuec41e5Props: any 
+  setcr_currency_failure_queuec41e5Props: React.Dispatch<React.SetStateAction<any>>
+  cr_amount_technical_pending1bc34: any,
+  setcr_amount_technical_pending1bc34:React.Dispatch<React.SetStateAction<any>>
+  cr_amount_technical_pending1bc34Props: any 
+  setcr_amount_technical_pending1bc34Props: React.Dispatch<React.SetStateAction<any>>
+  uuid_technical_pendingbc6bb: any,
+  setuuid_technical_pendingbc6bb:React.Dispatch<React.SetStateAction<any>>
+  uuid_technical_pendingbc6bbProps: any 
+  setuuid_technical_pendingbc6bbProps: React.Dispatch<React.SetStateAction<any>>
+  product_code_technical_pending11fe0: any,
+  setproduct_code_technical_pending11fe0:React.Dispatch<React.SetStateAction<any>>
+  product_code_technical_pending11fe0Props: any 
+  setproduct_code_technical_pending11fe0Props: React.Dispatch<React.SetStateAction<any>>
+  channel_name_technical_pendinge182f: any,
+  setchannel_name_technical_pendinge182f:React.Dispatch<React.SetStateAction<any>>
+  channel_name_technical_pendinge182fProps: any 
+  setchannel_name_technical_pendinge182fProps: React.Dispatch<React.SetStateAction<any>>
+  remittance_info_technical_pending78349: any,
+  setremittance_info_technical_pending78349:React.Dispatch<React.SetStateAction<any>>
+  remittance_info_technical_pending78349Props: any 
+  setremittance_info_technical_pending78349Props: React.Dispatch<React.SetStateAction<any>>
+  status_technical_pending738a2: any,
+  setstatus_technical_pending738a2:React.Dispatch<React.SetStateAction<any>>
+  status_technical_pending738a2Props: any 
+  setstatus_technical_pending738a2Props: React.Dispatch<React.SetStateAction<any>>
+  tech_pending_mk_retry_btn0fd3e: any,
+  settech_pending_mk_retry_btn0fd3e:React.Dispatch<React.SetStateAction<any>>
+  tech_pending_mk_retry_btn0fd3eProps: any 
+  settech_pending_mk_retry_btn0fd3eProps: React.Dispatch<React.SetStateAction<any>>
+  tech_pending_mk_chk_reject_btndfd7b: any,
+  settech_pending_mk_chk_reject_btndfd7b:React.Dispatch<React.SetStateAction<any>>
+  tech_pending_mk_chk_reject_btndfd7bProps: any 
+  settech_pending_mk_chk_reject_btndfd7bProps: React.Dispatch<React.SetStateAction<any>>
+  tech_pending_chk_approve_btn5d178: any,
+  settech_pending_chk_approve_btn5d178:React.Dispatch<React.SetStateAction<any>>
+  tech_pending_chk_approve_btn5d178Props: any 
+  settech_pending_chk_approve_btn5d178Props: React.Dispatch<React.SetStateAction<any>>
+  technical_pending_journey6601c: any,
+  settechnical_pending_journey6601c:React.Dispatch<React.SetStateAction<any>>
+  technical_pending_journey6601cProps: any 
+  settechnical_pending_journey6601cProps: React.Dispatch<React.SetStateAction<any>>
+  value_date_notification_pending59020: any,
+  setvalue_date_notification_pending59020:React.Dispatch<React.SetStateAction<any>>
+  value_date_notification_pending59020Props: any 
+  setvalue_date_notification_pending59020Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account_notification_pendinga96df: any,
+  setdr_account_notification_pendinga96df:React.Dispatch<React.SetStateAction<any>>
+  dr_account_notification_pendinga96dfProps: any 
+  setdr_account_notification_pendinga96dfProps: React.Dispatch<React.SetStateAction<any>>
+  dr_name_notification_pendingee481: any,
+  setdr_name_notification_pendingee481:React.Dispatch<React.SetStateAction<any>>
+  dr_name_notification_pendingee481Props: any 
+  setdr_name_notification_pendingee481Props: React.Dispatch<React.SetStateAction<any>>
+  dr_currency_notification_pendingb069d: any,
+  setdr_currency_notification_pendingb069d:React.Dispatch<React.SetStateAction<any>>
+  dr_currency_notification_pendingb069dProps: any 
+  setdr_currency_notification_pendingb069dProps: React.Dispatch<React.SetStateAction<any>>
+  dr_amount_notification_pendingbeff7: any,
+  setdr_amount_notification_pendingbeff7:React.Dispatch<React.SetStateAction<any>>
+  dr_amount_notification_pendingbeff7Props: any 
+  setdr_amount_notification_pendingbeff7Props: React.Dispatch<React.SetStateAction<any>>
+  cr_account_notification_pendingfcb3d: any,
+  setcr_account_notification_pendingfcb3d:React.Dispatch<React.SetStateAction<any>>
+  cr_account_notification_pendingfcb3dProps: any 
+  setcr_account_notification_pendingfcb3dProps: React.Dispatch<React.SetStateAction<any>>
+  cr_name_notification_pending68687: any,
+  setcr_name_notification_pending68687:React.Dispatch<React.SetStateAction<any>>
+  cr_name_notification_pending68687Props: any 
+  setcr_name_notification_pending68687Props: React.Dispatch<React.SetStateAction<any>>
+  cr_currency_notification_pending636bf: any,
+  setcr_currency_notification_pending636bf:React.Dispatch<React.SetStateAction<any>>
+  cr_currency_notification_pending636bfProps: any 
+  setcr_currency_notification_pending636bfProps: React.Dispatch<React.SetStateAction<any>>
+  cr_amount_notification_pendingdbc46: any,
+  setcr_amount_notification_pendingdbc46:React.Dispatch<React.SetStateAction<any>>
+  cr_amount_notification_pendingdbc46Props: any 
+  setcr_amount_notification_pendingdbc46Props: React.Dispatch<React.SetStateAction<any>>
+  uuid_notification_pending3d655: any,
+  setuuid_notification_pending3d655:React.Dispatch<React.SetStateAction<any>>
+  uuid_notification_pending3d655Props: any 
+  setuuid_notification_pending3d655Props: React.Dispatch<React.SetStateAction<any>>
+  product_code_notification_pending704ca: any,
+  setproduct_code_notification_pending704ca:React.Dispatch<React.SetStateAction<any>>
+  product_code_notification_pending704caProps: any 
+  setproduct_code_notification_pending704caProps: React.Dispatch<React.SetStateAction<any>>
+  channel_name_notification_pending80056: any,
+  setchannel_name_notification_pending80056:React.Dispatch<React.SetStateAction<any>>
+  channel_name_notification_pending80056Props: any 
+  setchannel_name_notification_pending80056Props: React.Dispatch<React.SetStateAction<any>>
+  remittance_info_notification_pendinge8129: any,
+  setremittance_info_notification_pendinge8129:React.Dispatch<React.SetStateAction<any>>
+  remittance_info_notification_pendinge8129Props: any 
+  setremittance_info_notification_pendinge8129Props: React.Dispatch<React.SetStateAction<any>>
+  status_notification_pending3a57f: any,
+  setstatus_notification_pending3a57f:React.Dispatch<React.SetStateAction<any>>
+  status_notification_pending3a57fProps: any 
+  setstatus_notification_pending3a57fProps: React.Dispatch<React.SetStateAction<any>>
+  notify_pending_mk_retry_btnddf2c: any,
+  setnotify_pending_mk_retry_btnddf2c:React.Dispatch<React.SetStateAction<any>>
+  notify_pending_mk_retry_btnddf2cProps: any 
+  setnotify_pending_mk_retry_btnddf2cProps: React.Dispatch<React.SetStateAction<any>>
+  notify_pending_chk_reject_btn2e87a: any,
+  setnotify_pending_chk_reject_btn2e87a:React.Dispatch<React.SetStateAction<any>>
+  notify_pending_chk_reject_btn2e87aProps: any 
+  setnotify_pending_chk_reject_btn2e87aProps: React.Dispatch<React.SetStateAction<any>>
+  notify_pending_chk_approve_btnc7900: any,
+  setnotify_pending_chk_approve_btnc7900:React.Dispatch<React.SetStateAction<any>>
+  notify_pending_chk_approve_btnc7900Props: any 
+  setnotify_pending_chk_approve_btnc7900Props: React.Dispatch<React.SetStateAction<any>>
+  notification_pending_journey33880: any,
+  setnotification_pending_journey33880:React.Dispatch<React.SetStateAction<any>>
+  notification_pending_journey33880Props: any 
+  setnotification_pending_journey33880Props: React.Dispatch<React.SetStateAction<any>>
+  top_dividercf423: any,
+  settop_dividercf423:React.Dispatch<React.SetStateAction<any>>
+  top_dividercf423Props: any 
+  settop_dividercf423Props: React.Dispatch<React.SetStateAction<any>>
+  trs_created_date787a1: any,
+  settrs_created_date787a1:React.Dispatch<React.SetStateAction<any>>
+  trs_created_date787a1Props: any 
+  settrs_created_date787a1Props: React.Dispatch<React.SetStateAction<any>>
+  debtor_account_no4d280: any,
+  setdebtor_account_no4d280:React.Dispatch<React.SetStateAction<any>>
+  debtor_account_no4d280Props: any 
+  setdebtor_account_no4d280Props: React.Dispatch<React.SetStateAction<any>>
+  debtor_name2a095: any,
+  setdebtor_name2a095:React.Dispatch<React.SetStateAction<any>>
+  debtor_name2a095Props: any 
+  setdebtor_name2a095Props: React.Dispatch<React.SetStateAction<any>>
+  creditor_account_no2a769: any,
+  setcreditor_account_no2a769:React.Dispatch<React.SetStateAction<any>>
+  creditor_account_no2a769Props: any 
+  setcreditor_account_no2a769Props: React.Dispatch<React.SetStateAction<any>>
+  payment_currency76f22: any,
+  setpayment_currency76f22:React.Dispatch<React.SetStateAction<any>>
+  payment_currency76f22Props: any 
+  setpayment_currency76f22Props: React.Dispatch<React.SetStateAction<any>>
+  payment_amount71057: any,
+  setpayment_amount71057:React.Dispatch<React.SetStateAction<any>>
+  payment_amount71057Props: any 
+  setpayment_amount71057Props: React.Dispatch<React.SetStateAction<any>>
+  uuid99c55: any,
+  setuuid99c55:React.Dispatch<React.SetStateAction<any>>
+  uuid99c55Props: any 
+  setuuid99c55Props: React.Dispatch<React.SetStateAction<any>>
+  statusb4c12: any,
+  setstatusb4c12:React.Dispatch<React.SetStateAction<any>>
+  statusb4c12Props: any 
+  setstatusb4c12Props: React.Dispatch<React.SetStateAction<any>>
+  bottom_dividerd100e: any,
+  setbottom_dividerd100e:React.Dispatch<React.SetStateAction<any>>
+  bottom_dividerd100eProps: any 
+  setbottom_dividerd100eProps: React.Dispatch<React.SetStateAction<any>>
+  search26ced: any,
+  setsearch26ced:React.Dispatch<React.SetStateAction<any>>
+  search26cedProps: any 
+  setsearch26cedProps: React.Dispatch<React.SetStateAction<any>>
+  clearf5757: any,
+  setclearf5757:React.Dispatch<React.SetStateAction<any>>
+  clearf5757Props: any 
+  setclearf5757Props: React.Dispatch<React.SetStateAction<any>>
+  currencyd650f: any,
+  setcurrencyd650f:React.Dispatch<React.SetStateAction<any>>
+  currencyd650fProps: any 
+  setcurrencyd650fProps: React.Dispatch<React.SetStateAction<any>>
+  control_amount_vale28be5: any,
+  setcontrol_amount_vale28be5:React.Dispatch<React.SetStateAction<any>>
+  control_amount_vale28be5Props: any 
+  setcontrol_amount_vale28be5Props: React.Dispatch<React.SetStateAction<any>>
+  ok23cf0: any,
+  setok23cf0:React.Dispatch<React.SetStateAction<any>>
+  ok23cf0Props: any 
+  setok23cf0Props: React.Dispatch<React.SetStateAction<any>>
+  cancel42401: any,
+  setcancel42401:React.Dispatch<React.SetStateAction<any>>
+  cancel42401Props: any 
+  setcancel42401Props: React.Dispatch<React.SetStateAction<any>>
+  texta4f90: any,
+  settexta4f90:React.Dispatch<React.SetStateAction<any>>
+  texta4f90Props: any 
+  settexta4f90Props: React.Dispatch<React.SetStateAction<any>>
+  corporate_name_textdf674: any,
+  setcorporate_name_textdf674:React.Dispatch<React.SetStateAction<any>>
+  corporate_name_textdf674Props: any 
+  setcorporate_name_textdf674Props: React.Dispatch<React.SetStateAction<any>>
+  user_name_textd5038: any,
+  setuser_name_textd5038:React.Dispatch<React.SetStateAction<any>>
+  user_name_textd5038Props: any 
+  setuser_name_textd5038Props: React.Dispatch<React.SetStateAction<any>>
+  bussines_date_text921d1: any,
+  setbussines_date_text921d1:React.Dispatch<React.SetStateAction<any>>
+  bussines_date_text921d1Props: any 
+  setbussines_date_text921d1Props: React.Dispatch<React.SetStateAction<any>>
+  source_name438dc: any,
+  setsource_name438dc:React.Dispatch<React.SetStateAction<any>>
+  source_name438dcProps: any 
+  setsource_name438dcProps: React.Dispatch<React.SetStateAction<any>>
+  trs_sub_org_codeb4906: any,
+  settrs_sub_org_codeb4906:React.Dispatch<React.SetStateAction<any>>
+  trs_sub_org_codeb4906Props: any 
+  settrs_sub_org_codeb4906Props: React.Dispatch<React.SetStateAction<any>>
+  trs_created_by98283: any,
+  settrs_created_by98283:React.Dispatch<React.SetStateAction<any>>
+  trs_created_by98283Props: any 
+  settrs_created_by98283Props: React.Dispatch<React.SetStateAction<any>>
+  business_date9f2cf: any,
+  setbusiness_date9f2cf:React.Dispatch<React.SetStateAction<any>>
+  business_date9f2cfProps: any 
+  setbusiness_date9f2cfProps: React.Dispatch<React.SetStateAction<any>>
+  scan5d893: any,
+  setscan5d893:React.Dispatch<React.SetStateAction<any>>
+  scan5d893Props: any 
+  setscan5d893Props: React.Dispatch<React.SetStateAction<any>>
+  save34941: any,
+  setsave34941:React.Dispatch<React.SetStateAction<any>>
+  save34941Props: any 
+  setsave34941Props: React.Dispatch<React.SetStateAction<any>>
+  back7821f: any,
+  setback7821f:React.Dispatch<React.SetStateAction<any>>
+  back7821fProps: any 
+  setback7821fProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account9248c: any,
+  setcr_account9248c:React.Dispatch<React.SetStateAction<any>>
+  cr_account9248cProps: any 
+  setcr_account9248cProps: React.Dispatch<React.SetStateAction<any>>
+  cr_named4c8f: any,
+  setcr_named4c8f:React.Dispatch<React.SetStateAction<any>>
+  cr_named4c8fProps: any 
+  setcr_named4c8fProps: React.Dispatch<React.SetStateAction<any>>
+  dr_amount05946: any,
+  setdr_amount05946:React.Dispatch<React.SetStateAction<any>>
+  dr_amount05946Props: any 
+  setdr_amount05946Props: React.Dispatch<React.SetStateAction<any>>
+  acc_no_details2ad9b: any,
+  setacc_no_details2ad9b:React.Dispatch<React.SetStateAction<any>>
+  acc_no_details2ad9bProps: any 
+  setacc_no_details2ad9bProps: React.Dispatch<React.SetStateAction<any>>
+  checknocf964: any,
+  setchecknocf964:React.Dispatch<React.SetStateAction<any>>
+  checknocf964Props: any 
+  setchecknocf964Props: React.Dispatch<React.SetStateAction<any>>
+  routingno28bd8: any,
+  setroutingno28bd8:React.Dispatch<React.SetStateAction<any>>
+  routingno28bd8Props: any 
+  setroutingno28bd8Props: React.Dispatch<React.SetStateAction<any>>
+  checkdigit98f9f: any,
+  setcheckdigit98f9f:React.Dispatch<React.SetStateAction<any>>
+  checkdigit98f9fProps: any 
+  setcheckdigit98f9fProps: React.Dispatch<React.SetStateAction<any>>
+  tran_code5948f: any,
+  settran_code5948f:React.Dispatch<React.SetStateAction<any>>
+  tran_code5948fProps: any 
+  settran_code5948fProps: React.Dispatch<React.SetStateAction<any>>
+  accountnoa8be7: any,
+  setaccountnoa8be7:React.Dispatch<React.SetStateAction<any>>
+  accountnoa8be7Props: any 
+  setaccountnoa8be7Props: React.Dispatch<React.SetStateAction<any>>
+  dr_customer_namee5472: any,
+  setdr_customer_namee5472:React.Dispatch<React.SetStateAction<any>>
+  dr_customer_namee5472Props: any 
+  setdr_customer_namee5472Props: React.Dispatch<React.SetStateAction<any>>
+  clr_house_type_combobox5385e: any,
+  setclr_house_type_combobox5385e:React.Dispatch<React.SetStateAction<any>>
+  clr_house_type_combobox5385eProps: any 
+  setclr_house_type_combobox5385eProps: React.Dispatch<React.SetStateAction<any>>
+  customwidgetdd6c2: any,
+  setcustomwidgetdd6c2:React.Dispatch<React.SetStateAction<any>>
+  customwidgetdd6c2Props: any 
+  setcustomwidgetdd6c2Props: React.Dispatch<React.SetStateAction<any>>
+  checkbox07cf6: any,
+  setcheckbox07cf6:React.Dispatch<React.SetStateAction<any>>
+  checkbox07cf6Props: any 
+  setcheckbox07cf6Props: React.Dispatch<React.SetStateAction<any>>
+  pre_btnb6bbc: any,
+  setpre_btnb6bbc:React.Dispatch<React.SetStateAction<any>>
+  pre_btnb6bbcProps: any 
+  setpre_btnb6bbcProps: React.Dispatch<React.SetStateAction<any>>
+  next_btn97503: any,
+  setnext_btn97503:React.Dispatch<React.SetStateAction<any>>
+  next_btn97503Props: any 
+  setnext_btn97503Props: React.Dispatch<React.SetStateAction<any>>
+  documentviewer83cd1: any,
+  setdocumentviewer83cd1:React.Dispatch<React.SetStateAction<any>>
+  documentviewer83cd1Props: any 
+  setdocumentviewer83cd1Props: React.Dispatch<React.SetStateAction<any>>
+  details_text07dd0: any,
+  setdetails_text07dd0:React.Dispatch<React.SetStateAction<any>>
+  details_text07dd0Props: any 
+  setdetails_text07dd0Props: React.Dispatch<React.SetStateAction<any>>
+  control_amount_text9a06a: any,
+  setcontrol_amount_text9a06a:React.Dispatch<React.SetStateAction<any>>
+  control_amount_text9a06aProps: any 
+  setcontrol_amount_text9a06aProps: React.Dispatch<React.SetStateAction<any>>
+  total_amount_texta1784: any,
+  settotal_amount_texta1784:React.Dispatch<React.SetStateAction<any>>
+  total_amount_texta1784Props: any 
+  settotal_amount_texta1784Props: React.Dispatch<React.SetStateAction<any>>
+  currecy_text16cae: any,
+  setcurrecy_text16cae:React.Dispatch<React.SetStateAction<any>>
+  currecy_text16caeProps: any 
+  setcurrecy_text16caeProps: React.Dispatch<React.SetStateAction<any>>
+  chequ_numer_textc543f: any,
+  setchequ_numer_textc543f:React.Dispatch<React.SetStateAction<any>>
+  chequ_numer_textc543fProps: any 
+  setchequ_numer_textc543fProps: React.Dispatch<React.SetStateAction<any>>
+  control_amount_valec2643: any,
+  setcontrol_amount_valec2643:React.Dispatch<React.SetStateAction<any>>
+  control_amount_valec2643Props: any 
+  setcontrol_amount_valec2643Props: React.Dispatch<React.SetStateAction<any>>
+  taotal_aount7ee8f: any,
+  settaotal_aount7ee8f:React.Dispatch<React.SetStateAction<any>>
+  taotal_aount7ee8fProps: any 
+  settaotal_aount7ee8fProps: React.Dispatch<React.SetStateAction<any>>
+  currency3c67c: any,
+  setcurrency3c67c:React.Dispatch<React.SetStateAction<any>>
+  currency3c67cProps: any 
+  setcurrency3c67cProps: React.Dispatch<React.SetStateAction<any>>
+  number_chequeff887: any,
+  setnumber_chequeff887:React.Dispatch<React.SetStateAction<any>>
+  number_chequeff887Props: any 
+  setnumber_chequeff887Props: React.Dispatch<React.SetStateAction<any>>
+  file_name12a23: any,
+  setfile_name12a23:React.Dispatch<React.SetStateAction<any>>
+  file_name12a23Props: any 
+  setfile_name12a23Props: React.Dispatch<React.SetStateAction<any>>
+  vldode25618: any,
+  setvldode25618:React.Dispatch<React.SetStateAction<any>>
+  vldode25618Props: any 
+  setvldode25618Props: React.Dispatch<React.SetStateAction<any>>
+  vldeasona2c45: any,
+  setvldeasona2c45:React.Dispatch<React.SetStateAction<any>>
+  vldeasona2c45Props: any 
+  setvldeasona2c45Props: React.Dispatch<React.SetStateAction<any>>
+  cmnts634f4: any,
+  setcmnts634f4:React.Dispatch<React.SetStateAction<any>>
+  cmnts634f4Props: any 
+  setcmnts634f4Props: React.Dispatch<React.SetStateAction<any>>
+  is_valid6953a: any,
+  setis_valid6953a:React.Dispatch<React.SetStateAction<any>>
+  is_valid6953aProps: any 
+  setis_valid6953aProps: React.Dispatch<React.SetStateAction<any>>
+  check_no85254: any,
+  setcheck_no85254:React.Dispatch<React.SetStateAction<any>>
+  check_no85254Props: any 
+  setcheck_no85254Props: React.Dispatch<React.SetStateAction<any>>
+  dr_sort_code9f806: any,
+  setdr_sort_code9f806:React.Dispatch<React.SetStateAction<any>>
+  dr_sort_code9f806Props: any 
+  setdr_sort_code9f806Props: React.Dispatch<React.SetStateAction<any>>
+  tran_code96bbf: any,
+  settran_code96bbf:React.Dispatch<React.SetStateAction<any>>
+  tran_code96bbfProps: any 
+  settran_code96bbfProps: React.Dispatch<React.SetStateAction<any>>
+  account_no870f5: any,
+  setaccount_no870f5:React.Dispatch<React.SetStateAction<any>>
+  account_no870f5Props: any 
+  setaccount_no870f5Props: React.Dispatch<React.SetStateAction<any>>
+  id00758: any,
+  setid00758:React.Dispatch<React.SetStateAction<any>>
+  id00758Props: any 
+  setid00758Props: React.Dispatch<React.SetStateAction<any>>
+  cr_account_numberb9f13: any,
+  setcr_account_numberb9f13:React.Dispatch<React.SetStateAction<any>>
+  cr_account_numberb9f13Props: any 
+  setcr_account_numberb9f13Props: React.Dispatch<React.SetStateAction<any>>
+  amountae891: any,
+  setamountae891:React.Dispatch<React.SetStateAction<any>>
+  amountae891Props: any 
+  setamountae891Props: React.Dispatch<React.SetStateAction<any>>
+  created_date2b901: any,
+  setcreated_date2b901:React.Dispatch<React.SetStateAction<any>>
+  created_date2b901Props: any 
+  setcreated_date2b901Props: React.Dispatch<React.SetStateAction<any>>
+  statusb5faf: any,
+  setstatusb5faf:React.Dispatch<React.SetStateAction<any>>
+  statusb5fafProps: any 
+  setstatusb5fafProps: React.Dispatch<React.SetStateAction<any>>
+  created_byd9391: any,
+  setcreated_byd9391:React.Dispatch<React.SetStateAction<any>>
+  created_byd9391Props: any 
+  setcreated_byd9391Props: React.Dispatch<React.SetStateAction<any>>
+  modified_by80122: any,
+  setmodified_by80122:React.Dispatch<React.SetStateAction<any>>
+  modified_by80122Props: any 
+  setmodified_by80122Props: React.Dispatch<React.SetStateAction<any>>
+  benificiary_text9d96a: any,
+  setbenificiary_text9d96a:React.Dispatch<React.SetStateAction<any>>
+  benificiary_text9d96aProps: any 
+  setbenificiary_text9d96aProps: React.Dispatch<React.SetStateAction<any>>
+  crnamesearch3e52f: any,
+  setcrnamesearch3e52f:React.Dispatch<React.SetStateAction<any>>
+  crnamesearch3e52fProps: any 
+  setcrnamesearch3e52fProps: React.Dispatch<React.SetStateAction<any>>
+  searchc8758: any,
+  setsearchc8758:React.Dispatch<React.SetStateAction<any>>
+  searchc8758Props: any 
+  setsearchc8758Props: React.Dispatch<React.SetStateAction<any>>
+  ben_divider33ac0: any,
+  setben_divider33ac0:React.Dispatch<React.SetStateAction<any>>
+  ben_divider33ac0Props: any 
+  setben_divider33ac0Props: React.Dispatch<React.SetStateAction<any>>
+  icon9216f: any,
+  seticon9216f:React.Dispatch<React.SetStateAction<any>>
+  icon9216fProps: any 
+  seticon9216fProps: React.Dispatch<React.SetStateAction<any>>
+  account_holder_name50d62: any,
+  setaccount_holder_name50d62:React.Dispatch<React.SetStateAction<any>>
+  account_holder_name50d62Props: any 
+  setaccount_holder_name50d62Props: React.Dispatch<React.SetStateAction<any>>
+  account_numberf0394: any,
+  setaccount_numberf0394:React.Dispatch<React.SetStateAction<any>>
+  account_numberf0394Props: any 
+  setaccount_numberf0394Props: React.Dispatch<React.SetStateAction<any>>
+  confirm_dividerc881f: any,
+  setconfirm_dividerc881f:React.Dispatch<React.SetStateAction<any>>
+  confirm_dividerc881fProps: any 
+  setconfirm_dividerc881fProps: React.Dispatch<React.SetStateAction<any>>
+  cancel_button690e6: any,
+  setcancel_button690e6:React.Dispatch<React.SetStateAction<any>>
+  cancel_button690e6Props: any 
+  setcancel_button690e6Props: React.Dispatch<React.SetStateAction<any>>
+  confirm_button32510: any,
+  setconfirm_button32510:React.Dispatch<React.SetStateAction<any>>
+  confirm_button32510Props: any 
+  setconfirm_button32510Props: React.Dispatch<React.SetStateAction<any>>
+  text38778: any,
+  settext38778:React.Dispatch<React.SetStateAction<any>>
+  text38778Props: any 
+  settext38778Props: React.Dispatch<React.SetStateAction<any>>
+  corporate_name_textcfb53: any,
+  setcorporate_name_textcfb53:React.Dispatch<React.SetStateAction<any>>
+  corporate_name_textcfb53Props: any 
+  setcorporate_name_textcfb53Props: React.Dispatch<React.SetStateAction<any>>
+  user_name_text93dfd: any,
+  setuser_name_text93dfd:React.Dispatch<React.SetStateAction<any>>
+  user_name_text93dfdProps: any 
+  setuser_name_text93dfdProps: React.Dispatch<React.SetStateAction<any>>
+  bussines_date_textdc688: any,
+  setbussines_date_textdc688:React.Dispatch<React.SetStateAction<any>>
+  bussines_date_textdc688Props: any 
+  setbussines_date_textdc688Props: React.Dispatch<React.SetStateAction<any>>
+  trs_sub_org_code702ea: any,
+  settrs_sub_org_code702ea:React.Dispatch<React.SetStateAction<any>>
+  trs_sub_org_code702eaProps: any 
+  settrs_sub_org_code702eaProps: React.Dispatch<React.SetStateAction<any>>
+  source_namebd0ff: any,
+  setsource_namebd0ff:React.Dispatch<React.SetStateAction<any>>
+  source_namebd0ffProps: any 
+  setsource_namebd0ffProps: React.Dispatch<React.SetStateAction<any>>
+  trs_created_bybc54e: any,
+  settrs_created_bybc54e:React.Dispatch<React.SetStateAction<any>>
+  trs_created_bybc54eProps: any 
+  settrs_created_bybc54eProps: React.Dispatch<React.SetStateAction<any>>
+  business_datea1572: any,
+  setbusiness_datea1572:React.Dispatch<React.SetStateAction<any>>
+  business_datea1572Props: any 
+  setbusiness_datea1572Props: React.Dispatch<React.SetStateAction<any>>
+  back15d50: any,
+  setback15d50:React.Dispatch<React.SetStateAction<any>>
+  back15d50Props: any 
+  setback15d50Props: React.Dispatch<React.SetStateAction<any>>
+  save910d5: any,
+  setsave910d5:React.Dispatch<React.SetStateAction<any>>
+  save910d5Props: any 
+  setsave910d5Props: React.Dispatch<React.SetStateAction<any>>
+  signature6b574: any,
+  setsignature6b574:React.Dispatch<React.SetStateAction<any>>
+  signature6b574Props: any 
+  setsignature6b574Props: React.Dispatch<React.SetStateAction<any>>
+  digitalstamp95fc5: any,
+  setdigitalstamp95fc5:React.Dispatch<React.SetStateAction<any>>
+  digitalstamp95fc5Props: any 
+  setdigitalstamp95fc5Props: React.Dispatch<React.SetStateAction<any>>
+  cr_accountcfde3: any,
+  setcr_accountcfde3:React.Dispatch<React.SetStateAction<any>>
+  cr_accountcfde3Props: any 
+  setcr_accountcfde3Props: React.Dispatch<React.SetStateAction<any>>
+  cr_name5b716: any,
+  setcr_name5b716:React.Dispatch<React.SetStateAction<any>>
+  cr_name5b716Props: any 
+  setcr_name5b716Props: React.Dispatch<React.SetStateAction<any>>
+  amount611e0: any,
+  setamount611e0:React.Dispatch<React.SetStateAction<any>>
+  amount611e0Props: any 
+  setamount611e0Props: React.Dispatch<React.SetStateAction<any>>
+  acc_no_details625b1: any,
+  setacc_no_details625b1:React.Dispatch<React.SetStateAction<any>>
+  acc_no_details625b1Props: any 
+  setacc_no_details625b1Props: React.Dispatch<React.SetStateAction<any>>
+  checknob551c: any,
+  setchecknob551c:React.Dispatch<React.SetStateAction<any>>
+  checknob551cProps: any 
+  setchecknob551cProps: React.Dispatch<React.SetStateAction<any>>
+  routingnoe9033: any,
+  setroutingnoe9033:React.Dispatch<React.SetStateAction<any>>
+  routingnoe9033Props: any 
+  setroutingnoe9033Props: React.Dispatch<React.SetStateAction<any>>
+  checkdigit35901: any,
+  setcheckdigit35901:React.Dispatch<React.SetStateAction<any>>
+  checkdigit35901Props: any 
+  setcheckdigit35901Props: React.Dispatch<React.SetStateAction<any>>
+  tran_code01360: any,
+  settran_code01360:React.Dispatch<React.SetStateAction<any>>
+  tran_code01360Props: any 
+  settran_code01360Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account955c6: any,
+  setdr_account955c6:React.Dispatch<React.SetStateAction<any>>
+  dr_account955c6Props: any 
+  setdr_account955c6Props: React.Dispatch<React.SetStateAction<any>>
+  dr_name3871c: any,
+  setdr_name3871c:React.Dispatch<React.SetStateAction<any>>
+  dr_name3871cProps: any 
+  setdr_name3871cProps: React.Dispatch<React.SetStateAction<any>>
+  checkboxa7be4: any,
+  setcheckboxa7be4:React.Dispatch<React.SetStateAction<any>>
+  checkboxa7be4Props: any 
+  setcheckboxa7be4Props: React.Dispatch<React.SetStateAction<any>>
+  signature_screen8ed0c: any,
+  setsignature_screen8ed0c:React.Dispatch<React.SetStateAction<any>>
+  signature_screen8ed0cProps: any 
+  setsignature_screen8ed0cProps: React.Dispatch<React.SetStateAction<any>>
+  uuidd922b: any,
+  setuuidd922b:React.Dispatch<React.SetStateAction<any>>
+  uuidd922bProps: any 
+  setuuidd922bProps: React.Dispatch<React.SetStateAction<any>>
+  documentviewer19291: any,
+  setdocumentviewer19291:React.Dispatch<React.SetStateAction<any>>
+  documentviewer19291Props: any 
+  setdocumentviewer19291Props: React.Dispatch<React.SetStateAction<any>>
+  uuid8a8fc: any,
+  setuuid8a8fc:React.Dispatch<React.SetStateAction<any>>
+  uuid8a8fcProps: any 
+  setuuid8a8fcProps: React.Dispatch<React.SetStateAction<any>>
+  tran_idc5928: any,
+  settran_idc5928:React.Dispatch<React.SetStateAction<any>>
+  tran_idc5928Props: any 
+  settran_idc5928Props: React.Dispatch<React.SetStateAction<any>>
+  check_number0b1ae: any,
+  setcheck_number0b1ae:React.Dispatch<React.SetStateAction<any>>
+  check_number0b1aeProps: any 
+  setcheck_number0b1aeProps: React.Dispatch<React.SetStateAction<any>>
+  status022d4: any,
+  setstatus022d4:React.Dispatch<React.SetStateAction<any>>
+  status022d4Props: any 
+  setstatus022d4Props: React.Dispatch<React.SetStateAction<any>>
+  clr_house_type_combobox677a8: any,
+  setclr_house_type_combobox677a8:React.Dispatch<React.SetStateAction<any>>
+  clr_house_type_combobox677a8Props: any 
+  setclr_house_type_combobox677a8Props: React.Dispatch<React.SetStateAction<any>>
+  cmta3d92: any,
+  setcmta3d92:React.Dispatch<React.SetStateAction<any>>
+  cmta3d92Props: any 
+  setcmta3d92Props: React.Dispatch<React.SetStateAction<any>>
+  validation6828e: any,
+  setvalidation6828e:React.Dispatch<React.SetStateAction<any>>
+  validation6828eProps: any 
+  setvalidation6828eProps: React.Dispatch<React.SetStateAction<any>>
+  is_valid368eb: any,
+  setis_valid368eb:React.Dispatch<React.SetStateAction<any>>
+  is_valid368ebProps: any 
+  setis_valid368ebProps: React.Dispatch<React.SetStateAction<any>>
+  check_no61ab1: any,
+  setcheck_no61ab1:React.Dispatch<React.SetStateAction<any>>
+  check_no61ab1Props: any 
+  setcheck_no61ab1Props: React.Dispatch<React.SetStateAction<any>>
+  dr_bank_code6dfe3: any,
+  setdr_bank_code6dfe3:React.Dispatch<React.SetStateAction<any>>
+  dr_bank_code6dfe3Props: any 
+  setdr_bank_code6dfe3Props: React.Dispatch<React.SetStateAction<any>>
+  tran_code97c6d: any,
+  settran_code97c6d:React.Dispatch<React.SetStateAction<any>>
+  tran_code97c6dProps: any 
+  settran_code97c6dProps: React.Dispatch<React.SetStateAction<any>>
+  dr_account2caac: any,
+  setdr_account2caac:React.Dispatch<React.SetStateAction<any>>
+  dr_account2caacProps: any 
+  setdr_account2caacProps: React.Dispatch<React.SetStateAction<any>>
+  comments06784: any,
+  setcomments06784:React.Dispatch<React.SetStateAction<any>>
+  comments06784Props: any 
+  setcomments06784Props: React.Dispatch<React.SetStateAction<any>>
+  id827fc: any,
+  setid827fc:React.Dispatch<React.SetStateAction<any>>
+  id827fcProps: any 
+  setid827fcProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account_numberc49df: any,
+  setcr_account_numberc49df:React.Dispatch<React.SetStateAction<any>>
+  cr_account_numberc49dfProps: any 
+  setcr_account_numberc49dfProps: React.Dispatch<React.SetStateAction<any>>
+  amountb0c9f: any,
+  setamountb0c9f:React.Dispatch<React.SetStateAction<any>>
+  amountb0c9fProps: any 
+  setamountb0c9fProps: React.Dispatch<React.SetStateAction<any>>
+  created_date2669c: any,
+  setcreated_date2669c:React.Dispatch<React.SetStateAction<any>>
+  created_date2669cProps: any 
+  setcreated_date2669cProps: React.Dispatch<React.SetStateAction<any>>
+  statusc4547: any,
+  setstatusc4547:React.Dispatch<React.SetStateAction<any>>
+  statusc4547Props: any 
+  setstatusc4547Props: React.Dispatch<React.SetStateAction<any>>
+  created_bya8f33: any,
+  setcreated_bya8f33:React.Dispatch<React.SetStateAction<any>>
+  created_bya8f33Props: any 
+  setcreated_bya8f33Props: React.Dispatch<React.SetStateAction<any>>
+  modified_by89e5b: any,
+  setmodified_by89e5b:React.Dispatch<React.SetStateAction<any>>
+  modified_by89e5bProps: any 
+  setmodified_by89e5bProps: React.Dispatch<React.SetStateAction<any>>
+  text5dc9a: any,
+  settext5dc9a:React.Dispatch<React.SetStateAction<any>>
+  text5dc9aProps: any 
+  settext5dc9aProps: React.Dispatch<React.SetStateAction<any>>
+  corporate_name_text98ae2: any,
+  setcorporate_name_text98ae2:React.Dispatch<React.SetStateAction<any>>
+  corporate_name_text98ae2Props: any 
+  setcorporate_name_text98ae2Props: React.Dispatch<React.SetStateAction<any>>
+  user_name_textfed90: any,
+  setuser_name_textfed90:React.Dispatch<React.SetStateAction<any>>
+  user_name_textfed90Props: any 
+  setuser_name_textfed90Props: React.Dispatch<React.SetStateAction<any>>
+  bussines_date_textfefcb: any,
+  setbussines_date_textfefcb:React.Dispatch<React.SetStateAction<any>>
+  bussines_date_textfefcbProps: any 
+  setbussines_date_textfefcbProps: React.Dispatch<React.SetStateAction<any>>
+  source_namec5b09: any,
+  setsource_namec5b09:React.Dispatch<React.SetStateAction<any>>
+  source_namec5b09Props: any 
+  setsource_namec5b09Props: React.Dispatch<React.SetStateAction<any>>
+  trs_sub_org_codec1ce0: any,
+  settrs_sub_org_codec1ce0:React.Dispatch<React.SetStateAction<any>>
+  trs_sub_org_codec1ce0Props: any 
+  settrs_sub_org_codec1ce0Props: React.Dispatch<React.SetStateAction<any>>
+  trs_created_by0d20a: any,
+  settrs_created_by0d20a:React.Dispatch<React.SetStateAction<any>>
+  trs_created_by0d20aProps: any 
+  settrs_created_by0d20aProps: React.Dispatch<React.SetStateAction<any>>
+  business_date35b62: any,
+  setbusiness_date35b62:React.Dispatch<React.SetStateAction<any>>
+  business_date35b62Props: any 
+  setbusiness_date35b62Props: React.Dispatch<React.SetStateAction<any>>
+  approve0be00: any,
+  setapprove0be00:React.Dispatch<React.SetStateAction<any>>
+  approve0be00Props: any 
+  setapprove0be00Props: React.Dispatch<React.SetStateAction<any>>
+  rejecta5f53: any,
+  setrejecta5f53:React.Dispatch<React.SetStateAction<any>>
+  rejecta5f53Props: any 
+  setrejecta5f53Props: React.Dispatch<React.SetStateAction<any>>
+  send_to_maker0e22f: any,
+  setsend_to_maker0e22f:React.Dispatch<React.SetStateAction<any>>
+  send_to_maker0e22fProps: any 
+  setsend_to_maker0e22fProps: React.Dispatch<React.SetStateAction<any>>
+  hold_brn4f9c1: any,
+  sethold_brn4f9c1:React.Dispatch<React.SetStateAction<any>>
+  hold_brn4f9c1Props: any 
+  sethold_brn4f9c1Props: React.Dispatch<React.SetStateAction<any>>
+  cancel63f5d: any,
+  setcancel63f5d:React.Dispatch<React.SetStateAction<any>>
+  cancel63f5dProps: any 
+  setcancel63f5dProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account22ad9: any,
+  setcr_account22ad9:React.Dispatch<React.SetStateAction<any>>
+  cr_account22ad9Props: any 
+  setcr_account22ad9Props: React.Dispatch<React.SetStateAction<any>>
+  cr_name211e1: any,
+  setcr_name211e1:React.Dispatch<React.SetStateAction<any>>
+  cr_name211e1Props: any 
+  setcr_name211e1Props: React.Dispatch<React.SetStateAction<any>>
+  amountadcb0: any,
+  setamountadcb0:React.Dispatch<React.SetStateAction<any>>
+  amountadcb0Props: any 
+  setamountadcb0Props: React.Dispatch<React.SetStateAction<any>>
+  acc_no_details15a83: any,
+  setacc_no_details15a83:React.Dispatch<React.SetStateAction<any>>
+  acc_no_details15a83Props: any 
+  setacc_no_details15a83Props: React.Dispatch<React.SetStateAction<any>>
+  check_no409c3: any,
+  setcheck_no409c3:React.Dispatch<React.SetStateAction<any>>
+  check_no409c3Props: any 
+  setcheck_no409c3Props: React.Dispatch<React.SetStateAction<any>>
+  dr_bank_codecc791: any,
+  setdr_bank_codecc791:React.Dispatch<React.SetStateAction<any>>
+  dr_bank_codecc791Props: any 
+  setdr_bank_codecc791Props: React.Dispatch<React.SetStateAction<any>>
+  check_digit405e7: any,
+  setcheck_digit405e7:React.Dispatch<React.SetStateAction<any>>
+  check_digit405e7Props: any 
+  setcheck_digit405e7Props: React.Dispatch<React.SetStateAction<any>>
+  tran_code7b520: any,
+  settran_code7b520:React.Dispatch<React.SetStateAction<any>>
+  tran_code7b520Props: any 
+  settran_code7b520Props: React.Dispatch<React.SetStateAction<any>>
+  dr_account482d0: any,
+  setdr_account482d0:React.Dispatch<React.SetStateAction<any>>
+  dr_account482d0Props: any 
+  setdr_account482d0Props: React.Dispatch<React.SetStateAction<any>>
+  dr_name77e0c: any,
+  setdr_name77e0c:React.Dispatch<React.SetStateAction<any>>
+  dr_name77e0cProps: any 
+  setdr_name77e0cProps: React.Dispatch<React.SetStateAction<any>>
+  checkbox0002d: any,
+  setcheckbox0002d:React.Dispatch<React.SetStateAction<any>>
+  checkbox0002dProps: any 
+  setcheckbox0002dProps: React.Dispatch<React.SetStateAction<any>>
+  uuidc486a: any,
+  setuuidc486a:React.Dispatch<React.SetStateAction<any>>
+  uuidc486aProps: any 
+  setuuidc486aProps: React.Dispatch<React.SetStateAction<any>>
+  documentviewer4b522: any,
+  setdocumentviewer4b522:React.Dispatch<React.SetStateAction<any>>
+  documentviewer4b522Props: any 
+  setdocumentviewer4b522Props: React.Dispatch<React.SetStateAction<any>>
+  uuid362d3: any,
+  setuuid362d3:React.Dispatch<React.SetStateAction<any>>
+  uuid362d3Props: any 
+  setuuid362d3Props: React.Dispatch<React.SetStateAction<any>>
+  tran_id3d41f: any,
+  settran_id3d41f:React.Dispatch<React.SetStateAction<any>>
+  tran_id3d41fProps: any 
+  settran_id3d41fProps: React.Dispatch<React.SetStateAction<any>>
+  check_number81cb2: any,
+  setcheck_number81cb2:React.Dispatch<React.SetStateAction<any>>
+  check_number81cb2Props: any 
+  setcheck_number81cb2Props: React.Dispatch<React.SetStateAction<any>>
+  statuscc5a1: any,
+  setstatuscc5a1:React.Dispatch<React.SetStateAction<any>>
+  statuscc5a1Props: any 
+  setstatuscc5a1Props: React.Dispatch<React.SetStateAction<any>>
+  cmnts554b7: any,
+  setcmnts554b7:React.Dispatch<React.SetStateAction<any>>
+  cmnts554b7Props: any 
+  setcmnts554b7Props: React.Dispatch<React.SetStateAction<any>>
+  is_valid363b1: any,
+  setis_valid363b1:React.Dispatch<React.SetStateAction<any>>
+  is_valid363b1Props: any 
+  setis_valid363b1Props: React.Dispatch<React.SetStateAction<any>>
+  check_no00aea: any,
+  setcheck_no00aea:React.Dispatch<React.SetStateAction<any>>
+  check_no00aeaProps: any 
+  setcheck_no00aeaProps: React.Dispatch<React.SetStateAction<any>>
+  dr_sort_codef02d2: any,
+  setdr_sort_codef02d2:React.Dispatch<React.SetStateAction<any>>
+  dr_sort_codef02d2Props: any 
+  setdr_sort_codef02d2Props: React.Dispatch<React.SetStateAction<any>>
+  tran_code04441: any,
+  settran_code04441:React.Dispatch<React.SetStateAction<any>>
+  tran_code04441Props: any 
+  settran_code04441Props: React.Dispatch<React.SetStateAction<any>>
+  account_no4713b: any,
+  setaccount_no4713b:React.Dispatch<React.SetStateAction<any>>
+  account_no4713bProps: any 
+  setaccount_no4713bProps: React.Dispatch<React.SetStateAction<any>>
+  id9d96f: any,
+  setid9d96f:React.Dispatch<React.SetStateAction<any>>
+  id9d96fProps: any 
+  setid9d96fProps: React.Dispatch<React.SetStateAction<any>>
+  cr_account_number94997: any,
+  setcr_account_number94997:React.Dispatch<React.SetStateAction<any>>
+  cr_account_number94997Props: any 
+  setcr_account_number94997Props: React.Dispatch<React.SetStateAction<any>>
+  amount35017: any,
+  setamount35017:React.Dispatch<React.SetStateAction<any>>
+  amount35017Props: any 
+  setamount35017Props: React.Dispatch<React.SetStateAction<any>>
+  created_date305a4: any,
+  setcreated_date305a4:React.Dispatch<React.SetStateAction<any>>
+  created_date305a4Props: any 
+  setcreated_date305a4Props: React.Dispatch<React.SetStateAction<any>>
+  status170a2: any,
+  setstatus170a2:React.Dispatch<React.SetStateAction<any>>
+  status170a2Props: any 
+  setstatus170a2Props: React.Dispatch<React.SetStateAction<any>>
+  created_by8507a: any,
+  setcreated_by8507a:React.Dispatch<React.SetStateAction<any>>
+  created_by8507aProps: any 
+  setcreated_by8507aProps: React.Dispatch<React.SetStateAction<any>>
+  modified_by4ae13: any,
+  setmodified_by4ae13:React.Dispatch<React.SetStateAction<any>>
+  modified_by4ae13Props: any 
+  setmodified_by4ae13Props: React.Dispatch<React.SetStateAction<any>>
+  textarea8373f: any,
+  settextarea8373f:React.Dispatch<React.SetStateAction<any>>
+  textarea8373fProps: any 
+  settextarea8373fProps: React.Dispatch<React.SetStateAction<any>>
+  comment_cancel47b4b: any,
+  setcomment_cancel47b4b:React.Dispatch<React.SetStateAction<any>>
+  comment_cancel47b4bProps: any 
+  setcomment_cancel47b4bProps: React.Dispatch<React.SetStateAction<any>>
+  send_to_maker_save0372f: any,
+  setsend_to_maker_save0372f:React.Dispatch<React.SetStateAction<any>>
+  send_to_maker_save0372fProps: any 
+  setsend_to_maker_save0372fProps: React.Dispatch<React.SetStateAction<any>>
+  customwidget8d825: any,
+  setcustomwidget8d825:React.Dispatch<React.SetStateAction<any>>
+  customwidget8d825Props: any 
+  setcustomwidget8d825Props: React.Dispatch<React.SetStateAction<any>>
 
 ////// screen states 
-  bgcreatecusapp_v1: any 
-  setbgcreatecusapp_v1: React.Dispatch<React.SetStateAction<any>>
-  bgcreatecusapp_v1Props: any 
-  setbgcreatecusapp_v1Props: React.Dispatch<React.SetStateAction<any>>
-  bgcustomerform_v1: any 
-  setbgcustomerform_v1: React.Dispatch<React.SetStateAction<any>>
-  bgcustomerform_v1Props: any 
-  setbgcustomerform_v1Props: React.Dispatch<React.SetStateAction<any>>
-  agealert_v1: any 
-  setagealert_v1: React.Dispatch<React.SetStateAction<any>>
-  agealert_v1Props: any 
-  setagealert_v1Props: React.Dispatch<React.SetStateAction<any>>
-  bghandbackscreen_v1: any 
-  setbghandbackscreen_v1: React.Dispatch<React.SetStateAction<any>>
-  bghandbackscreen_v1Props: any 
-  setbghandbackscreen_v1Props: React.Dispatch<React.SetStateAction<any>>
+  transactionproduct_v1: any 
+  settransactionproduct_v1: React.Dispatch<React.SetStateAction<any>>
+  transactionproduct_v1Props: any 
+  settransactionproduct_v1Props: React.Dispatch<React.SetStateAction<any>>
+  transactionsearch_v1: any 
+  settransactionsearch_v1: React.Dispatch<React.SetStateAction<any>>
+  transactionsearch_v1Props: any 
+  settransactionsearch_v1Props: React.Dispatch<React.SetStateAction<any>>
+  scaninformation_v1: any 
+  setscaninformation_v1: React.Dispatch<React.SetStateAction<any>>
+  scaninformation_v1Props: any 
+  setscaninformation_v1Props: React.Dispatch<React.SetStateAction<any>>
+  batchscreenprocess_v1: any 
+  setbatchscreenprocess_v1: React.Dispatch<React.SetStateAction<any>>
+  batchscreenprocess_v1Props: any 
+  setbatchscreenprocess_v1Props: React.Dispatch<React.SetStateAction<any>>
+  corporateaccountnumberdetailpop_v1: any 
+  setcorporateaccountnumberdetailpop_v1: React.Dispatch<React.SetStateAction<any>>
+  corporateaccountnumberdetailpop_v1Props: any 
+  setcorporateaccountnumberdetailpop_v1Props: React.Dispatch<React.SetStateAction<any>>
+  transactionrepairscreen_v1: any 
+  settransactionrepairscreen_v1: React.Dispatch<React.SetStateAction<any>>
+  transactionrepairscreen_v1Props: any 
+  settransactionrepairscreen_v1Props: React.Dispatch<React.SetStateAction<any>>
+  transactionmanagement_v1: any 
+  settransactionmanagement_v1: React.Dispatch<React.SetStateAction<any>>
+  transactionmanagement_v1Props: any 
+  settransactionmanagement_v1Props: React.Dispatch<React.SetStateAction<any>>
+  commentscreen_v1: any 
+  setcommentscreen_v1: React.Dispatch<React.SetStateAction<any>>
+  commentscreen_v1Props: any 
+  setcommentscreen_v1Props: React.Dispatch<React.SetStateAction<any>>
 
 ///////// dfd
-  dfd_guaranteetypedfd_v1Props: any 
-  setdfd_guaranteetypedfd_v1Props: React.Dispatch<React.SetStateAction<any>>
-  dfd_countrydfd_v1Props: any 
-  setdfd_countrydfd_v1Props: React.Dispatch<React.SetStateAction<any>>
-  dfd_currencydfd_v1Props: any 
-  setdfd_currencydfd_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_combocurrencysearch_v1Props: any 
+  setdfd_combocurrencysearch_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_transaction_v1Props: any 
+  setdfd_transaction_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_beneficiarylistquery_v1Props: any 
+  setdfd_beneficiarylistquery_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_transaction_transactionproduct_v1Props: any 
+  setdfd_transaction_transactionproduct_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_trancodecombo_v1Props: any 
+  setdfd_trancodecombo_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_sourcebatchtran_v1Props: any 
+  setdfd_sourcebatchtran_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_chequescanquery_v1Props: any 
+  setdfd_chequescanquery_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_currencycombo_v1Props: any 
+  setdfd_currencycombo_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_commentlist_v1Props: any 
+  setdfd_commentlist_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_chequebindquery_v1Props: any 
+  setdfd_chequebindquery_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_transactionproductstatuscount_v1Props: any 
+  setdfd_transactionproductstatuscount_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_journey_v1Props: any 
+  setdfd_journey_v1Props: React.Dispatch<React.SetStateAction<any>>
 
   refetch: any,
   setRefetch: React.Dispatch<React.SetStateAction<any>>
@@ -857,8 +1707,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     const [matchedAccessProfileData, setMatchedAccessProfileData] = React.useState<any>({})
     const pathname = usePathname()
       //////////
-        const [create_new_group211a5, setcreate_new_group211a5 ] = React.useState<any>({}) 
-    const [create_new_group211a5Props, setcreate_new_group211a5Props ] = React.useState<any>({
+        const [tran_main_group1dc7f, settran_main_group1dc7f ] = React.useState<any>({}) 
+    const [tran_main_group1dc7fProps, settran_main_group1dc7fProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -870,8 +1720,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        const [group05eb6, setgroup05eb6 ] = React.useState<any>({}) 
-    const [group05eb6Props, setgroup05eb6Props ] = React.useState<any>({
+        const [tran_tab_group08b64, settran_tab_group08b64 ] = React.useState<any>({}) 
+    const [tran_tab_group08b64Props, settran_tab_group08b64Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -881,25 +1731,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "new_bg_text",
-            "create_bt",
+            "outbound_or_inbound",
+            "search",
+            "refresh",
+            "download",
+            "new_payment",
       ]
       }) 
-        const [overall_groupaf7ea, setoverall_groupaf7ea ] = React.useState<any>({}) 
-    const [overall_groupaf7eaProps, setoverall_groupaf7eaProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [overall_bgi_tab_group3c8b8, setoverall_bgi_tab_group3c8b8 ] = React.useState<any>({}) 
-    const [overall_bgi_tab_group3c8b8Props, setoverall_bgi_tab_group3c8b8Props ] = React.useState<any>({
+        const [view_all_tab4a963, setview_all_tab4a963 ] = React.useState<any>({}) 
+    const [view_all_tab4a963Props, setview_all_tab4a963Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -911,8 +1751,35 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        const [your_details_tab_header7a800, setyour_details_tab_header7a800 ] = React.useState<any>({}) 
-    const [your_details_tab_header7a800Props, setyour_details_tab_header7a800Props ] = React.useState<any>({
+    
+    const [view_all_tablec9e87, setview_all_tablec9e87 ] = React.useState<any>([]) 
+    const [view_all_tablec9e87Props, setview_all_tablec9e87Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [view_all_journey_group67ce4, setview_all_journey_group67ce4 ] = React.useState<any>({}) 
+    const [view_all_journey_group67ce4Props, setview_all_journey_group67ce4Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "view_all_journey",
+      ]
+      }) 
+        const [failure_queue_tab69f01, setfailure_queue_tab69f01 ] = React.useState<any>({}) 
+    const [failure_queue_tab69f01Props, setfailure_queue_tab69f01Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -924,8 +1791,21 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        const [your_details_overall_tab_group68f1c, setyour_details_overall_tab_group68f1c ] = React.useState<any>({}) 
-    const [your_details_overall_tab_group68f1cProps, setyour_details_overall_tab_group68f1cProps ] = React.useState<any>({
+    
+    const [failure_queue_tablea476f, setfailure_queue_tablea476f ] = React.useState<any>([]) 
+    const [failure_queue_tablea476fProps, setfailure_queue_tablea476fProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [failure_queue_journey_group36aba, setfailure_queue_journey_group36aba ] = React.useState<any>({}) 
+    const [failure_queue_journey_group36abaProps, setfailure_queue_journey_group36abaProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -935,42 +1815,11 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "about_header_text",
-            "about_sub_header_text",
-            "bt_back",
-            "bt_next_who_its_for",
-            "hand_back_text",
-            "step_one_text",
+            "failure_queue_journey",
       ]
       }) 
-        const [your_details_group3132b, setyour_details_group3132b ] = React.useState<any>({}) 
-    const [your_details_group3132bProps, setyour_details_group3132bProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "about_header_text",
-            "agealert_customwidget",
-            "details_sub_header_text",
-            "full_name",
-            "new_text",
-            "date_of_birth",
-            "pan_enc",
-            "apply_text",
-            "mobile_no",
-            "email",
-            "sms_update_text",
-            "email_update_text",
-            "address_dtl",
-      ]
-      }) 
-        const [about_the_guarentee_groupea51f, setabout_the_guarentee_groupea51f ] = React.useState<any>({}) 
-    const [about_the_guarentee_groupea51fProps, setabout_the_guarentee_groupea51fProps ] = React.useState<any>({
+        const [success_queue_tabef582, setsuccess_queue_tabef582 ] = React.useState<any>({}) 
+    const [success_queue_tabef582Props, setsuccess_queue_tabef582Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -982,8 +1831,21 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        const [guarantee_group70efb, setguarantee_group70efb ] = React.useState<any>({}) 
-    const [guarantee_group70efbProps, setguarantee_group70efbProps ] = React.useState<any>({
+    
+    const [success_queue_table63aae, setsuccess_queue_table63aae ] = React.useState<any>([]) 
+    const [success_queue_table63aaeProps, setsuccess_queue_table63aaeProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [success_queue_journey_group755eb, setsuccess_queue_journey_group755eb ] = React.useState<any>({}) 
+    const [success_queue_journey_group755ebProps, setsuccess_queue_journey_group755ebProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -993,21 +1855,282 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "guarantee_text",
-            "for_what_text",
-            "guarantee_new_text",
-            "guarantee_type",
-            "guarantee_type",
+            "success_queue_journey",
+      ]
+      }) 
+        const [return_queue_tab5611e, setreturn_queue_tab5611e ] = React.useState<any>({}) 
+    const [return_queue_tab5611eProps, setreturn_queue_tab5611eProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [return_queue_table267f0, setreturn_queue_table267f0 ] = React.useState<any>([]) 
+    const [return_queue_table267f0Props, setreturn_queue_table267f0Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [return_queue_journey_group92c55, setreturn_queue_journey_group92c55 ] = React.useState<any>({}) 
+    const [return_queue_journey_group92c55Props, setreturn_queue_journey_group92c55Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "return_queue_journey",
+      ]
+      }) 
+        const [operational_pending_tab67331, setoperational_pending_tab67331 ] = React.useState<any>({}) 
+    const [operational_pending_tab67331Props, setoperational_pending_tab67331Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [tran_tablebf33f, settran_tablebf33f ] = React.useState<any>({}) 
+    const [tran_tablebf33fProps, settran_tablebf33fProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [vgph_source_main4eeb1, setvgph_source_main4eeb1 ] = React.useState<any>([]) 
+    const [vgph_source_main4eeb1Props, setvgph_source_main4eeb1Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [operational_pending_journey_group63667, setoperational_pending_journey_group63667 ] = React.useState<any>({}) 
+    const [operational_pending_journey_group63667Props, setoperational_pending_journey_group63667Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "vgphstm_uuid",
+      ]
+      }) 
+        const [prepare_btn_groupc141e, setprepare_btn_groupc141e ] = React.useState<any>({}) 
+    const [prepare_btn_groupc141eProps, setprepare_btn_groupc141eProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [dynamicactionseb6b1, setdynamicactionseb6b1 ] = React.useState<any>({}) 
+    const [dynamicactionseb6b1Props, setdynamicactionseb6b1Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "repair_button",
+            "verify_button",
+            "prepare_button",
+            "hold_all_button",
+      ]
+      }) 
+    
+    const [operational_pending_table0a253, setoperational_pending_table0a253 ] = React.useState<any>([]) 
+    const [operational_pending_table0a253Props, setoperational_pending_table0a253Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [technical_pending_tab0b23f, settechnical_pending_tab0b23f ] = React.useState<any>({}) 
+    const [technical_pending_tab0b23fProps, settechnical_pending_tab0b23fProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [technical_pending_table84f30, settechnical_pending_table84f30 ] = React.useState<any>([]) 
+    const [technical_pending_table84f30Props, settechnical_pending_table84f30Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [technical_pending_journey_groupe4f03, settechnical_pending_journey_groupe4f03 ] = React.useState<any>({}) 
+    const [technical_pending_journey_groupe4f03Props, settechnical_pending_journey_groupe4f03Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "technical_pending_journey",
+      ]
+      }) 
+        const [notification_pending_tabac197, setnotification_pending_tabac197 ] = React.useState<any>({}) 
+    const [notification_pending_tabac197Props, setnotification_pending_tabac197Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [notification_pending_tablebf98e, setnotification_pending_tablebf98e ] = React.useState<any>([]) 
+    const [notification_pending_tablebf98eProps, setnotification_pending_tablebf98eProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [notification_pending_journey_group85aa9, setnotification_pending_journey_group85aa9 ] = React.useState<any>({}) 
+    const [notification_pending_journey_group85aa9Props, setnotification_pending_journey_group85aa9Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "notification_pending_journey",
+      ]
+      }) 
+        const [main_group2004e, setmain_group2004e ] = React.useState<any>({}) 
+    const [main_group2004eProps, setmain_group2004eProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "top_divider",
+            "trs_created_date",
+            "dr_account",
+            "dr_name",
+            "cr_account",
+            "payment_currency",
+            "payment_currency",
+            "dr_amount",
+            "uuid",
+            "status",
+            "bottom_divider",
+            "search",
+            "clear",
+      ]
+      }) 
+        const [retrieval_req_admi006_maingroupb3001, setretrieval_req_admi006_maingroupb3001 ] = React.useState<any>({}) 
+    const [retrieval_req_admi006_maingroupb3001Props, setretrieval_req_admi006_maingroupb3001Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [retrievalrequestsubgroup93f48, setretrievalrequestsubgroup93f48 ] = React.useState<any>({}) 
+    const [retrievalrequestsubgroup93f48Props, setretrievalrequestsubgroup93f48Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
             "currency",
             "currency",
-            "bg_amount",
-            "purpose",
-            "contract_no",
-            "contract_date",
+            "control_amount_vale",
       ]
       }) 
-        const [who_its_for_tab_headerceedd, setwho_its_for_tab_headerceedd ] = React.useState<any>({}) 
-    const [who_its_for_tab_headerceeddProps, setwho_its_for_tab_headerceeddProps ] = React.useState<any>({
+        const [dynamicactions3e91b, setdynamicactions3e91b ] = React.useState<any>({}) 
+    const [dynamicactions3e91bProps, setdynamicactions3e91bProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -1017,10 +2140,12 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
+            "ok",
+            "cancel",
       ]
       }) 
-        const [who_its_for_overall_tab_group7daff, setwho_its_for_overall_tab_group7daff ] = React.useState<any>({}) 
-    const [who_its_for_overall_tab_group7daffProps, setwho_its_for_overall_tab_group7daffProps ] = React.useState<any>({
+        const [groupb130a, setgroupb130a ] = React.useState<any>({}) 
+    const [groupb130aProps, setgroupb130aProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -1030,545 +2155,14 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "guarantee_header_text",
-            "bt_back_yours_details",
-            "bt_next_dates_and_security",
-            "whos_hand_back_text",
-            "step_two_text",
+            "source_name",
+            "trs_sub_org_code",
+            "trs_created_by",
+            "business_date",
       ]
       }) 
-        const [beneficiary_group26db8, setbeneficiary_group26db8 ] = React.useState<any>({}) 
-    const [beneficiary_group26db8Props, setbeneficiary_group26db8Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "beeficiary_header_text",
-            "guarantee_sub_header_text",
-            "beneficiary_name",
-            "beneficiary_address",
-            "beneficiary_country",
-            "beneficiary_country",
-            "beneficiary_account_no",
-      ]
-      }) 
-        const [bank_groupcb2ee, setbank_groupcb2ee ] = React.useState<any>({}) 
-    const [bank_groupcb2eeProps, setbank_groupcb2eeProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "bank_header_text",
-            "bank_sub_header_text",
-            "beneficiary_bank_name",
-            "bank_code_type",
-            "code_text",
-            "beneficiary_bank_address",
-      ]
-      }) 
-        const [dates_and_security_tab_headerb3023, setdates_and_security_tab_headerb3023 ] = React.useState<any>({}) 
-    const [dates_and_security_tab_headerb3023Props, setdates_and_security_tab_headerb3023Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [dates_sec_overall_tab_group7305b, setdates_sec_overall_tab_group7305b ] = React.useState<any>({}) 
-    const [dates_sec_overall_tab_group7305bProps, setdates_sec_overall_tab_group7305bProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "how_long_header_text",
-            "bt_back_dates_and_security",
-            "bt_next_working_and_documents",
-            "date_hand_back",
-            "step_three_text",
-      ]
-      }) 
-        const [how_long_group6cc74, sethow_long_group6cc74 ] = React.useState<any>({}) 
-    const [how_long_group6cc74Props, sethow_long_group6cc74Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "duration_header_text",
-            "duration_sub_header_text",
-            "valid_new_text",
-            "valid_until_date",
-            "claim_date",
-            "expiry_text",
-            "valid_text",
-            "place_of_expiry",
-      ]
-      }) 
-        const [security_sub_group82dde, setsecurity_sub_group82dde ] = React.useState<any>({}) 
-    const [security_sub_group82ddeProps, setsecurity_sub_group82ddeProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "new_text",
-            "security_text",
-            "security_sub_header_text",
-      ]
-      }) 
-        const [security_groupaa8f9, setsecurity_groupaa8f9 ] = React.useState<any>({}) 
-    const [security_groupaa8f9Props, setsecurity_groupaa8f9Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "savings_current_text",
-            "savings_current_sub_text",
-      ]
-      }) 
-        const [deposit_group473e9, setdeposit_group473e9 ] = React.useState<any>({}) 
-    const [deposit_group473e9Props, setdeposit_group473e9Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "deposit_text",
-            "deposit_sub_text",
-      ]
-      }) 
-        const [fd_group66329, setfd_group66329 ] = React.useState<any>({}) 
-    const [fd_group66329Props, setfd_group66329Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "fd_text",
-            "fd_sub_text",
-      ]
-      }) 
-        const [working_and_document_tab_header513ba, setworking_and_document_tab_header513ba ] = React.useState<any>({}) 
-    const [working_and_document_tab_header513baProps, setworking_and_document_tab_header513baProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [working_doc_overall_tab_groupaf67c, setworking_doc_overall_tab_groupaf67c ] = React.useState<any>({}) 
-    const [working_doc_overall_tab_groupaf67cProps, setworking_doc_overall_tab_groupaf67cProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_docx",
-            "bt_back_working_and_documents",
-            "bt_next_confirm_and_sign",
-            "step_four_text",
-            "work_hand_back_text",
-      ]
-      }) 
-        const [guarantee_docx_group5c825, setguarantee_docx_group5c825 ] = React.useState<any>({}) 
-    const [guarantee_docx_group5c825Props, setguarantee_docx_group5c825Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_wording",
-            "guarantee_word",
-            "additional_info",
-      ]
-      }) 
-        const [wordingd670b, setwordingd670b ] = React.useState<any>({}) 
-    const [wordingd670bProps, setwordingd670bProps ] = React.useState<any>({
-      validation:false,
-
-      length:3,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_wording",
-      ]
-      }) 
-        const [wordingd670b_0, setwordingd670b_0 ] = React.useState<any>({}) 
-    const [wordingd670b_0Props, setwordingd670b_0Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [wordingd670b_1, setwordingd670b_1 ] = React.useState<any>({}) 
-    const [wordingd670b_1Props, setwordingd670b_1Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [wordingd670b_2, setwordingd670b_2 ] = React.useState<any>({}) 
-    const [wordingd670b_2Props, setwordingd670b_2Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [proof_group3fc79, setproof_group3fc79 ] = React.useState<any>({}) 
-    const [proof_group3fc79Props, setproof_group3fc79Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "your_id_text",
-            "id_doc_sub_text",
-            "pan_new_text",
-            "pan_card_text",
-            "pan_doc_upload_panel",
-            "mb_text",
-            "aadhar_new_text",
-            "aadhaar_text",
-            "aadhaar_doc_upload_panel",
-            "aadhaar_mb_text",
-            "proof_text",
-            "photo_text",
-            "photo_doc_upload_panel",
-            "photo_mb_text",
-      ]
-      }) 
-        const [original_group2e3d4, setoriginal_group2e3d4 ] = React.useState<any>({}) 
-    const [original_group2e3d4Props, setoriginal_group2e3d4Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "original_text",
-            "original_sub_text",
-      ]
-      }) 
-        const [guarantee_doc_group5b8e7, setguarantee_doc_group5b8e7 ] = React.useState<any>({}) 
-    const [guarantee_doc_group5b8e7Props, setguarantee_doc_group5b8e7Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_text",
-            "contract_text",
-            "tender_text",
-            "contract_doc_upload_panel",
-            "tender_mb_text",
-            "format_text",
-            "beneficiary_doc_upload_panel",
-            "format_mb_text",
-      ]
-      }) 
-        const [confirm_and_signs_tab_headere9b32, setconfirm_and_signs_tab_headere9b32 ] = React.useState<any>({}) 
-    const [confirm_and_signs_tab_headere9b32Props, setconfirm_and_signs_tab_headere9b32Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [confirm_signs_overall_tab_groupf822f, setconfirm_signs_overall_tab_groupf822f ] = React.useState<any>({}) 
-    const [confirm_signs_overall_tab_groupf822fProps, setconfirm_signs_overall_tab_groupf822fProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "check_text",
-            "bt_back_confirm_and_sign",
-            "bt_next_finish",
-            "hand_back_staff_text",
-            "step_five_five",
-      ]
-      }) 
-        const [amount_groupcccc6, setamount_groupcccc6 ] = React.useState<any>({}) 
-    const [amount_groupcccc6Props, setamount_groupcccc6Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "amount_new_text",
-            "amount_header_text",
-            "amount_sub_text",
-            "margin_text",
-            "margin_percentage",
-            "margin_amount_inr",
-            "divider",
-            "bg_commission_text",
-            "bg_sub_text",
-            "est_commission_inr",
-            "sub_divider",
-            "total_deposit_text",
-            "example_text",
-            "est_total_deposit_inr",
-            "confirmation",
-      ]
-      }) 
-        const [further_group17691, setfurther_group17691 ] = React.useState<any>({}) 
-    const [further_group17691Props, setfurther_group17691Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "what_happens_text",
-            "what_happens_sub_header_text",
-      ]
-      }) 
-        const [application_no_groupe3457, setapplication_no_groupe3457 ] = React.useState<any>({}) 
-    const [application_no_groupe3457Props, setapplication_no_groupe3457Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "application_no_text",
-            "application_no_sub_text",
-      ]
-      }) 
-        const [credit_group7e103, setcredit_group7e103 ] = React.useState<any>({}) 
-    const [credit_group7e103Props, setcredit_group7e103Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "credit_text",
-            "credit_sub_text",
-      ]
-      }) 
-        const [account_group104ca, setaccount_group104ca ] = React.useState<any>({}) 
-    const [account_group104caProps, setaccount_group104caProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "accoun_text",
-            "account_sub_text",
-      ]
-      }) 
-        const [fd_open_groupb1133, setfd_open_groupb1133 ] = React.useState<any>({}) 
-    const [fd_open_groupb1133Props, setfd_open_groupb1133Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "fd_open_text",
-            "fd_open_sub_text",
-      ]
-      }) 
-        const [declaration_group74c14, setdeclaration_group74c14 ] = React.useState<any>({}) 
-    const [declaration_group74c14Props, setdeclaration_group74c14Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "declaration_text",
-            "on_screen_r_text",
-            "terms_accepted",
-            "confirm_new_text",
-            "confirm_text",
-            "agree_text",
-            "account_consent",
-            "agree_new_text",
-            "sign_txt",
-            "signature",
-      ]
-      }) 
-        const [overall_age_alert_groupf8d22, setoverall_age_alert_groupf8d22 ] = React.useState<any>({}) 
-    const [overall_age_alert_groupf8d22Props, setoverall_age_alert_groupf8d22Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [age_group3d30d, setage_group3d30d ] = React.useState<any>({}) 
-    const [age_group3d30dProps, setage_group3d30dProps ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "new_text",
-            "age_condition_text",
-      ]
-      }) 
-        const [condition_text_groupe8388, setcondition_text_groupe8388 ] = React.useState<any>({}) 
-    const [condition_text_groupe8388Props, setcondition_text_groupe8388Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "age_limit_text",
-            "dob_condition_text",
-      ]
-      }) 
-        const [overall_groupb4628, setoverall_groupb4628 ] = React.useState<any>({}) 
-    const [overall_groupb4628Props, setoverall_groupb4628Props ] = React.useState<any>({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        const [hand_back_group2fa28, sethand_back_group2fa28 ] = React.useState<any>({}) 
-    const [hand_back_group2fa28Props, sethand_back_group2fa28Props ] = React.useState<any>({
+        const [header_group6dfa8, setheader_group6dfa8 ] = React.useState<any>({}) 
+    const [header_group6dfa8Props, setheader_group6dfa8Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -1579,12 +2173,2610 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "text",
-            "app_pdf_text",
-            "application_no",
-            "sms_email_text",
+            "corporate_name_text",
+            "user_name_text",
+            "bussines_date_text",
       ]
       }) 
-   const [new_bg_text46264,setnew_bg_text46264] = React.useState<any>({
+        const [transaction_tab_group0425e, settransaction_tab_group0425e ] = React.useState<any>({}) 
+    const [transaction_tab_group0425eProps, settransaction_tab_group0425eProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [dynamic_button_group6b08b, setdynamic_button_group6b08b ] = React.useState<any>({}) 
+    const [dynamic_button_group6b08bProps, setdynamic_button_group6b08bProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "scan",
+            "save",
+            "back",
+      ]
+      }) 
+        const [cheque_infof6f5d, setcheque_infof6f5d ] = React.useState<any>({}) 
+    const [cheque_infof6f5dProps, setcheque_infof6f5dProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [cheque_info_grp7d02f, setcheque_info_grp7d02f ] = React.useState<any>({}) 
+    const [cheque_info_grp7d02fProps, setcheque_info_grp7d02fProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "cr_account",
+            "cr_name",
+            "dr_amount",
+            "acc_no_details",
+            "checkno",
+            "routingno",
+            "checkdigit",
+            "tran_code",
+            "tran_code",
+            "accountno",
+            "dr_name",
+            "clr_house_type_combobox",
+            "customwidget",
+            "endorse",
+      ]
+      }) 
+        const [check_scan_group32fc0, setcheck_scan_group32fc0 ] = React.useState<any>({}) 
+    const [check_scan_group32fc0Props, setcheck_scan_group32fc0Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "pre_btn",
+            "next_btn",
+            "documentviewer",
+      ]
+      }) 
+        const [details_groupbe5be, setdetails_groupbe5be ] = React.useState<any>({}) 
+    const [details_groupbe5beProps, setdetails_groupbe5beProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "details_text",
+      ]
+      }) 
+        const [details_info325a6, setdetails_info325a6 ] = React.useState<any>({}) 
+    const [details_info325a6Props, setdetails_info325a6Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "control_amount_text",
+            "total_amount_text",
+            "currecy_text",
+            "chequ_numer_text",
+            "settlement_date",
+            "dr_account",
+            "dr_bank_code",
+            "dr_name",
+      ]
+      }) 
+        const [cheque_info_groupf9709, setcheque_info_groupf9709 ] = React.useState<any>({}) 
+    const [cheque_info_groupf9709Props, setcheque_info_groupf9709Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [cheque_info_tab_groupe95c3, setcheque_info_tab_groupe95c3 ] = React.useState<any>({}) 
+    const [cheque_info_tab_groupe95c3Props, setcheque_info_tab_groupe95c3Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [failuers_tab_headerc581d, setfailuers_tab_headerc581d ] = React.useState<any>({}) 
+    const [failuers_tab_headerc581dProps, setfailuers_tab_headerc581dProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [failuers_tableeb197, setfailuers_tableeb197 ] = React.useState<any>([]) 
+    const [failuers_tableeb197Props, setfailuers_tableeb197Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [vaildation_list64677, setvaildation_list64677 ] = React.useState<any>({}) 
+    const [vaildation_list64677Props, setvaildation_list64677Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [vaildation_table6a149, setvaildation_table6a149 ] = React.useState<any>([]) 
+    const [vaildation_table6a149Props, setvaildation_table6a149Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [comment_ist501b2, setcomment_ist501b2 ] = React.useState<any>({}) 
+    const [comment_ist501b2Props, setcomment_ist501b2Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [comment_table9febb, setcomment_table9febb ] = React.useState<any>([]) 
+    const [comment_table9febbProps, setcomment_table9febbProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [tran_info0d144, settran_info0d144 ] = React.useState<any>({}) 
+    const [tran_info0d144Props, settran_info0d144Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [tran_info_group8208b, settran_info_group8208b ] = React.useState<any>({}) 
+    const [tran_info_group8208bProps, settran_info_group8208bProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [tran_info_tablefb8c4, settran_info_tablefb8c4 ] = React.useState<any>([]) 
+    const [tran_info_tablefb8c4Props, settran_info_tablefb8c4Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [rejected_info2a86d, setrejected_info2a86d ] = React.useState<any>({}) 
+    const [rejected_info2a86dProps, setrejected_info2a86dProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [reject_info31645, setreject_info31645 ] = React.useState<any>({}) 
+    const [reject_info31645Props, setreject_info31645Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [rejected_info_listbfa34, setrejected_info_listbfa34 ] = React.useState<any>([]) 
+    const [rejected_info_listbfa34Props, setrejected_info_listbfa34Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [beneficiary_list_group01b7b, setbeneficiary_list_group01b7b ] = React.useState<any>({}) 
+    const [beneficiary_list_group01b7bProps, setbeneficiary_list_group01b7bProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "benificiary_text",
+            "cr_name",
+            "search",
+            "ben_divider",
+            "confirm_divider",
+            "cancel_button",
+            "confirm_button",
+      ]
+      }) 
+        const [ben_list_groupeba87, setben_list_groupeba87 ] = React.useState<any>({}) 
+    const [ben_list_groupeba87Props, setben_list_groupeba87Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [benc_group01484, setbenc_group01484 ] = React.useState<any>({}) 
+    const [benc_group01484Props, setbenc_group01484Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "icon",
+            "cr_name",
+            "cr_account",
+      ]
+      }) 
+        const [group56f6c, setgroup56f6c ] = React.useState<any>({}) 
+    const [group56f6cProps, setgroup56f6cProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "text",
+            "corporate_name_text",
+            "user_name_text",
+            "bussines_date_text",
+            "trs_sub_org_code",
+            "source_name",
+            "trs_created_by",
+            "business_date",
+      ]
+      }) 
+        const [transaction_tab_group281e7, settransaction_tab_group281e7 ] = React.useState<any>({}) 
+    const [transaction_tab_group281e7Props, settransaction_tab_group281e7Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [dynamic_button_group08eab, setdynamic_button_group08eab ] = React.useState<any>({}) 
+    const [dynamic_button_group08eabProps, setdynamic_button_group08eabProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "back",
+            "save",
+            "signature",
+            "digitalstamp",
+      ]
+      }) 
+        const [cheque_infoa32be, setcheque_infoa32be ] = React.useState<any>({}) 
+    const [cheque_infoa32beProps, setcheque_infoa32beProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [cheque_info_grp6197e, setcheque_info_grp6197e ] = React.useState<any>({}) 
+    const [cheque_info_grp6197eProps, setcheque_info_grp6197eProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "cr_account",
+            "cr_name",
+            "dr_amount",
+            "acc_no_details",
+            "checkno",
+            "dr_bank_code",
+            "checkdigit",
+            "tran_code",
+            "tran_code",
+            "tran_code",
+            "dr_account",
+            "dr_name",
+            "checkbox",
+            "signature_screen",
+            "uuid",
+      ]
+      }) 
+        const [check_scan_groupfd764, setcheck_scan_groupfd764 ] = React.useState<any>({}) 
+    const [check_scan_groupfd764Props, setcheck_scan_groupfd764Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "arrayurl",
+      ]
+      }) 
+        const [cheque_info_group81049, setcheque_info_group81049 ] = React.useState<any>({}) 
+    const [cheque_info_group81049Props, setcheque_info_group81049Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [cheque_info_tab_group0db8b, setcheque_info_tab_group0db8b ] = React.useState<any>({}) 
+    const [cheque_info_tab_group0db8bProps, setcheque_info_tab_group0db8bProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [tran_ist1bee3, settran_ist1bee3 ] = React.useState<any>({}) 
+    const [tran_ist1bee3Props, settran_ist1bee3Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [tran_table31382, settran_table31382 ] = React.useState<any>([]) 
+    const [tran_table31382Props, settran_table31382Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [comment_list0c406, setcomment_list0c406 ] = React.useState<any>({}) 
+    const [comment_list0c406Props, setcomment_list0c406Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [comment_table44dab, setcomment_table44dab ] = React.useState<any>([]) 
+    const [comment_table44dabProps, setcomment_table44dabProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [validation_list36586, setvalidation_list36586 ] = React.useState<any>({}) 
+    const [validation_list36586Props, setvalidation_list36586Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [validation_tablea1518, setvalidation_tablea1518 ] = React.useState<any>([]) 
+    const [validation_tablea1518Props, setvalidation_tablea1518Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [tran_infoc1a60, settran_infoc1a60 ] = React.useState<any>({}) 
+    const [tran_infoc1a60Props, settran_infoc1a60Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [tran_info_group1842f, settran_info_group1842f ] = React.useState<any>({}) 
+    const [tran_info_group1842fProps, settran_info_group1842fProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [tran_info_table1bad5, settran_info_table1bad5 ] = React.useState<any>([]) 
+    const [tran_info_table1bad5Props, settran_info_table1bad5Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [comment_info3a34a, setcomment_info3a34a ] = React.useState<any>({}) 
+    const [comment_info3a34aProps, setcomment_info3a34aProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [cmt_info_group83d20, setcmt_info_group83d20 ] = React.useState<any>({}) 
+    const [cmt_info_group83d20Props, setcmt_info_group83d20Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [cmt_info_table23e1f, setcmt_info_table23e1f ] = React.useState<any>([]) 
+    const [cmt_info_table23e1fProps, setcmt_info_table23e1fProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [rejected_info005b2, setrejected_info005b2 ] = React.useState<any>({}) 
+    const [rejected_info005b2Props, setrejected_info005b2Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [reject_info89772, setreject_info89772 ] = React.useState<any>({}) 
+    const [reject_info89772Props, setreject_info89772Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [rejected_info_list54c06, setrejected_info_list54c06 ] = React.useState<any>([]) 
+    const [rejected_info_list54c06Props, setrejected_info_list54c06Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [group0a16c, setgroup0a16c ] = React.useState<any>({}) 
+    const [group0a16cProps, setgroup0a16cProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "text",
+            "corporate_name_text",
+            "user_name_text",
+            "bussines_date_text",
+            "source_name",
+            "trs_sub_org_code",
+            "trs_created_by",
+            "business_date",
+      ]
+      }) 
+        const [transaction_tab_group55713, settransaction_tab_group55713 ] = React.useState<any>({}) 
+    const [transaction_tab_group55713Props, settransaction_tab_group55713Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [dynamic_button_group023b8, setdynamic_button_group023b8 ] = React.useState<any>({}) 
+    const [dynamic_button_group023b8Props, setdynamic_button_group023b8Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "approve",
+            "reject",
+            "send_to_maker",
+            "hold_brn",
+            "cancel",
+      ]
+      }) 
+        const [cheque_infof37da, setcheque_infof37da ] = React.useState<any>({}) 
+    const [cheque_infof37daProps, setcheque_infof37daProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [cheque_info_grpaf3b6, setcheque_info_grpaf3b6 ] = React.useState<any>({}) 
+    const [cheque_info_grpaf3b6Props, setcheque_info_grpaf3b6Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "cr_account",
+            "cr_name",
+            "cr_amount",
+            "acc_no_details",
+            "check_no",
+            "dr_bank_code",
+            "check_digit",
+            "tran_code",
+            "tran_code",
+            "tran_code",
+            "dr_account",
+            "dr_name",
+            "checkbox",
+            "uuid",
+      ]
+      }) 
+        const [check_scan_groupb3bc5, setcheck_scan_groupb3bc5 ] = React.useState<any>({}) 
+    const [check_scan_groupb3bc5Props, setcheck_scan_groupb3bc5Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "arrayurl",
+      ]
+      }) 
+        const [cheque_info_group6a981, setcheque_info_group6a981 ] = React.useState<any>({}) 
+    const [cheque_info_group6a981Props, setcheque_info_group6a981Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [cheque_info_tab_groupb732b, setcheque_info_tab_groupb732b ] = React.useState<any>({}) 
+    const [cheque_info_tab_groupb732bProps, setcheque_info_tab_groupb732bProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [tran_tabdce41, settran_tabdce41 ] = React.useState<any>({}) 
+    const [tran_tabdce41Props, settran_tabdce41Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [tran_table1e1a3, settran_table1e1a3 ] = React.useState<any>([]) 
+    const [tran_table1e1a3Props, settran_table1e1a3Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [comment_ist49399, setcomment_ist49399 ] = React.useState<any>({}) 
+    const [comment_ist49399Props, setcomment_ist49399Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [vaildation_table15c4a, setvaildation_table15c4a ] = React.useState<any>([]) 
+    const [vaildation_table15c4aProps, setvaildation_table15c4aProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [tran_infobe732, settran_infobe732 ] = React.useState<any>({}) 
+    const [tran_infobe732Props, settran_infobe732Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [tran_info_groupf89c3, settran_info_groupf89c3 ] = React.useState<any>({}) 
+    const [tran_info_groupf89c3Props, settran_info_groupf89c3Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [tran_info_tablea99c0, settran_info_tablea99c0 ] = React.useState<any>([]) 
+    const [tran_info_tablea99c0Props, settran_info_tablea99c0Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [rejected_infode532, setrejected_infode532 ] = React.useState<any>({}) 
+    const [rejected_infode532Props, setrejected_infode532Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        const [reject_infoefea4, setreject_infoefea4 ] = React.useState<any>({}) 
+    const [reject_infoefea4Props, setreject_infoefea4Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [rejected_info_list2143b, setrejected_info_list2143b ] = React.useState<any>([]) 
+    const [rejected_info_list2143bProps, setrejected_info_list2143bProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [comment_groupdc9af, setcomment_groupdc9af ] = React.useState<any>({}) 
+    const [comment_groupdc9afProps, setcomment_groupdc9afProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "textarea",
+            "customwidget",
+      ]
+      }) 
+        const [dynamicactionsaac7b, setdynamicactionsaac7b ] = React.useState<any>({}) 
+    const [dynamicactionsaac7bProps, setdynamicactionsaac7bProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "comment_cancel",
+            "send_to_maker_save",
+      ]
+      }) 
+   const [outbound_or_inbound5e076,setoutbound_or_inbound5e076] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [outbound_or_inbound5e076Props,setoutbound_or_inbound5e076Props] = React.useState<any>({}) 
+   const [search14cf0,setsearch14cf0] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [search14cf0Props,setsearch14cf0Props] = React.useState<any>({}) 
+   const [refresh313d0,setrefresh313d0] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [refresh313d0Props,setrefresh313d0Props] = React.useState<any>({}) 
+   const [downloadcb505,setdownloadcb505] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [downloadcb505Props,setdownloadcb505Props] = React.useState<any>({}) 
+   const [new_payment7f5db,setnew_payment7f5db] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [new_payment7f5dbProps,setnew_payment7f5dbProps] = React.useState<any>({}) 
+   const [value_date_view_all3cde3,setvalue_date_view_all3cde3] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [value_date_view_all3cde3Props,setvalue_date_view_all3cde3Props] = React.useState<any>({}) 
+   const [dr_account_view_all54da6,setdr_account_view_all54da6] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_account_view_all54da6Props,setdr_account_view_all54da6Props] = React.useState<any>({}) 
+   const [dr_name_view_all4fb9e,setdr_name_view_all4fb9e] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_name_view_all4fb9eProps,setdr_name_view_all4fb9eProps] = React.useState<any>({}) 
+   const [dr_currency_view_all25d70,setdr_currency_view_all25d70] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_currency_view_all25d70Props,setdr_currency_view_all25d70Props] = React.useState<any>({}) 
+   const [dr_amount_view_all88d6b,setdr_amount_view_all88d6b] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_amount_view_all88d6bProps,setdr_amount_view_all88d6bProps] = React.useState<any>({}) 
+   const [cr_account_view_all19d14,setcr_account_view_all19d14] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_account_view_all19d14Props,setcr_account_view_all19d14Props] = React.useState<any>({}) 
+   const [cr_name_view_all4c6e6,setcr_name_view_all4c6e6] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_name_view_all4c6e6Props,setcr_name_view_all4c6e6Props] = React.useState<any>({}) 
+   const [cr_currency_view_allf383c,setcr_currency_view_allf383c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_currency_view_allf383cProps,setcr_currency_view_allf383cProps] = React.useState<any>({}) 
+   const [cr_amount_view_allf1723,setcr_amount_view_allf1723] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_amount_view_allf1723Props,setcr_amount_view_allf1723Props] = React.useState<any>({}) 
+   const [uuid_view_allc0a46,setuuid_view_allc0a46] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid_view_allc0a46Props,setuuid_view_allc0a46Props] = React.useState<any>({}) 
+   const [channel_name_view_all33724,setchannel_name_view_all33724] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [channel_name_view_all33724Props,setchannel_name_view_all33724Props] = React.useState<any>({}) 
+   const [remittance_info_view_all82afd,setremittance_info_view_all82afd] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [remittance_info_view_all82afdProps,setremittance_info_view_all82afdProps] = React.useState<any>({}) 
+   const [status_view_all47e6b,setstatus_view_all47e6b] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [status_view_all47e6bProps,setstatus_view_all47e6bProps] = React.useState<any>({}) 
+   const [product_code_view_allb0df6,setproduct_code_view_allb0df6] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [product_code_view_allb0df6Props,setproduct_code_view_allb0df6Props] = React.useState<any>({}) 
+   const [view_all_journeyd3ae9,setview_all_journeyd3ae9] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [view_all_journeyd3ae9Props,setview_all_journeyd3ae9Props] = React.useState<any>({}) 
+   const [value_date_failure_queue97022,setvalue_date_failure_queue97022] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [value_date_failure_queue97022Props,setvalue_date_failure_queue97022Props] = React.useState<any>({}) 
+   const [dr_account_failure_queuef9d2d,setdr_account_failure_queuef9d2d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_account_failure_queuef9d2dProps,setdr_account_failure_queuef9d2dProps] = React.useState<any>({}) 
+   const [dr_name_failure_queue0af07,setdr_name_failure_queue0af07] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_name_failure_queue0af07Props,setdr_name_failure_queue0af07Props] = React.useState<any>({}) 
+   const [dr_currency_failure_queue1f621,setdr_currency_failure_queue1f621] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_currency_failure_queue1f621Props,setdr_currency_failure_queue1f621Props] = React.useState<any>({}) 
+   const [dr_amount_failure_queue95d4e,setdr_amount_failure_queue95d4e] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_amount_failure_queue95d4eProps,setdr_amount_failure_queue95d4eProps] = React.useState<any>({}) 
+   const [cr_account_failure_queuea7246,setcr_account_failure_queuea7246] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_account_failure_queuea7246Props,setcr_account_failure_queuea7246Props] = React.useState<any>({}) 
+   const [cr_name_failure_queued2c9d,setcr_name_failure_queued2c9d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_name_failure_queued2c9dProps,setcr_name_failure_queued2c9dProps] = React.useState<any>({}) 
+   const [cr_currency_failure_queue2bbd0,setcr_currency_failure_queue2bbd0] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_currency_failure_queue2bbd0Props,setcr_currency_failure_queue2bbd0Props] = React.useState<any>({}) 
+   const [cr_amount_failure_queue57c4d,setcr_amount_failure_queue57c4d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_amount_failure_queue57c4dProps,setcr_amount_failure_queue57c4dProps] = React.useState<any>({}) 
+   const [uuid_failure_queue03c86,setuuid_failure_queue03c86] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid_failure_queue03c86Props,setuuid_failure_queue03c86Props] = React.useState<any>({}) 
+   const [product_code_failure_queue12297,setproduct_code_failure_queue12297] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [product_code_failure_queue12297Props,setproduct_code_failure_queue12297Props] = React.useState<any>({}) 
+   const [channel_name_failure_queue42953,setchannel_name_failure_queue42953] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [channel_name_failure_queue42953Props,setchannel_name_failure_queue42953Props] = React.useState<any>({}) 
+   const [remittance_info_failure_queue09d7a,setremittance_info_failure_queue09d7a] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [remittance_info_failure_queue09d7aProps,setremittance_info_failure_queue09d7aProps] = React.useState<any>({}) 
+   const [status_failure_queue0aef8,setstatus_failure_queue0aef8] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [status_failure_queue0aef8Props,setstatus_failure_queue0aef8Props] = React.useState<any>({}) 
+   const [failure_queue_journeyc8638,setfailure_queue_journeyc8638] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [failure_queue_journeyc8638Props,setfailure_queue_journeyc8638Props] = React.useState<any>({}) 
+   const [value_date_success_queue7b672,setvalue_date_success_queue7b672] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [value_date_success_queue7b672Props,setvalue_date_success_queue7b672Props] = React.useState<any>({}) 
+   const [dr_account_operational_pending10a49,setdr_account_operational_pending10a49] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_account_operational_pending10a49Props,setdr_account_operational_pending10a49Props] = React.useState<any>({}) 
+   const [dr_name_success_queue867c6,setdr_name_success_queue867c6] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_name_success_queue867c6Props,setdr_name_success_queue867c6Props] = React.useState<any>({}) 
+   const [dr_currency_success_queuebed59,setdr_currency_success_queuebed59] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_currency_success_queuebed59Props,setdr_currency_success_queuebed59Props] = React.useState<any>({}) 
+   const [dr_amount_success_queueda254,setdr_amount_success_queueda254] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_amount_success_queueda254Props,setdr_amount_success_queueda254Props] = React.useState<any>({}) 
+   const [cr_account_success_queue60480,setcr_account_success_queue60480] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_account_success_queue60480Props,setcr_account_success_queue60480Props] = React.useState<any>({}) 
+   const [cr_name_success_queueaaeca,setcr_name_success_queueaaeca] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_name_success_queueaaecaProps,setcr_name_success_queueaaecaProps] = React.useState<any>({}) 
+   const [cr_currency_success_queuef8e88,setcr_currency_success_queuef8e88] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_currency_success_queuef8e88Props,setcr_currency_success_queuef8e88Props] = React.useState<any>({}) 
+   const [cr_amount_success_queueb80d4,setcr_amount_success_queueb80d4] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_amount_success_queueb80d4Props,setcr_amount_success_queueb80d4Props] = React.useState<any>({}) 
+   const [uuid_success_queuec805b,setuuid_success_queuec805b] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid_success_queuec805bProps,setuuid_success_queuec805bProps] = React.useState<any>({}) 
+   const [product_code_success_queue7c209,setproduct_code_success_queue7c209] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [product_code_success_queue7c209Props,setproduct_code_success_queue7c209Props] = React.useState<any>({}) 
+   const [channel_name_success_queueeddaf,setchannel_name_success_queueeddaf] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [channel_name_success_queueeddafProps,setchannel_name_success_queueeddafProps] = React.useState<any>({}) 
+   const [remittance_info_success_queue2f950,setremittance_info_success_queue2f950] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [remittance_info_success_queue2f950Props,setremittance_info_success_queue2f950Props] = React.useState<any>({}) 
+   const [status_success_queue019a2,setstatus_success_queue019a2] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [status_success_queue019a2Props,setstatus_success_queue019a2Props] = React.useState<any>({}) 
+   const [success_queue_journey68ac9,setsuccess_queue_journey68ac9] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [success_queue_journey68ac9Props,setsuccess_queue_journey68ac9Props] = React.useState<any>({}) 
+   const [value_date_return_queued2ef4,setvalue_date_return_queued2ef4] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [value_date_return_queued2ef4Props,setvalue_date_return_queued2ef4Props] = React.useState<any>({}) 
+   const [dr_account_return_queue49935,setdr_account_return_queue49935] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_account_return_queue49935Props,setdr_account_return_queue49935Props] = React.useState<any>({}) 
+   const [dr_name_return_queue9bc38,setdr_name_return_queue9bc38] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_name_return_queue9bc38Props,setdr_name_return_queue9bc38Props] = React.useState<any>({}) 
+   const [dr_currency_return_queue13566,setdr_currency_return_queue13566] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_currency_return_queue13566Props,setdr_currency_return_queue13566Props] = React.useState<any>({}) 
+   const [dr_amount_return_queue2f324,setdr_amount_return_queue2f324] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_amount_return_queue2f324Props,setdr_amount_return_queue2f324Props] = React.useState<any>({}) 
+   const [cr_account_return_queue21a57,setcr_account_return_queue21a57] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_account_return_queue21a57Props,setcr_account_return_queue21a57Props] = React.useState<any>({}) 
+   const [cr_name_return_queuec8b2c,setcr_name_return_queuec8b2c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_name_return_queuec8b2cProps,setcr_name_return_queuec8b2cProps] = React.useState<any>({}) 
+   const [cr_currency_return_queue238cd,setcr_currency_return_queue238cd] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_currency_return_queue238cdProps,setcr_currency_return_queue238cdProps] = React.useState<any>({}) 
+   const [cr_amount_return_queue13fec,setcr_amount_return_queue13fec] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_amount_return_queue13fecProps,setcr_amount_return_queue13fecProps] = React.useState<any>({}) 
+   const [uuid_return_queue958c9,setuuid_return_queue958c9] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid_return_queue958c9Props,setuuid_return_queue958c9Props] = React.useState<any>({}) 
+   const [product_code_return_queuee5e11,setproduct_code_return_queuee5e11] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [product_code_return_queuee5e11Props,setproduct_code_return_queuee5e11Props] = React.useState<any>({}) 
+   const [channel_name_return_queuebdabb,setchannel_name_return_queuebdabb] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [channel_name_return_queuebdabbProps,setchannel_name_return_queuebdabbProps] = React.useState<any>({}) 
+   const [remittance_info_return_queuef37f7,setremittance_info_return_queuef37f7] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [remittance_info_return_queuef37f7Props,setremittance_info_return_queuef37f7Props] = React.useState<any>({}) 
+   const [status_return_queue95903,setstatus_return_queue95903] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [status_return_queue95903Props,setstatus_return_queue95903Props] = React.useState<any>({}) 
+   const [return_queue_journeycc9d3,setreturn_queue_journeycc9d3] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [return_queue_journeycc9d3Props,setreturn_queue_journeycc9d3Props] = React.useState<any>({}) 
+   const [batch_name4ab83,setbatch_name4ab83] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [batch_name4ab83Props,setbatch_name4ab83Props] = React.useState<any>({}) 
+   const [uuid11477,setuuid11477] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid11477Props,setuuid11477Props] = React.useState<any>({}) 
+   const [trs_status26fe6,settrs_status26fe6] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [trs_status26fe6Props,settrs_status26fe6Props] = React.useState<any>({}) 
+   const [count59dc8,setcount59dc8] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [count59dc8Props,setcount59dc8Props] = React.useState<any>({}) 
+   const [validate1f480,setvalidate1f480] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [validate1f480Props,setvalidate1f480Props] = React.useState<any>({}) 
+   const [operational_pending_journey1a1a5,setoperational_pending_journey1a1a5] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [operational_pending_journey1a1a5Props,setoperational_pending_journey1a1a5Props] = React.useState<any>({}) 
+   const [repair_button2845b,setrepair_button2845b] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [repair_button2845bProps,setrepair_button2845bProps] = React.useState<any>({}) 
+   const [verify_button78aaf,setverify_button78aaf] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [verify_button78aafProps,setverify_button78aafProps] = React.useState<any>({}) 
+   const [prepare_button7760e,setprepare_button7760e] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [prepare_button7760eProps,setprepare_button7760eProps] = React.useState<any>({}) 
+   const [hold_all_button5cbf0,sethold_all_button5cbf0] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [hold_all_button5cbf0Props,sethold_all_button5cbf0Props] = React.useState<any>({}) 
+   const [value_date_operational_pendingc6e1e,setvalue_date_operational_pendingc6e1e] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [value_date_operational_pendingc6e1eProps,setvalue_date_operational_pendingc6e1eProps] = React.useState<any>({}) 
+   const [dr_account_operational_pending5146b,setdr_account_operational_pending5146b] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_account_operational_pending5146bProps,setdr_account_operational_pending5146bProps] = React.useState<any>({}) 
+   const [dr_name_operational_pendingcd5d0,setdr_name_operational_pendingcd5d0] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_name_operational_pendingcd5d0Props,setdr_name_operational_pendingcd5d0Props] = React.useState<any>({}) 
+   const [dr_currency_operational_pending34b99,setdr_currency_operational_pending34b99] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_currency_operational_pending34b99Props,setdr_currency_operational_pending34b99Props] = React.useState<any>({}) 
+   const [dr_amount_operational_pending70e3f,setdr_amount_operational_pending70e3f] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_amount_operational_pending70e3fProps,setdr_amount_operational_pending70e3fProps] = React.useState<any>({}) 
+   const [cr_account_operational_pendingf9a9c,setcr_account_operational_pendingf9a9c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_account_operational_pendingf9a9cProps,setcr_account_operational_pendingf9a9cProps] = React.useState<any>({}) 
+   const [cr_name_operational_pending108f5,setcr_name_operational_pending108f5] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_name_operational_pending108f5Props,setcr_name_operational_pending108f5Props] = React.useState<any>({}) 
+   const [cr_currency_operational_pending2726a,setcr_currency_operational_pending2726a] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_currency_operational_pending2726aProps,setcr_currency_operational_pending2726aProps] = React.useState<any>({}) 
+   const [cr_amount_operational_pendingbce21,setcr_amount_operational_pendingbce21] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_amount_operational_pendingbce21Props,setcr_amount_operational_pendingbce21Props] = React.useState<any>({}) 
+   const [uuid_operational_pendinga8ff6,setuuid_operational_pendinga8ff6] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid_operational_pendinga8ff6Props,setuuid_operational_pendinga8ff6Props] = React.useState<any>({}) 
+   const [product_code_operational_pending6ecd4,setproduct_code_operational_pending6ecd4] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [product_code_operational_pending6ecd4Props,setproduct_code_operational_pending6ecd4Props] = React.useState<any>({}) 
+   const [channel_name_operational_pending2ab87,setchannel_name_operational_pending2ab87] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [channel_name_operational_pending2ab87Props,setchannel_name_operational_pending2ab87Props] = React.useState<any>({}) 
+   const [remittance_info_operational_pending282bc,setremittance_info_operational_pending282bc] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [remittance_info_operational_pending282bcProps,setremittance_info_operational_pending282bcProps] = React.useState<any>({}) 
+   const [status_operational_pending0df81,setstatus_operational_pending0df81] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [status_operational_pending0df81Props,setstatus_operational_pending0df81Props] = React.useState<any>({}) 
+   const [process_typee99d4,setprocess_typee99d4] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [process_typee99d4Props,setprocess_typee99d4Props] = React.useState<any>({}) 
+   const [trs_process_statusc050f,settrs_process_statusc050f] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [trs_process_statusc050fProps,settrs_process_statusc050fProps] = React.useState<any>({}) 
+   const [value_date_technical_pendinge0800,setvalue_date_technical_pendinge0800] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [value_date_technical_pendinge0800Props,setvalue_date_technical_pendinge0800Props] = React.useState<any>({}) 
+   const [dr_account_technical_pendingbc856,setdr_account_technical_pendingbc856] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_account_technical_pendingbc856Props,setdr_account_technical_pendingbc856Props] = React.useState<any>({}) 
+   const [dr_name_failure_queuec1013,setdr_name_failure_queuec1013] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_name_failure_queuec1013Props,setdr_name_failure_queuec1013Props] = React.useState<any>({}) 
+   const [dr_currency_failure_queue6e6de,setdr_currency_failure_queue6e6de] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_currency_failure_queue6e6deProps,setdr_currency_failure_queue6e6deProps] = React.useState<any>({}) 
+   const [dr_amount_technical_pending5e6cc,setdr_amount_technical_pending5e6cc] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_amount_technical_pending5e6ccProps,setdr_amount_technical_pending5e6ccProps] = React.useState<any>({}) 
+   const [cr_account_technical_pending3c4aa,setcr_account_technical_pending3c4aa] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_account_technical_pending3c4aaProps,setcr_account_technical_pending3c4aaProps] = React.useState<any>({}) 
+   const [cr_name_technical_pending3e2c9,setcr_name_technical_pending3e2c9] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_name_technical_pending3e2c9Props,setcr_name_technical_pending3e2c9Props] = React.useState<any>({}) 
+   const [cr_currency_failure_queuec41e5,setcr_currency_failure_queuec41e5] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_currency_failure_queuec41e5Props,setcr_currency_failure_queuec41e5Props] = React.useState<any>({}) 
+   const [cr_amount_technical_pending1bc34,setcr_amount_technical_pending1bc34] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_amount_technical_pending1bc34Props,setcr_amount_technical_pending1bc34Props] = React.useState<any>({}) 
+   const [uuid_technical_pendingbc6bb,setuuid_technical_pendingbc6bb] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid_technical_pendingbc6bbProps,setuuid_technical_pendingbc6bbProps] = React.useState<any>({}) 
+   const [product_code_technical_pending11fe0,setproduct_code_technical_pending11fe0] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [product_code_technical_pending11fe0Props,setproduct_code_technical_pending11fe0Props] = React.useState<any>({}) 
+   const [channel_name_technical_pendinge182f,setchannel_name_technical_pendinge182f] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [channel_name_technical_pendinge182fProps,setchannel_name_technical_pendinge182fProps] = React.useState<any>({}) 
+   const [remittance_info_technical_pending78349,setremittance_info_technical_pending78349] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [remittance_info_technical_pending78349Props,setremittance_info_technical_pending78349Props] = React.useState<any>({}) 
+   const [status_technical_pending738a2,setstatus_technical_pending738a2] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [status_technical_pending738a2Props,setstatus_technical_pending738a2Props] = React.useState<any>({}) 
+   const [tech_pending_mk_retry_btn0fd3e,settech_pending_mk_retry_btn0fd3e] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [tech_pending_mk_retry_btn0fd3eProps,settech_pending_mk_retry_btn0fd3eProps] = React.useState<any>({}) 
+   const [tech_pending_mk_chk_reject_btndfd7b,settech_pending_mk_chk_reject_btndfd7b] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [tech_pending_mk_chk_reject_btndfd7bProps,settech_pending_mk_chk_reject_btndfd7bProps] = React.useState<any>({}) 
+   const [tech_pending_chk_approve_btn5d178,settech_pending_chk_approve_btn5d178] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [tech_pending_chk_approve_btn5d178Props,settech_pending_chk_approve_btn5d178Props] = React.useState<any>({}) 
+   const [technical_pending_journey6601c,settechnical_pending_journey6601c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [technical_pending_journey6601cProps,settechnical_pending_journey6601cProps] = React.useState<any>({}) 
+   const [value_date_notification_pending59020,setvalue_date_notification_pending59020] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [value_date_notification_pending59020Props,setvalue_date_notification_pending59020Props] = React.useState<any>({}) 
+   const [dr_account_notification_pendinga96df,setdr_account_notification_pendinga96df] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_account_notification_pendinga96dfProps,setdr_account_notification_pendinga96dfProps] = React.useState<any>({}) 
+   const [dr_name_notification_pendingee481,setdr_name_notification_pendingee481] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_name_notification_pendingee481Props,setdr_name_notification_pendingee481Props] = React.useState<any>({}) 
+   const [dr_currency_notification_pendingb069d,setdr_currency_notification_pendingb069d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_currency_notification_pendingb069dProps,setdr_currency_notification_pendingb069dProps] = React.useState<any>({}) 
+   const [dr_amount_notification_pendingbeff7,setdr_amount_notification_pendingbeff7] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dr_amount_notification_pendingbeff7Props,setdr_amount_notification_pendingbeff7Props] = React.useState<any>({}) 
+   const [cr_account_notification_pendingfcb3d,setcr_account_notification_pendingfcb3d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_account_notification_pendingfcb3dProps,setcr_account_notification_pendingfcb3dProps] = React.useState<any>({}) 
+   const [cr_name_notification_pending68687,setcr_name_notification_pending68687] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_name_notification_pending68687Props,setcr_name_notification_pending68687Props] = React.useState<any>({}) 
+   const [cr_currency_notification_pending636bf,setcr_currency_notification_pending636bf] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_currency_notification_pending636bfProps,setcr_currency_notification_pending636bfProps] = React.useState<any>({}) 
+   const [cr_amount_notification_pendingdbc46,setcr_amount_notification_pendingdbc46] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cr_amount_notification_pendingdbc46Props,setcr_amount_notification_pendingdbc46Props] = React.useState<any>({}) 
+   const [uuid_notification_pending3d655,setuuid_notification_pending3d655] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid_notification_pending3d655Props,setuuid_notification_pending3d655Props] = React.useState<any>({}) 
+   const [product_code_notification_pending704ca,setproduct_code_notification_pending704ca] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [product_code_notification_pending704caProps,setproduct_code_notification_pending704caProps] = React.useState<any>({}) 
+   const [channel_name_notification_pending80056,setchannel_name_notification_pending80056] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [channel_name_notification_pending80056Props,setchannel_name_notification_pending80056Props] = React.useState<any>({}) 
+   const [remittance_info_notification_pendinge8129,setremittance_info_notification_pendinge8129] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [remittance_info_notification_pendinge8129Props,setremittance_info_notification_pendinge8129Props] = React.useState<any>({}) 
+   const [status_notification_pending3a57f,setstatus_notification_pending3a57f] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [status_notification_pending3a57fProps,setstatus_notification_pending3a57fProps] = React.useState<any>({}) 
+   const [notify_pending_mk_retry_btnddf2c,setnotify_pending_mk_retry_btnddf2c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [notify_pending_mk_retry_btnddf2cProps,setnotify_pending_mk_retry_btnddf2cProps] = React.useState<any>({}) 
+   const [notify_pending_chk_reject_btn2e87a,setnotify_pending_chk_reject_btn2e87a] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [notify_pending_chk_reject_btn2e87aProps,setnotify_pending_chk_reject_btn2e87aProps] = React.useState<any>({}) 
+   const [notify_pending_chk_approve_btnc7900,setnotify_pending_chk_approve_btnc7900] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [notify_pending_chk_approve_btnc7900Props,setnotify_pending_chk_approve_btnc7900Props] = React.useState<any>({}) 
+   const [notification_pending_journey33880,setnotification_pending_journey33880] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [notification_pending_journey33880Props,setnotification_pending_journey33880Props] = React.useState<any>({}) 
+   const [top_dividercf423,settop_dividercf423] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [top_dividercf423Props,settop_dividercf423Props] = React.useState<any>({}) 
+   const [trs_created_date787a1,settrs_created_date787a1] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [trs_created_date787a1Props,settrs_created_date787a1Props] = React.useState<any>({}) 
+   const [debtor_account_no4d280,setdebtor_account_no4d280] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [debtor_account_no4d280Props,setdebtor_account_no4d280Props] = React.useState<any>({}) 
+   const [debtor_name2a095,setdebtor_name2a095] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [debtor_name2a095Props,setdebtor_name2a095Props] = React.useState<any>({}) 
+   const [creditor_account_no2a769,setcreditor_account_no2a769] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [creditor_account_no2a769Props,setcreditor_account_no2a769Props] = React.useState<any>({}) 
+   const [payment_currency76f22,setpayment_currency76f22] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [payment_currency76f22Props,setpayment_currency76f22Props] = React.useState<any>({}) 
+   const [payment_amount71057,setpayment_amount71057] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [payment_amount71057Props,setpayment_amount71057Props] = React.useState<any>({}) 
+   const [uuid99c55,setuuid99c55] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [uuid99c55Props,setuuid99c55Props] = React.useState<any>({}) 
+   const [statusb4c12,setstatusb4c12] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [statusb4c12Props,setstatusb4c12Props] = React.useState<any>({}) 
+   const [bottom_dividerd100e,setbottom_dividerd100e] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [bottom_dividerd100eProps,setbottom_dividerd100eProps] = React.useState<any>({}) 
+   const [search26ced,setsearch26ced] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [search26cedProps,setsearch26cedProps] = React.useState<any>({}) 
+   const [clearf5757,setclearf5757] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [clearf5757Props,setclearf5757Props] = React.useState<any>({}) 
+   const [currencyd650f,setcurrencyd650f] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [currencyd650fProps,setcurrencyd650fProps] = React.useState<any>({}) 
+   const [control_amount_vale28be5,setcontrol_amount_vale28be5] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [control_amount_vale28be5Props,setcontrol_amount_vale28be5Props] = React.useState<any>({}) 
+   const [ok23cf0,setok23cf0] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [ok23cf0Props,setok23cf0Props] = React.useState<any>({}) 
+   const [cancel42401,setcancel42401] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cancel42401Props,setcancel42401Props] = React.useState<any>({}) 
+   const [texta4f90,settexta4f90] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [texta4f90Props,settexta4f90Props] = React.useState<any>({}) 
+   const [corporate_name_textdf674,setcorporate_name_textdf674] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [corporate_name_textdf674Props,setcorporate_name_textdf674Props] = React.useState<any>({}) 
+   const [user_name_textd5038,setuser_name_textd5038] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [user_name_textd5038Props,setuser_name_textd5038Props] = React.useState<any>({}) 
+   const [bussines_date_text921d1,setbussines_date_text921d1] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [bussines_date_text921d1Props,setbussines_date_text921d1Props] = React.useState<any>({}) 
+   const [source_name438dc,setsource_name438dc] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [source_name438dcProps,setsource_name438dcProps] = React.useState<any>({}) 
+   const [trs_sub_org_codeb4906,settrs_sub_org_codeb4906] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1594,8 +4786,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [new_bg_text46264Props,setnew_bg_text46264Props] = React.useState<any>({}) 
-   const [create_btc9282,setcreate_btc9282] = React.useState<any>({
+   const [trs_sub_org_codeb4906Props,settrs_sub_org_codeb4906Props] = React.useState<any>({}) 
+   const [trs_created_by98283,settrs_created_by98283] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1605,8 +4797,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [create_btc9282Props,setcreate_btc9282Props] = React.useState<any>({}) 
-   const [about_header_textf963a,setabout_header_textf963a] = React.useState<any>({
+   const [trs_created_by98283Props,settrs_created_by98283Props] = React.useState<any>({}) 
+   const [business_date9f2cf,setbusiness_date9f2cf] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1616,8 +4808,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [about_header_textf963aProps,setabout_header_textf963aProps] = React.useState<any>({}) 
-   const [about_sub_header_text969a8,setabout_sub_header_text969a8] = React.useState<any>({
+   const [business_date9f2cfProps,setbusiness_date9f2cfProps] = React.useState<any>({}) 
+   const [scan5d893,setscan5d893] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1627,8 +4819,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [about_sub_header_text969a8Props,setabout_sub_header_text969a8Props] = React.useState<any>({}) 
-   const [about_header_texta6124,setabout_header_texta6124] = React.useState<any>({
+   const [scan5d893Props,setscan5d893Props] = React.useState<any>({}) 
+   const [save34941,setsave34941] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1638,8 +4830,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [about_header_texta6124Props,setabout_header_texta6124Props] = React.useState<any>({}) 
-   const [agealert_customwidgeta07c1,setagealert_customwidgeta07c1] = React.useState<any>({
+   const [save34941Props,setsave34941Props] = React.useState<any>({}) 
+   const [back7821f,setback7821f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1649,8 +4841,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [agealert_customwidgeta07c1Props,setagealert_customwidgeta07c1Props] = React.useState<any>({}) 
-   const [details_sub_header_text16fcf,setdetails_sub_header_text16fcf] = React.useState<any>({
+   const [back7821fProps,setback7821fProps] = React.useState<any>({}) 
+   const [cr_account9248c,setcr_account9248c] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1660,8 +4852,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [details_sub_header_text16fcfProps,setdetails_sub_header_text16fcfProps] = React.useState<any>({}) 
-   const [full_name64e7a,setfull_name64e7a] = React.useState<any>({
+   const [cr_account9248cProps,setcr_account9248cProps] = React.useState<any>({}) 
+   const [cr_named4c8f,setcr_named4c8f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1671,8 +4863,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [full_name64e7aProps,setfull_name64e7aProps] = React.useState<any>({}) 
-   const [new_texte614b,setnew_texte614b] = React.useState<any>({
+   const [cr_named4c8fProps,setcr_named4c8fProps] = React.useState<any>({}) 
+   const [dr_amount05946,setdr_amount05946] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1682,8 +4874,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [new_texte614bProps,setnew_texte614bProps] = React.useState<any>({}) 
-   const [date_of_birth6b515,setdate_of_birth6b515] = React.useState<any>({
+   const [dr_amount05946Props,setdr_amount05946Props] = React.useState<any>({}) 
+   const [acc_no_details2ad9b,setacc_no_details2ad9b] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1693,8 +4885,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [date_of_birth6b515Props,setdate_of_birth6b515Props] = React.useState<any>({}) 
-   const [pan_enc3d3ba,setpan_enc3d3ba] = React.useState<any>({
+   const [acc_no_details2ad9bProps,setacc_no_details2ad9bProps] = React.useState<any>({}) 
+   const [checknocf964,setchecknocf964] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1704,8 +4896,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [pan_enc3d3baProps,setpan_enc3d3baProps] = React.useState<any>({}) 
-   const [apply_text99cc3,setapply_text99cc3] = React.useState<any>({
+   const [checknocf964Props,setchecknocf964Props] = React.useState<any>({}) 
+   const [routingno28bd8,setroutingno28bd8] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1715,8 +4907,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [apply_text99cc3Props,setapply_text99cc3Props] = React.useState<any>({}) 
-   const [mobile_noc9968,setmobile_noc9968] = React.useState<any>({
+   const [routingno28bd8Props,setroutingno28bd8Props] = React.useState<any>({}) 
+   const [checkdigit98f9f,setcheckdigit98f9f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1726,8 +4918,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [mobile_noc9968Props,setmobile_noc9968Props] = React.useState<any>({}) 
-   const [email602f0,setemail602f0] = React.useState<any>({
+   const [checkdigit98f9fProps,setcheckdigit98f9fProps] = React.useState<any>({}) 
+   const [tran_code5948f,settran_code5948f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1737,8 +4929,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [email602f0Props,setemail602f0Props] = React.useState<any>({}) 
-   const [sms_update_text52771,setsms_update_text52771] = React.useState<any>({
+   const [tran_code5948fProps,settran_code5948fProps] = React.useState<any>({}) 
+   const [accountnoa8be7,setaccountnoa8be7] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1748,8 +4940,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [sms_update_text52771Props,setsms_update_text52771Props] = React.useState<any>({}) 
-   const [email_update_textbac73,setemail_update_textbac73] = React.useState<any>({
+   const [accountnoa8be7Props,setaccountnoa8be7Props] = React.useState<any>({}) 
+   const [dr_customer_namee5472,setdr_customer_namee5472] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1759,8 +4951,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [email_update_textbac73Props,setemail_update_textbac73Props] = React.useState<any>({}) 
-   const [address_dtl8a389,setaddress_dtl8a389] = React.useState<any>({
+   const [dr_customer_namee5472Props,setdr_customer_namee5472Props] = React.useState<any>({}) 
+   const [clr_house_type_combobox5385e,setclr_house_type_combobox5385e] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1770,8 +4962,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [address_dtl8a389Props,setaddress_dtl8a389Props] = React.useState<any>({}) 
-   const [guarantee_text9372e,setguarantee_text9372e] = React.useState<any>({
+   const [clr_house_type_combobox5385eProps,setclr_house_type_combobox5385eProps] = React.useState<any>({}) 
+   const [customwidgetdd6c2,setcustomwidgetdd6c2] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1781,8 +4973,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_text9372eProps,setguarantee_text9372eProps] = React.useState<any>({}) 
-   const [for_what_text20afe,setfor_what_text20afe] = React.useState<any>({
+   const [customwidgetdd6c2Props,setcustomwidgetdd6c2Props] = React.useState<any>({}) 
+   const [checkbox07cf6,setcheckbox07cf6] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1792,8 +4984,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [for_what_text20afeProps,setfor_what_text20afeProps] = React.useState<any>({}) 
-   const [guarantee_new_text797c9,setguarantee_new_text797c9] = React.useState<any>({
+   const [checkbox07cf6Props,setcheckbox07cf6Props] = React.useState<any>({}) 
+   const [pre_btnb6bbc,setpre_btnb6bbc] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1803,8 +4995,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_new_text797c9Props,setguarantee_new_text797c9Props] = React.useState<any>({}) 
-   const [guarantee_type9a8ee,setguarantee_type9a8ee] = React.useState<any>({
+   const [pre_btnb6bbcProps,setpre_btnb6bbcProps] = React.useState<any>({}) 
+   const [next_btn97503,setnext_btn97503] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1814,8 +5006,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_type9a8eeProps,setguarantee_type9a8eeProps] = React.useState<any>({}) 
-   const [currency08044,setcurrency08044] = React.useState<any>({
+   const [next_btn97503Props,setnext_btn97503Props] = React.useState<any>({}) 
+   const [documentviewer83cd1,setdocumentviewer83cd1] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1825,8 +5017,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [currency08044Props,setcurrency08044Props] = React.useState<any>({}) 
-   const [bg_amount5257e,setbg_amount5257e] = React.useState<any>({
+   const [documentviewer83cd1Props,setdocumentviewer83cd1Props] = React.useState<any>({}) 
+   const [details_text07dd0,setdetails_text07dd0] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1836,8 +5028,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bg_amount5257eProps,setbg_amount5257eProps] = React.useState<any>({}) 
-   const [purpose9925b,setpurpose9925b] = React.useState<any>({
+   const [details_text07dd0Props,setdetails_text07dd0Props] = React.useState<any>({}) 
+   const [control_amount_text9a06a,setcontrol_amount_text9a06a] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1847,8 +5039,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [purpose9925bProps,setpurpose9925bProps] = React.useState<any>({}) 
-   const [contract_no4120b,setcontract_no4120b] = React.useState<any>({
+   const [control_amount_text9a06aProps,setcontrol_amount_text9a06aProps] = React.useState<any>({}) 
+   const [total_amount_texta1784,settotal_amount_texta1784] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1858,8 +5050,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [contract_no4120bProps,setcontract_no4120bProps] = React.useState<any>({}) 
-   const [contract_date59c07,setcontract_date59c07] = React.useState<any>({
+   const [total_amount_texta1784Props,settotal_amount_texta1784Props] = React.useState<any>({}) 
+   const [currecy_text16cae,setcurrecy_text16cae] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1869,8 +5061,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [contract_date59c07Props,setcontract_date59c07Props] = React.useState<any>({}) 
-   const [bt_back00ff8,setbt_back00ff8] = React.useState<any>({
+   const [currecy_text16caeProps,setcurrecy_text16caeProps] = React.useState<any>({}) 
+   const [chequ_numer_textc543f,setchequ_numer_textc543f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1880,8 +5072,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_back00ff8Props,setbt_back00ff8Props] = React.useState<any>({}) 
-   const [bt_next_who_its_for77fca,setbt_next_who_its_for77fca] = React.useState<any>({
+   const [chequ_numer_textc543fProps,setchequ_numer_textc543fProps] = React.useState<any>({}) 
+   const [control_amount_valec2643,setcontrol_amount_valec2643] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1891,8 +5083,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_next_who_its_for77fcaProps,setbt_next_who_its_for77fcaProps] = React.useState<any>({}) 
-   const [hand_back_text68b40,sethand_back_text68b40] = React.useState<any>({
+   const [control_amount_valec2643Props,setcontrol_amount_valec2643Props] = React.useState<any>({}) 
+   const [taotal_aount7ee8f,settaotal_aount7ee8f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1902,8 +5094,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [hand_back_text68b40Props,sethand_back_text68b40Props] = React.useState<any>({}) 
-   const [step_one_text03a4f,setstep_one_text03a4f] = React.useState<any>({
+   const [taotal_aount7ee8fProps,settaotal_aount7ee8fProps] = React.useState<any>({}) 
+   const [currency3c67c,setcurrency3c67c] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1913,8 +5105,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [step_one_text03a4fProps,setstep_one_text03a4fProps] = React.useState<any>({}) 
-   const [guarantee_header_text5d136,setguarantee_header_text5d136] = React.useState<any>({
+   const [currency3c67cProps,setcurrency3c67cProps] = React.useState<any>({}) 
+   const [number_chequeff887,setnumber_chequeff887] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1924,8 +5116,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_header_text5d136Props,setguarantee_header_text5d136Props] = React.useState<any>({}) 
-   const [beeficiary_header_textd5f91,setbeeficiary_header_textd5f91] = React.useState<any>({
+   const [number_chequeff887Props,setnumber_chequeff887Props] = React.useState<any>({}) 
+   const [file_name12a23,setfile_name12a23] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1935,8 +5127,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beeficiary_header_textd5f91Props,setbeeficiary_header_textd5f91Props] = React.useState<any>({}) 
-   const [guarantee_sub_header_text52db0,setguarantee_sub_header_text52db0] = React.useState<any>({
+   const [file_name12a23Props,setfile_name12a23Props] = React.useState<any>({}) 
+   const [vldode25618,setvldode25618] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1946,8 +5138,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_sub_header_text52db0Props,setguarantee_sub_header_text52db0Props] = React.useState<any>({}) 
-   const [beneficiary_name3d657,setbeneficiary_name3d657] = React.useState<any>({
+   const [vldode25618Props,setvldode25618Props] = React.useState<any>({}) 
+   const [vldeasona2c45,setvldeasona2c45] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1957,8 +5149,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beneficiary_name3d657Props,setbeneficiary_name3d657Props] = React.useState<any>({}) 
-   const [beneficiary_address57279,setbeneficiary_address57279] = React.useState<any>({
+   const [vldeasona2c45Props,setvldeasona2c45Props] = React.useState<any>({}) 
+   const [cmnts634f4,setcmnts634f4] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1968,8 +5160,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beneficiary_address57279Props,setbeneficiary_address57279Props] = React.useState<any>({}) 
-   const [beneficiary_country9f7f7,setbeneficiary_country9f7f7] = React.useState<any>({
+   const [cmnts634f4Props,setcmnts634f4Props] = React.useState<any>({}) 
+   const [is_valid6953a,setis_valid6953a] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1979,8 +5171,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beneficiary_country9f7f7Props,setbeneficiary_country9f7f7Props] = React.useState<any>({}) 
-   const [beneficiary_account_no6932b,setbeneficiary_account_no6932b] = React.useState<any>({
+   const [is_valid6953aProps,setis_valid6953aProps] = React.useState<any>({}) 
+   const [check_no85254,setcheck_no85254] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -1990,8 +5182,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beneficiary_account_no6932bProps,setbeneficiary_account_no6932bProps] = React.useState<any>({}) 
-   const [bank_header_texta8e02,setbank_header_texta8e02] = React.useState<any>({
+   const [check_no85254Props,setcheck_no85254Props] = React.useState<any>({}) 
+   const [dr_sort_code9f806,setdr_sort_code9f806] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2001,8 +5193,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bank_header_texta8e02Props,setbank_header_texta8e02Props] = React.useState<any>({}) 
-   const [bank_sub_header_text47d44,setbank_sub_header_text47d44] = React.useState<any>({
+   const [dr_sort_code9f806Props,setdr_sort_code9f806Props] = React.useState<any>({}) 
+   const [tran_code96bbf,settran_code96bbf] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2012,8 +5204,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bank_sub_header_text47d44Props,setbank_sub_header_text47d44Props] = React.useState<any>({}) 
-   const [beneficiary_bank_name65462,setbeneficiary_bank_name65462] = React.useState<any>({
+   const [tran_code96bbfProps,settran_code96bbfProps] = React.useState<any>({}) 
+   const [account_no870f5,setaccount_no870f5] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2023,8 +5215,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beneficiary_bank_name65462Props,setbeneficiary_bank_name65462Props] = React.useState<any>({}) 
-   const [bank_code_typea6127,setbank_code_typea6127] = React.useState<any>({
+   const [account_no870f5Props,setaccount_no870f5Props] = React.useState<any>({}) 
+   const [id00758,setid00758] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2034,8 +5226,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bank_code_typea6127Props,setbank_code_typea6127Props] = React.useState<any>({}) 
-   const [code_text008ff,setcode_text008ff] = React.useState<any>({
+   const [id00758Props,setid00758Props] = React.useState<any>({}) 
+   const [cr_account_numberb9f13,setcr_account_numberb9f13] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2045,8 +5237,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [code_text008ffProps,setcode_text008ffProps] = React.useState<any>({}) 
-   const [beneficiary_bank_address38b88,setbeneficiary_bank_address38b88] = React.useState<any>({
+   const [cr_account_numberb9f13Props,setcr_account_numberb9f13Props] = React.useState<any>({}) 
+   const [amountae891,setamountae891] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2056,8 +5248,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beneficiary_bank_address38b88Props,setbeneficiary_bank_address38b88Props] = React.useState<any>({}) 
-   const [bt_back_yours_detailsd3e07,setbt_back_yours_detailsd3e07] = React.useState<any>({
+   const [amountae891Props,setamountae891Props] = React.useState<any>({}) 
+   const [created_date2b901,setcreated_date2b901] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2067,8 +5259,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_back_yours_detailsd3e07Props,setbt_back_yours_detailsd3e07Props] = React.useState<any>({}) 
-   const [bt_next_dates_and_security7c51f,setbt_next_dates_and_security7c51f] = React.useState<any>({
+   const [created_date2b901Props,setcreated_date2b901Props] = React.useState<any>({}) 
+   const [statusb5faf,setstatusb5faf] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2078,8 +5270,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_next_dates_and_security7c51fProps,setbt_next_dates_and_security7c51fProps] = React.useState<any>({}) 
-   const [whos_hand_back_text4606e,setwhos_hand_back_text4606e] = React.useState<any>({
+   const [statusb5fafProps,setstatusb5fafProps] = React.useState<any>({}) 
+   const [created_byd9391,setcreated_byd9391] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2089,8 +5281,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [whos_hand_back_text4606eProps,setwhos_hand_back_text4606eProps] = React.useState<any>({}) 
-   const [step_two_text27387,setstep_two_text27387] = React.useState<any>({
+   const [created_byd9391Props,setcreated_byd9391Props] = React.useState<any>({}) 
+   const [modified_by80122,setmodified_by80122] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2100,8 +5292,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [step_two_text27387Props,setstep_two_text27387Props] = React.useState<any>({}) 
-   const [how_long_header_text607a8,sethow_long_header_text607a8] = React.useState<any>({
+   const [modified_by80122Props,setmodified_by80122Props] = React.useState<any>({}) 
+   const [benificiary_text9d96a,setbenificiary_text9d96a] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2111,8 +5303,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [how_long_header_text607a8Props,sethow_long_header_text607a8Props] = React.useState<any>({}) 
-   const [duration_header_textdbe14,setduration_header_textdbe14] = React.useState<any>({
+   const [benificiary_text9d96aProps,setbenificiary_text9d96aProps] = React.useState<any>({}) 
+   const [crnamesearch3e52f,setcrnamesearch3e52f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2122,8 +5314,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [duration_header_textdbe14Props,setduration_header_textdbe14Props] = React.useState<any>({}) 
-   const [duration_sub_header_text8cd07,setduration_sub_header_text8cd07] = React.useState<any>({
+   const [crnamesearch3e52fProps,setcrnamesearch3e52fProps] = React.useState<any>({}) 
+   const [searchc8758,setsearchc8758] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2133,8 +5325,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [duration_sub_header_text8cd07Props,setduration_sub_header_text8cd07Props] = React.useState<any>({}) 
-   const [valid_new_text4d583,setvalid_new_text4d583] = React.useState<any>({
+   const [searchc8758Props,setsearchc8758Props] = React.useState<any>({}) 
+   const [ben_divider33ac0,setben_divider33ac0] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2144,8 +5336,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [valid_new_text4d583Props,setvalid_new_text4d583Props] = React.useState<any>({}) 
-   const [valid_until_date74033,setvalid_until_date74033] = React.useState<any>({
+   const [ben_divider33ac0Props,setben_divider33ac0Props] = React.useState<any>({}) 
+   const [icon9216f,seticon9216f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2155,8 +5347,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [valid_until_date74033Props,setvalid_until_date74033Props] = React.useState<any>({}) 
-   const [claim_date2e963,setclaim_date2e963] = React.useState<any>({
+   const [icon9216fProps,seticon9216fProps] = React.useState<any>({}) 
+   const [account_holder_name50d62,setaccount_holder_name50d62] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2166,8 +5358,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [claim_date2e963Props,setclaim_date2e963Props] = React.useState<any>({}) 
-   const [expiry_text405c5,setexpiry_text405c5] = React.useState<any>({
+   const [account_holder_name50d62Props,setaccount_holder_name50d62Props] = React.useState<any>({}) 
+   const [account_numberf0394,setaccount_numberf0394] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2177,8 +5369,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [expiry_text405c5Props,setexpiry_text405c5Props] = React.useState<any>({}) 
-   const [valid_text66db3,setvalid_text66db3] = React.useState<any>({
+   const [account_numberf0394Props,setaccount_numberf0394Props] = React.useState<any>({}) 
+   const [confirm_dividerc881f,setconfirm_dividerc881f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2188,8 +5380,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [valid_text66db3Props,setvalid_text66db3Props] = React.useState<any>({}) 
-   const [place_of_expiry927c8,setplace_of_expiry927c8] = React.useState<any>({
+   const [confirm_dividerc881fProps,setconfirm_dividerc881fProps] = React.useState<any>({}) 
+   const [cancel_button690e6,setcancel_button690e6] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2199,8 +5391,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [place_of_expiry927c8Props,setplace_of_expiry927c8Props] = React.useState<any>({}) 
-   const [new_textb301a,setnew_textb301a] = React.useState<any>({
+   const [cancel_button690e6Props,setcancel_button690e6Props] = React.useState<any>({}) 
+   const [confirm_button32510,setconfirm_button32510] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2210,8 +5402,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [new_textb301aProps,setnew_textb301aProps] = React.useState<any>({}) 
-   const [security_textadedb,setsecurity_textadedb] = React.useState<any>({
+   const [confirm_button32510Props,setconfirm_button32510Props] = React.useState<any>({}) 
+   const [text38778,settext38778] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2221,8 +5413,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [security_textadedbProps,setsecurity_textadedbProps] = React.useState<any>({}) 
-   const [security_sub_header_textafe62,setsecurity_sub_header_textafe62] = React.useState<any>({
+   const [text38778Props,settext38778Props] = React.useState<any>({}) 
+   const [corporate_name_textcfb53,setcorporate_name_textcfb53] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2232,8 +5424,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [security_sub_header_textafe62Props,setsecurity_sub_header_textafe62Props] = React.useState<any>({}) 
-   const [savings_current_text6c346,setsavings_current_text6c346] = React.useState<any>({
+   const [corporate_name_textcfb53Props,setcorporate_name_textcfb53Props] = React.useState<any>({}) 
+   const [user_name_text93dfd,setuser_name_text93dfd] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2243,8 +5435,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [savings_current_text6c346Props,setsavings_current_text6c346Props] = React.useState<any>({}) 
-   const [savings_current_sub_text519e5,setsavings_current_sub_text519e5] = React.useState<any>({
+   const [user_name_text93dfdProps,setuser_name_text93dfdProps] = React.useState<any>({}) 
+   const [bussines_date_textdc688,setbussines_date_textdc688] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2254,8 +5446,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [savings_current_sub_text519e5Props,setsavings_current_sub_text519e5Props] = React.useState<any>({}) 
-   const [deposit_textec5d9,setdeposit_textec5d9] = React.useState<any>({
+   const [bussines_date_textdc688Props,setbussines_date_textdc688Props] = React.useState<any>({}) 
+   const [trs_sub_org_code702ea,settrs_sub_org_code702ea] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2265,8 +5457,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [deposit_textec5d9Props,setdeposit_textec5d9Props] = React.useState<any>({}) 
-   const [deposit_sub_text61ded,setdeposit_sub_text61ded] = React.useState<any>({
+   const [trs_sub_org_code702eaProps,settrs_sub_org_code702eaProps] = React.useState<any>({}) 
+   const [source_namebd0ff,setsource_namebd0ff] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2276,8 +5468,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [deposit_sub_text61dedProps,setdeposit_sub_text61dedProps] = React.useState<any>({}) 
-   const [fd_text2317e,setfd_text2317e] = React.useState<any>({
+   const [source_namebd0ffProps,setsource_namebd0ffProps] = React.useState<any>({}) 
+   const [trs_created_bybc54e,settrs_created_bybc54e] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2287,8 +5479,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [fd_text2317eProps,setfd_text2317eProps] = React.useState<any>({}) 
-   const [fd_sub_textd69c6,setfd_sub_textd69c6] = React.useState<any>({
+   const [trs_created_bybc54eProps,settrs_created_bybc54eProps] = React.useState<any>({}) 
+   const [business_datea1572,setbusiness_datea1572] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2298,8 +5490,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [fd_sub_textd69c6Props,setfd_sub_textd69c6Props] = React.useState<any>({}) 
-   const [bt_back_dates_and_securitybb2c9,setbt_back_dates_and_securitybb2c9] = React.useState<any>({
+   const [business_datea1572Props,setbusiness_datea1572Props] = React.useState<any>({}) 
+   const [back15d50,setback15d50] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2309,8 +5501,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_back_dates_and_securitybb2c9Props,setbt_back_dates_and_securitybb2c9Props] = React.useState<any>({}) 
-   const [bt_next_working_and_documentsa5e88,setbt_next_working_and_documentsa5e88] = React.useState<any>({
+   const [back15d50Props,setback15d50Props] = React.useState<any>({}) 
+   const [save910d5,setsave910d5] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2320,8 +5512,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_next_working_and_documentsa5e88Props,setbt_next_working_and_documentsa5e88Props] = React.useState<any>({}) 
-   const [date_hand_back84a5e,setdate_hand_back84a5e] = React.useState<any>({
+   const [save910d5Props,setsave910d5Props] = React.useState<any>({}) 
+   const [signature6b574,setsignature6b574] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2331,8 +5523,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [date_hand_back84a5eProps,setdate_hand_back84a5eProps] = React.useState<any>({}) 
-   const [step_three_text0118b,setstep_three_text0118b] = React.useState<any>({
+   const [signature6b574Props,setsignature6b574Props] = React.useState<any>({}) 
+   const [digitalstamp95fc5,setdigitalstamp95fc5] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2342,8 +5534,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [step_three_text0118bProps,setstep_three_text0118bProps] = React.useState<any>({}) 
-   const [guarantee_docx62c6e,setguarantee_docx62c6e] = React.useState<any>({
+   const [digitalstamp95fc5Props,setdigitalstamp95fc5Props] = React.useState<any>({}) 
+   const [cr_accountcfde3,setcr_accountcfde3] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2353,8 +5545,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_docx62c6eProps,setguarantee_docx62c6eProps] = React.useState<any>({}) 
-   const [guarantee_wording782d6,setguarantee_wording782d6] = React.useState<any>({
+   const [cr_accountcfde3Props,setcr_accountcfde3Props] = React.useState<any>({}) 
+   const [cr_name5b716,setcr_name5b716] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2364,8 +5556,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_wording782d6Props,setguarantee_wording782d6Props] = React.useState<any>({}) 
-   const [guarantee_wordaba3e,setguarantee_wordaba3e] = React.useState<any>({
+   const [cr_name5b716Props,setcr_name5b716Props] = React.useState<any>({}) 
+   const [amount611e0,setamount611e0] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2375,8 +5567,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_wordaba3eProps,setguarantee_wordaba3eProps] = React.useState<any>({}) 
-   const [guarantee_wordingf8f20,setguarantee_wordingf8f20] = React.useState<any>({
+   const [amount611e0Props,setamount611e0Props] = React.useState<any>({}) 
+   const [acc_no_details625b1,setacc_no_details625b1] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2386,8 +5578,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_wordingf8f20Props,setguarantee_wordingf8f20Props] = React.useState<any>({}) 
-   const [additional_info65271,setadditional_info65271] = React.useState<any>({
+   const [acc_no_details625b1Props,setacc_no_details625b1Props] = React.useState<any>({}) 
+   const [checknob551c,setchecknob551c] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2397,8 +5589,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [additional_info65271Props,setadditional_info65271Props] = React.useState<any>({}) 
-   const [your_id_text5f993,setyour_id_text5f993] = React.useState<any>({
+   const [checknob551cProps,setchecknob551cProps] = React.useState<any>({}) 
+   const [routingnoe9033,setroutingnoe9033] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2408,8 +5600,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [your_id_text5f993Props,setyour_id_text5f993Props] = React.useState<any>({}) 
-   const [id_doc_sub_text9e637,setid_doc_sub_text9e637] = React.useState<any>({
+   const [routingnoe9033Props,setroutingnoe9033Props] = React.useState<any>({}) 
+   const [checkdigit35901,setcheckdigit35901] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2419,8 +5611,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [id_doc_sub_text9e637Props,setid_doc_sub_text9e637Props] = React.useState<any>({}) 
-   const [original_text17869,setoriginal_text17869] = React.useState<any>({
+   const [checkdigit35901Props,setcheckdigit35901Props] = React.useState<any>({}) 
+   const [tran_code01360,settran_code01360] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2430,8 +5622,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [original_text17869Props,setoriginal_text17869Props] = React.useState<any>({}) 
-   const [original_sub_textc6c2b,setoriginal_sub_textc6c2b] = React.useState<any>({
+   const [tran_code01360Props,settran_code01360Props] = React.useState<any>({}) 
+   const [dr_account955c6,setdr_account955c6] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2441,8 +5633,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [original_sub_textc6c2bProps,setoriginal_sub_textc6c2bProps] = React.useState<any>({}) 
-   const [pan_new_text8b7fe,setpan_new_text8b7fe] = React.useState<any>({
+   const [dr_account955c6Props,setdr_account955c6Props] = React.useState<any>({}) 
+   const [dr_name3871c,setdr_name3871c] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2452,8 +5644,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [pan_new_text8b7feProps,setpan_new_text8b7feProps] = React.useState<any>({}) 
-   const [pan_card_text1ecbe,setpan_card_text1ecbe] = React.useState<any>({
+   const [dr_name3871cProps,setdr_name3871cProps] = React.useState<any>({}) 
+   const [checkboxa7be4,setcheckboxa7be4] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2463,8 +5655,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [pan_card_text1ecbeProps,setpan_card_text1ecbeProps] = React.useState<any>({}) 
-   const [pan_doc_upload_panel4bb37,setpan_doc_upload_panel4bb37] = React.useState<any>({
+   const [checkboxa7be4Props,setcheckboxa7be4Props] = React.useState<any>({}) 
+   const [signature_screen8ed0c,setsignature_screen8ed0c] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2474,8 +5666,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [pan_doc_upload_panel4bb37Props,setpan_doc_upload_panel4bb37Props] = React.useState<any>({}) 
-   const [mb_textf4635,setmb_textf4635] = React.useState<any>({
+   const [signature_screen8ed0cProps,setsignature_screen8ed0cProps] = React.useState<any>({}) 
+   const [uuidd922b,setuuidd922b] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2485,8 +5677,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [mb_textf4635Props,setmb_textf4635Props] = React.useState<any>({}) 
-   const [aadhar_new_text46e9e,setaadhar_new_text46e9e] = React.useState<any>({
+   const [uuidd922bProps,setuuidd922bProps] = React.useState<any>({}) 
+   const [documentviewer19291,setdocumentviewer19291] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2496,8 +5688,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [aadhar_new_text46e9eProps,setaadhar_new_text46e9eProps] = React.useState<any>({}) 
-   const [aadhaar_text53f1b,setaadhaar_text53f1b] = React.useState<any>({
+   const [documentviewer19291Props,setdocumentviewer19291Props] = React.useState<any>({}) 
+   const [uuid8a8fc,setuuid8a8fc] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2507,8 +5699,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [aadhaar_text53f1bProps,setaadhaar_text53f1bProps] = React.useState<any>({}) 
-   const [aadhaar_doc_upload_panel79c2b,setaadhaar_doc_upload_panel79c2b] = React.useState<any>({
+   const [uuid8a8fcProps,setuuid8a8fcProps] = React.useState<any>({}) 
+   const [tran_idc5928,settran_idc5928] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2518,8 +5710,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [aadhaar_doc_upload_panel79c2bProps,setaadhaar_doc_upload_panel79c2bProps] = React.useState<any>({}) 
-   const [aadhaar_mb_text0224d,setaadhaar_mb_text0224d] = React.useState<any>({
+   const [tran_idc5928Props,settran_idc5928Props] = React.useState<any>({}) 
+   const [check_number0b1ae,setcheck_number0b1ae] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2529,8 +5721,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [aadhaar_mb_text0224dProps,setaadhaar_mb_text0224dProps] = React.useState<any>({}) 
-   const [proof_textdd5ab,setproof_textdd5ab] = React.useState<any>({
+   const [check_number0b1aeProps,setcheck_number0b1aeProps] = React.useState<any>({}) 
+   const [status022d4,setstatus022d4] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2540,8 +5732,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [proof_textdd5abProps,setproof_textdd5abProps] = React.useState<any>({}) 
-   const [photo_textc07a6,setphoto_textc07a6] = React.useState<any>({
+   const [status022d4Props,setstatus022d4Props] = React.useState<any>({}) 
+   const [clr_house_type_combobox677a8,setclr_house_type_combobox677a8] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2551,8 +5743,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [photo_textc07a6Props,setphoto_textc07a6Props] = React.useState<any>({}) 
-   const [photo_doc_upload_paneld584d,setphoto_doc_upload_paneld584d] = React.useState<any>({
+   const [clr_house_type_combobox677a8Props,setclr_house_type_combobox677a8Props] = React.useState<any>({}) 
+   const [cmta3d92,setcmta3d92] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2562,8 +5754,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [photo_doc_upload_paneld584dProps,setphoto_doc_upload_paneld584dProps] = React.useState<any>({}) 
-   const [photo_mb_text37da8,setphoto_mb_text37da8] = React.useState<any>({
+   const [cmta3d92Props,setcmta3d92Props] = React.useState<any>({}) 
+   const [validation6828e,setvalidation6828e] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2573,8 +5765,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [photo_mb_text37da8Props,setphoto_mb_text37da8Props] = React.useState<any>({}) 
-   const [guarantee_text661b0,setguarantee_text661b0] = React.useState<any>({
+   const [validation6828eProps,setvalidation6828eProps] = React.useState<any>({}) 
+   const [is_valid368eb,setis_valid368eb] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2584,8 +5776,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [guarantee_text661b0Props,setguarantee_text661b0Props] = React.useState<any>({}) 
-   const [contract_text5a8ce,setcontract_text5a8ce] = React.useState<any>({
+   const [is_valid368ebProps,setis_valid368ebProps] = React.useState<any>({}) 
+   const [check_no61ab1,setcheck_no61ab1] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2595,8 +5787,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [contract_text5a8ceProps,setcontract_text5a8ceProps] = React.useState<any>({}) 
-   const [tender_text444dc,settender_text444dc] = React.useState<any>({
+   const [check_no61ab1Props,setcheck_no61ab1Props] = React.useState<any>({}) 
+   const [dr_bank_code6dfe3,setdr_bank_code6dfe3] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2606,8 +5798,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [tender_text444dcProps,settender_text444dcProps] = React.useState<any>({}) 
-   const [contract_doc_upload_panela1735,setcontract_doc_upload_panela1735] = React.useState<any>({
+   const [dr_bank_code6dfe3Props,setdr_bank_code6dfe3Props] = React.useState<any>({}) 
+   const [tran_code97c6d,settran_code97c6d] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2617,8 +5809,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [contract_doc_upload_panela1735Props,setcontract_doc_upload_panela1735Props] = React.useState<any>({}) 
-   const [tender_mb_textd5a36,settender_mb_textd5a36] = React.useState<any>({
+   const [tran_code97c6dProps,settran_code97c6dProps] = React.useState<any>({}) 
+   const [dr_account2caac,setdr_account2caac] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2628,8 +5820,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [tender_mb_textd5a36Props,settender_mb_textd5a36Props] = React.useState<any>({}) 
-   const [format_textea68f,setformat_textea68f] = React.useState<any>({
+   const [dr_account2caacProps,setdr_account2caacProps] = React.useState<any>({}) 
+   const [comments06784,setcomments06784] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2639,8 +5831,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [format_textea68fProps,setformat_textea68fProps] = React.useState<any>({}) 
-   const [beneficiary_doc_upload_panelb6feb,setbeneficiary_doc_upload_panelb6feb] = React.useState<any>({
+   const [comments06784Props,setcomments06784Props] = React.useState<any>({}) 
+   const [id827fc,setid827fc] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2650,8 +5842,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [beneficiary_doc_upload_panelb6febProps,setbeneficiary_doc_upload_panelb6febProps] = React.useState<any>({}) 
-   const [format_mb_textbab22,setformat_mb_textbab22] = React.useState<any>({
+   const [id827fcProps,setid827fcProps] = React.useState<any>({}) 
+   const [cr_account_numberc49df,setcr_account_numberc49df] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2661,8 +5853,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [format_mb_textbab22Props,setformat_mb_textbab22Props] = React.useState<any>({}) 
-   const [bt_back_working_and_documents5f44a,setbt_back_working_and_documents5f44a] = React.useState<any>({
+   const [cr_account_numberc49dfProps,setcr_account_numberc49dfProps] = React.useState<any>({}) 
+   const [amountb0c9f,setamountb0c9f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2672,8 +5864,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_back_working_and_documents5f44aProps,setbt_back_working_and_documents5f44aProps] = React.useState<any>({}) 
-   const [bt_next_confirm_and_sign59038,setbt_next_confirm_and_sign59038] = React.useState<any>({
+   const [amountb0c9fProps,setamountb0c9fProps] = React.useState<any>({}) 
+   const [created_date2669c,setcreated_date2669c] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2683,8 +5875,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_next_confirm_and_sign59038Props,setbt_next_confirm_and_sign59038Props] = React.useState<any>({}) 
-   const [step_four_textcb4ee,setstep_four_textcb4ee] = React.useState<any>({
+   const [created_date2669cProps,setcreated_date2669cProps] = React.useState<any>({}) 
+   const [statusc4547,setstatusc4547] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2694,8 +5886,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [step_four_textcb4eeProps,setstep_four_textcb4eeProps] = React.useState<any>({}) 
-   const [work_hand_back_texte7135,setwork_hand_back_texte7135] = React.useState<any>({
+   const [statusc4547Props,setstatusc4547Props] = React.useState<any>({}) 
+   const [created_bya8f33,setcreated_bya8f33] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2705,8 +5897,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [work_hand_back_texte7135Props,setwork_hand_back_texte7135Props] = React.useState<any>({}) 
-   const [check_text1b681,setcheck_text1b681] = React.useState<any>({
+   const [created_bya8f33Props,setcreated_bya8f33Props] = React.useState<any>({}) 
+   const [modified_by89e5b,setmodified_by89e5b] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2716,8 +5908,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [check_text1b681Props,setcheck_text1b681Props] = React.useState<any>({}) 
-   const [amount_new_textcbd22,setamount_new_textcbd22] = React.useState<any>({
+   const [modified_by89e5bProps,setmodified_by89e5bProps] = React.useState<any>({}) 
+   const [text5dc9a,settext5dc9a] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2727,8 +5919,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [amount_new_textcbd22Props,setamount_new_textcbd22Props] = React.useState<any>({}) 
-   const [amount_header_text824ab,setamount_header_text824ab] = React.useState<any>({
+   const [text5dc9aProps,settext5dc9aProps] = React.useState<any>({}) 
+   const [corporate_name_text98ae2,setcorporate_name_text98ae2] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2738,8 +5930,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [amount_header_text824abProps,setamount_header_text824abProps] = React.useState<any>({}) 
-   const [amount_sub_text56a2d,setamount_sub_text56a2d] = React.useState<any>({
+   const [corporate_name_text98ae2Props,setcorporate_name_text98ae2Props] = React.useState<any>({}) 
+   const [user_name_textfed90,setuser_name_textfed90] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2749,8 +5941,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [amount_sub_text56a2dProps,setamount_sub_text56a2dProps] = React.useState<any>({}) 
-   const [margin_textfa614,setmargin_textfa614] = React.useState<any>({
+   const [user_name_textfed90Props,setuser_name_textfed90Props] = React.useState<any>({}) 
+   const [bussines_date_textfefcb,setbussines_date_textfefcb] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2760,8 +5952,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [margin_textfa614Props,setmargin_textfa614Props] = React.useState<any>({}) 
-   const [margin_percentage2bca4,setmargin_percentage2bca4] = React.useState<any>({
+   const [bussines_date_textfefcbProps,setbussines_date_textfefcbProps] = React.useState<any>({}) 
+   const [source_namec5b09,setsource_namec5b09] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2771,8 +5963,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [margin_percentage2bca4Props,setmargin_percentage2bca4Props] = React.useState<any>({}) 
-   const [margin_amount_inre4cee,setmargin_amount_inre4cee] = React.useState<any>({
+   const [source_namec5b09Props,setsource_namec5b09Props] = React.useState<any>({}) 
+   const [trs_sub_org_codec1ce0,settrs_sub_org_codec1ce0] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2782,8 +5974,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [margin_amount_inre4ceeProps,setmargin_amount_inre4ceeProps] = React.useState<any>({}) 
-   const [divider669ed,setdivider669ed] = React.useState<any>({
+   const [trs_sub_org_codec1ce0Props,settrs_sub_org_codec1ce0Props] = React.useState<any>({}) 
+   const [trs_created_by0d20a,settrs_created_by0d20a] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2793,8 +5985,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [divider669edProps,setdivider669edProps] = React.useState<any>({}) 
-   const [bg_commission_text28096,setbg_commission_text28096] = React.useState<any>({
+   const [trs_created_by0d20aProps,settrs_created_by0d20aProps] = React.useState<any>({}) 
+   const [business_date35b62,setbusiness_date35b62] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2804,8 +5996,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bg_commission_text28096Props,setbg_commission_text28096Props] = React.useState<any>({}) 
-   const [bg_sub_text57e84,setbg_sub_text57e84] = React.useState<any>({
+   const [business_date35b62Props,setbusiness_date35b62Props] = React.useState<any>({}) 
+   const [approve0be00,setapprove0be00] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2815,8 +6007,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bg_sub_text57e84Props,setbg_sub_text57e84Props] = React.useState<any>({}) 
-   const [est_commission_inra6d1e,setest_commission_inra6d1e] = React.useState<any>({
+   const [approve0be00Props,setapprove0be00Props] = React.useState<any>({}) 
+   const [rejecta5f53,setrejecta5f53] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2826,8 +6018,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [est_commission_inra6d1eProps,setest_commission_inra6d1eProps] = React.useState<any>({}) 
-   const [sub_dividerc519f,setsub_dividerc519f] = React.useState<any>({
+   const [rejecta5f53Props,setrejecta5f53Props] = React.useState<any>({}) 
+   const [send_to_maker0e22f,setsend_to_maker0e22f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2837,8 +6029,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [sub_dividerc519fProps,setsub_dividerc519fProps] = React.useState<any>({}) 
-   const [total_deposit_text09f95,settotal_deposit_text09f95] = React.useState<any>({
+   const [send_to_maker0e22fProps,setsend_to_maker0e22fProps] = React.useState<any>({}) 
+   const [hold_brn4f9c1,sethold_brn4f9c1] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2848,8 +6040,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [total_deposit_text09f95Props,settotal_deposit_text09f95Props] = React.useState<any>({}) 
-   const [example_textc44cf,setexample_textc44cf] = React.useState<any>({
+   const [hold_brn4f9c1Props,sethold_brn4f9c1Props] = React.useState<any>({}) 
+   const [cancel63f5d,setcancel63f5d] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2859,8 +6051,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [example_textc44cfProps,setexample_textc44cfProps] = React.useState<any>({}) 
-   const [est_total_deposit_inr84a00,setest_total_deposit_inr84a00] = React.useState<any>({
+   const [cancel63f5dProps,setcancel63f5dProps] = React.useState<any>({}) 
+   const [cr_account22ad9,setcr_account22ad9] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2870,8 +6062,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [est_total_deposit_inr84a00Props,setest_total_deposit_inr84a00Props] = React.useState<any>({}) 
-   const [confirmationb7194,setconfirmationb7194] = React.useState<any>({
+   const [cr_account22ad9Props,setcr_account22ad9Props] = React.useState<any>({}) 
+   const [cr_name211e1,setcr_name211e1] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2881,8 +6073,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [confirmationb7194Props,setconfirmationb7194Props] = React.useState<any>({}) 
-   const [what_happens_text62bdf,setwhat_happens_text62bdf] = React.useState<any>({
+   const [cr_name211e1Props,setcr_name211e1Props] = React.useState<any>({}) 
+   const [amountadcb0,setamountadcb0] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2892,8 +6084,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [what_happens_text62bdfProps,setwhat_happens_text62bdfProps] = React.useState<any>({}) 
-   const [what_happens_sub_header_text86b45,setwhat_happens_sub_header_text86b45] = React.useState<any>({
+   const [amountadcb0Props,setamountadcb0Props] = React.useState<any>({}) 
+   const [acc_no_details15a83,setacc_no_details15a83] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2903,8 +6095,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [what_happens_sub_header_text86b45Props,setwhat_happens_sub_header_text86b45Props] = React.useState<any>({}) 
-   const [application_no_text55453,setapplication_no_text55453] = React.useState<any>({
+   const [acc_no_details15a83Props,setacc_no_details15a83Props] = React.useState<any>({}) 
+   const [check_no409c3,setcheck_no409c3] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2914,8 +6106,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [application_no_text55453Props,setapplication_no_text55453Props] = React.useState<any>({}) 
-   const [application_no_sub_textb54c5,setapplication_no_sub_textb54c5] = React.useState<any>({
+   const [check_no409c3Props,setcheck_no409c3Props] = React.useState<any>({}) 
+   const [dr_bank_codecc791,setdr_bank_codecc791] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2925,8 +6117,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [application_no_sub_textb54c5Props,setapplication_no_sub_textb54c5Props] = React.useState<any>({}) 
-   const [credit_text3f805,setcredit_text3f805] = React.useState<any>({
+   const [dr_bank_codecc791Props,setdr_bank_codecc791Props] = React.useState<any>({}) 
+   const [check_digit405e7,setcheck_digit405e7] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2936,8 +6128,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [credit_text3f805Props,setcredit_text3f805Props] = React.useState<any>({}) 
-   const [credit_sub_text5f581,setcredit_sub_text5f581] = React.useState<any>({
+   const [check_digit405e7Props,setcheck_digit405e7Props] = React.useState<any>({}) 
+   const [tran_code7b520,settran_code7b520] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2947,8 +6139,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [credit_sub_text5f581Props,setcredit_sub_text5f581Props] = React.useState<any>({}) 
-   const [accoun_texte6669,setaccoun_texte6669] = React.useState<any>({
+   const [tran_code7b520Props,settran_code7b520Props] = React.useState<any>({}) 
+   const [dr_account482d0,setdr_account482d0] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2958,8 +6150,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [accoun_texte6669Props,setaccoun_texte6669Props] = React.useState<any>({}) 
-   const [account_sub_text81ca0,setaccount_sub_text81ca0] = React.useState<any>({
+   const [dr_account482d0Props,setdr_account482d0Props] = React.useState<any>({}) 
+   const [dr_name77e0c,setdr_name77e0c] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2969,8 +6161,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [account_sub_text81ca0Props,setaccount_sub_text81ca0Props] = React.useState<any>({}) 
-   const [fd_open_text8af86,setfd_open_text8af86] = React.useState<any>({
+   const [dr_name77e0cProps,setdr_name77e0cProps] = React.useState<any>({}) 
+   const [checkbox0002d,setcheckbox0002d] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2980,8 +6172,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [fd_open_text8af86Props,setfd_open_text8af86Props] = React.useState<any>({}) 
-   const [fd_open_sub_textdb604,setfd_open_sub_textdb604] = React.useState<any>({
+   const [checkbox0002dProps,setcheckbox0002dProps] = React.useState<any>({}) 
+   const [uuidc486a,setuuidc486a] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -2991,8 +6183,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [fd_open_sub_textdb604Props,setfd_open_sub_textdb604Props] = React.useState<any>({}) 
-   const [declaration_textc6334,setdeclaration_textc6334] = React.useState<any>({
+   const [uuidc486aProps,setuuidc486aProps] = React.useState<any>({}) 
+   const [documentviewer4b522,setdocumentviewer4b522] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3002,8 +6194,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [declaration_textc6334Props,setdeclaration_textc6334Props] = React.useState<any>({}) 
-   const [on_screen_r_texte488d,seton_screen_r_texte488d] = React.useState<any>({
+   const [documentviewer4b522Props,setdocumentviewer4b522Props] = React.useState<any>({}) 
+   const [uuid362d3,setuuid362d3] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3013,8 +6205,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [on_screen_r_texte488dProps,seton_screen_r_texte488dProps] = React.useState<any>({}) 
-   const [terms_accepted73d90,setterms_accepted73d90] = React.useState<any>({
+   const [uuid362d3Props,setuuid362d3Props] = React.useState<any>({}) 
+   const [tran_id3d41f,settran_id3d41f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3024,8 +6216,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [terms_accepted73d90Props,setterms_accepted73d90Props] = React.useState<any>({}) 
-   const [confirm_new_text82050,setconfirm_new_text82050] = React.useState<any>({
+   const [tran_id3d41fProps,settran_id3d41fProps] = React.useState<any>({}) 
+   const [check_number81cb2,setcheck_number81cb2] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3035,8 +6227,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [confirm_new_text82050Props,setconfirm_new_text82050Props] = React.useState<any>({}) 
-   const [confirm_text84250,setconfirm_text84250] = React.useState<any>({
+   const [check_number81cb2Props,setcheck_number81cb2Props] = React.useState<any>({}) 
+   const [statuscc5a1,setstatuscc5a1] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3046,8 +6238,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [confirm_text84250Props,setconfirm_text84250Props] = React.useState<any>({}) 
-   const [agree_text224b0,setagree_text224b0] = React.useState<any>({
+   const [statuscc5a1Props,setstatuscc5a1Props] = React.useState<any>({}) 
+   const [cmnts554b7,setcmnts554b7] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3057,8 +6249,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [agree_text224b0Props,setagree_text224b0Props] = React.useState<any>({}) 
-   const [account_consentbe83f,setaccount_consentbe83f] = React.useState<any>({
+   const [cmnts554b7Props,setcmnts554b7Props] = React.useState<any>({}) 
+   const [is_valid363b1,setis_valid363b1] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3068,8 +6260,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [account_consentbe83fProps,setaccount_consentbe83fProps] = React.useState<any>({}) 
-   const [agree_new_textb09fb,setagree_new_textb09fb] = React.useState<any>({
+   const [is_valid363b1Props,setis_valid363b1Props] = React.useState<any>({}) 
+   const [check_no00aea,setcheck_no00aea] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3079,8 +6271,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [agree_new_textb09fbProps,setagree_new_textb09fbProps] = React.useState<any>({}) 
-   const [sign_txtd6bfd,setsign_txtd6bfd] = React.useState<any>({
+   const [check_no00aeaProps,setcheck_no00aeaProps] = React.useState<any>({}) 
+   const [dr_sort_codef02d2,setdr_sort_codef02d2] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3090,8 +6282,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [sign_txtd6bfdProps,setsign_txtd6bfdProps] = React.useState<any>({}) 
-   const [signature5d7ae,setsignature5d7ae] = React.useState<any>({
+   const [dr_sort_codef02d2Props,setdr_sort_codef02d2Props] = React.useState<any>({}) 
+   const [tran_code04441,settran_code04441] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3101,8 +6293,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [signature5d7aeProps,setsignature5d7aeProps] = React.useState<any>({}) 
-   const [bt_back_confirm_and_sign8d26d,setbt_back_confirm_and_sign8d26d] = React.useState<any>({
+   const [tran_code04441Props,settran_code04441Props] = React.useState<any>({}) 
+   const [account_no4713b,setaccount_no4713b] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3112,8 +6304,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_back_confirm_and_sign8d26dProps,setbt_back_confirm_and_sign8d26dProps] = React.useState<any>({}) 
-   const [bt_next_finish86151,setbt_next_finish86151] = React.useState<any>({
+   const [account_no4713bProps,setaccount_no4713bProps] = React.useState<any>({}) 
+   const [id9d96f,setid9d96f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3123,8 +6315,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [bt_next_finish86151Props,setbt_next_finish86151Props] = React.useState<any>({}) 
-   const [hand_back_staff_texta31f5,sethand_back_staff_texta31f5] = React.useState<any>({
+   const [id9d96fProps,setid9d96fProps] = React.useState<any>({}) 
+   const [cr_account_number94997,setcr_account_number94997] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3134,8 +6326,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [hand_back_staff_texta31f5Props,sethand_back_staff_texta31f5Props] = React.useState<any>({}) 
-   const [step_five_five20a06,setstep_five_five20a06] = React.useState<any>({
+   const [cr_account_number94997Props,setcr_account_number94997Props] = React.useState<any>({}) 
+   const [amount35017,setamount35017] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3145,8 +6337,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [step_five_five20a06Props,setstep_five_five20a06Props] = React.useState<any>({}) 
-   const [new_text20b05,setnew_text20b05] = React.useState<any>({
+   const [amount35017Props,setamount35017Props] = React.useState<any>({}) 
+   const [created_date305a4,setcreated_date305a4] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3156,8 +6348,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [new_text20b05Props,setnew_text20b05Props] = React.useState<any>({}) 
-   const [age_condition_text4ba0d,setage_condition_text4ba0d] = React.useState<any>({
+   const [created_date305a4Props,setcreated_date305a4Props] = React.useState<any>({}) 
+   const [status170a2,setstatus170a2] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3167,8 +6359,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [age_condition_text4ba0dProps,setage_condition_text4ba0dProps] = React.useState<any>({}) 
-   const [age_limit_texte13dd,setage_limit_texte13dd] = React.useState<any>({
+   const [status170a2Props,setstatus170a2Props] = React.useState<any>({}) 
+   const [created_by8507a,setcreated_by8507a] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3178,8 +6370,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [age_limit_texte13ddProps,setage_limit_texte13ddProps] = React.useState<any>({}) 
-   const [dob_condition_textf5c3d,setdob_condition_textf5c3d] = React.useState<any>({
+   const [created_by8507aProps,setcreated_by8507aProps] = React.useState<any>({}) 
+   const [modified_by4ae13,setmodified_by4ae13] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3189,8 +6381,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [dob_condition_textf5c3dProps,setdob_condition_textf5c3dProps] = React.useState<any>({}) 
-   const [text30518,settext30518] = React.useState<any>({
+   const [modified_by4ae13Props,setmodified_by4ae13Props] = React.useState<any>({}) 
+   const [textarea8373f,settextarea8373f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3200,8 +6392,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [text30518Props,settext30518Props] = React.useState<any>({}) 
-   const [app_pdf_text682da,setapp_pdf_text682da] = React.useState<any>({
+   const [textarea8373fProps,settextarea8373fProps] = React.useState<any>({}) 
+   const [comment_cancel47b4b,setcomment_cancel47b4b] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3211,8 +6403,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [app_pdf_text682daProps,setapp_pdf_text682daProps] = React.useState<any>({}) 
-   const [application_nocea3d,setapplication_nocea3d] = React.useState<any>({
+   const [comment_cancel47b4bProps,setcomment_cancel47b4bProps] = React.useState<any>({}) 
+   const [send_to_maker_save0372f,setsend_to_maker_save0372f] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3222,8 +6414,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [application_nocea3dProps,setapplication_nocea3dProps] = React.useState<any>({}) 
-   const [sms_email_textb0195,setsms_email_textb0195] = React.useState<any>({
+   const [send_to_maker_save0372fProps,setsend_to_maker_save0372fProps] = React.useState<any>({}) 
+   const [customwidget8d825,setcustomwidget8d825] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -3233,206 +6425,410 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [sms_email_textb0195Props,setsms_email_textb0195Props] = React.useState<any>({}) 
+   const [customwidget8d825Props,setcustomwidget8d825Props] = React.useState<any>({}) 
     ///////////
-    const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       textnew_bg_text46264:false,
-       buttoncreate_btc9282:false,
-       textabout_header_textf963a:false,
-       textabout_sub_header_text969a8:false,
-       textabout_header_texta6124:false,
-       customwidgetagealert_customwidgeta07c1:false,
-       textdetails_sub_header_text16fcf:false,
-       textinputfull_name64e7a:false,
-       textnew_texte614b:false,
-       datepickerdate_of_birth6b515:false,
-       textinputpan_enc3d3ba:false,
-       textapply_text99cc3:false,
-       textinputmobile_noc9968:false,
-       textinputemail602f0:false,
-       textsms_update_text52771:false,
-       textemail_update_textbac73:false,
-       textinputaddress_dtl8a389:false,
-       textguarantee_text9372e:false,
-       textfor_what_text20afe:false,
-       textguarantee_new_text797c9:false,
-       dropdownguarantee_type9a8ee:false,
-       dropdowncurrency08044:false,
-       textinputbg_amount5257e:false,
-       textinputpurpose9925b:false,
-       textinputcontract_no4120b:false,
-       datepickercontract_date59c07:false,
-       buttonbt_back00ff8:false,
-       buttonbt_next_who_its_for77fca:false,
-       texthand_back_text68b40:false,
-       textstep_one_text03a4f:false,
-       textguarantee_header_text5d136:false,
-       textbeeficiary_header_textd5f91:false,
-       textguarantee_sub_header_text52db0:false,
-       textinputbeneficiary_name3d657:false,
-       textinputbeneficiary_address57279:false,
-       dropdownbeneficiary_country9f7f7:false,
-       textinputbeneficiary_account_no6932b:false,
-       textbank_header_texta8e02:false,
-       textbank_sub_header_text47d44:false,
-       textinputbeneficiary_bank_name65462:false,
-       textinputbank_code_typea6127:false,
-       textcode_text008ff:false,
-       textinputbeneficiary_bank_address38b88:false,
-       buttonbt_back_yours_detailsd3e07:false,
-       buttonbt_next_dates_and_security7c51f:false,
-       textwhos_hand_back_text4606e:false,
-       textstep_two_text27387:false,
-       texthow_long_header_text607a8:false,
-       textduration_header_textdbe14:false,
-       textduration_sub_header_text8cd07:false,
-       textvalid_new_text4d583:false,
-       datepickervalid_until_date74033:false,
-       datepickerclaim_date2e963:false,
-       textexpiry_text405c5:false,
-       textvalid_text66db3:false,
-       textinputplace_of_expiry927c8:false,
-       textnew_textb301a:false,
-       textsecurity_textadedb:false,
-       textsecurity_sub_header_textafe62:false,
-       textsavings_current_text6c346:false,
-       textsavings_current_sub_text519e5:false,
-       textdeposit_textec5d9:false,
-       textdeposit_sub_text61ded:false,
-       textfd_text2317e:false,
-       textfd_sub_textd69c6:false,
-       buttonbt_back_dates_and_securitybb2c9:false,
-       buttonbt_next_working_and_documentsa5e88:false,
-       textdate_hand_back84a5e:false,
-       textstep_three_text0118b:false,
-       textguarantee_docx62c6e:false,
-       textguarantee_wording782d6:false,
-       textguarantee_wordaba3e:false,
-       textinputguarantee_wordingf8f20:false,
-       textinputadditional_info65271:false,
-       textyour_id_text5f993:false,
-       textid_doc_sub_text9e637:false,
-       textoriginal_text17869:false,
-       textoriginal_sub_textc6c2b:false,
-       textpan_new_text8b7fe:false,
-       textpan_card_text1ecbe:false,
-       documentuploadpanelpan_doc_upload_panel4bb37:false,
-       textmb_textf4635:false,
-       textaadhar_new_text46e9e:false,
-       textaadhaar_text53f1b:false,
-       documentuploadpanelaadhaar_doc_upload_panel79c2b:false,
-       textaadhaar_mb_text0224d:false,
-       textproof_textdd5ab:false,
-       textphoto_textc07a6:false,
-       documentuploadpanelphoto_doc_upload_paneld584d:false,
-       textphoto_mb_text37da8:false,
-       textguarantee_text661b0:false,
-       textcontract_text5a8ce:false,
-       texttender_text444dc:false,
-       documentuploadpanelcontract_doc_upload_panela1735:false,
-       texttender_mb_textd5a36:false,
-       textformat_textea68f:false,
-       documentuploadpanelbeneficiary_doc_upload_panelb6feb:false,
-       textformat_mb_textbab22:false,
-       buttonbt_back_working_and_documents5f44a:false,
-       buttonbt_next_confirm_and_sign59038:false,
-       textstep_four_textcb4ee:false,
-       textwork_hand_back_texte7135:false,
-       textcheck_text1b681:false,
-       textamount_new_textcbd22:false,
-       textamount_header_text824ab:false,
-       textamount_sub_text56a2d:false,
-       textmargin_textfa614:false,
-       textmargin_percentage2bca4:false,
-       textinputmargin_amount_inre4cee:false,
-       dividerdivider669ed:false,
-       textbg_commission_text28096:false,
-       textbg_sub_text57e84:false,
-       textinputest_commission_inra6d1e:false,
-       dividersub_dividerc519f:false,
-       texttotal_deposit_text09f95:false,
-       textexample_textc44cf:false,
-       textinputest_total_deposit_inr84a00:false,
-       textconfirmationb7194:false,
-       textwhat_happens_text62bdf:false,
-       textwhat_happens_sub_header_text86b45:false,
-       textapplication_no_text55453:false,
-       textapplication_no_sub_textb54c5:false,
-       textcredit_text3f805:false,
-       textcredit_sub_text5f581:false,
-       textaccoun_texte6669:false,
-       textaccount_sub_text81ca0:false,
-       textfd_open_text8af86:false,
-       textfd_open_sub_textdb604:false,
-       textdeclaration_textc6334:false,
-       texton_screen_r_texte488d:false,
-       checkboxterms_accepted73d90:false,
-       textconfirm_new_text82050:false,
-       textconfirm_text84250:false,
-       textagree_text224b0:false,
-       checkboxaccount_consentbe83f:false,
-       textagree_new_textb09fb:false,
-       textsign_txtd6bfd:false,
-       signaturesignature5d7ae:false,
-       buttonbt_back_confirm_and_sign8d26d:false,
-       buttonbt_next_finish86151:false,
-       texthand_back_staff_texta31f5:false,
-       textstep_five_five20a06:false,
-       textnew_text20b05:false,
-       textage_condition_text4ba0d:false,
-       textage_limit_texte13dd:false,
-       textdob_condition_textf5c3d:false,
-       texttext30518:false,
-       textapp_pdf_text682da:false,
-       textapplication_nocea3d:false,
-       textsms_email_textb0195:false,
-       groupcreate_new_group211a5:false,
-       groupgroup05eb6:false,
-       groupoverall_groupaf7ea:false,
-       groupoverall_bgi_tab_group3c8b8:false,
-       groupyour_details_tab_header7a800:false,
-       groupyour_details_overall_tab_group68f1c:false,
-       groupyour_details_group3132b:false,
-       groupabout_the_guarentee_groupea51f:false,
-       groupguarantee_group70efb:false,
-       groupwho_its_for_tab_headerceedd:false,
-       groupwho_its_for_overall_tab_group7daff:false,
-       groupbeneficiary_group26db8:false,
-       groupbank_groupcb2ee:false,
-       groupdates_and_security_tab_headerb3023:false,
-       groupdates_sec_overall_tab_group7305b:false,
-       grouphow_long_group6cc74:false,
-       groupsecurity_sub_group82dde:false,
-       groupsecurity_groupaa8f9:false,
-       groupdeposit_group473e9:false,
-       groupfd_group66329:false,
-       groupworking_and_document_tab_header513ba:false,
-       groupworking_doc_overall_tab_groupaf67c:false,
-       groupguarantee_docx_group5c825:false,
-       grouparraywordingd670b:false,
-       grouparraywordingd670b_0:false,
-       grouparraywordingd670b_1:false,
-       grouparraywordingd670b_2:false,
-       groupproof_group3fc79:false,
-       grouporiginal_group2e3d4:false,
-       groupguarantee_doc_group5b8e7:false,
-       groupconfirm_and_signs_tab_headere9b32:false,
-       groupconfirm_signs_overall_tab_groupf822f:false,
-       groupamount_groupcccc6:false,
-       groupfurther_group17691:false,
-       groupapplication_no_groupe3457:false,
-       groupcredit_group7e103:false,
-       groupaccount_group104ca:false,
-       groupfd_open_groupb1133:false,
-       groupdeclaration_group74c14:false,
-       groupoverall_age_alert_groupf8d22:false,
-       groupage_group3d30d:false,
-       groupcondition_text_groupe8388:false,
-       groupoverall_groupb4628:false,
-       grouphand_back_group2fa28:false,
+    const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       switchoutbound_or_inbound5e076:false,
+       buttonsearch14cf0:false,
+       buttonrefresh313d0:false,
+       buttondownloadcb505:false,
+       buttonnew_payment7f5db:false,
+       columnvalue_date_view_all3cde3:false,
+       columndr_account_view_all54da6:false,
+       columndr_name_view_all4fb9e:false,
+       columndr_currency_view_all25d70:false,
+       columndr_amount_view_all88d6b:false,
+       columncr_account_view_all19d14:false,
+       columncr_name_view_all4c6e6:false,
+       columncr_currency_view_allf383c:false,
+       columncr_amount_view_allf1723:false,
+       columnuuid_view_allc0a46:false,
+       columnchannel_name_view_all33724:false,
+       columnremittance_info_view_all82afd:false,
+       columnstatus_view_all47e6b:false,
+       columnproduct_code_view_allb0df6:false,
+       timelineview_all_journeyd3ae9:false,
+       columnvalue_date_failure_queue97022:false,
+       columndr_account_failure_queuef9d2d:false,
+       columndr_name_failure_queue0af07:false,
+       columndr_currency_failure_queue1f621:false,
+       columndr_amount_failure_queue95d4e:false,
+       columncr_account_failure_queuea7246:false,
+       columncr_name_failure_queued2c9d:false,
+       columncr_currency_failure_queue2bbd0:false,
+       columncr_amount_failure_queue57c4d:false,
+       columnuuid_failure_queue03c86:false,
+       columnproduct_code_failure_queue12297:false,
+       columnchannel_name_failure_queue42953:false,
+       columnremittance_info_failure_queue09d7a:false,
+       columnstatus_failure_queue0aef8:false,
+       timelinefailure_queue_journeyc8638:false,
+       columnvalue_date_success_queue7b672:false,
+       columndr_account_operational_pending10a49:false,
+       columndr_name_success_queue867c6:false,
+       columndr_currency_success_queuebed59:false,
+       columndr_amount_success_queueda254:false,
+       columncr_account_success_queue60480:false,
+       columncr_name_success_queueaaeca:false,
+       columncr_currency_success_queuef8e88:false,
+       columncr_amount_success_queueb80d4:false,
+       columnuuid_success_queuec805b:false,
+       columnproduct_code_success_queue7c209:false,
+       columnchannel_name_success_queueeddaf:false,
+       columnremittance_info_success_queue2f950:false,
+       columnstatus_success_queue019a2:false,
+       timelinesuccess_queue_journey68ac9:false,
+       columnvalue_date_return_queued2ef4:false,
+       columndr_account_return_queue49935:false,
+       columndr_name_return_queue9bc38:false,
+       columndr_currency_return_queue13566:false,
+       columndr_amount_return_queue2f324:false,
+       columncr_account_return_queue21a57:false,
+       columncr_name_return_queuec8b2c:false,
+       columncr_currency_return_queue238cd:false,
+       columncr_amount_return_queue13fec:false,
+       columnuuid_return_queue958c9:false,
+       columnproduct_code_return_queuee5e11:false,
+       columnchannel_name_return_queuebdabb:false,
+       columnremittance_info_return_queuef37f7:false,
+       columnstatus_return_queue95903:false,
+       timelinereturn_queue_journeycc9d3:false,
+       columnbatch_name4ab83:false,
+       columnuuid11477:false,
+       columntrs_status26fe6:false,
+       columncount59dc8:false,
+       buttonvalidate1f480:false,
+       timelineoperational_pending_journey1a1a5:false,
+       buttonrepair_button2845b:false,
+       buttonverify_button78aaf:false,
+       buttonprepare_button7760e:false,
+       buttonhold_all_button5cbf0:false,
+       columnvalue_date_operational_pendingc6e1e:false,
+       columndr_account_operational_pending5146b:false,
+       columndr_name_operational_pendingcd5d0:false,
+       columndr_currency_operational_pending34b99:false,
+       columndr_amount_operational_pending70e3f:false,
+       columncr_account_operational_pendingf9a9c:false,
+       columncr_name_operational_pending108f5:false,
+       columncr_currency_operational_pending2726a:false,
+       columncr_amount_operational_pendingbce21:false,
+       columnuuid_operational_pendinga8ff6:false,
+       columnproduct_code_operational_pending6ecd4:false,
+       columnchannel_name_operational_pending2ab87:false,
+       columnremittance_info_operational_pending282bc:false,
+       columnstatus_operational_pending0df81:false,
+       columnprocess_typee99d4:false,
+       columntrs_process_statusc050f:false,
+       columnvalue_date_technical_pendinge0800:false,
+       columndr_account_technical_pendingbc856:false,
+       columndr_name_failure_queuec1013:false,
+       columndr_currency_failure_queue6e6de:false,
+       columndr_amount_technical_pending5e6cc:false,
+       columncr_account_technical_pending3c4aa:false,
+       columncr_name_technical_pending3e2c9:false,
+       columncr_currency_failure_queuec41e5:false,
+       columncr_amount_technical_pending1bc34:false,
+       columnuuid_technical_pendingbc6bb:false,
+       columnproduct_code_technical_pending11fe0:false,
+       columnchannel_name_technical_pendinge182f:false,
+       columnremittance_info_technical_pending78349:false,
+       columnstatus_technical_pending738a2:false,
+       buttontech_pending_mk_retry_btn0fd3e:false,
+       buttontech_pending_mk_chk_reject_btndfd7b:false,
+       buttontech_pending_chk_approve_btn5d178:false,
+       timelinetechnical_pending_journey6601c:false,
+       columnvalue_date_notification_pending59020:false,
+       columndr_account_notification_pendinga96df:false,
+       columndr_name_notification_pendingee481:false,
+       columndr_currency_notification_pendingb069d:false,
+       columndr_amount_notification_pendingbeff7:false,
+       columncr_account_notification_pendingfcb3d:false,
+       columncr_name_notification_pending68687:false,
+       columncr_currency_notification_pending636bf:false,
+       columncr_amount_notification_pendingdbc46:false,
+       columnuuid_notification_pending3d655:false,
+       columnproduct_code_notification_pending704ca:false,
+       columnchannel_name_notification_pending80056:false,
+       columnremittance_info_notification_pendinge8129:false,
+       columnstatus_notification_pending3a57f:false,
+       buttonnotify_pending_mk_retry_btnddf2c:false,
+       buttonnotify_pending_chk_reject_btn2e87a:false,
+       buttonnotify_pending_chk_approve_btnc7900:false,
+       timelinenotification_pending_journey33880:false,
+       dividertop_dividercf423:false,
+       datepickertrs_created_date787a1:false,
+       textinputdebtor_account_no4d280:false,
+       textinputdebtor_name2a095:false,
+       textinputcreditor_account_no2a769:false,
+       dropdownpayment_currency76f22:false,
+       textinputpayment_amount71057:false,
+       textinputuuid99c55:false,
+       textinputstatusb4c12:false,
+       dividerbottom_dividerd100e:false,
+       buttonsearch26ced:false,
+       buttonclearf5757:false,
+       dropdowncurrencyd650f:false,
+       textinputcontrol_amount_vale28be5:false,
+       buttonok23cf0:false,
+       buttoncancel42401:false,
+       texttexta4f90:false,
+       textcorporate_name_textdf674:false,
+       textuser_name_textd5038:false,
+       textbussines_date_text921d1:false,
+       textsource_name438dc:false,
+       texttrs_sub_org_codeb4906:false,
+       texttrs_created_by98283:false,
+       textbusiness_date9f2cf:false,
+       buttonscan5d893:false,
+       buttonsave34941:false,
+       buttonback7821f:false,
+       textinputcr_account9248c:false,
+       textinputcr_named4c8f:false,
+       textinputdr_amount05946:false,
+       buttonacc_no_details2ad9b:false,
+       textinputchecknocf964:false,
+       textinputroutingno28bd8:false,
+       textinputcheckdigit98f9f:false,
+       dropdowntran_code5948f:false,
+       textinputaccountnoa8be7:false,
+       textinputdr_customer_namee5472:false,
+       dropdownclr_house_type_combobox5385e:false,
+       customwidgetcustomwidgetdd6c2:false,
+       checkboxcheckbox07cf6:false,
+       buttonpre_btnb6bbc:false,
+       buttonnext_btn97503:false,
+       documentviewerdocumentviewer83cd1:false,
+       textdetails_text07dd0:false,
+       textcontrol_amount_text9a06a:false,
+       texttotal_amount_texta1784:false,
+       textcurrecy_text16cae:false,
+       textchequ_numer_textc543f:false,
+       textcontrol_amount_valec2643:false,
+       texttaotal_aount7ee8f:false,
+       textcurrency3c67c:false,
+       textnumber_chequeff887:false,
+       columnfile_name12a23:false,
+       columnvldode25618:false,
+       columnvldeasona2c45:false,
+       columncmnts634f4:false,
+       columnis_valid6953a:false,
+       columncheck_no85254:false,
+       columndr_sort_code9f806:false,
+       columntran_code96bbf:false,
+       columnaccount_no870f5:false,
+       columnid00758:false,
+       columncr_account_numberb9f13:false,
+       columnamountae891:false,
+       columncreated_date2b901:false,
+       columnstatusb5faf:false,
+       columncreated_byd9391:false,
+       columnmodified_by80122:false,
+       textbenificiary_text9d96a:false,
+       textinputcrnamesearch3e52f:false,
+       buttonsearchc8758:false,
+       dividerben_divider33ac0:false,
+       iconicon9216f:false,
+       textaccount_holder_name50d62:false,
+       textaccount_numberf0394:false,
+       dividerconfirm_dividerc881f:false,
+       buttoncancel_button690e6:false,
+       buttonconfirm_button32510:false,
+       texttext38778:false,
+       textcorporate_name_textcfb53:false,
+       textuser_name_text93dfd:false,
+       textbussines_date_textdc688:false,
+       texttrs_sub_org_code702ea:false,
+       textsource_namebd0ff:false,
+       texttrs_created_bybc54e:false,
+       textbusiness_datea1572:false,
+       buttonback15d50:false,
+       buttonsave910d5:false,
+       buttonsignature6b574:false,
+       buttondigitalstamp95fc5:false,
+       textinputcr_accountcfde3:false,
+       textinputcr_name5b716:false,
+       textinputamount611e0:false,
+       buttonacc_no_details625b1:false,
+       textinputchecknob551c:false,
+       textinputroutingnoe9033:false,
+       textinputcheckdigit35901:false,
+       dropdowntran_code01360:false,
+       textinputdr_account955c6:false,
+       textinputdr_name3871c:false,
+       checkboxcheckboxa7be4:false,
+       customwidgetsignature_screen8ed0c:false,
+       textinputuuidd922b:false,
+       documentviewerdocumentviewer19291:false,
+       columnuuid8a8fc:false,
+       columntran_idc5928:false,
+       columncheck_number0b1ae:false,
+       columnstatus022d4:false,
+       columnclr_house_type_combobox677a8:false,
+       columncmta3d92:false,
+       columnvalidation6828e:false,
+       columnis_valid368eb:false,
+       columncheck_no61ab1:false,
+       columndr_bank_code6dfe3:false,
+       columntran_code97c6d:false,
+       columndr_account2caac:false,
+       columncomments06784:false,
+       columnid827fc:false,
+       columncr_account_numberc49df:false,
+       columnamountb0c9f:false,
+       columncreated_date2669c:false,
+       columnstatusc4547:false,
+       columncreated_bya8f33:false,
+       columnmodified_by89e5b:false,
+       texttext5dc9a:false,
+       textcorporate_name_text98ae2:false,
+       textuser_name_textfed90:false,
+       textbussines_date_textfefcb:false,
+       textsource_namec5b09:false,
+       texttrs_sub_org_codec1ce0:false,
+       texttrs_created_by0d20a:false,
+       textbusiness_date35b62:false,
+       buttonapprove0be00:false,
+       buttonrejecta5f53:false,
+       buttonsend_to_maker0e22f:false,
+       buttonhold_brn4f9c1:false,
+       buttoncancel63f5d:false,
+       textinputcr_account22ad9:false,
+       textinputcr_name211e1:false,
+       textinputamountadcb0:false,
+       buttonacc_no_details15a83:false,
+       textinputcheck_no409c3:false,
+       textinputdr_bank_codecc791:false,
+       textinputcheck_digit405e7:false,
+       dropdowntran_code7b520:false,
+       textinputdr_account482d0:false,
+       textinputdr_name77e0c:false,
+       checkboxcheckbox0002d:false,
+       textinputuuidc486a:false,
+       documentviewerdocumentviewer4b522:false,
+       columnuuid362d3:false,
+       columntran_id3d41f:false,
+       columncheck_number81cb2:false,
+       columnstatuscc5a1:false,
+       columncmnts554b7:false,
+       columnis_valid363b1:false,
+       columncheck_no00aea:false,
+       columndr_sort_codef02d2:false,
+       columntran_code04441:false,
+       columnaccount_no4713b:false,
+       columnid9d96f:false,
+       columncr_account_number94997:false,
+       columnamount35017:false,
+       columncreated_date305a4:false,
+       columnstatus170a2:false,
+       columncreated_by8507a:false,
+       columnmodified_by4ae13:false,
+       textareatextarea8373f:false,
+       buttoncomment_cancel47b4b:false,
+       buttonsend_to_maker_save0372f:false,
+       customwidgetcustomwidget8d825:false,
+       grouptran_main_group1dc7f:false,
+       grouptran_tab_group08b64:false,
+       groupview_all_tab4a963:false,
+       tableview_all_tablec9e87:false,
+       groupview_all_journey_group67ce4:false,
+       groupfailure_queue_tab69f01:false,
+       tablefailure_queue_tablea476f:false,
+       groupfailure_queue_journey_group36aba:false,
+       groupsuccess_queue_tabef582:false,
+       tablesuccess_queue_table63aae:false,
+       groupsuccess_queue_journey_group755eb:false,
+       groupreturn_queue_tab5611e:false,
+       tablereturn_queue_table267f0:false,
+       groupreturn_queue_journey_group92c55:false,
+       groupoperational_pending_tab67331:false,
+       grouptran_tablebf33f:false,
+       tablevgph_source_main4eeb1:false,
+       groupoperational_pending_journey_group63667:false,
+       groupprepare_btn_groupc141e:false,
+       groupdynamicactionseb6b1:false,
+       tableoperational_pending_table0a253:false,
+       grouptechnical_pending_tab0b23f:false,
+       tabletechnical_pending_table84f30:false,
+       grouptechnical_pending_journey_groupe4f03:false,
+       groupnotification_pending_tabac197:false,
+       tablenotification_pending_tablebf98e:false,
+       groupnotification_pending_journey_group85aa9:false,
+       groupmain_group2004e:false,
+       groupretrieval_req_admi006_maingroupb3001:false,
+       groupretrievalrequestsubgroup93f48:false,
+       groupdynamicactions3e91b:false,
+       groupgroupb130a:false,
+       groupheader_group6dfa8:false,
+       grouptransaction_tab_group0425e:false,
+       groupdynamic_button_group6b08b:false,
+       groupcheque_infof6f5d:false,
+       groupcheque_info_grp7d02f:false,
+       groupcheck_scan_group32fc0:false,
+       groupdetails_groupbe5be:false,
+       groupdetails_info325a6:false,
+       groupcheque_info_groupf9709:false,
+       groupcheque_info_tab_groupe95c3:false,
+       groupfailuers_tab_headerc581d:false,
+       tablefailuers_tableeb197:false,
+       groupvaildation_list64677:false,
+       tablevaildation_table6a149:false,
+       groupcomment_ist501b2:false,
+       tablecomment_table9febb:false,
+       grouptran_info0d144:false,
+       grouptran_info_group8208b:false,
+       tabletran_info_tablefb8c4:false,
+       grouprejected_info2a86d:false,
+       groupreject_info31645:false,
+       tablerejected_info_listbfa34:false,
+       groupbeneficiary_list_group01b7b:false,
+       groupben_list_groupeba87:false,
+       groupbenc_group01484:false,
+       groupgroup56f6c:false,
+       grouptransaction_tab_group281e7:false,
+       groupdynamic_button_group08eab:false,
+       groupcheque_infoa32be:false,
+       groupcheque_info_grp6197e:false,
+       groupcheck_scan_groupfd764:false,
+       groupcheque_info_group81049:false,
+       groupcheque_info_tab_group0db8b:false,
+       grouptran_ist1bee3:false,
+       tabletran_table31382:false,
+       groupcomment_list0c406:false,
+       tablecomment_table44dab:false,
+       groupvalidation_list36586:false,
+       tablevalidation_tablea1518:false,
+       grouptran_infoc1a60:false,
+       grouptran_info_group1842f:false,
+       tabletran_info_table1bad5:false,
+       groupcomment_info3a34a:false,
+       groupcmt_info_group83d20:false,
+       tablecmt_info_table23e1f:false,
+       grouprejected_info005b2:false,
+       groupreject_info89772:false,
+       tablerejected_info_list54c06:false,
+       groupgroup0a16c:false,
+       grouptransaction_tab_group55713:false,
+       groupdynamic_button_group023b8:false,
+       groupcheque_infof37da:false,
+       groupcheque_info_grpaf3b6:false,
+       groupcheck_scan_groupb3bc5:false,
+       groupcheque_info_group6a981:false,
+       groupcheque_info_tab_groupb732b:false,
+       grouptran_tabdce41:false,
+       tabletran_table1e1a3:false,
+       groupcomment_ist49399:false,
+       tablevaildation_table15c4a:false,
+       grouptran_infobe732:false,
+       grouptran_info_groupf89c3:false,
+       tabletran_info_tablea99c0:false,
+       grouprejected_infode532:false,
+       groupreject_infoefea4:false,
+       tablerejected_info_list2143b:false,
+       groupcomment_groupdc9af:false,
+       groupdynamicactionsaac7b:false,
       })
 
   ////// screen states 
-  const [bgcreatecusapp_v1,setbgcreatecusapp_v1] = React.useState<any>({
+  const [transactionproduct_v1,settransactionproduct_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -3440,8 +6836,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [bgcreatecusapp_v1Props,setbgcreatecusapp_v1Props] = React.useState<any>({})
-  const [bgcustomerform_v1,setbgcustomerform_v1] = React.useState<any>({
+  const [transactionproduct_v1Props,settransactionproduct_v1Props] = React.useState<any>({})
+  const [transactionsearch_v1,settransactionsearch_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -3449,8 +6845,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [bgcustomerform_v1Props,setbgcustomerform_v1Props] = React.useState<any>({})
-  const [agealert_v1,setagealert_v1] = React.useState<any>({
+  const [transactionsearch_v1Props,settransactionsearch_v1Props] = React.useState<any>({})
+  const [scaninformation_v1,setscaninformation_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -3458,8 +6854,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [agealert_v1Props,setagealert_v1Props] = React.useState<any>({})
-  const [bghandbackscreen_v1,setbghandbackscreen_v1] = React.useState<any>({
+  const [scaninformation_v1Props,setscaninformation_v1Props] = React.useState<any>({})
+  const [batchscreenprocess_v1,setbatchscreenprocess_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -3467,12 +6863,57 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [bghandbackscreen_v1Props,setbghandbackscreen_v1Props] = React.useState<any>({})
+  const [batchscreenprocess_v1Props,setbatchscreenprocess_v1Props] = React.useState<any>({})
+  const [corporateaccountnumberdetailpop_v1,setcorporateaccountnumberdetailpop_v1] = React.useState<any>({
+    _selectedGroup_:"",
+    _selectionColor_:"!bg-blue-200",
+    __data:[],
+    __index:0,
+    __currentIndex:0,
+    __editIndex:0
+    })
+  const [corporateaccountnumberdetailpop_v1Props,setcorporateaccountnumberdetailpop_v1Props] = React.useState<any>({})
+  const [transactionrepairscreen_v1,settransactionrepairscreen_v1] = React.useState<any>({
+    _selectedGroup_:"",
+    _selectionColor_:"!bg-blue-200",
+    __data:[],
+    __index:0,
+    __currentIndex:0,
+    __editIndex:0
+    })
+  const [transactionrepairscreen_v1Props,settransactionrepairscreen_v1Props] = React.useState<any>({})
+  const [transactionmanagement_v1,settransactionmanagement_v1] = React.useState<any>({
+    _selectedGroup_:"",
+    _selectionColor_:"!bg-blue-200",
+    __data:[],
+    __index:0,
+    __currentIndex:0,
+    __editIndex:0
+    })
+  const [transactionmanagement_v1Props,settransactionmanagement_v1Props] = React.useState<any>({})
+  const [commentscreen_v1,setcommentscreen_v1] = React.useState<any>({
+    _selectedGroup_:"",
+    _selectionColor_:"!bg-blue-200",
+    __data:[],
+    __index:0,
+    __currentIndex:0,
+    __editIndex:0
+    })
+  const [commentscreen_v1Props,setcommentscreen_v1Props] = React.useState<any>({})
 
 ///////// dfd
-  const [dfd_guaranteetypedfd_v1Props,setdfd_guaranteetypedfd_v1Props] = React.useState<any>([])
-  const [dfd_countrydfd_v1Props,setdfd_countrydfd_v1Props] = React.useState<any>([])
-  const [dfd_currencydfd_v1Props,setdfd_currencydfd_v1Props] = React.useState<any>([])
+  const [dfd_combocurrencysearch_v1Props,setdfd_combocurrencysearch_v1Props] = React.useState<any>([])
+  const [dfd_transaction_v1Props,setdfd_transaction_v1Props] = React.useState<any>([])
+  const [dfd_beneficiarylistquery_v1Props,setdfd_beneficiarylistquery_v1Props] = React.useState<any>([])
+  const [dfd_transaction_transactionproduct_v1Props,setdfd_transaction_transactionproduct_v1Props] = React.useState<any>([])
+  const [dfd_trancodecombo_v1Props,setdfd_trancodecombo_v1Props] = React.useState<any>([])
+  const [dfd_sourcebatchtran_v1Props,setdfd_sourcebatchtran_v1Props] = React.useState<any>([])
+  const [dfd_chequescanquery_v1Props,setdfd_chequescanquery_v1Props] = React.useState<any>([])
+  const [dfd_currencycombo_v1Props,setdfd_currencycombo_v1Props] = React.useState<any>([])
+  const [dfd_commentlist_v1Props,setdfd_commentlist_v1Props] = React.useState<any>([])
+  const [dfd_chequebindquery_v1Props,setdfd_chequebindquery_v1Props] = React.useState<any>([])
+  const [dfd_transactionproductstatuscount_v1Props,setdfd_transactionproductstatuscount_v1Props] = React.useState<any>([])
+  const [dfd_journey_v1Props,setdfd_journey_v1Props] = React.useState<any>([])
     const [searchParam , setSearchParam] = React.useState<string>("")
     const [disableParam , setDisableParam] = React.useState<Record<string, boolean>>({})
     const [globalState , setGlobalState] = React.useState<Record<string, any>>({})
@@ -3501,7 +6942,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       init:0
     })
     setValidate({})
-    setnew_bg_text46264(
+    setoutbound_or_inbound5e076(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3510,7 +6951,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcreate_btc9282(
+    setsearch14cf0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3519,7 +6960,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setabout_header_textf963a(
+    setrefresh313d0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3528,7 +6969,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setabout_sub_header_text969a8(
+    setdownloadcb505(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3537,7 +6978,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setabout_header_texta6124(
+    setnew_payment7f5db(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3546,7 +6987,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setagealert_customwidgeta07c1(
+    setvalue_date_view_all3cde3(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3555,7 +6996,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdetails_sub_header_text16fcf(
+    setdr_account_view_all54da6(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3564,7 +7005,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setfull_name64e7a(
+    setdr_name_view_all4fb9e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3573,7 +7014,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setnew_texte614b(
+    setdr_currency_view_all25d70(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3582,7 +7023,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdate_of_birth6b515(
+    setdr_amount_view_all88d6b(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3591,7 +7032,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setpan_enc3d3ba(
+    setcr_account_view_all19d14(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3600,7 +7041,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setapply_text99cc3(
+    setcr_name_view_all4c6e6(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3609,7 +7050,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setmobile_noc9968(
+    setcr_currency_view_allf383c(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3618,7 +7059,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setemail602f0(
+    setcr_amount_view_allf1723(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3627,7 +7068,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsms_update_text52771(
+    setuuid_view_allc0a46(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3636,7 +7077,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setemail_update_textbac73(
+    setchannel_name_view_all33724(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3645,7 +7086,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaddress_dtl8a389(
+    setremittance_info_view_all82afd(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3654,7 +7095,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_text9372e(
+    setstatus_view_all47e6b(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3663,7 +7104,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setfor_what_text20afe(
+    setproduct_code_view_allb0df6(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3672,7 +7113,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_new_text797c9(
+    setview_all_journeyd3ae9(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3681,7 +7122,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_type9a8ee(
+    setvalue_date_failure_queue97022(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3690,7 +7131,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcurrency08044(
+    setdr_account_failure_queuef9d2d(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3699,7 +7140,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbg_amount5257e(
+    setdr_name_failure_queue0af07(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3708,7 +7149,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setpurpose9925b(
+    setdr_currency_failure_queue1f621(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3717,7 +7158,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcontract_no4120b(
+    setdr_amount_failure_queue95d4e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3726,7 +7167,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcontract_date59c07(
+    setcr_account_failure_queuea7246(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3735,7 +7176,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_back00ff8(
+    setcr_name_failure_queued2c9d(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3744,7 +7185,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_next_who_its_for77fca(
+    setcr_currency_failure_queue2bbd0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3753,7 +7194,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    sethand_back_text68b40(
+    setcr_amount_failure_queue57c4d(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3762,7 +7203,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setstep_one_text03a4f(
+    setuuid_failure_queue03c86(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3771,7 +7212,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_header_text5d136(
+    setproduct_code_failure_queue12297(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3780,7 +7221,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeeficiary_header_textd5f91(
+    setchannel_name_failure_queue42953(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3789,7 +7230,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_sub_header_text52db0(
+    setremittance_info_failure_queue09d7a(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3798,7 +7239,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeneficiary_name3d657(
+    setstatus_failure_queue0aef8(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3807,7 +7248,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeneficiary_address57279(
+    setfailure_queue_journeyc8638(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3816,7 +7257,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeneficiary_country9f7f7(
+    setvalue_date_success_queue7b672(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3825,7 +7266,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeneficiary_account_no6932b(
+    setdr_account_operational_pending10a49(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3834,7 +7275,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbank_header_texta8e02(
+    setdr_name_success_queue867c6(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3843,7 +7284,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbank_sub_header_text47d44(
+    setdr_currency_success_queuebed59(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3852,7 +7293,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeneficiary_bank_name65462(
+    setdr_amount_success_queueda254(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3861,7 +7302,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbank_code_typea6127(
+    setcr_account_success_queue60480(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3870,7 +7311,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcode_text008ff(
+    setcr_name_success_queueaaeca(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3879,7 +7320,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeneficiary_bank_address38b88(
+    setcr_currency_success_queuef8e88(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3888,7 +7329,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_back_yours_detailsd3e07(
+    setcr_amount_success_queueb80d4(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3897,7 +7338,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_next_dates_and_security7c51f(
+    setuuid_success_queuec805b(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3906,7 +7347,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setwhos_hand_back_text4606e(
+    setproduct_code_success_queue7c209(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3915,7 +7356,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setstep_two_text27387(
+    setchannel_name_success_queueeddaf(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3924,7 +7365,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    sethow_long_header_text607a8(
+    setremittance_info_success_queue2f950(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3933,7 +7374,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setduration_header_textdbe14(
+    setstatus_success_queue019a2(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3942,7 +7383,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setduration_sub_header_text8cd07(
+    setsuccess_queue_journey68ac9(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3951,7 +7392,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setvalid_new_text4d583(
+    setvalue_date_return_queued2ef4(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3960,7 +7401,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setvalid_until_date74033(
+    setdr_account_return_queue49935(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3969,7 +7410,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setclaim_date2e963(
+    setdr_name_return_queue9bc38(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3978,7 +7419,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setexpiry_text405c5(
+    setdr_currency_return_queue13566(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3987,7 +7428,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setvalid_text66db3(
+    setdr_amount_return_queue2f324(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -3996,7 +7437,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setplace_of_expiry927c8(
+    setcr_account_return_queue21a57(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4005,7 +7446,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setnew_textb301a(
+    setcr_name_return_queuec8b2c(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4014,7 +7455,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsecurity_textadedb(
+    setcr_currency_return_queue238cd(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4023,7 +7464,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsecurity_sub_header_textafe62(
+    setcr_amount_return_queue13fec(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4032,7 +7473,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsavings_current_text6c346(
+    setuuid_return_queue958c9(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4041,7 +7482,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsavings_current_sub_text519e5(
+    setproduct_code_return_queuee5e11(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4050,7 +7491,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdeposit_textec5d9(
+    setchannel_name_return_queuebdabb(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4059,7 +7500,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdeposit_sub_text61ded(
+    setremittance_info_return_queuef37f7(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4068,7 +7509,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setfd_text2317e(
+    setstatus_return_queue95903(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4077,7 +7518,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setfd_sub_textd69c6(
+    setreturn_queue_journeycc9d3(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4086,7 +7527,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_back_dates_and_securitybb2c9(
+    setbatch_name4ab83(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4095,7 +7536,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_next_working_and_documentsa5e88(
+    setuuid11477(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4104,7 +7545,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdate_hand_back84a5e(
+    settrs_status26fe6(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4113,7 +7554,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setstep_three_text0118b(
+    setcount59dc8(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4122,7 +7563,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_docx62c6e(
+    setvalidate1f480(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4131,7 +7572,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_wording782d6(
+    setoperational_pending_journey1a1a5(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4140,7 +7581,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_wordaba3e(
+    setrepair_button2845b(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4149,7 +7590,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_wordingf8f20(
+    setverify_button78aaf(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4158,7 +7599,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setadditional_info65271(
+    setprepare_button7760e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4167,7 +7608,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setyour_id_text5f993(
+    sethold_all_button5cbf0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4176,7 +7617,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setid_doc_sub_text9e637(
+    setvalue_date_operational_pendingc6e1e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4185,7 +7626,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setoriginal_text17869(
+    setdr_account_operational_pending5146b(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4194,7 +7635,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setoriginal_sub_textc6c2b(
+    setdr_name_operational_pendingcd5d0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4203,7 +7644,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setpan_new_text8b7fe(
+    setdr_currency_operational_pending34b99(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4212,7 +7653,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setpan_card_text1ecbe(
+    setdr_amount_operational_pending70e3f(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4221,7 +7662,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setpan_doc_upload_panel4bb37(
+    setcr_account_operational_pendingf9a9c(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4230,7 +7671,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setmb_textf4635(
+    setcr_name_operational_pending108f5(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4239,7 +7680,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaadhar_new_text46e9e(
+    setcr_currency_operational_pending2726a(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4248,7 +7689,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaadhaar_text53f1b(
+    setcr_amount_operational_pendingbce21(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4257,7 +7698,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaadhaar_doc_upload_panel79c2b(
+    setuuid_operational_pendinga8ff6(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4266,7 +7707,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaadhaar_mb_text0224d(
+    setproduct_code_operational_pending6ecd4(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4275,7 +7716,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setproof_textdd5ab(
+    setchannel_name_operational_pending2ab87(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4284,7 +7725,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setphoto_textc07a6(
+    setremittance_info_operational_pending282bc(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4293,7 +7734,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setphoto_doc_upload_paneld584d(
+    setstatus_operational_pending0df81(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4302,7 +7743,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setphoto_mb_text37da8(
+    setprocess_typee99d4(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4311,7 +7752,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setguarantee_text661b0(
+    settrs_process_statusc050f(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4320,7 +7761,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcontract_text5a8ce(
+    setvalue_date_technical_pendinge0800(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4329,7 +7770,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    settender_text444dc(
+    setdr_account_technical_pendingbc856(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4338,7 +7779,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcontract_doc_upload_panela1735(
+    setdr_name_failure_queuec1013(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4347,7 +7788,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    settender_mb_textd5a36(
+    setdr_currency_failure_queue6e6de(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4356,7 +7797,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setformat_textea68f(
+    setdr_amount_technical_pending5e6cc(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4365,7 +7806,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbeneficiary_doc_upload_panelb6feb(
+    setcr_account_technical_pending3c4aa(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4374,7 +7815,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setformat_mb_textbab22(
+    setcr_name_technical_pending3e2c9(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4383,7 +7824,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_back_working_and_documents5f44a(
+    setcr_currency_failure_queuec41e5(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4392,7 +7833,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_next_confirm_and_sign59038(
+    setcr_amount_technical_pending1bc34(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4401,7 +7842,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setstep_four_textcb4ee(
+    setuuid_technical_pendingbc6bb(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4410,7 +7851,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setwork_hand_back_texte7135(
+    setproduct_code_technical_pending11fe0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4419,7 +7860,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcheck_text1b681(
+    setchannel_name_technical_pendinge182f(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4428,7 +7869,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setamount_new_textcbd22(
+    setremittance_info_technical_pending78349(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4437,7 +7878,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setamount_header_text824ab(
+    setstatus_technical_pending738a2(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4446,7 +7887,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setamount_sub_text56a2d(
+    settech_pending_mk_retry_btn0fd3e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4455,7 +7896,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setmargin_textfa614(
+    settech_pending_mk_chk_reject_btndfd7b(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4464,7 +7905,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setmargin_percentage2bca4(
+    settech_pending_chk_approve_btn5d178(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4473,7 +7914,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setmargin_amount_inre4cee(
+    settechnical_pending_journey6601c(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4482,7 +7923,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdivider669ed(
+    setvalue_date_notification_pending59020(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4491,7 +7932,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbg_commission_text28096(
+    setdr_account_notification_pendinga96df(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4500,7 +7941,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbg_sub_text57e84(
+    setdr_name_notification_pendingee481(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4509,7 +7950,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setest_commission_inra6d1e(
+    setdr_currency_notification_pendingb069d(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4518,7 +7959,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsub_dividerc519f(
+    setdr_amount_notification_pendingbeff7(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4527,7 +7968,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    settotal_deposit_text09f95(
+    setcr_account_notification_pendingfcb3d(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4536,7 +7977,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setexample_textc44cf(
+    setcr_name_notification_pending68687(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4545,7 +7986,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setest_total_deposit_inr84a00(
+    setcr_currency_notification_pending636bf(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4554,7 +7995,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setconfirmationb7194(
+    setcr_amount_notification_pendingdbc46(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4563,7 +8004,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setwhat_happens_text62bdf(
+    setuuid_notification_pending3d655(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4572,7 +8013,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setwhat_happens_sub_header_text86b45(
+    setproduct_code_notification_pending704ca(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4581,7 +8022,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setapplication_no_text55453(
+    setchannel_name_notification_pending80056(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4590,7 +8031,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setapplication_no_sub_textb54c5(
+    setremittance_info_notification_pendinge8129(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4599,7 +8040,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcredit_text3f805(
+    setstatus_notification_pending3a57f(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4608,7 +8049,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcredit_sub_text5f581(
+    setnotify_pending_mk_retry_btnddf2c(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4617,7 +8058,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaccoun_texte6669(
+    setnotify_pending_chk_reject_btn2e87a(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4626,7 +8067,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaccount_sub_text81ca0(
+    setnotify_pending_chk_approve_btnc7900(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4635,7 +8076,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setfd_open_text8af86(
+    setnotification_pending_journey33880(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4644,7 +8085,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setfd_open_sub_textdb604(
+    settop_dividercf423(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4653,7 +8094,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdeclaration_textc6334(
+    settrs_created_date787a1(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4662,7 +8103,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    seton_screen_r_texte488d(
+    setdebtor_account_no4d280(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4671,7 +8112,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setterms_accepted73d90(
+    setdebtor_name2a095(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4680,7 +8121,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setconfirm_new_text82050(
+    setcreditor_account_no2a769(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4689,7 +8130,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setconfirm_text84250(
+    setpayment_currency76f22(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4698,7 +8139,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setagree_text224b0(
+    setpayment_amount71057(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4707,7 +8148,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setaccount_consentbe83f(
+    setuuid99c55(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4716,7 +8157,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setagree_new_textb09fb(
+    setstatusb4c12(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4725,7 +8166,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsign_txtd6bfd(
+    setbottom_dividerd100e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4734,7 +8175,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsignature5d7ae(
+    setsearch26ced(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4743,7 +8184,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_back_confirm_and_sign8d26d(
+    setclearf5757(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4752,7 +8193,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbt_next_finish86151(
+    setcurrencyd650f(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4761,7 +8202,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    sethand_back_staff_texta31f5(
+    setcontrol_amount_vale28be5(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4770,7 +8211,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setstep_five_five20a06(
+    setok23cf0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4779,7 +8220,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setnew_text20b05(
+    setcancel42401(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4788,7 +8229,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setage_condition_text4ba0d(
+    settexta4f90(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4797,7 +8238,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setage_limit_texte13dd(
+    setcorporate_name_textdf674(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4806,7 +8247,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdob_condition_textf5c3d(
+    setuser_name_textd5038(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4815,7 +8256,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    settext30518(
+    setbussines_date_text921d1(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4824,7 +8265,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setapp_pdf_text682da(
+    setsource_name438dc(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4833,7 +8274,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setapplication_nocea3d(
+    settrs_sub_org_codeb4906(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4842,7 +8283,1339 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsms_email_textb0195(
+    settrs_created_by98283(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbusiness_date9f2cf(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setscan5d893(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsave34941(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setback7821f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_account9248c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_named4c8f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_amount05946(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setacc_no_details2ad9b(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setchecknocf964(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setroutingno28bd8(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheckdigit98f9f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_code5948f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setaccountnoa8be7(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_customer_namee5472(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setclr_house_type_combobox5385e(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcustomwidgetdd6c2(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheckbox07cf6(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setpre_btnb6bbc(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setnext_btn97503(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdocumentviewer83cd1(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdetails_text07dd0(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcontrol_amount_text9a06a(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settotal_amount_texta1784(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcurrecy_text16cae(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setchequ_numer_textc543f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcontrol_amount_valec2643(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settaotal_aount7ee8f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcurrency3c67c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setnumber_chequeff887(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setfile_name12a23(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setvldode25618(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setvldeasona2c45(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcmnts634f4(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setis_valid6953a(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheck_no85254(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_sort_code9f806(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_code96bbf(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setaccount_no870f5(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setid00758(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_account_numberb9f13(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setamountae891(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcreated_date2b901(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setstatusb5faf(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcreated_byd9391(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setmodified_by80122(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbenificiary_text9d96a(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcrnamesearch3e52f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsearchc8758(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setben_divider33ac0(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    seticon9216f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setaccount_holder_name50d62(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setaccount_numberf0394(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setconfirm_dividerc881f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcancel_button690e6(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setconfirm_button32510(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settext38778(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcorporate_name_textcfb53(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setuser_name_text93dfd(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbussines_date_textdc688(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settrs_sub_org_code702ea(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsource_namebd0ff(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settrs_created_bybc54e(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbusiness_datea1572(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setback15d50(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsave910d5(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsignature6b574(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdigitalstamp95fc5(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_accountcfde3(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_name5b716(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setamount611e0(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setacc_no_details625b1(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setchecknob551c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setroutingnoe9033(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheckdigit35901(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_code01360(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_account955c6(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_name3871c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheckboxa7be4(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsignature_screen8ed0c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setuuidd922b(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdocumentviewer19291(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setuuid8a8fc(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_idc5928(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheck_number0b1ae(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setstatus022d4(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setclr_house_type_combobox677a8(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcmta3d92(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setvalidation6828e(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setis_valid368eb(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheck_no61ab1(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_bank_code6dfe3(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_code97c6d(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_account2caac(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcomments06784(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setid827fc(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_account_numberc49df(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setamountb0c9f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcreated_date2669c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setstatusc4547(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcreated_bya8f33(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setmodified_by89e5b(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settext5dc9a(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcorporate_name_text98ae2(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setuser_name_textfed90(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbussines_date_textfefcb(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsource_namec5b09(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settrs_sub_org_codec1ce0(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settrs_created_by0d20a(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbusiness_date35b62(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setapprove0be00(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setrejecta5f53(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsend_to_maker0e22f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    sethold_brn4f9c1(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcancel63f5d(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_account22ad9(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_name211e1(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setamountadcb0(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setacc_no_details15a83(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheck_no409c3(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_bank_codecc791(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheck_digit405e7(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_code7b520(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_account482d0(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_name77e0c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheckbox0002d(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setuuidc486a(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdocumentviewer4b522(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setuuid362d3(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_id3d41f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheck_number81cb2(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setstatuscc5a1(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcmnts554b7(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setis_valid363b1(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheck_no00aea(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdr_sort_codef02d2(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settran_code04441(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setaccount_no4713b(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setid9d96f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcr_account_number94997(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setamount35017(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcreated_date305a4(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setstatus170a2(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcreated_by8507a(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setmodified_by4ae13(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settextarea8373f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcomment_cancel47b4b(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsend_to_maker_save0372f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcustomwidget8d825(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -4852,8 +9625,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             trigger: false
                           }) 
 
-        setcreate_new_group211a5({}) 
-    setcreate_new_group211a5Props({
+        settran_main_group1dc7f({}) 
+    settran_main_group1dc7fProps({
       validation:false,
       required:false,
       refetch:false,
@@ -4865,8 +9638,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        setgroup05eb6({}) 
-    setgroup05eb6Props({
+        settran_tab_group08b64({}) 
+    settran_tab_group08b64Props({
       validation:false,
       required:false,
       refetch:false,
@@ -4876,25 +9649,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "new_bg_text",
-            "create_bt",
+            "outbound_or_inbound",
+            "search",
+            "refresh",
+            "download",
+            "new_payment",
       ]
       }) 
-        setoverall_groupaf7ea({}) 
-    setoverall_groupaf7eaProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setoverall_bgi_tab_group3c8b8({}) 
-    setoverall_bgi_tab_group3c8b8Props({
+        setview_all_tab4a963({}) 
+    setview_all_tab4a963Props({
       validation:false,
       required:false,
       refetch:false,
@@ -4906,8 +9669,36 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        setyour_details_tab_header7a800({}) 
-    setyour_details_tab_header7a800Props({
+    
+    setview_all_tablec9e87([]) 
+    setview_all_tablec9e87Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setview_all_journey_group67ce4({}) 
+    setview_all_journey_group67ce4Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "view_all_journey",
+      ]
+      }) 
+        setfailure_queue_tab69f01({}) 
+    setfailure_queue_tab69f01Props({
       validation:false,
       required:false,
       refetch:false,
@@ -4919,8 +9710,22 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        setyour_details_overall_tab_group68f1c({}) 
-    setyour_details_overall_tab_group68f1cProps({
+    
+    setfailure_queue_tablea476f([]) 
+    setfailure_queue_tablea476fProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setfailure_queue_journey_group36aba({}) 
+    setfailure_queue_journey_group36abaProps({
       validation:false,
       required:false,
       refetch:false,
@@ -4930,42 +9735,11 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "about_header_text",
-            "about_sub_header_text",
-            "bt_back",
-            "bt_next_who_its_for",
-            "hand_back_text",
-            "step_one_text",
+            "failure_queue_journey",
       ]
       }) 
-        setyour_details_group3132b({}) 
-    setyour_details_group3132bProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "about_header_text",
-            "agealert_customwidget",
-            "details_sub_header_text",
-            "full_name",
-            "new_text",
-            "date_of_birth",
-            "pan_enc",
-            "apply_text",
-            "mobile_no",
-            "email",
-            "sms_update_text",
-            "email_update_text",
-            "address_dtl",
-      ]
-      }) 
-        setabout_the_guarentee_groupea51f({}) 
-    setabout_the_guarentee_groupea51fProps({
+        setsuccess_queue_tabef582({}) 
+    setsuccess_queue_tabef582Props({
       validation:false,
       required:false,
       refetch:false,
@@ -4977,8 +9751,22 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       controls:[
       ]
       }) 
-        setguarantee_group70efb({}) 
-    setguarantee_group70efbProps({
+    
+    setsuccess_queue_table63aae([]) 
+    setsuccess_queue_table63aaeProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setsuccess_queue_journey_group755eb({}) 
+    setsuccess_queue_journey_group755ebProps({
       validation:false,
       required:false,
       refetch:false,
@@ -4988,21 +9776,287 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "guarantee_text",
-            "for_what_text",
-            "guarantee_new_text",
-            "guarantee_type",
-            "guarantee_type",
+            "success_queue_journey",
+      ]
+      }) 
+        setreturn_queue_tab5611e({}) 
+    setreturn_queue_tab5611eProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setreturn_queue_table267f0([]) 
+    setreturn_queue_table267f0Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setreturn_queue_journey_group92c55({}) 
+    setreturn_queue_journey_group92c55Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "return_queue_journey",
+      ]
+      }) 
+        setoperational_pending_tab67331({}) 
+    setoperational_pending_tab67331Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        settran_tablebf33f({}) 
+    settran_tablebf33fProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setvgph_source_main4eeb1([]) 
+    setvgph_source_main4eeb1Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setoperational_pending_journey_group63667({}) 
+    setoperational_pending_journey_group63667Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "vgphstm_uuid",
+      ]
+      }) 
+        setprepare_btn_groupc141e({}) 
+    setprepare_btn_groupc141eProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setdynamicactionseb6b1({}) 
+    setdynamicactionseb6b1Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "repair_button",
+            "verify_button",
+            "prepare_button",
+            "hold_all_button",
+      ]
+      }) 
+    
+    setoperational_pending_table0a253([]) 
+    setoperational_pending_table0a253Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        settechnical_pending_tab0b23f({}) 
+    settechnical_pending_tab0b23fProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    settechnical_pending_table84f30([]) 
+    settechnical_pending_table84f30Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        settechnical_pending_journey_groupe4f03({}) 
+    settechnical_pending_journey_groupe4f03Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "technical_pending_journey",
+      ]
+      }) 
+        setnotification_pending_tabac197({}) 
+    setnotification_pending_tabac197Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setnotification_pending_tablebf98e([]) 
+    setnotification_pending_tablebf98eProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setnotification_pending_journey_group85aa9({}) 
+    setnotification_pending_journey_group85aa9Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "notification_pending_journey",
+      ]
+      }) 
+        setmain_group2004e({}) 
+    setmain_group2004eProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "top_divider",
+            "trs_created_date",
+            "dr_account",
+            "dr_name",
+            "cr_account",
+            "payment_currency",
+            "payment_currency",
+            "dr_amount",
+            "uuid",
+            "status",
+            "bottom_divider",
+            "search",
+            "clear",
+      ]
+      }) 
+        setretrieval_req_admi006_maingroupb3001({}) 
+    setretrieval_req_admi006_maingroupb3001Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setretrievalrequestsubgroup93f48({}) 
+    setretrievalrequestsubgroup93f48Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
             "currency",
             "currency",
-            "bg_amount",
-            "purpose",
-            "contract_no",
-            "contract_date",
+            "control_amount_vale",
       ]
       }) 
-        setwho_its_for_tab_headerceedd({}) 
-    setwho_its_for_tab_headerceeddProps({
+        setdynamicactions3e91b({}) 
+    setdynamicactions3e91bProps({
       validation:false,
       required:false,
       refetch:false,
@@ -5012,10 +10066,12 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
+            "ok",
+            "cancel",
       ]
       }) 
-        setwho_its_for_overall_tab_group7daff({}) 
-    setwho_its_for_overall_tab_group7daffProps({
+        setgroupb130a({}) 
+    setgroupb130aProps({
       validation:false,
       required:false,
       refetch:false,
@@ -5025,545 +10081,14 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "guarantee_header_text",
-            "bt_back_yours_details",
-            "bt_next_dates_and_security",
-            "whos_hand_back_text",
-            "step_two_text",
+            "source_name",
+            "trs_sub_org_code",
+            "trs_created_by",
+            "business_date",
       ]
       }) 
-        setbeneficiary_group26db8({}) 
-    setbeneficiary_group26db8Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "beeficiary_header_text",
-            "guarantee_sub_header_text",
-            "beneficiary_name",
-            "beneficiary_address",
-            "beneficiary_country",
-            "beneficiary_country",
-            "beneficiary_account_no",
-      ]
-      }) 
-        setbank_groupcb2ee({}) 
-    setbank_groupcb2eeProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "bank_header_text",
-            "bank_sub_header_text",
-            "beneficiary_bank_name",
-            "bank_code_type",
-            "code_text",
-            "beneficiary_bank_address",
-      ]
-      }) 
-        setdates_and_security_tab_headerb3023({}) 
-    setdates_and_security_tab_headerb3023Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setdates_sec_overall_tab_group7305b({}) 
-    setdates_sec_overall_tab_group7305bProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "how_long_header_text",
-            "bt_back_dates_and_security",
-            "bt_next_working_and_documents",
-            "date_hand_back",
-            "step_three_text",
-      ]
-      }) 
-        sethow_long_group6cc74({}) 
-    sethow_long_group6cc74Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "duration_header_text",
-            "duration_sub_header_text",
-            "valid_new_text",
-            "valid_until_date",
-            "claim_date",
-            "expiry_text",
-            "valid_text",
-            "place_of_expiry",
-      ]
-      }) 
-        setsecurity_sub_group82dde({}) 
-    setsecurity_sub_group82ddeProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "new_text",
-            "security_text",
-            "security_sub_header_text",
-      ]
-      }) 
-        setsecurity_groupaa8f9({}) 
-    setsecurity_groupaa8f9Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "savings_current_text",
-            "savings_current_sub_text",
-      ]
-      }) 
-        setdeposit_group473e9({}) 
-    setdeposit_group473e9Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "deposit_text",
-            "deposit_sub_text",
-      ]
-      }) 
-        setfd_group66329({}) 
-    setfd_group66329Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "fd_text",
-            "fd_sub_text",
-      ]
-      }) 
-        setworking_and_document_tab_header513ba({}) 
-    setworking_and_document_tab_header513baProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setworking_doc_overall_tab_groupaf67c({}) 
-    setworking_doc_overall_tab_groupaf67cProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_docx",
-            "bt_back_working_and_documents",
-            "bt_next_confirm_and_sign",
-            "step_four_text",
-            "work_hand_back_text",
-      ]
-      }) 
-        setguarantee_docx_group5c825({}) 
-    setguarantee_docx_group5c825Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_wording",
-            "guarantee_word",
-            "additional_info",
-      ]
-      }) 
-        setwordingd670b({}) 
-    setwordingd670bProps({
-      validation:false,
-
-      length:3,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_wording",
-      ]
-      }) 
-        setwordingd670b_0({}) 
-    setwordingd670b_0Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setwordingd670b_1({}) 
-    setwordingd670b_1Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setwordingd670b_2({}) 
-    setwordingd670b_2Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setproof_group3fc79({}) 
-    setproof_group3fc79Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "your_id_text",
-            "id_doc_sub_text",
-            "pan_new_text",
-            "pan_card_text",
-            "pan_doc_upload_panel",
-            "mb_text",
-            "aadhar_new_text",
-            "aadhaar_text",
-            "aadhaar_doc_upload_panel",
-            "aadhaar_mb_text",
-            "proof_text",
-            "photo_text",
-            "photo_doc_upload_panel",
-            "photo_mb_text",
-      ]
-      }) 
-        setoriginal_group2e3d4({}) 
-    setoriginal_group2e3d4Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "original_text",
-            "original_sub_text",
-      ]
-      }) 
-        setguarantee_doc_group5b8e7({}) 
-    setguarantee_doc_group5b8e7Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "guarantee_text",
-            "contract_text",
-            "tender_text",
-            "contract_doc_upload_panel",
-            "tender_mb_text",
-            "format_text",
-            "beneficiary_doc_upload_panel",
-            "format_mb_text",
-      ]
-      }) 
-        setconfirm_and_signs_tab_headere9b32({}) 
-    setconfirm_and_signs_tab_headere9b32Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setconfirm_signs_overall_tab_groupf822f({}) 
-    setconfirm_signs_overall_tab_groupf822fProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "check_text",
-            "bt_back_confirm_and_sign",
-            "bt_next_finish",
-            "hand_back_staff_text",
-            "step_five_five",
-      ]
-      }) 
-        setamount_groupcccc6({}) 
-    setamount_groupcccc6Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "amount_new_text",
-            "amount_header_text",
-            "amount_sub_text",
-            "margin_text",
-            "margin_percentage",
-            "margin_amount_inr",
-            "divider",
-            "bg_commission_text",
-            "bg_sub_text",
-            "est_commission_inr",
-            "sub_divider",
-            "total_deposit_text",
-            "example_text",
-            "est_total_deposit_inr",
-            "confirmation",
-      ]
-      }) 
-        setfurther_group17691({}) 
-    setfurther_group17691Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "what_happens_text",
-            "what_happens_sub_header_text",
-      ]
-      }) 
-        setapplication_no_groupe3457({}) 
-    setapplication_no_groupe3457Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "application_no_text",
-            "application_no_sub_text",
-      ]
-      }) 
-        setcredit_group7e103({}) 
-    setcredit_group7e103Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "credit_text",
-            "credit_sub_text",
-      ]
-      }) 
-        setaccount_group104ca({}) 
-    setaccount_group104caProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "accoun_text",
-            "account_sub_text",
-      ]
-      }) 
-        setfd_open_groupb1133({}) 
-    setfd_open_groupb1133Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "fd_open_text",
-            "fd_open_sub_text",
-      ]
-      }) 
-        setdeclaration_group74c14({}) 
-    setdeclaration_group74c14Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "declaration_text",
-            "on_screen_r_text",
-            "terms_accepted",
-            "confirm_new_text",
-            "confirm_text",
-            "agree_text",
-            "account_consent",
-            "agree_new_text",
-            "sign_txt",
-            "signature",
-      ]
-      }) 
-        setoverall_age_alert_groupf8d22({}) 
-    setoverall_age_alert_groupf8d22Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        setage_group3d30d({}) 
-    setage_group3d30dProps({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "new_text",
-            "age_condition_text",
-      ]
-      }) 
-        setcondition_text_groupe8388({}) 
-    setcondition_text_groupe8388Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-            "age_limit_text",
-            "dob_condition_text",
-      ]
-      }) 
-        setoverall_groupb4628({}) 
-    setoverall_groupb4628Props({
-      validation:false,
-      required:false,
-      refetch:false,
-      refresh:false,
-      isDisabled: false,
-      presetValues: '',
-      isHidden: false,
-      selectedIds:[],
-      controls:[
-      ]
-      }) 
-        sethand_back_group2fa28({}) 
-    sethand_back_group2fa28Props({
+        setheader_group6dfa8({}) 
+    setheader_group6dfa8Props({
       validation:false,
       required:false,
       refetch:false,
@@ -5574,9 +10099,994 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "text",
-            "app_pdf_text",
-            "application_no",
-            "sms_email_text",
+            "corporate_name_text",
+            "user_name_text",
+            "bussines_date_text",
+      ]
+      }) 
+        settransaction_tab_group0425e({}) 
+    settransaction_tab_group0425eProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setdynamic_button_group6b08b({}) 
+    setdynamic_button_group6b08bProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "scan",
+            "save",
+            "back",
+      ]
+      }) 
+        setcheque_infof6f5d({}) 
+    setcheque_infof6f5dProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setcheque_info_grp7d02f({}) 
+    setcheque_info_grp7d02fProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "cr_account",
+            "cr_name",
+            "dr_amount",
+            "acc_no_details",
+            "checkno",
+            "routingno",
+            "checkdigit",
+            "tran_code",
+            "tran_code",
+            "accountno",
+            "dr_name",
+            "clr_house_type_combobox",
+            "customwidget",
+            "endorse",
+      ]
+      }) 
+        setcheck_scan_group32fc0({}) 
+    setcheck_scan_group32fc0Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "pre_btn",
+            "next_btn",
+            "documentviewer",
+      ]
+      }) 
+        setdetails_groupbe5be({}) 
+    setdetails_groupbe5beProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "details_text",
+      ]
+      }) 
+        setdetails_info325a6({}) 
+    setdetails_info325a6Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "control_amount_text",
+            "total_amount_text",
+            "currecy_text",
+            "chequ_numer_text",
+            "settlement_date",
+            "dr_account",
+            "dr_bank_code",
+            "dr_name",
+      ]
+      }) 
+        setcheque_info_groupf9709({}) 
+    setcheque_info_groupf9709Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setcheque_info_tab_groupe95c3({}) 
+    setcheque_info_tab_groupe95c3Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setfailuers_tab_headerc581d({}) 
+    setfailuers_tab_headerc581dProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setfailuers_tableeb197([]) 
+    setfailuers_tableeb197Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setvaildation_list64677({}) 
+    setvaildation_list64677Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setvaildation_table6a149([]) 
+    setvaildation_table6a149Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setcomment_ist501b2({}) 
+    setcomment_ist501b2Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setcomment_table9febb([]) 
+    setcomment_table9febbProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        settran_info0d144({}) 
+    settran_info0d144Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        settran_info_group8208b({}) 
+    settran_info_group8208bProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    settran_info_tablefb8c4([]) 
+    settran_info_tablefb8c4Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setrejected_info2a86d({}) 
+    setrejected_info2a86dProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setreject_info31645({}) 
+    setreject_info31645Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setrejected_info_listbfa34([]) 
+    setrejected_info_listbfa34Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setbeneficiary_list_group01b7b({}) 
+    setbeneficiary_list_group01b7bProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "benificiary_text",
+            "cr_name",
+            "search",
+            "ben_divider",
+            "confirm_divider",
+            "cancel_button",
+            "confirm_button",
+      ]
+      }) 
+        setben_list_groupeba87({}) 
+    setben_list_groupeba87Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setbenc_group01484({}) 
+    setbenc_group01484Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "icon",
+            "cr_name",
+            "cr_account",
+      ]
+      }) 
+        setgroup56f6c({}) 
+    setgroup56f6cProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "text",
+            "corporate_name_text",
+            "user_name_text",
+            "bussines_date_text",
+            "trs_sub_org_code",
+            "source_name",
+            "trs_created_by",
+            "business_date",
+      ]
+      }) 
+        settransaction_tab_group281e7({}) 
+    settransaction_tab_group281e7Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setdynamic_button_group08eab({}) 
+    setdynamic_button_group08eabProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "back",
+            "save",
+            "signature",
+            "digitalstamp",
+      ]
+      }) 
+        setcheque_infoa32be({}) 
+    setcheque_infoa32beProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setcheque_info_grp6197e({}) 
+    setcheque_info_grp6197eProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "cr_account",
+            "cr_name",
+            "dr_amount",
+            "acc_no_details",
+            "checkno",
+            "dr_bank_code",
+            "checkdigit",
+            "tran_code",
+            "tran_code",
+            "tran_code",
+            "dr_account",
+            "dr_name",
+            "checkbox",
+            "signature_screen",
+            "uuid",
+      ]
+      }) 
+        setcheck_scan_groupfd764({}) 
+    setcheck_scan_groupfd764Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "arrayurl",
+      ]
+      }) 
+        setcheque_info_group81049({}) 
+    setcheque_info_group81049Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setcheque_info_tab_group0db8b({}) 
+    setcheque_info_tab_group0db8bProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        settran_ist1bee3({}) 
+    settran_ist1bee3Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    settran_table31382([]) 
+    settran_table31382Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setcomment_list0c406({}) 
+    setcomment_list0c406Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setcomment_table44dab([]) 
+    setcomment_table44dabProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setvalidation_list36586({}) 
+    setvalidation_list36586Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setvalidation_tablea1518([]) 
+    setvalidation_tablea1518Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        settran_infoc1a60({}) 
+    settran_infoc1a60Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        settran_info_group1842f({}) 
+    settran_info_group1842fProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    settran_info_table1bad5([]) 
+    settran_info_table1bad5Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setcomment_info3a34a({}) 
+    setcomment_info3a34aProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setcmt_info_group83d20({}) 
+    setcmt_info_group83d20Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setcmt_info_table23e1f([]) 
+    setcmt_info_table23e1fProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setrejected_info005b2({}) 
+    setrejected_info005b2Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setreject_info89772({}) 
+    setreject_info89772Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setrejected_info_list54c06([]) 
+    setrejected_info_list54c06Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setgroup0a16c({}) 
+    setgroup0a16cProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "text",
+            "corporate_name_text",
+            "user_name_text",
+            "bussines_date_text",
+            "source_name",
+            "trs_sub_org_code",
+            "trs_created_by",
+            "business_date",
+      ]
+      }) 
+        settransaction_tab_group55713({}) 
+    settransaction_tab_group55713Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setdynamic_button_group023b8({}) 
+    setdynamic_button_group023b8Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "approve",
+            "reject",
+            "send_to_maker",
+            "hold_brn",
+            "cancel",
+      ]
+      }) 
+        setcheque_infof37da({}) 
+    setcheque_infof37daProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setcheque_info_grpaf3b6({}) 
+    setcheque_info_grpaf3b6Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "cr_account",
+            "cr_name",
+            "cr_amount",
+            "acc_no_details",
+            "check_no",
+            "dr_bank_code",
+            "check_digit",
+            "tran_code",
+            "tran_code",
+            "tran_code",
+            "dr_account",
+            "dr_name",
+            "checkbox",
+            "uuid",
+      ]
+      }) 
+        setcheck_scan_groupb3bc5({}) 
+    setcheck_scan_groupb3bc5Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "arrayurl",
+      ]
+      }) 
+        setcheque_info_group6a981({}) 
+    setcheque_info_group6a981Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setcheque_info_tab_groupb732b({}) 
+    setcheque_info_tab_groupb732bProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        settran_tabdce41({}) 
+    settran_tabdce41Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    settran_table1e1a3([]) 
+    settran_table1e1a3Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setcomment_ist49399({}) 
+    setcomment_ist49399Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setvaildation_table15c4a([]) 
+    setvaildation_table15c4aProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        settran_infobe732({}) 
+    settran_infobe732Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        settran_info_groupf89c3({}) 
+    settran_info_groupf89c3Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    settran_info_tablea99c0([]) 
+    settran_info_tablea99c0Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setrejected_infode532({}) 
+    setrejected_infode532Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+        setreject_infoefea4({}) 
+    setreject_infoefea4Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setrejected_info_list2143b([]) 
+    setrejected_info_list2143bProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setcomment_groupdc9af({}) 
+    setcomment_groupdc9afProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "textarea",
+            "customwidget",
+      ]
+      }) 
+        setdynamicactionsaac7b({}) 
+    setdynamicactionsaac7bProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "comment_cancel",
+            "send_to_maker_save",
       ]
       }) 
   }
@@ -5595,808 +11105,1658 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setCurrentToken,
         matchedAccessProfileData,
         setMatchedAccessProfileData,
-        create_new_group211a5, 
-        setcreate_new_group211a5,
-        create_new_group211a5Props, 
-        setcreate_new_group211a5Props,
-        group05eb6, 
-        setgroup05eb6,
-        group05eb6Props, 
-        setgroup05eb6Props,
-        overall_groupaf7ea, 
-        setoverall_groupaf7ea,
-        overall_groupaf7eaProps, 
-        setoverall_groupaf7eaProps,
-        overall_bgi_tab_group3c8b8, 
-        setoverall_bgi_tab_group3c8b8,
-        overall_bgi_tab_group3c8b8Props, 
-        setoverall_bgi_tab_group3c8b8Props,
-        your_details_tab_header7a800, 
-        setyour_details_tab_header7a800,
-        your_details_tab_header7a800Props, 
-        setyour_details_tab_header7a800Props,
-        your_details_overall_tab_group68f1c, 
-        setyour_details_overall_tab_group68f1c,
-        your_details_overall_tab_group68f1cProps, 
-        setyour_details_overall_tab_group68f1cProps,
-        your_details_group3132b, 
-        setyour_details_group3132b,
-        your_details_group3132bProps, 
-        setyour_details_group3132bProps,
-        about_the_guarentee_groupea51f, 
-        setabout_the_guarentee_groupea51f,
-        about_the_guarentee_groupea51fProps, 
-        setabout_the_guarentee_groupea51fProps,
-        guarantee_group70efb, 
-        setguarantee_group70efb,
-        guarantee_group70efbProps, 
-        setguarantee_group70efbProps,
-        who_its_for_tab_headerceedd, 
-        setwho_its_for_tab_headerceedd,
-        who_its_for_tab_headerceeddProps, 
-        setwho_its_for_tab_headerceeddProps,
-        who_its_for_overall_tab_group7daff, 
-        setwho_its_for_overall_tab_group7daff,
-        who_its_for_overall_tab_group7daffProps, 
-        setwho_its_for_overall_tab_group7daffProps,
-        beneficiary_group26db8, 
-        setbeneficiary_group26db8,
-        beneficiary_group26db8Props, 
-        setbeneficiary_group26db8Props,
-        bank_groupcb2ee, 
-        setbank_groupcb2ee,
-        bank_groupcb2eeProps, 
-        setbank_groupcb2eeProps,
-        dates_and_security_tab_headerb3023, 
-        setdates_and_security_tab_headerb3023,
-        dates_and_security_tab_headerb3023Props, 
-        setdates_and_security_tab_headerb3023Props,
-        dates_sec_overall_tab_group7305b, 
-        setdates_sec_overall_tab_group7305b,
-        dates_sec_overall_tab_group7305bProps, 
-        setdates_sec_overall_tab_group7305bProps,
-        how_long_group6cc74, 
-        sethow_long_group6cc74,
-        how_long_group6cc74Props, 
-        sethow_long_group6cc74Props,
-        security_sub_group82dde, 
-        setsecurity_sub_group82dde,
-        security_sub_group82ddeProps, 
-        setsecurity_sub_group82ddeProps,
-        security_groupaa8f9, 
-        setsecurity_groupaa8f9,
-        security_groupaa8f9Props, 
-        setsecurity_groupaa8f9Props,
-        deposit_group473e9, 
-        setdeposit_group473e9,
-        deposit_group473e9Props, 
-        setdeposit_group473e9Props,
-        fd_group66329, 
-        setfd_group66329,
-        fd_group66329Props, 
-        setfd_group66329Props,
-        working_and_document_tab_header513ba, 
-        setworking_and_document_tab_header513ba,
-        working_and_document_tab_header513baProps, 
-        setworking_and_document_tab_header513baProps,
-        working_doc_overall_tab_groupaf67c, 
-        setworking_doc_overall_tab_groupaf67c,
-        working_doc_overall_tab_groupaf67cProps, 
-        setworking_doc_overall_tab_groupaf67cProps,
-        guarantee_docx_group5c825, 
-        setguarantee_docx_group5c825,
-        guarantee_docx_group5c825Props, 
-        setguarantee_docx_group5c825Props,
-        wordingd670b, 
-        setwordingd670b,
-        wordingd670bProps, 
-        setwordingd670bProps,
-        wordingd670b_0, 
-        setwordingd670b_0,
-        wordingd670b_0Props, 
-        setwordingd670b_0Props,
-        wordingd670b_1, 
-        setwordingd670b_1,
-        wordingd670b_1Props, 
-        setwordingd670b_1Props,
-        wordingd670b_2, 
-        setwordingd670b_2,
-        wordingd670b_2Props, 
-        setwordingd670b_2Props,
-        proof_group3fc79, 
-        setproof_group3fc79,
-        proof_group3fc79Props, 
-        setproof_group3fc79Props,
-        original_group2e3d4, 
-        setoriginal_group2e3d4,
-        original_group2e3d4Props, 
-        setoriginal_group2e3d4Props,
-        guarantee_doc_group5b8e7, 
-        setguarantee_doc_group5b8e7,
-        guarantee_doc_group5b8e7Props, 
-        setguarantee_doc_group5b8e7Props,
-        confirm_and_signs_tab_headere9b32, 
-        setconfirm_and_signs_tab_headere9b32,
-        confirm_and_signs_tab_headere9b32Props, 
-        setconfirm_and_signs_tab_headere9b32Props,
-        confirm_signs_overall_tab_groupf822f, 
-        setconfirm_signs_overall_tab_groupf822f,
-        confirm_signs_overall_tab_groupf822fProps, 
-        setconfirm_signs_overall_tab_groupf822fProps,
-        amount_groupcccc6, 
-        setamount_groupcccc6,
-        amount_groupcccc6Props, 
-        setamount_groupcccc6Props,
-        further_group17691, 
-        setfurther_group17691,
-        further_group17691Props, 
-        setfurther_group17691Props,
-        application_no_groupe3457, 
-        setapplication_no_groupe3457,
-        application_no_groupe3457Props, 
-        setapplication_no_groupe3457Props,
-        credit_group7e103, 
-        setcredit_group7e103,
-        credit_group7e103Props, 
-        setcredit_group7e103Props,
-        account_group104ca, 
-        setaccount_group104ca,
-        account_group104caProps, 
-        setaccount_group104caProps,
-        fd_open_groupb1133, 
-        setfd_open_groupb1133,
-        fd_open_groupb1133Props, 
-        setfd_open_groupb1133Props,
-        declaration_group74c14, 
-        setdeclaration_group74c14,
-        declaration_group74c14Props, 
-        setdeclaration_group74c14Props,
-        overall_age_alert_groupf8d22, 
-        setoverall_age_alert_groupf8d22,
-        overall_age_alert_groupf8d22Props, 
-        setoverall_age_alert_groupf8d22Props,
-        age_group3d30d, 
-        setage_group3d30d,
-        age_group3d30dProps, 
-        setage_group3d30dProps,
-        condition_text_groupe8388, 
-        setcondition_text_groupe8388,
-        condition_text_groupe8388Props, 
-        setcondition_text_groupe8388Props,
-        overall_groupb4628, 
-        setoverall_groupb4628,
-        overall_groupb4628Props, 
-        setoverall_groupb4628Props,
-        hand_back_group2fa28, 
-        sethand_back_group2fa28,
-        hand_back_group2fa28Props, 
-        sethand_back_group2fa28Props,
-        new_bg_text46264,
-        setnew_bg_text46264, 
-        new_bg_text46264Props,
-        setnew_bg_text46264Props,
-        create_btc9282,
-        setcreate_btc9282, 
-        create_btc9282Props,
-        setcreate_btc9282Props,
-        about_header_textf963a,
-        setabout_header_textf963a, 
-        about_header_textf963aProps,
-        setabout_header_textf963aProps,
-        about_sub_header_text969a8,
-        setabout_sub_header_text969a8, 
-        about_sub_header_text969a8Props,
-        setabout_sub_header_text969a8Props,
-        about_header_texta6124,
-        setabout_header_texta6124, 
-        about_header_texta6124Props,
-        setabout_header_texta6124Props,
-        agealert_customwidgeta07c1,
-        setagealert_customwidgeta07c1, 
-        agealert_customwidgeta07c1Props,
-        setagealert_customwidgeta07c1Props,
-        details_sub_header_text16fcf,
-        setdetails_sub_header_text16fcf, 
-        details_sub_header_text16fcfProps,
-        setdetails_sub_header_text16fcfProps,
-        full_name64e7a,
-        setfull_name64e7a, 
-        full_name64e7aProps,
-        setfull_name64e7aProps,
-        new_texte614b,
-        setnew_texte614b, 
-        new_texte614bProps,
-        setnew_texte614bProps,
-        date_of_birth6b515,
-        setdate_of_birth6b515, 
-        date_of_birth6b515Props,
-        setdate_of_birth6b515Props,
-        pan_enc3d3ba,
-        setpan_enc3d3ba, 
-        pan_enc3d3baProps,
-        setpan_enc3d3baProps,
-        apply_text99cc3,
-        setapply_text99cc3, 
-        apply_text99cc3Props,
-        setapply_text99cc3Props,
-        mobile_noc9968,
-        setmobile_noc9968, 
-        mobile_noc9968Props,
-        setmobile_noc9968Props,
-        email602f0,
-        setemail602f0, 
-        email602f0Props,
-        setemail602f0Props,
-        sms_update_text52771,
-        setsms_update_text52771, 
-        sms_update_text52771Props,
-        setsms_update_text52771Props,
-        email_update_textbac73,
-        setemail_update_textbac73, 
-        email_update_textbac73Props,
-        setemail_update_textbac73Props,
-        address_dtl8a389,
-        setaddress_dtl8a389, 
-        address_dtl8a389Props,
-        setaddress_dtl8a389Props,
-        guarantee_text9372e,
-        setguarantee_text9372e, 
-        guarantee_text9372eProps,
-        setguarantee_text9372eProps,
-        for_what_text20afe,
-        setfor_what_text20afe, 
-        for_what_text20afeProps,
-        setfor_what_text20afeProps,
-        guarantee_new_text797c9,
-        setguarantee_new_text797c9, 
-        guarantee_new_text797c9Props,
-        setguarantee_new_text797c9Props,
-        guarantee_type9a8ee,
-        setguarantee_type9a8ee, 
-        guarantee_type9a8eeProps,
-        setguarantee_type9a8eeProps,
-        currency08044,
-        setcurrency08044, 
-        currency08044Props,
-        setcurrency08044Props,
-        bg_amount5257e,
-        setbg_amount5257e, 
-        bg_amount5257eProps,
-        setbg_amount5257eProps,
-        purpose9925b,
-        setpurpose9925b, 
-        purpose9925bProps,
-        setpurpose9925bProps,
-        contract_no4120b,
-        setcontract_no4120b, 
-        contract_no4120bProps,
-        setcontract_no4120bProps,
-        contract_date59c07,
-        setcontract_date59c07, 
-        contract_date59c07Props,
-        setcontract_date59c07Props,
-        bt_back00ff8,
-        setbt_back00ff8, 
-        bt_back00ff8Props,
-        setbt_back00ff8Props,
-        bt_next_who_its_for77fca,
-        setbt_next_who_its_for77fca, 
-        bt_next_who_its_for77fcaProps,
-        setbt_next_who_its_for77fcaProps,
-        hand_back_text68b40,
-        sethand_back_text68b40, 
-        hand_back_text68b40Props,
-        sethand_back_text68b40Props,
-        step_one_text03a4f,
-        setstep_one_text03a4f, 
-        step_one_text03a4fProps,
-        setstep_one_text03a4fProps,
-        guarantee_header_text5d136,
-        setguarantee_header_text5d136, 
-        guarantee_header_text5d136Props,
-        setguarantee_header_text5d136Props,
-        beeficiary_header_textd5f91,
-        setbeeficiary_header_textd5f91, 
-        beeficiary_header_textd5f91Props,
-        setbeeficiary_header_textd5f91Props,
-        guarantee_sub_header_text52db0,
-        setguarantee_sub_header_text52db0, 
-        guarantee_sub_header_text52db0Props,
-        setguarantee_sub_header_text52db0Props,
-        beneficiary_name3d657,
-        setbeneficiary_name3d657, 
-        beneficiary_name3d657Props,
-        setbeneficiary_name3d657Props,
-        beneficiary_address57279,
-        setbeneficiary_address57279, 
-        beneficiary_address57279Props,
-        setbeneficiary_address57279Props,
-        beneficiary_country9f7f7,
-        setbeneficiary_country9f7f7, 
-        beneficiary_country9f7f7Props,
-        setbeneficiary_country9f7f7Props,
-        beneficiary_account_no6932b,
-        setbeneficiary_account_no6932b, 
-        beneficiary_account_no6932bProps,
-        setbeneficiary_account_no6932bProps,
-        bank_header_texta8e02,
-        setbank_header_texta8e02, 
-        bank_header_texta8e02Props,
-        setbank_header_texta8e02Props,
-        bank_sub_header_text47d44,
-        setbank_sub_header_text47d44, 
-        bank_sub_header_text47d44Props,
-        setbank_sub_header_text47d44Props,
-        beneficiary_bank_name65462,
-        setbeneficiary_bank_name65462, 
-        beneficiary_bank_name65462Props,
-        setbeneficiary_bank_name65462Props,
-        bank_code_typea6127,
-        setbank_code_typea6127, 
-        bank_code_typea6127Props,
-        setbank_code_typea6127Props,
-        code_text008ff,
-        setcode_text008ff, 
-        code_text008ffProps,
-        setcode_text008ffProps,
-        beneficiary_bank_address38b88,
-        setbeneficiary_bank_address38b88, 
-        beneficiary_bank_address38b88Props,
-        setbeneficiary_bank_address38b88Props,
-        bt_back_yours_detailsd3e07,
-        setbt_back_yours_detailsd3e07, 
-        bt_back_yours_detailsd3e07Props,
-        setbt_back_yours_detailsd3e07Props,
-        bt_next_dates_and_security7c51f,
-        setbt_next_dates_and_security7c51f, 
-        bt_next_dates_and_security7c51fProps,
-        setbt_next_dates_and_security7c51fProps,
-        whos_hand_back_text4606e,
-        setwhos_hand_back_text4606e, 
-        whos_hand_back_text4606eProps,
-        setwhos_hand_back_text4606eProps,
-        step_two_text27387,
-        setstep_two_text27387, 
-        step_two_text27387Props,
-        setstep_two_text27387Props,
-        how_long_header_text607a8,
-        sethow_long_header_text607a8, 
-        how_long_header_text607a8Props,
-        sethow_long_header_text607a8Props,
-        duration_header_textdbe14,
-        setduration_header_textdbe14, 
-        duration_header_textdbe14Props,
-        setduration_header_textdbe14Props,
-        duration_sub_header_text8cd07,
-        setduration_sub_header_text8cd07, 
-        duration_sub_header_text8cd07Props,
-        setduration_sub_header_text8cd07Props,
-        valid_new_text4d583,
-        setvalid_new_text4d583, 
-        valid_new_text4d583Props,
-        setvalid_new_text4d583Props,
-        valid_until_date74033,
-        setvalid_until_date74033, 
-        valid_until_date74033Props,
-        setvalid_until_date74033Props,
-        claim_date2e963,
-        setclaim_date2e963, 
-        claim_date2e963Props,
-        setclaim_date2e963Props,
-        expiry_text405c5,
-        setexpiry_text405c5, 
-        expiry_text405c5Props,
-        setexpiry_text405c5Props,
-        valid_text66db3,
-        setvalid_text66db3, 
-        valid_text66db3Props,
-        setvalid_text66db3Props,
-        place_of_expiry927c8,
-        setplace_of_expiry927c8, 
-        place_of_expiry927c8Props,
-        setplace_of_expiry927c8Props,
-        new_textb301a,
-        setnew_textb301a, 
-        new_textb301aProps,
-        setnew_textb301aProps,
-        security_textadedb,
-        setsecurity_textadedb, 
-        security_textadedbProps,
-        setsecurity_textadedbProps,
-        security_sub_header_textafe62,
-        setsecurity_sub_header_textafe62, 
-        security_sub_header_textafe62Props,
-        setsecurity_sub_header_textafe62Props,
-        savings_current_text6c346,
-        setsavings_current_text6c346, 
-        savings_current_text6c346Props,
-        setsavings_current_text6c346Props,
-        savings_current_sub_text519e5,
-        setsavings_current_sub_text519e5, 
-        savings_current_sub_text519e5Props,
-        setsavings_current_sub_text519e5Props,
-        deposit_textec5d9,
-        setdeposit_textec5d9, 
-        deposit_textec5d9Props,
-        setdeposit_textec5d9Props,
-        deposit_sub_text61ded,
-        setdeposit_sub_text61ded, 
-        deposit_sub_text61dedProps,
-        setdeposit_sub_text61dedProps,
-        fd_text2317e,
-        setfd_text2317e, 
-        fd_text2317eProps,
-        setfd_text2317eProps,
-        fd_sub_textd69c6,
-        setfd_sub_textd69c6, 
-        fd_sub_textd69c6Props,
-        setfd_sub_textd69c6Props,
-        bt_back_dates_and_securitybb2c9,
-        setbt_back_dates_and_securitybb2c9, 
-        bt_back_dates_and_securitybb2c9Props,
-        setbt_back_dates_and_securitybb2c9Props,
-        bt_next_working_and_documentsa5e88,
-        setbt_next_working_and_documentsa5e88, 
-        bt_next_working_and_documentsa5e88Props,
-        setbt_next_working_and_documentsa5e88Props,
-        date_hand_back84a5e,
-        setdate_hand_back84a5e, 
-        date_hand_back84a5eProps,
-        setdate_hand_back84a5eProps,
-        step_three_text0118b,
-        setstep_three_text0118b, 
-        step_three_text0118bProps,
-        setstep_three_text0118bProps,
-        guarantee_docx62c6e,
-        setguarantee_docx62c6e, 
-        guarantee_docx62c6eProps,
-        setguarantee_docx62c6eProps,
-        guarantee_wording782d6,
-        setguarantee_wording782d6, 
-        guarantee_wording782d6Props,
-        setguarantee_wording782d6Props,
-        guarantee_wordaba3e,
-        setguarantee_wordaba3e, 
-        guarantee_wordaba3eProps,
-        setguarantee_wordaba3eProps,
-        guarantee_wordingf8f20,
-        setguarantee_wordingf8f20, 
-        guarantee_wordingf8f20Props,
-        setguarantee_wordingf8f20Props,
-        additional_info65271,
-        setadditional_info65271, 
-        additional_info65271Props,
-        setadditional_info65271Props,
-        your_id_text5f993,
-        setyour_id_text5f993, 
-        your_id_text5f993Props,
-        setyour_id_text5f993Props,
-        id_doc_sub_text9e637,
-        setid_doc_sub_text9e637, 
-        id_doc_sub_text9e637Props,
-        setid_doc_sub_text9e637Props,
-        original_text17869,
-        setoriginal_text17869, 
-        original_text17869Props,
-        setoriginal_text17869Props,
-        original_sub_textc6c2b,
-        setoriginal_sub_textc6c2b, 
-        original_sub_textc6c2bProps,
-        setoriginal_sub_textc6c2bProps,
-        pan_new_text8b7fe,
-        setpan_new_text8b7fe, 
-        pan_new_text8b7feProps,
-        setpan_new_text8b7feProps,
-        pan_card_text1ecbe,
-        setpan_card_text1ecbe, 
-        pan_card_text1ecbeProps,
-        setpan_card_text1ecbeProps,
-        pan_doc_upload_panel4bb37,
-        setpan_doc_upload_panel4bb37, 
-        pan_doc_upload_panel4bb37Props,
-        setpan_doc_upload_panel4bb37Props,
-        mb_textf4635,
-        setmb_textf4635, 
-        mb_textf4635Props,
-        setmb_textf4635Props,
-        aadhar_new_text46e9e,
-        setaadhar_new_text46e9e, 
-        aadhar_new_text46e9eProps,
-        setaadhar_new_text46e9eProps,
-        aadhaar_text53f1b,
-        setaadhaar_text53f1b, 
-        aadhaar_text53f1bProps,
-        setaadhaar_text53f1bProps,
-        aadhaar_doc_upload_panel79c2b,
-        setaadhaar_doc_upload_panel79c2b, 
-        aadhaar_doc_upload_panel79c2bProps,
-        setaadhaar_doc_upload_panel79c2bProps,
-        aadhaar_mb_text0224d,
-        setaadhaar_mb_text0224d, 
-        aadhaar_mb_text0224dProps,
-        setaadhaar_mb_text0224dProps,
-        proof_textdd5ab,
-        setproof_textdd5ab, 
-        proof_textdd5abProps,
-        setproof_textdd5abProps,
-        photo_textc07a6,
-        setphoto_textc07a6, 
-        photo_textc07a6Props,
-        setphoto_textc07a6Props,
-        photo_doc_upload_paneld584d,
-        setphoto_doc_upload_paneld584d, 
-        photo_doc_upload_paneld584dProps,
-        setphoto_doc_upload_paneld584dProps,
-        photo_mb_text37da8,
-        setphoto_mb_text37da8, 
-        photo_mb_text37da8Props,
-        setphoto_mb_text37da8Props,
-        guarantee_text661b0,
-        setguarantee_text661b0, 
-        guarantee_text661b0Props,
-        setguarantee_text661b0Props,
-        contract_text5a8ce,
-        setcontract_text5a8ce, 
-        contract_text5a8ceProps,
-        setcontract_text5a8ceProps,
-        tender_text444dc,
-        settender_text444dc, 
-        tender_text444dcProps,
-        settender_text444dcProps,
-        contract_doc_upload_panela1735,
-        setcontract_doc_upload_panela1735, 
-        contract_doc_upload_panela1735Props,
-        setcontract_doc_upload_panela1735Props,
-        tender_mb_textd5a36,
-        settender_mb_textd5a36, 
-        tender_mb_textd5a36Props,
-        settender_mb_textd5a36Props,
-        format_textea68f,
-        setformat_textea68f, 
-        format_textea68fProps,
-        setformat_textea68fProps,
-        beneficiary_doc_upload_panelb6feb,
-        setbeneficiary_doc_upload_panelb6feb, 
-        beneficiary_doc_upload_panelb6febProps,
-        setbeneficiary_doc_upload_panelb6febProps,
-        format_mb_textbab22,
-        setformat_mb_textbab22, 
-        format_mb_textbab22Props,
-        setformat_mb_textbab22Props,
-        bt_back_working_and_documents5f44a,
-        setbt_back_working_and_documents5f44a, 
-        bt_back_working_and_documents5f44aProps,
-        setbt_back_working_and_documents5f44aProps,
-        bt_next_confirm_and_sign59038,
-        setbt_next_confirm_and_sign59038, 
-        bt_next_confirm_and_sign59038Props,
-        setbt_next_confirm_and_sign59038Props,
-        step_four_textcb4ee,
-        setstep_four_textcb4ee, 
-        step_four_textcb4eeProps,
-        setstep_four_textcb4eeProps,
-        work_hand_back_texte7135,
-        setwork_hand_back_texte7135, 
-        work_hand_back_texte7135Props,
-        setwork_hand_back_texte7135Props,
-        check_text1b681,
-        setcheck_text1b681, 
-        check_text1b681Props,
-        setcheck_text1b681Props,
-        amount_new_textcbd22,
-        setamount_new_textcbd22, 
-        amount_new_textcbd22Props,
-        setamount_new_textcbd22Props,
-        amount_header_text824ab,
-        setamount_header_text824ab, 
-        amount_header_text824abProps,
-        setamount_header_text824abProps,
-        amount_sub_text56a2d,
-        setamount_sub_text56a2d, 
-        amount_sub_text56a2dProps,
-        setamount_sub_text56a2dProps,
-        margin_textfa614,
-        setmargin_textfa614, 
-        margin_textfa614Props,
-        setmargin_textfa614Props,
-        margin_percentage2bca4,
-        setmargin_percentage2bca4, 
-        margin_percentage2bca4Props,
-        setmargin_percentage2bca4Props,
-        margin_amount_inre4cee,
-        setmargin_amount_inre4cee, 
-        margin_amount_inre4ceeProps,
-        setmargin_amount_inre4ceeProps,
-        divider669ed,
-        setdivider669ed, 
-        divider669edProps,
-        setdivider669edProps,
-        bg_commission_text28096,
-        setbg_commission_text28096, 
-        bg_commission_text28096Props,
-        setbg_commission_text28096Props,
-        bg_sub_text57e84,
-        setbg_sub_text57e84, 
-        bg_sub_text57e84Props,
-        setbg_sub_text57e84Props,
-        est_commission_inra6d1e,
-        setest_commission_inra6d1e, 
-        est_commission_inra6d1eProps,
-        setest_commission_inra6d1eProps,
-        sub_dividerc519f,
-        setsub_dividerc519f, 
-        sub_dividerc519fProps,
-        setsub_dividerc519fProps,
-        total_deposit_text09f95,
-        settotal_deposit_text09f95, 
-        total_deposit_text09f95Props,
-        settotal_deposit_text09f95Props,
-        example_textc44cf,
-        setexample_textc44cf, 
-        example_textc44cfProps,
-        setexample_textc44cfProps,
-        est_total_deposit_inr84a00,
-        setest_total_deposit_inr84a00, 
-        est_total_deposit_inr84a00Props,
-        setest_total_deposit_inr84a00Props,
-        confirmationb7194,
-        setconfirmationb7194, 
-        confirmationb7194Props,
-        setconfirmationb7194Props,
-        what_happens_text62bdf,
-        setwhat_happens_text62bdf, 
-        what_happens_text62bdfProps,
-        setwhat_happens_text62bdfProps,
-        what_happens_sub_header_text86b45,
-        setwhat_happens_sub_header_text86b45, 
-        what_happens_sub_header_text86b45Props,
-        setwhat_happens_sub_header_text86b45Props,
-        application_no_text55453,
-        setapplication_no_text55453, 
-        application_no_text55453Props,
-        setapplication_no_text55453Props,
-        application_no_sub_textb54c5,
-        setapplication_no_sub_textb54c5, 
-        application_no_sub_textb54c5Props,
-        setapplication_no_sub_textb54c5Props,
-        credit_text3f805,
-        setcredit_text3f805, 
-        credit_text3f805Props,
-        setcredit_text3f805Props,
-        credit_sub_text5f581,
-        setcredit_sub_text5f581, 
-        credit_sub_text5f581Props,
-        setcredit_sub_text5f581Props,
-        accoun_texte6669,
-        setaccoun_texte6669, 
-        accoun_texte6669Props,
-        setaccoun_texte6669Props,
-        account_sub_text81ca0,
-        setaccount_sub_text81ca0, 
-        account_sub_text81ca0Props,
-        setaccount_sub_text81ca0Props,
-        fd_open_text8af86,
-        setfd_open_text8af86, 
-        fd_open_text8af86Props,
-        setfd_open_text8af86Props,
-        fd_open_sub_textdb604,
-        setfd_open_sub_textdb604, 
-        fd_open_sub_textdb604Props,
-        setfd_open_sub_textdb604Props,
-        declaration_textc6334,
-        setdeclaration_textc6334, 
-        declaration_textc6334Props,
-        setdeclaration_textc6334Props,
-        on_screen_r_texte488d,
-        seton_screen_r_texte488d, 
-        on_screen_r_texte488dProps,
-        seton_screen_r_texte488dProps,
-        terms_accepted73d90,
-        setterms_accepted73d90, 
-        terms_accepted73d90Props,
-        setterms_accepted73d90Props,
-        confirm_new_text82050,
-        setconfirm_new_text82050, 
-        confirm_new_text82050Props,
-        setconfirm_new_text82050Props,
-        confirm_text84250,
-        setconfirm_text84250, 
-        confirm_text84250Props,
-        setconfirm_text84250Props,
-        agree_text224b0,
-        setagree_text224b0, 
-        agree_text224b0Props,
-        setagree_text224b0Props,
-        account_consentbe83f,
-        setaccount_consentbe83f, 
-        account_consentbe83fProps,
-        setaccount_consentbe83fProps,
-        agree_new_textb09fb,
-        setagree_new_textb09fb, 
-        agree_new_textb09fbProps,
-        setagree_new_textb09fbProps,
-        sign_txtd6bfd,
-        setsign_txtd6bfd, 
-        sign_txtd6bfdProps,
-        setsign_txtd6bfdProps,
-        signature5d7ae,
-        setsignature5d7ae, 
-        signature5d7aeProps,
-        setsignature5d7aeProps,
-        bt_back_confirm_and_sign8d26d,
-        setbt_back_confirm_and_sign8d26d, 
-        bt_back_confirm_and_sign8d26dProps,
-        setbt_back_confirm_and_sign8d26dProps,
-        bt_next_finish86151,
-        setbt_next_finish86151, 
-        bt_next_finish86151Props,
-        setbt_next_finish86151Props,
-        hand_back_staff_texta31f5,
-        sethand_back_staff_texta31f5, 
-        hand_back_staff_texta31f5Props,
-        sethand_back_staff_texta31f5Props,
-        step_five_five20a06,
-        setstep_five_five20a06, 
-        step_five_five20a06Props,
-        setstep_five_five20a06Props,
-        new_text20b05,
-        setnew_text20b05, 
-        new_text20b05Props,
-        setnew_text20b05Props,
-        age_condition_text4ba0d,
-        setage_condition_text4ba0d, 
-        age_condition_text4ba0dProps,
-        setage_condition_text4ba0dProps,
-        age_limit_texte13dd,
-        setage_limit_texte13dd, 
-        age_limit_texte13ddProps,
-        setage_limit_texte13ddProps,
-        dob_condition_textf5c3d,
-        setdob_condition_textf5c3d, 
-        dob_condition_textf5c3dProps,
-        setdob_condition_textf5c3dProps,
-        text30518,
-        settext30518, 
-        text30518Props,
-        settext30518Props,
-        app_pdf_text682da,
-        setapp_pdf_text682da, 
-        app_pdf_text682daProps,
-        setapp_pdf_text682daProps,
-        application_nocea3d,
-        setapplication_nocea3d, 
-        application_nocea3dProps,
-        setapplication_nocea3dProps,
-        sms_email_textb0195,
-        setsms_email_textb0195, 
-        sms_email_textb0195Props,
-        setsms_email_textb0195Props,
+        tran_main_group1dc7f, 
+        settran_main_group1dc7f,
+        tran_main_group1dc7fProps, 
+        settran_main_group1dc7fProps,
+        tran_tab_group08b64, 
+        settran_tab_group08b64,
+        tran_tab_group08b64Props, 
+        settran_tab_group08b64Props,
+        view_all_tab4a963, 
+        setview_all_tab4a963,
+        view_all_tab4a963Props, 
+        setview_all_tab4a963Props,
+        view_all_tablec9e87, 
+        setview_all_tablec9e87,
+        view_all_tablec9e87Props, 
+        setview_all_tablec9e87Props,
+        view_all_journey_group67ce4, 
+        setview_all_journey_group67ce4,
+        view_all_journey_group67ce4Props, 
+        setview_all_journey_group67ce4Props,
+        failure_queue_tab69f01, 
+        setfailure_queue_tab69f01,
+        failure_queue_tab69f01Props, 
+        setfailure_queue_tab69f01Props,
+        failure_queue_tablea476f, 
+        setfailure_queue_tablea476f,
+        failure_queue_tablea476fProps, 
+        setfailure_queue_tablea476fProps,
+        failure_queue_journey_group36aba, 
+        setfailure_queue_journey_group36aba,
+        failure_queue_journey_group36abaProps, 
+        setfailure_queue_journey_group36abaProps,
+        success_queue_tabef582, 
+        setsuccess_queue_tabef582,
+        success_queue_tabef582Props, 
+        setsuccess_queue_tabef582Props,
+        success_queue_table63aae, 
+        setsuccess_queue_table63aae,
+        success_queue_table63aaeProps, 
+        setsuccess_queue_table63aaeProps,
+        success_queue_journey_group755eb, 
+        setsuccess_queue_journey_group755eb,
+        success_queue_journey_group755ebProps, 
+        setsuccess_queue_journey_group755ebProps,
+        return_queue_tab5611e, 
+        setreturn_queue_tab5611e,
+        return_queue_tab5611eProps, 
+        setreturn_queue_tab5611eProps,
+        return_queue_table267f0, 
+        setreturn_queue_table267f0,
+        return_queue_table267f0Props, 
+        setreturn_queue_table267f0Props,
+        return_queue_journey_group92c55, 
+        setreturn_queue_journey_group92c55,
+        return_queue_journey_group92c55Props, 
+        setreturn_queue_journey_group92c55Props,
+        operational_pending_tab67331, 
+        setoperational_pending_tab67331,
+        operational_pending_tab67331Props, 
+        setoperational_pending_tab67331Props,
+        tran_tablebf33f, 
+        settran_tablebf33f,
+        tran_tablebf33fProps, 
+        settran_tablebf33fProps,
+        vgph_source_main4eeb1, 
+        setvgph_source_main4eeb1,
+        vgph_source_main4eeb1Props, 
+        setvgph_source_main4eeb1Props,
+        operational_pending_journey_group63667, 
+        setoperational_pending_journey_group63667,
+        operational_pending_journey_group63667Props, 
+        setoperational_pending_journey_group63667Props,
+        prepare_btn_groupc141e, 
+        setprepare_btn_groupc141e,
+        prepare_btn_groupc141eProps, 
+        setprepare_btn_groupc141eProps,
+        dynamicactionseb6b1, 
+        setdynamicactionseb6b1,
+        dynamicactionseb6b1Props, 
+        setdynamicactionseb6b1Props,
+        operational_pending_table0a253, 
+        setoperational_pending_table0a253,
+        operational_pending_table0a253Props, 
+        setoperational_pending_table0a253Props,
+        technical_pending_tab0b23f, 
+        settechnical_pending_tab0b23f,
+        technical_pending_tab0b23fProps, 
+        settechnical_pending_tab0b23fProps,
+        technical_pending_table84f30, 
+        settechnical_pending_table84f30,
+        technical_pending_table84f30Props, 
+        settechnical_pending_table84f30Props,
+        technical_pending_journey_groupe4f03, 
+        settechnical_pending_journey_groupe4f03,
+        technical_pending_journey_groupe4f03Props, 
+        settechnical_pending_journey_groupe4f03Props,
+        notification_pending_tabac197, 
+        setnotification_pending_tabac197,
+        notification_pending_tabac197Props, 
+        setnotification_pending_tabac197Props,
+        notification_pending_tablebf98e, 
+        setnotification_pending_tablebf98e,
+        notification_pending_tablebf98eProps, 
+        setnotification_pending_tablebf98eProps,
+        notification_pending_journey_group85aa9, 
+        setnotification_pending_journey_group85aa9,
+        notification_pending_journey_group85aa9Props, 
+        setnotification_pending_journey_group85aa9Props,
+        main_group2004e, 
+        setmain_group2004e,
+        main_group2004eProps, 
+        setmain_group2004eProps,
+        retrieval_req_admi006_maingroupb3001, 
+        setretrieval_req_admi006_maingroupb3001,
+        retrieval_req_admi006_maingroupb3001Props, 
+        setretrieval_req_admi006_maingroupb3001Props,
+        retrievalrequestsubgroup93f48, 
+        setretrievalrequestsubgroup93f48,
+        retrievalrequestsubgroup93f48Props, 
+        setretrievalrequestsubgroup93f48Props,
+        dynamicactions3e91b, 
+        setdynamicactions3e91b,
+        dynamicactions3e91bProps, 
+        setdynamicactions3e91bProps,
+        groupb130a, 
+        setgroupb130a,
+        groupb130aProps, 
+        setgroupb130aProps,
+        header_group6dfa8, 
+        setheader_group6dfa8,
+        header_group6dfa8Props, 
+        setheader_group6dfa8Props,
+        transaction_tab_group0425e, 
+        settransaction_tab_group0425e,
+        transaction_tab_group0425eProps, 
+        settransaction_tab_group0425eProps,
+        dynamic_button_group6b08b, 
+        setdynamic_button_group6b08b,
+        dynamic_button_group6b08bProps, 
+        setdynamic_button_group6b08bProps,
+        cheque_infof6f5d, 
+        setcheque_infof6f5d,
+        cheque_infof6f5dProps, 
+        setcheque_infof6f5dProps,
+        cheque_info_grp7d02f, 
+        setcheque_info_grp7d02f,
+        cheque_info_grp7d02fProps, 
+        setcheque_info_grp7d02fProps,
+        check_scan_group32fc0, 
+        setcheck_scan_group32fc0,
+        check_scan_group32fc0Props, 
+        setcheck_scan_group32fc0Props,
+        details_groupbe5be, 
+        setdetails_groupbe5be,
+        details_groupbe5beProps, 
+        setdetails_groupbe5beProps,
+        details_info325a6, 
+        setdetails_info325a6,
+        details_info325a6Props, 
+        setdetails_info325a6Props,
+        cheque_info_groupf9709, 
+        setcheque_info_groupf9709,
+        cheque_info_groupf9709Props, 
+        setcheque_info_groupf9709Props,
+        cheque_info_tab_groupe95c3, 
+        setcheque_info_tab_groupe95c3,
+        cheque_info_tab_groupe95c3Props, 
+        setcheque_info_tab_groupe95c3Props,
+        failuers_tab_headerc581d, 
+        setfailuers_tab_headerc581d,
+        failuers_tab_headerc581dProps, 
+        setfailuers_tab_headerc581dProps,
+        failuers_tableeb197, 
+        setfailuers_tableeb197,
+        failuers_tableeb197Props, 
+        setfailuers_tableeb197Props,
+        vaildation_list64677, 
+        setvaildation_list64677,
+        vaildation_list64677Props, 
+        setvaildation_list64677Props,
+        vaildation_table6a149, 
+        setvaildation_table6a149,
+        vaildation_table6a149Props, 
+        setvaildation_table6a149Props,
+        comment_ist501b2, 
+        setcomment_ist501b2,
+        comment_ist501b2Props, 
+        setcomment_ist501b2Props,
+        comment_table9febb, 
+        setcomment_table9febb,
+        comment_table9febbProps, 
+        setcomment_table9febbProps,
+        tran_info0d144, 
+        settran_info0d144,
+        tran_info0d144Props, 
+        settran_info0d144Props,
+        tran_info_group8208b, 
+        settran_info_group8208b,
+        tran_info_group8208bProps, 
+        settran_info_group8208bProps,
+        tran_info_tablefb8c4, 
+        settran_info_tablefb8c4,
+        tran_info_tablefb8c4Props, 
+        settran_info_tablefb8c4Props,
+        rejected_info2a86d, 
+        setrejected_info2a86d,
+        rejected_info2a86dProps, 
+        setrejected_info2a86dProps,
+        reject_info31645, 
+        setreject_info31645,
+        reject_info31645Props, 
+        setreject_info31645Props,
+        rejected_info_listbfa34, 
+        setrejected_info_listbfa34,
+        rejected_info_listbfa34Props, 
+        setrejected_info_listbfa34Props,
+        beneficiary_list_group01b7b, 
+        setbeneficiary_list_group01b7b,
+        beneficiary_list_group01b7bProps, 
+        setbeneficiary_list_group01b7bProps,
+        ben_list_groupeba87, 
+        setben_list_groupeba87,
+        ben_list_groupeba87Props, 
+        setben_list_groupeba87Props,
+        benc_group01484, 
+        setbenc_group01484,
+        benc_group01484Props, 
+        setbenc_group01484Props,
+        group56f6c, 
+        setgroup56f6c,
+        group56f6cProps, 
+        setgroup56f6cProps,
+        transaction_tab_group281e7, 
+        settransaction_tab_group281e7,
+        transaction_tab_group281e7Props, 
+        settransaction_tab_group281e7Props,
+        dynamic_button_group08eab, 
+        setdynamic_button_group08eab,
+        dynamic_button_group08eabProps, 
+        setdynamic_button_group08eabProps,
+        cheque_infoa32be, 
+        setcheque_infoa32be,
+        cheque_infoa32beProps, 
+        setcheque_infoa32beProps,
+        cheque_info_grp6197e, 
+        setcheque_info_grp6197e,
+        cheque_info_grp6197eProps, 
+        setcheque_info_grp6197eProps,
+        check_scan_groupfd764, 
+        setcheck_scan_groupfd764,
+        check_scan_groupfd764Props, 
+        setcheck_scan_groupfd764Props,
+        cheque_info_group81049, 
+        setcheque_info_group81049,
+        cheque_info_group81049Props, 
+        setcheque_info_group81049Props,
+        cheque_info_tab_group0db8b, 
+        setcheque_info_tab_group0db8b,
+        cheque_info_tab_group0db8bProps, 
+        setcheque_info_tab_group0db8bProps,
+        tran_ist1bee3, 
+        settran_ist1bee3,
+        tran_ist1bee3Props, 
+        settran_ist1bee3Props,
+        tran_table31382, 
+        settran_table31382,
+        tran_table31382Props, 
+        settran_table31382Props,
+        comment_list0c406, 
+        setcomment_list0c406,
+        comment_list0c406Props, 
+        setcomment_list0c406Props,
+        comment_table44dab, 
+        setcomment_table44dab,
+        comment_table44dabProps, 
+        setcomment_table44dabProps,
+        validation_list36586, 
+        setvalidation_list36586,
+        validation_list36586Props, 
+        setvalidation_list36586Props,
+        validation_tablea1518, 
+        setvalidation_tablea1518,
+        validation_tablea1518Props, 
+        setvalidation_tablea1518Props,
+        tran_infoc1a60, 
+        settran_infoc1a60,
+        tran_infoc1a60Props, 
+        settran_infoc1a60Props,
+        tran_info_group1842f, 
+        settran_info_group1842f,
+        tran_info_group1842fProps, 
+        settran_info_group1842fProps,
+        tran_info_table1bad5, 
+        settran_info_table1bad5,
+        tran_info_table1bad5Props, 
+        settran_info_table1bad5Props,
+        comment_info3a34a, 
+        setcomment_info3a34a,
+        comment_info3a34aProps, 
+        setcomment_info3a34aProps,
+        cmt_info_group83d20, 
+        setcmt_info_group83d20,
+        cmt_info_group83d20Props, 
+        setcmt_info_group83d20Props,
+        cmt_info_table23e1f, 
+        setcmt_info_table23e1f,
+        cmt_info_table23e1fProps, 
+        setcmt_info_table23e1fProps,
+        rejected_info005b2, 
+        setrejected_info005b2,
+        rejected_info005b2Props, 
+        setrejected_info005b2Props,
+        reject_info89772, 
+        setreject_info89772,
+        reject_info89772Props, 
+        setreject_info89772Props,
+        rejected_info_list54c06, 
+        setrejected_info_list54c06,
+        rejected_info_list54c06Props, 
+        setrejected_info_list54c06Props,
+        group0a16c, 
+        setgroup0a16c,
+        group0a16cProps, 
+        setgroup0a16cProps,
+        transaction_tab_group55713, 
+        settransaction_tab_group55713,
+        transaction_tab_group55713Props, 
+        settransaction_tab_group55713Props,
+        dynamic_button_group023b8, 
+        setdynamic_button_group023b8,
+        dynamic_button_group023b8Props, 
+        setdynamic_button_group023b8Props,
+        cheque_infof37da, 
+        setcheque_infof37da,
+        cheque_infof37daProps, 
+        setcheque_infof37daProps,
+        cheque_info_grpaf3b6, 
+        setcheque_info_grpaf3b6,
+        cheque_info_grpaf3b6Props, 
+        setcheque_info_grpaf3b6Props,
+        check_scan_groupb3bc5, 
+        setcheck_scan_groupb3bc5,
+        check_scan_groupb3bc5Props, 
+        setcheck_scan_groupb3bc5Props,
+        cheque_info_group6a981, 
+        setcheque_info_group6a981,
+        cheque_info_group6a981Props, 
+        setcheque_info_group6a981Props,
+        cheque_info_tab_groupb732b, 
+        setcheque_info_tab_groupb732b,
+        cheque_info_tab_groupb732bProps, 
+        setcheque_info_tab_groupb732bProps,
+        tran_tabdce41, 
+        settran_tabdce41,
+        tran_tabdce41Props, 
+        settran_tabdce41Props,
+        tran_table1e1a3, 
+        settran_table1e1a3,
+        tran_table1e1a3Props, 
+        settran_table1e1a3Props,
+        comment_ist49399, 
+        setcomment_ist49399,
+        comment_ist49399Props, 
+        setcomment_ist49399Props,
+        vaildation_table15c4a, 
+        setvaildation_table15c4a,
+        vaildation_table15c4aProps, 
+        setvaildation_table15c4aProps,
+        tran_infobe732, 
+        settran_infobe732,
+        tran_infobe732Props, 
+        settran_infobe732Props,
+        tran_info_groupf89c3, 
+        settran_info_groupf89c3,
+        tran_info_groupf89c3Props, 
+        settran_info_groupf89c3Props,
+        tran_info_tablea99c0, 
+        settran_info_tablea99c0,
+        tran_info_tablea99c0Props, 
+        settran_info_tablea99c0Props,
+        rejected_infode532, 
+        setrejected_infode532,
+        rejected_infode532Props, 
+        setrejected_infode532Props,
+        reject_infoefea4, 
+        setreject_infoefea4,
+        reject_infoefea4Props, 
+        setreject_infoefea4Props,
+        rejected_info_list2143b, 
+        setrejected_info_list2143b,
+        rejected_info_list2143bProps, 
+        setrejected_info_list2143bProps,
+        comment_groupdc9af, 
+        setcomment_groupdc9af,
+        comment_groupdc9afProps, 
+        setcomment_groupdc9afProps,
+        dynamicactionsaac7b, 
+        setdynamicactionsaac7b,
+        dynamicactionsaac7bProps, 
+        setdynamicactionsaac7bProps,
+        outbound_or_inbound5e076,
+        setoutbound_or_inbound5e076, 
+        outbound_or_inbound5e076Props,
+        setoutbound_or_inbound5e076Props,
+        search14cf0,
+        setsearch14cf0, 
+        search14cf0Props,
+        setsearch14cf0Props,
+        refresh313d0,
+        setrefresh313d0, 
+        refresh313d0Props,
+        setrefresh313d0Props,
+        downloadcb505,
+        setdownloadcb505, 
+        downloadcb505Props,
+        setdownloadcb505Props,
+        new_payment7f5db,
+        setnew_payment7f5db, 
+        new_payment7f5dbProps,
+        setnew_payment7f5dbProps,
+        value_date_view_all3cde3,
+        setvalue_date_view_all3cde3, 
+        value_date_view_all3cde3Props,
+        setvalue_date_view_all3cde3Props,
+        dr_account_view_all54da6,
+        setdr_account_view_all54da6, 
+        dr_account_view_all54da6Props,
+        setdr_account_view_all54da6Props,
+        dr_name_view_all4fb9e,
+        setdr_name_view_all4fb9e, 
+        dr_name_view_all4fb9eProps,
+        setdr_name_view_all4fb9eProps,
+        dr_currency_view_all25d70,
+        setdr_currency_view_all25d70, 
+        dr_currency_view_all25d70Props,
+        setdr_currency_view_all25d70Props,
+        dr_amount_view_all88d6b,
+        setdr_amount_view_all88d6b, 
+        dr_amount_view_all88d6bProps,
+        setdr_amount_view_all88d6bProps,
+        cr_account_view_all19d14,
+        setcr_account_view_all19d14, 
+        cr_account_view_all19d14Props,
+        setcr_account_view_all19d14Props,
+        cr_name_view_all4c6e6,
+        setcr_name_view_all4c6e6, 
+        cr_name_view_all4c6e6Props,
+        setcr_name_view_all4c6e6Props,
+        cr_currency_view_allf383c,
+        setcr_currency_view_allf383c, 
+        cr_currency_view_allf383cProps,
+        setcr_currency_view_allf383cProps,
+        cr_amount_view_allf1723,
+        setcr_amount_view_allf1723, 
+        cr_amount_view_allf1723Props,
+        setcr_amount_view_allf1723Props,
+        uuid_view_allc0a46,
+        setuuid_view_allc0a46, 
+        uuid_view_allc0a46Props,
+        setuuid_view_allc0a46Props,
+        channel_name_view_all33724,
+        setchannel_name_view_all33724, 
+        channel_name_view_all33724Props,
+        setchannel_name_view_all33724Props,
+        remittance_info_view_all82afd,
+        setremittance_info_view_all82afd, 
+        remittance_info_view_all82afdProps,
+        setremittance_info_view_all82afdProps,
+        status_view_all47e6b,
+        setstatus_view_all47e6b, 
+        status_view_all47e6bProps,
+        setstatus_view_all47e6bProps,
+        product_code_view_allb0df6,
+        setproduct_code_view_allb0df6, 
+        product_code_view_allb0df6Props,
+        setproduct_code_view_allb0df6Props,
+        view_all_journeyd3ae9,
+        setview_all_journeyd3ae9, 
+        view_all_journeyd3ae9Props,
+        setview_all_journeyd3ae9Props,
+        value_date_failure_queue97022,
+        setvalue_date_failure_queue97022, 
+        value_date_failure_queue97022Props,
+        setvalue_date_failure_queue97022Props,
+        dr_account_failure_queuef9d2d,
+        setdr_account_failure_queuef9d2d, 
+        dr_account_failure_queuef9d2dProps,
+        setdr_account_failure_queuef9d2dProps,
+        dr_name_failure_queue0af07,
+        setdr_name_failure_queue0af07, 
+        dr_name_failure_queue0af07Props,
+        setdr_name_failure_queue0af07Props,
+        dr_currency_failure_queue1f621,
+        setdr_currency_failure_queue1f621, 
+        dr_currency_failure_queue1f621Props,
+        setdr_currency_failure_queue1f621Props,
+        dr_amount_failure_queue95d4e,
+        setdr_amount_failure_queue95d4e, 
+        dr_amount_failure_queue95d4eProps,
+        setdr_amount_failure_queue95d4eProps,
+        cr_account_failure_queuea7246,
+        setcr_account_failure_queuea7246, 
+        cr_account_failure_queuea7246Props,
+        setcr_account_failure_queuea7246Props,
+        cr_name_failure_queued2c9d,
+        setcr_name_failure_queued2c9d, 
+        cr_name_failure_queued2c9dProps,
+        setcr_name_failure_queued2c9dProps,
+        cr_currency_failure_queue2bbd0,
+        setcr_currency_failure_queue2bbd0, 
+        cr_currency_failure_queue2bbd0Props,
+        setcr_currency_failure_queue2bbd0Props,
+        cr_amount_failure_queue57c4d,
+        setcr_amount_failure_queue57c4d, 
+        cr_amount_failure_queue57c4dProps,
+        setcr_amount_failure_queue57c4dProps,
+        uuid_failure_queue03c86,
+        setuuid_failure_queue03c86, 
+        uuid_failure_queue03c86Props,
+        setuuid_failure_queue03c86Props,
+        product_code_failure_queue12297,
+        setproduct_code_failure_queue12297, 
+        product_code_failure_queue12297Props,
+        setproduct_code_failure_queue12297Props,
+        channel_name_failure_queue42953,
+        setchannel_name_failure_queue42953, 
+        channel_name_failure_queue42953Props,
+        setchannel_name_failure_queue42953Props,
+        remittance_info_failure_queue09d7a,
+        setremittance_info_failure_queue09d7a, 
+        remittance_info_failure_queue09d7aProps,
+        setremittance_info_failure_queue09d7aProps,
+        status_failure_queue0aef8,
+        setstatus_failure_queue0aef8, 
+        status_failure_queue0aef8Props,
+        setstatus_failure_queue0aef8Props,
+        failure_queue_journeyc8638,
+        setfailure_queue_journeyc8638, 
+        failure_queue_journeyc8638Props,
+        setfailure_queue_journeyc8638Props,
+        value_date_success_queue7b672,
+        setvalue_date_success_queue7b672, 
+        value_date_success_queue7b672Props,
+        setvalue_date_success_queue7b672Props,
+        dr_account_operational_pending10a49,
+        setdr_account_operational_pending10a49, 
+        dr_account_operational_pending10a49Props,
+        setdr_account_operational_pending10a49Props,
+        dr_name_success_queue867c6,
+        setdr_name_success_queue867c6, 
+        dr_name_success_queue867c6Props,
+        setdr_name_success_queue867c6Props,
+        dr_currency_success_queuebed59,
+        setdr_currency_success_queuebed59, 
+        dr_currency_success_queuebed59Props,
+        setdr_currency_success_queuebed59Props,
+        dr_amount_success_queueda254,
+        setdr_amount_success_queueda254, 
+        dr_amount_success_queueda254Props,
+        setdr_amount_success_queueda254Props,
+        cr_account_success_queue60480,
+        setcr_account_success_queue60480, 
+        cr_account_success_queue60480Props,
+        setcr_account_success_queue60480Props,
+        cr_name_success_queueaaeca,
+        setcr_name_success_queueaaeca, 
+        cr_name_success_queueaaecaProps,
+        setcr_name_success_queueaaecaProps,
+        cr_currency_success_queuef8e88,
+        setcr_currency_success_queuef8e88, 
+        cr_currency_success_queuef8e88Props,
+        setcr_currency_success_queuef8e88Props,
+        cr_amount_success_queueb80d4,
+        setcr_amount_success_queueb80d4, 
+        cr_amount_success_queueb80d4Props,
+        setcr_amount_success_queueb80d4Props,
+        uuid_success_queuec805b,
+        setuuid_success_queuec805b, 
+        uuid_success_queuec805bProps,
+        setuuid_success_queuec805bProps,
+        product_code_success_queue7c209,
+        setproduct_code_success_queue7c209, 
+        product_code_success_queue7c209Props,
+        setproduct_code_success_queue7c209Props,
+        channel_name_success_queueeddaf,
+        setchannel_name_success_queueeddaf, 
+        channel_name_success_queueeddafProps,
+        setchannel_name_success_queueeddafProps,
+        remittance_info_success_queue2f950,
+        setremittance_info_success_queue2f950, 
+        remittance_info_success_queue2f950Props,
+        setremittance_info_success_queue2f950Props,
+        status_success_queue019a2,
+        setstatus_success_queue019a2, 
+        status_success_queue019a2Props,
+        setstatus_success_queue019a2Props,
+        success_queue_journey68ac9,
+        setsuccess_queue_journey68ac9, 
+        success_queue_journey68ac9Props,
+        setsuccess_queue_journey68ac9Props,
+        value_date_return_queued2ef4,
+        setvalue_date_return_queued2ef4, 
+        value_date_return_queued2ef4Props,
+        setvalue_date_return_queued2ef4Props,
+        dr_account_return_queue49935,
+        setdr_account_return_queue49935, 
+        dr_account_return_queue49935Props,
+        setdr_account_return_queue49935Props,
+        dr_name_return_queue9bc38,
+        setdr_name_return_queue9bc38, 
+        dr_name_return_queue9bc38Props,
+        setdr_name_return_queue9bc38Props,
+        dr_currency_return_queue13566,
+        setdr_currency_return_queue13566, 
+        dr_currency_return_queue13566Props,
+        setdr_currency_return_queue13566Props,
+        dr_amount_return_queue2f324,
+        setdr_amount_return_queue2f324, 
+        dr_amount_return_queue2f324Props,
+        setdr_amount_return_queue2f324Props,
+        cr_account_return_queue21a57,
+        setcr_account_return_queue21a57, 
+        cr_account_return_queue21a57Props,
+        setcr_account_return_queue21a57Props,
+        cr_name_return_queuec8b2c,
+        setcr_name_return_queuec8b2c, 
+        cr_name_return_queuec8b2cProps,
+        setcr_name_return_queuec8b2cProps,
+        cr_currency_return_queue238cd,
+        setcr_currency_return_queue238cd, 
+        cr_currency_return_queue238cdProps,
+        setcr_currency_return_queue238cdProps,
+        cr_amount_return_queue13fec,
+        setcr_amount_return_queue13fec, 
+        cr_amount_return_queue13fecProps,
+        setcr_amount_return_queue13fecProps,
+        uuid_return_queue958c9,
+        setuuid_return_queue958c9, 
+        uuid_return_queue958c9Props,
+        setuuid_return_queue958c9Props,
+        product_code_return_queuee5e11,
+        setproduct_code_return_queuee5e11, 
+        product_code_return_queuee5e11Props,
+        setproduct_code_return_queuee5e11Props,
+        channel_name_return_queuebdabb,
+        setchannel_name_return_queuebdabb, 
+        channel_name_return_queuebdabbProps,
+        setchannel_name_return_queuebdabbProps,
+        remittance_info_return_queuef37f7,
+        setremittance_info_return_queuef37f7, 
+        remittance_info_return_queuef37f7Props,
+        setremittance_info_return_queuef37f7Props,
+        status_return_queue95903,
+        setstatus_return_queue95903, 
+        status_return_queue95903Props,
+        setstatus_return_queue95903Props,
+        return_queue_journeycc9d3,
+        setreturn_queue_journeycc9d3, 
+        return_queue_journeycc9d3Props,
+        setreturn_queue_journeycc9d3Props,
+        batch_name4ab83,
+        setbatch_name4ab83, 
+        batch_name4ab83Props,
+        setbatch_name4ab83Props,
+        uuid11477,
+        setuuid11477, 
+        uuid11477Props,
+        setuuid11477Props,
+        trs_status26fe6,
+        settrs_status26fe6, 
+        trs_status26fe6Props,
+        settrs_status26fe6Props,
+        count59dc8,
+        setcount59dc8, 
+        count59dc8Props,
+        setcount59dc8Props,
+        validate1f480,
+        setvalidate1f480, 
+        validate1f480Props,
+        setvalidate1f480Props,
+        operational_pending_journey1a1a5,
+        setoperational_pending_journey1a1a5, 
+        operational_pending_journey1a1a5Props,
+        setoperational_pending_journey1a1a5Props,
+        repair_button2845b,
+        setrepair_button2845b, 
+        repair_button2845bProps,
+        setrepair_button2845bProps,
+        verify_button78aaf,
+        setverify_button78aaf, 
+        verify_button78aafProps,
+        setverify_button78aafProps,
+        prepare_button7760e,
+        setprepare_button7760e, 
+        prepare_button7760eProps,
+        setprepare_button7760eProps,
+        hold_all_button5cbf0,
+        sethold_all_button5cbf0, 
+        hold_all_button5cbf0Props,
+        sethold_all_button5cbf0Props,
+        value_date_operational_pendingc6e1e,
+        setvalue_date_operational_pendingc6e1e, 
+        value_date_operational_pendingc6e1eProps,
+        setvalue_date_operational_pendingc6e1eProps,
+        dr_account_operational_pending5146b,
+        setdr_account_operational_pending5146b, 
+        dr_account_operational_pending5146bProps,
+        setdr_account_operational_pending5146bProps,
+        dr_name_operational_pendingcd5d0,
+        setdr_name_operational_pendingcd5d0, 
+        dr_name_operational_pendingcd5d0Props,
+        setdr_name_operational_pendingcd5d0Props,
+        dr_currency_operational_pending34b99,
+        setdr_currency_operational_pending34b99, 
+        dr_currency_operational_pending34b99Props,
+        setdr_currency_operational_pending34b99Props,
+        dr_amount_operational_pending70e3f,
+        setdr_amount_operational_pending70e3f, 
+        dr_amount_operational_pending70e3fProps,
+        setdr_amount_operational_pending70e3fProps,
+        cr_account_operational_pendingf9a9c,
+        setcr_account_operational_pendingf9a9c, 
+        cr_account_operational_pendingf9a9cProps,
+        setcr_account_operational_pendingf9a9cProps,
+        cr_name_operational_pending108f5,
+        setcr_name_operational_pending108f5, 
+        cr_name_operational_pending108f5Props,
+        setcr_name_operational_pending108f5Props,
+        cr_currency_operational_pending2726a,
+        setcr_currency_operational_pending2726a, 
+        cr_currency_operational_pending2726aProps,
+        setcr_currency_operational_pending2726aProps,
+        cr_amount_operational_pendingbce21,
+        setcr_amount_operational_pendingbce21, 
+        cr_amount_operational_pendingbce21Props,
+        setcr_amount_operational_pendingbce21Props,
+        uuid_operational_pendinga8ff6,
+        setuuid_operational_pendinga8ff6, 
+        uuid_operational_pendinga8ff6Props,
+        setuuid_operational_pendinga8ff6Props,
+        product_code_operational_pending6ecd4,
+        setproduct_code_operational_pending6ecd4, 
+        product_code_operational_pending6ecd4Props,
+        setproduct_code_operational_pending6ecd4Props,
+        channel_name_operational_pending2ab87,
+        setchannel_name_operational_pending2ab87, 
+        channel_name_operational_pending2ab87Props,
+        setchannel_name_operational_pending2ab87Props,
+        remittance_info_operational_pending282bc,
+        setremittance_info_operational_pending282bc, 
+        remittance_info_operational_pending282bcProps,
+        setremittance_info_operational_pending282bcProps,
+        status_operational_pending0df81,
+        setstatus_operational_pending0df81, 
+        status_operational_pending0df81Props,
+        setstatus_operational_pending0df81Props,
+        process_typee99d4,
+        setprocess_typee99d4, 
+        process_typee99d4Props,
+        setprocess_typee99d4Props,
+        trs_process_statusc050f,
+        settrs_process_statusc050f, 
+        trs_process_statusc050fProps,
+        settrs_process_statusc050fProps,
+        value_date_technical_pendinge0800,
+        setvalue_date_technical_pendinge0800, 
+        value_date_technical_pendinge0800Props,
+        setvalue_date_technical_pendinge0800Props,
+        dr_account_technical_pendingbc856,
+        setdr_account_technical_pendingbc856, 
+        dr_account_technical_pendingbc856Props,
+        setdr_account_technical_pendingbc856Props,
+        dr_name_failure_queuec1013,
+        setdr_name_failure_queuec1013, 
+        dr_name_failure_queuec1013Props,
+        setdr_name_failure_queuec1013Props,
+        dr_currency_failure_queue6e6de,
+        setdr_currency_failure_queue6e6de, 
+        dr_currency_failure_queue6e6deProps,
+        setdr_currency_failure_queue6e6deProps,
+        dr_amount_technical_pending5e6cc,
+        setdr_amount_technical_pending5e6cc, 
+        dr_amount_technical_pending5e6ccProps,
+        setdr_amount_technical_pending5e6ccProps,
+        cr_account_technical_pending3c4aa,
+        setcr_account_technical_pending3c4aa, 
+        cr_account_technical_pending3c4aaProps,
+        setcr_account_technical_pending3c4aaProps,
+        cr_name_technical_pending3e2c9,
+        setcr_name_technical_pending3e2c9, 
+        cr_name_technical_pending3e2c9Props,
+        setcr_name_technical_pending3e2c9Props,
+        cr_currency_failure_queuec41e5,
+        setcr_currency_failure_queuec41e5, 
+        cr_currency_failure_queuec41e5Props,
+        setcr_currency_failure_queuec41e5Props,
+        cr_amount_technical_pending1bc34,
+        setcr_amount_technical_pending1bc34, 
+        cr_amount_technical_pending1bc34Props,
+        setcr_amount_technical_pending1bc34Props,
+        uuid_technical_pendingbc6bb,
+        setuuid_technical_pendingbc6bb, 
+        uuid_technical_pendingbc6bbProps,
+        setuuid_technical_pendingbc6bbProps,
+        product_code_technical_pending11fe0,
+        setproduct_code_technical_pending11fe0, 
+        product_code_technical_pending11fe0Props,
+        setproduct_code_technical_pending11fe0Props,
+        channel_name_technical_pendinge182f,
+        setchannel_name_technical_pendinge182f, 
+        channel_name_technical_pendinge182fProps,
+        setchannel_name_technical_pendinge182fProps,
+        remittance_info_technical_pending78349,
+        setremittance_info_technical_pending78349, 
+        remittance_info_technical_pending78349Props,
+        setremittance_info_technical_pending78349Props,
+        status_technical_pending738a2,
+        setstatus_technical_pending738a2, 
+        status_technical_pending738a2Props,
+        setstatus_technical_pending738a2Props,
+        tech_pending_mk_retry_btn0fd3e,
+        settech_pending_mk_retry_btn0fd3e, 
+        tech_pending_mk_retry_btn0fd3eProps,
+        settech_pending_mk_retry_btn0fd3eProps,
+        tech_pending_mk_chk_reject_btndfd7b,
+        settech_pending_mk_chk_reject_btndfd7b, 
+        tech_pending_mk_chk_reject_btndfd7bProps,
+        settech_pending_mk_chk_reject_btndfd7bProps,
+        tech_pending_chk_approve_btn5d178,
+        settech_pending_chk_approve_btn5d178, 
+        tech_pending_chk_approve_btn5d178Props,
+        settech_pending_chk_approve_btn5d178Props,
+        technical_pending_journey6601c,
+        settechnical_pending_journey6601c, 
+        technical_pending_journey6601cProps,
+        settechnical_pending_journey6601cProps,
+        value_date_notification_pending59020,
+        setvalue_date_notification_pending59020, 
+        value_date_notification_pending59020Props,
+        setvalue_date_notification_pending59020Props,
+        dr_account_notification_pendinga96df,
+        setdr_account_notification_pendinga96df, 
+        dr_account_notification_pendinga96dfProps,
+        setdr_account_notification_pendinga96dfProps,
+        dr_name_notification_pendingee481,
+        setdr_name_notification_pendingee481, 
+        dr_name_notification_pendingee481Props,
+        setdr_name_notification_pendingee481Props,
+        dr_currency_notification_pendingb069d,
+        setdr_currency_notification_pendingb069d, 
+        dr_currency_notification_pendingb069dProps,
+        setdr_currency_notification_pendingb069dProps,
+        dr_amount_notification_pendingbeff7,
+        setdr_amount_notification_pendingbeff7, 
+        dr_amount_notification_pendingbeff7Props,
+        setdr_amount_notification_pendingbeff7Props,
+        cr_account_notification_pendingfcb3d,
+        setcr_account_notification_pendingfcb3d, 
+        cr_account_notification_pendingfcb3dProps,
+        setcr_account_notification_pendingfcb3dProps,
+        cr_name_notification_pending68687,
+        setcr_name_notification_pending68687, 
+        cr_name_notification_pending68687Props,
+        setcr_name_notification_pending68687Props,
+        cr_currency_notification_pending636bf,
+        setcr_currency_notification_pending636bf, 
+        cr_currency_notification_pending636bfProps,
+        setcr_currency_notification_pending636bfProps,
+        cr_amount_notification_pendingdbc46,
+        setcr_amount_notification_pendingdbc46, 
+        cr_amount_notification_pendingdbc46Props,
+        setcr_amount_notification_pendingdbc46Props,
+        uuid_notification_pending3d655,
+        setuuid_notification_pending3d655, 
+        uuid_notification_pending3d655Props,
+        setuuid_notification_pending3d655Props,
+        product_code_notification_pending704ca,
+        setproduct_code_notification_pending704ca, 
+        product_code_notification_pending704caProps,
+        setproduct_code_notification_pending704caProps,
+        channel_name_notification_pending80056,
+        setchannel_name_notification_pending80056, 
+        channel_name_notification_pending80056Props,
+        setchannel_name_notification_pending80056Props,
+        remittance_info_notification_pendinge8129,
+        setremittance_info_notification_pendinge8129, 
+        remittance_info_notification_pendinge8129Props,
+        setremittance_info_notification_pendinge8129Props,
+        status_notification_pending3a57f,
+        setstatus_notification_pending3a57f, 
+        status_notification_pending3a57fProps,
+        setstatus_notification_pending3a57fProps,
+        notify_pending_mk_retry_btnddf2c,
+        setnotify_pending_mk_retry_btnddf2c, 
+        notify_pending_mk_retry_btnddf2cProps,
+        setnotify_pending_mk_retry_btnddf2cProps,
+        notify_pending_chk_reject_btn2e87a,
+        setnotify_pending_chk_reject_btn2e87a, 
+        notify_pending_chk_reject_btn2e87aProps,
+        setnotify_pending_chk_reject_btn2e87aProps,
+        notify_pending_chk_approve_btnc7900,
+        setnotify_pending_chk_approve_btnc7900, 
+        notify_pending_chk_approve_btnc7900Props,
+        setnotify_pending_chk_approve_btnc7900Props,
+        notification_pending_journey33880,
+        setnotification_pending_journey33880, 
+        notification_pending_journey33880Props,
+        setnotification_pending_journey33880Props,
+        top_dividercf423,
+        settop_dividercf423, 
+        top_dividercf423Props,
+        settop_dividercf423Props,
+        trs_created_date787a1,
+        settrs_created_date787a1, 
+        trs_created_date787a1Props,
+        settrs_created_date787a1Props,
+        debtor_account_no4d280,
+        setdebtor_account_no4d280, 
+        debtor_account_no4d280Props,
+        setdebtor_account_no4d280Props,
+        debtor_name2a095,
+        setdebtor_name2a095, 
+        debtor_name2a095Props,
+        setdebtor_name2a095Props,
+        creditor_account_no2a769,
+        setcreditor_account_no2a769, 
+        creditor_account_no2a769Props,
+        setcreditor_account_no2a769Props,
+        payment_currency76f22,
+        setpayment_currency76f22, 
+        payment_currency76f22Props,
+        setpayment_currency76f22Props,
+        payment_amount71057,
+        setpayment_amount71057, 
+        payment_amount71057Props,
+        setpayment_amount71057Props,
+        uuid99c55,
+        setuuid99c55, 
+        uuid99c55Props,
+        setuuid99c55Props,
+        statusb4c12,
+        setstatusb4c12, 
+        statusb4c12Props,
+        setstatusb4c12Props,
+        bottom_dividerd100e,
+        setbottom_dividerd100e, 
+        bottom_dividerd100eProps,
+        setbottom_dividerd100eProps,
+        search26ced,
+        setsearch26ced, 
+        search26cedProps,
+        setsearch26cedProps,
+        clearf5757,
+        setclearf5757, 
+        clearf5757Props,
+        setclearf5757Props,
+        currencyd650f,
+        setcurrencyd650f, 
+        currencyd650fProps,
+        setcurrencyd650fProps,
+        control_amount_vale28be5,
+        setcontrol_amount_vale28be5, 
+        control_amount_vale28be5Props,
+        setcontrol_amount_vale28be5Props,
+        ok23cf0,
+        setok23cf0, 
+        ok23cf0Props,
+        setok23cf0Props,
+        cancel42401,
+        setcancel42401, 
+        cancel42401Props,
+        setcancel42401Props,
+        texta4f90,
+        settexta4f90, 
+        texta4f90Props,
+        settexta4f90Props,
+        corporate_name_textdf674,
+        setcorporate_name_textdf674, 
+        corporate_name_textdf674Props,
+        setcorporate_name_textdf674Props,
+        user_name_textd5038,
+        setuser_name_textd5038, 
+        user_name_textd5038Props,
+        setuser_name_textd5038Props,
+        bussines_date_text921d1,
+        setbussines_date_text921d1, 
+        bussines_date_text921d1Props,
+        setbussines_date_text921d1Props,
+        source_name438dc,
+        setsource_name438dc, 
+        source_name438dcProps,
+        setsource_name438dcProps,
+        trs_sub_org_codeb4906,
+        settrs_sub_org_codeb4906, 
+        trs_sub_org_codeb4906Props,
+        settrs_sub_org_codeb4906Props,
+        trs_created_by98283,
+        settrs_created_by98283, 
+        trs_created_by98283Props,
+        settrs_created_by98283Props,
+        business_date9f2cf,
+        setbusiness_date9f2cf, 
+        business_date9f2cfProps,
+        setbusiness_date9f2cfProps,
+        scan5d893,
+        setscan5d893, 
+        scan5d893Props,
+        setscan5d893Props,
+        save34941,
+        setsave34941, 
+        save34941Props,
+        setsave34941Props,
+        back7821f,
+        setback7821f, 
+        back7821fProps,
+        setback7821fProps,
+        cr_account9248c,
+        setcr_account9248c, 
+        cr_account9248cProps,
+        setcr_account9248cProps,
+        cr_named4c8f,
+        setcr_named4c8f, 
+        cr_named4c8fProps,
+        setcr_named4c8fProps,
+        dr_amount05946,
+        setdr_amount05946, 
+        dr_amount05946Props,
+        setdr_amount05946Props,
+        acc_no_details2ad9b,
+        setacc_no_details2ad9b, 
+        acc_no_details2ad9bProps,
+        setacc_no_details2ad9bProps,
+        checknocf964,
+        setchecknocf964, 
+        checknocf964Props,
+        setchecknocf964Props,
+        routingno28bd8,
+        setroutingno28bd8, 
+        routingno28bd8Props,
+        setroutingno28bd8Props,
+        checkdigit98f9f,
+        setcheckdigit98f9f, 
+        checkdigit98f9fProps,
+        setcheckdigit98f9fProps,
+        tran_code5948f,
+        settran_code5948f, 
+        tran_code5948fProps,
+        settran_code5948fProps,
+        accountnoa8be7,
+        setaccountnoa8be7, 
+        accountnoa8be7Props,
+        setaccountnoa8be7Props,
+        dr_customer_namee5472,
+        setdr_customer_namee5472, 
+        dr_customer_namee5472Props,
+        setdr_customer_namee5472Props,
+        clr_house_type_combobox5385e,
+        setclr_house_type_combobox5385e, 
+        clr_house_type_combobox5385eProps,
+        setclr_house_type_combobox5385eProps,
+        customwidgetdd6c2,
+        setcustomwidgetdd6c2, 
+        customwidgetdd6c2Props,
+        setcustomwidgetdd6c2Props,
+        checkbox07cf6,
+        setcheckbox07cf6, 
+        checkbox07cf6Props,
+        setcheckbox07cf6Props,
+        pre_btnb6bbc,
+        setpre_btnb6bbc, 
+        pre_btnb6bbcProps,
+        setpre_btnb6bbcProps,
+        next_btn97503,
+        setnext_btn97503, 
+        next_btn97503Props,
+        setnext_btn97503Props,
+        documentviewer83cd1,
+        setdocumentviewer83cd1, 
+        documentviewer83cd1Props,
+        setdocumentviewer83cd1Props,
+        details_text07dd0,
+        setdetails_text07dd0, 
+        details_text07dd0Props,
+        setdetails_text07dd0Props,
+        control_amount_text9a06a,
+        setcontrol_amount_text9a06a, 
+        control_amount_text9a06aProps,
+        setcontrol_amount_text9a06aProps,
+        total_amount_texta1784,
+        settotal_amount_texta1784, 
+        total_amount_texta1784Props,
+        settotal_amount_texta1784Props,
+        currecy_text16cae,
+        setcurrecy_text16cae, 
+        currecy_text16caeProps,
+        setcurrecy_text16caeProps,
+        chequ_numer_textc543f,
+        setchequ_numer_textc543f, 
+        chequ_numer_textc543fProps,
+        setchequ_numer_textc543fProps,
+        control_amount_valec2643,
+        setcontrol_amount_valec2643, 
+        control_amount_valec2643Props,
+        setcontrol_amount_valec2643Props,
+        taotal_aount7ee8f,
+        settaotal_aount7ee8f, 
+        taotal_aount7ee8fProps,
+        settaotal_aount7ee8fProps,
+        currency3c67c,
+        setcurrency3c67c, 
+        currency3c67cProps,
+        setcurrency3c67cProps,
+        number_chequeff887,
+        setnumber_chequeff887, 
+        number_chequeff887Props,
+        setnumber_chequeff887Props,
+        file_name12a23,
+        setfile_name12a23, 
+        file_name12a23Props,
+        setfile_name12a23Props,
+        vldode25618,
+        setvldode25618, 
+        vldode25618Props,
+        setvldode25618Props,
+        vldeasona2c45,
+        setvldeasona2c45, 
+        vldeasona2c45Props,
+        setvldeasona2c45Props,
+        cmnts634f4,
+        setcmnts634f4, 
+        cmnts634f4Props,
+        setcmnts634f4Props,
+        is_valid6953a,
+        setis_valid6953a, 
+        is_valid6953aProps,
+        setis_valid6953aProps,
+        check_no85254,
+        setcheck_no85254, 
+        check_no85254Props,
+        setcheck_no85254Props,
+        dr_sort_code9f806,
+        setdr_sort_code9f806, 
+        dr_sort_code9f806Props,
+        setdr_sort_code9f806Props,
+        tran_code96bbf,
+        settran_code96bbf, 
+        tran_code96bbfProps,
+        settran_code96bbfProps,
+        account_no870f5,
+        setaccount_no870f5, 
+        account_no870f5Props,
+        setaccount_no870f5Props,
+        id00758,
+        setid00758, 
+        id00758Props,
+        setid00758Props,
+        cr_account_numberb9f13,
+        setcr_account_numberb9f13, 
+        cr_account_numberb9f13Props,
+        setcr_account_numberb9f13Props,
+        amountae891,
+        setamountae891, 
+        amountae891Props,
+        setamountae891Props,
+        created_date2b901,
+        setcreated_date2b901, 
+        created_date2b901Props,
+        setcreated_date2b901Props,
+        statusb5faf,
+        setstatusb5faf, 
+        statusb5fafProps,
+        setstatusb5fafProps,
+        created_byd9391,
+        setcreated_byd9391, 
+        created_byd9391Props,
+        setcreated_byd9391Props,
+        modified_by80122,
+        setmodified_by80122, 
+        modified_by80122Props,
+        setmodified_by80122Props,
+        benificiary_text9d96a,
+        setbenificiary_text9d96a, 
+        benificiary_text9d96aProps,
+        setbenificiary_text9d96aProps,
+        crnamesearch3e52f,
+        setcrnamesearch3e52f, 
+        crnamesearch3e52fProps,
+        setcrnamesearch3e52fProps,
+        searchc8758,
+        setsearchc8758, 
+        searchc8758Props,
+        setsearchc8758Props,
+        ben_divider33ac0,
+        setben_divider33ac0, 
+        ben_divider33ac0Props,
+        setben_divider33ac0Props,
+        icon9216f,
+        seticon9216f, 
+        icon9216fProps,
+        seticon9216fProps,
+        account_holder_name50d62,
+        setaccount_holder_name50d62, 
+        account_holder_name50d62Props,
+        setaccount_holder_name50d62Props,
+        account_numberf0394,
+        setaccount_numberf0394, 
+        account_numberf0394Props,
+        setaccount_numberf0394Props,
+        confirm_dividerc881f,
+        setconfirm_dividerc881f, 
+        confirm_dividerc881fProps,
+        setconfirm_dividerc881fProps,
+        cancel_button690e6,
+        setcancel_button690e6, 
+        cancel_button690e6Props,
+        setcancel_button690e6Props,
+        confirm_button32510,
+        setconfirm_button32510, 
+        confirm_button32510Props,
+        setconfirm_button32510Props,
+        text38778,
+        settext38778, 
+        text38778Props,
+        settext38778Props,
+        corporate_name_textcfb53,
+        setcorporate_name_textcfb53, 
+        corporate_name_textcfb53Props,
+        setcorporate_name_textcfb53Props,
+        user_name_text93dfd,
+        setuser_name_text93dfd, 
+        user_name_text93dfdProps,
+        setuser_name_text93dfdProps,
+        bussines_date_textdc688,
+        setbussines_date_textdc688, 
+        bussines_date_textdc688Props,
+        setbussines_date_textdc688Props,
+        trs_sub_org_code702ea,
+        settrs_sub_org_code702ea, 
+        trs_sub_org_code702eaProps,
+        settrs_sub_org_code702eaProps,
+        source_namebd0ff,
+        setsource_namebd0ff, 
+        source_namebd0ffProps,
+        setsource_namebd0ffProps,
+        trs_created_bybc54e,
+        settrs_created_bybc54e, 
+        trs_created_bybc54eProps,
+        settrs_created_bybc54eProps,
+        business_datea1572,
+        setbusiness_datea1572, 
+        business_datea1572Props,
+        setbusiness_datea1572Props,
+        back15d50,
+        setback15d50, 
+        back15d50Props,
+        setback15d50Props,
+        save910d5,
+        setsave910d5, 
+        save910d5Props,
+        setsave910d5Props,
+        signature6b574,
+        setsignature6b574, 
+        signature6b574Props,
+        setsignature6b574Props,
+        digitalstamp95fc5,
+        setdigitalstamp95fc5, 
+        digitalstamp95fc5Props,
+        setdigitalstamp95fc5Props,
+        cr_accountcfde3,
+        setcr_accountcfde3, 
+        cr_accountcfde3Props,
+        setcr_accountcfde3Props,
+        cr_name5b716,
+        setcr_name5b716, 
+        cr_name5b716Props,
+        setcr_name5b716Props,
+        amount611e0,
+        setamount611e0, 
+        amount611e0Props,
+        setamount611e0Props,
+        acc_no_details625b1,
+        setacc_no_details625b1, 
+        acc_no_details625b1Props,
+        setacc_no_details625b1Props,
+        checknob551c,
+        setchecknob551c, 
+        checknob551cProps,
+        setchecknob551cProps,
+        routingnoe9033,
+        setroutingnoe9033, 
+        routingnoe9033Props,
+        setroutingnoe9033Props,
+        checkdigit35901,
+        setcheckdigit35901, 
+        checkdigit35901Props,
+        setcheckdigit35901Props,
+        tran_code01360,
+        settran_code01360, 
+        tran_code01360Props,
+        settran_code01360Props,
+        dr_account955c6,
+        setdr_account955c6, 
+        dr_account955c6Props,
+        setdr_account955c6Props,
+        dr_name3871c,
+        setdr_name3871c, 
+        dr_name3871cProps,
+        setdr_name3871cProps,
+        checkboxa7be4,
+        setcheckboxa7be4, 
+        checkboxa7be4Props,
+        setcheckboxa7be4Props,
+        signature_screen8ed0c,
+        setsignature_screen8ed0c, 
+        signature_screen8ed0cProps,
+        setsignature_screen8ed0cProps,
+        uuidd922b,
+        setuuidd922b, 
+        uuidd922bProps,
+        setuuidd922bProps,
+        documentviewer19291,
+        setdocumentviewer19291, 
+        documentviewer19291Props,
+        setdocumentviewer19291Props,
+        uuid8a8fc,
+        setuuid8a8fc, 
+        uuid8a8fcProps,
+        setuuid8a8fcProps,
+        tran_idc5928,
+        settran_idc5928, 
+        tran_idc5928Props,
+        settran_idc5928Props,
+        check_number0b1ae,
+        setcheck_number0b1ae, 
+        check_number0b1aeProps,
+        setcheck_number0b1aeProps,
+        status022d4,
+        setstatus022d4, 
+        status022d4Props,
+        setstatus022d4Props,
+        clr_house_type_combobox677a8,
+        setclr_house_type_combobox677a8, 
+        clr_house_type_combobox677a8Props,
+        setclr_house_type_combobox677a8Props,
+        cmta3d92,
+        setcmta3d92, 
+        cmta3d92Props,
+        setcmta3d92Props,
+        validation6828e,
+        setvalidation6828e, 
+        validation6828eProps,
+        setvalidation6828eProps,
+        is_valid368eb,
+        setis_valid368eb, 
+        is_valid368ebProps,
+        setis_valid368ebProps,
+        check_no61ab1,
+        setcheck_no61ab1, 
+        check_no61ab1Props,
+        setcheck_no61ab1Props,
+        dr_bank_code6dfe3,
+        setdr_bank_code6dfe3, 
+        dr_bank_code6dfe3Props,
+        setdr_bank_code6dfe3Props,
+        tran_code97c6d,
+        settran_code97c6d, 
+        tran_code97c6dProps,
+        settran_code97c6dProps,
+        dr_account2caac,
+        setdr_account2caac, 
+        dr_account2caacProps,
+        setdr_account2caacProps,
+        comments06784,
+        setcomments06784, 
+        comments06784Props,
+        setcomments06784Props,
+        id827fc,
+        setid827fc, 
+        id827fcProps,
+        setid827fcProps,
+        cr_account_numberc49df,
+        setcr_account_numberc49df, 
+        cr_account_numberc49dfProps,
+        setcr_account_numberc49dfProps,
+        amountb0c9f,
+        setamountb0c9f, 
+        amountb0c9fProps,
+        setamountb0c9fProps,
+        created_date2669c,
+        setcreated_date2669c, 
+        created_date2669cProps,
+        setcreated_date2669cProps,
+        statusc4547,
+        setstatusc4547, 
+        statusc4547Props,
+        setstatusc4547Props,
+        created_bya8f33,
+        setcreated_bya8f33, 
+        created_bya8f33Props,
+        setcreated_bya8f33Props,
+        modified_by89e5b,
+        setmodified_by89e5b, 
+        modified_by89e5bProps,
+        setmodified_by89e5bProps,
+        text5dc9a,
+        settext5dc9a, 
+        text5dc9aProps,
+        settext5dc9aProps,
+        corporate_name_text98ae2,
+        setcorporate_name_text98ae2, 
+        corporate_name_text98ae2Props,
+        setcorporate_name_text98ae2Props,
+        user_name_textfed90,
+        setuser_name_textfed90, 
+        user_name_textfed90Props,
+        setuser_name_textfed90Props,
+        bussines_date_textfefcb,
+        setbussines_date_textfefcb, 
+        bussines_date_textfefcbProps,
+        setbussines_date_textfefcbProps,
+        source_namec5b09,
+        setsource_namec5b09, 
+        source_namec5b09Props,
+        setsource_namec5b09Props,
+        trs_sub_org_codec1ce0,
+        settrs_sub_org_codec1ce0, 
+        trs_sub_org_codec1ce0Props,
+        settrs_sub_org_codec1ce0Props,
+        trs_created_by0d20a,
+        settrs_created_by0d20a, 
+        trs_created_by0d20aProps,
+        settrs_created_by0d20aProps,
+        business_date35b62,
+        setbusiness_date35b62, 
+        business_date35b62Props,
+        setbusiness_date35b62Props,
+        approve0be00,
+        setapprove0be00, 
+        approve0be00Props,
+        setapprove0be00Props,
+        rejecta5f53,
+        setrejecta5f53, 
+        rejecta5f53Props,
+        setrejecta5f53Props,
+        send_to_maker0e22f,
+        setsend_to_maker0e22f, 
+        send_to_maker0e22fProps,
+        setsend_to_maker0e22fProps,
+        hold_brn4f9c1,
+        sethold_brn4f9c1, 
+        hold_brn4f9c1Props,
+        sethold_brn4f9c1Props,
+        cancel63f5d,
+        setcancel63f5d, 
+        cancel63f5dProps,
+        setcancel63f5dProps,
+        cr_account22ad9,
+        setcr_account22ad9, 
+        cr_account22ad9Props,
+        setcr_account22ad9Props,
+        cr_name211e1,
+        setcr_name211e1, 
+        cr_name211e1Props,
+        setcr_name211e1Props,
+        amountadcb0,
+        setamountadcb0, 
+        amountadcb0Props,
+        setamountadcb0Props,
+        acc_no_details15a83,
+        setacc_no_details15a83, 
+        acc_no_details15a83Props,
+        setacc_no_details15a83Props,
+        check_no409c3,
+        setcheck_no409c3, 
+        check_no409c3Props,
+        setcheck_no409c3Props,
+        dr_bank_codecc791,
+        setdr_bank_codecc791, 
+        dr_bank_codecc791Props,
+        setdr_bank_codecc791Props,
+        check_digit405e7,
+        setcheck_digit405e7, 
+        check_digit405e7Props,
+        setcheck_digit405e7Props,
+        tran_code7b520,
+        settran_code7b520, 
+        tran_code7b520Props,
+        settran_code7b520Props,
+        dr_account482d0,
+        setdr_account482d0, 
+        dr_account482d0Props,
+        setdr_account482d0Props,
+        dr_name77e0c,
+        setdr_name77e0c, 
+        dr_name77e0cProps,
+        setdr_name77e0cProps,
+        checkbox0002d,
+        setcheckbox0002d, 
+        checkbox0002dProps,
+        setcheckbox0002dProps,
+        uuidc486a,
+        setuuidc486a, 
+        uuidc486aProps,
+        setuuidc486aProps,
+        documentviewer4b522,
+        setdocumentviewer4b522, 
+        documentviewer4b522Props,
+        setdocumentviewer4b522Props,
+        uuid362d3,
+        setuuid362d3, 
+        uuid362d3Props,
+        setuuid362d3Props,
+        tran_id3d41f,
+        settran_id3d41f, 
+        tran_id3d41fProps,
+        settran_id3d41fProps,
+        check_number81cb2,
+        setcheck_number81cb2, 
+        check_number81cb2Props,
+        setcheck_number81cb2Props,
+        statuscc5a1,
+        setstatuscc5a1, 
+        statuscc5a1Props,
+        setstatuscc5a1Props,
+        cmnts554b7,
+        setcmnts554b7, 
+        cmnts554b7Props,
+        setcmnts554b7Props,
+        is_valid363b1,
+        setis_valid363b1, 
+        is_valid363b1Props,
+        setis_valid363b1Props,
+        check_no00aea,
+        setcheck_no00aea, 
+        check_no00aeaProps,
+        setcheck_no00aeaProps,
+        dr_sort_codef02d2,
+        setdr_sort_codef02d2, 
+        dr_sort_codef02d2Props,
+        setdr_sort_codef02d2Props,
+        tran_code04441,
+        settran_code04441, 
+        tran_code04441Props,
+        settran_code04441Props,
+        account_no4713b,
+        setaccount_no4713b, 
+        account_no4713bProps,
+        setaccount_no4713bProps,
+        id9d96f,
+        setid9d96f, 
+        id9d96fProps,
+        setid9d96fProps,
+        cr_account_number94997,
+        setcr_account_number94997, 
+        cr_account_number94997Props,
+        setcr_account_number94997Props,
+        amount35017,
+        setamount35017, 
+        amount35017Props,
+        setamount35017Props,
+        created_date305a4,
+        setcreated_date305a4, 
+        created_date305a4Props,
+        setcreated_date305a4Props,
+        status170a2,
+        setstatus170a2, 
+        status170a2Props,
+        setstatus170a2Props,
+        created_by8507a,
+        setcreated_by8507a, 
+        created_by8507aProps,
+        setcreated_by8507aProps,
+        modified_by4ae13,
+        setmodified_by4ae13, 
+        modified_by4ae13Props,
+        setmodified_by4ae13Props,
+        textarea8373f,
+        settextarea8373f, 
+        textarea8373fProps,
+        settextarea8373fProps,
+        comment_cancel47b4b,
+        setcomment_cancel47b4b, 
+        comment_cancel47b4bProps,
+        setcomment_cancel47b4bProps,
+        send_to_maker_save0372f,
+        setsend_to_maker_save0372f, 
+        send_to_maker_save0372fProps,
+        setsend_to_maker_save0372fProps,
+        customwidget8d825,
+        setcustomwidget8d825, 
+        customwidget8d825Props,
+        setcustomwidget8d825Props,
         ////// screen states 
-          bgcreatecusapp_v1,
-          setbgcreatecusapp_v1,
-          bgcreatecusapp_v1Props,
-          setbgcreatecusapp_v1Props,
-          bgcustomerform_v1,
-          setbgcustomerform_v1,
-          bgcustomerform_v1Props,
-          setbgcustomerform_v1Props,
-          agealert_v1,
-          setagealert_v1,
-          agealert_v1Props,
-          setagealert_v1Props,
-          bghandbackscreen_v1,
-          setbghandbackscreen_v1,
-          bghandbackscreen_v1Props,
-          setbghandbackscreen_v1Props,
+          transactionproduct_v1,
+          settransactionproduct_v1,
+          transactionproduct_v1Props,
+          settransactionproduct_v1Props,
+          transactionsearch_v1,
+          settransactionsearch_v1,
+          transactionsearch_v1Props,
+          settransactionsearch_v1Props,
+          scaninformation_v1,
+          setscaninformation_v1,
+          scaninformation_v1Props,
+          setscaninformation_v1Props,
+          batchscreenprocess_v1,
+          setbatchscreenprocess_v1,
+          batchscreenprocess_v1Props,
+          setbatchscreenprocess_v1Props,
+          corporateaccountnumberdetailpop_v1,
+          setcorporateaccountnumberdetailpop_v1,
+          corporateaccountnumberdetailpop_v1Props,
+          setcorporateaccountnumberdetailpop_v1Props,
+          transactionrepairscreen_v1,
+          settransactionrepairscreen_v1,
+          transactionrepairscreen_v1Props,
+          settransactionrepairscreen_v1Props,
+          transactionmanagement_v1,
+          settransactionmanagement_v1,
+          transactionmanagement_v1Props,
+          settransactionmanagement_v1Props,
+          commentscreen_v1,
+          setcommentscreen_v1,
+          commentscreen_v1Props,
+          setcommentscreen_v1Props,
         //////////
 
         ///////// dfd
-        dfd_guaranteetypedfd_v1Props,
-        setdfd_guaranteetypedfd_v1Props,
-        dfd_countrydfd_v1Props,
-        setdfd_countrydfd_v1Props,
-        dfd_currencydfd_v1Props,
-        setdfd_currencydfd_v1Props,
+        dfd_combocurrencysearch_v1Props,
+        setdfd_combocurrencysearch_v1Props,
+        dfd_transaction_v1Props,
+        setdfd_transaction_v1Props,
+        dfd_beneficiarylistquery_v1Props,
+        setdfd_beneficiarylistquery_v1Props,
+        dfd_transaction_transactionproduct_v1Props,
+        setdfd_transaction_transactionproduct_v1Props,
+        dfd_trancodecombo_v1Props,
+        setdfd_trancodecombo_v1Props,
+        dfd_sourcebatchtran_v1Props,
+        setdfd_sourcebatchtran_v1Props,
+        dfd_chequescanquery_v1Props,
+        setdfd_chequescanquery_v1Props,
+        dfd_currencycombo_v1Props,
+        setdfd_currencycombo_v1Props,
+        dfd_commentlist_v1Props,
+        setdfd_commentlist_v1Props,
+        dfd_chequebindquery_v1Props,
+        setdfd_chequebindquery_v1Props,
+        dfd_transactionproductstatuscount_v1Props,
+        setdfd_transactionproductstatuscount_v1Props,
+        dfd_journey_v1Props,
+        setdfd_journey_v1Props,
         refetch,
         setRefetch,
         searchParam,

@@ -1,20 +1,20 @@
 apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
-  name: ct003-bg-uf-generator-httproute
-  namespace: ct003-bg-uf-v1
+  name: ct005-ccs-uf-generator-httproute
+  namespace: ct005-ccs-uf-v1
 spec:
   parentRefs:
-    - name: tdpchn-gw
+    - name: bsr3-gw
       namespace: kgateway-system
       sectionName: https
   hostnames:
-    - "tgadev3.toruslowcode.com"
+    - "tgaprod1910.toruslowcode.com"
   rules:
     - matches:
         - path:
             type: PathPrefix
-            value: /ct003/bg/bg/v1
+            value: /ct005/gss/ccs/v1
       backendRefs:
-        - name: ct003-bg-uf-generator
+        - name: ct005-ccs-uf-generator
           port: 443

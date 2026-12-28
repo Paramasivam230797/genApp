@@ -111,7 +111,6 @@ export class DynamicFlowService {
     private readonly lockservice: LockService,
     private readonly envData:EnvData,   
       private readonly http : HttpService,
-    private readonly temporalService: TemporalService,
    ){}
     private getKafkaInstance(): Kafka {
         if (!this.kafka) {
@@ -133,13 +132,13 @@ export class DynamicFlowService {
         if (!runInline && afi?.temporalFlowEnabled) {
             // Connects to Temporal directly through the Temporal client (src/temporal/temporal.service.ts)
             let response
-            try {
-                this.logger.log(`${nodeType} sent to Temporal`)
-                response = await this.temporalService.runFlowNode(input)
-            } catch (error) {
-                // runFlowNode throws only when the workflow did not run (worker down / start failed), so running inline is safe
-                this.logger.warn(`Temporal not available (${error?.message}), running ${nodeType} inline`)
-            }
+            // try {
+            //     this.logger.log(`${nodeType} sent to Temporal`)
+            //     response = await this.temporalService.runFlowNode(input)
+            // } catch (error) {
+            //     // runFlowNode throws only when the workflow did not run (worker down / start failed), so running inline is safe
+            //     this.logger.warn(`Temporal not available (${error?.message}), running ${nodeType} inline`)
+            // }
             if (response) {
                 const { workflowId, result, error } = response
                 if (error) {
@@ -199,7 +198,7 @@ export class DynamicFlowService {
         let upId = pfdto.upId
         this.logger.log('UPID', upId);
         let key: string = pfdto.key
-        let inputparam = pfdto.data
+        let inputparam = pfdto.data ? pfdto.data : {}
         let token = pfdto.token
         let nodeId = pfdto.nodeId
         let nodeType = pfdto.nodeType
@@ -1105,29 +1104,7 @@ export class DynamicFlowService {
                                                         // (and MITM protection) for every outbound call that didn't
                                                         // configure a custom agent.
 
-                                                        if (contentType == 'application/json' && mapObj && Object.keys(mapObj).length > 0) {
-                                                            //if (referenceKey.includes(':FNK:API-APIPD:')) {
-                                                            //     mapObj['trs_event_process_status'] = sourceStatus;
-                                                            //     mapObj['trs_process_id'] = upId;
-                                                            //     mapObj['trs_created_by'] = SessionToken?.loginId;
-                                                            //     mapObj['trs_access_profile'] = SessionToken?.selectedAccessProfile;
-                                                            //     mapObj['trs_org_grp_code'] = SessionToken?.orgGrpCode;
-                                                            //     mapObj['trs_org_code'] = SessionToken?.orgCode;
-                                                            //     mapObj['trs_role_grp_code'] = SessionToken?.roleGrpCode;
-                                                            //     mapObj['trs_role_code'] = SessionToken?.roleCode;
-                                                            //     mapObj['trs_ps_code'] = SessionToken?.psCode;
-                                                            //     mapObj['trs_ps_grp_code'] = SessionToken?.psGrpCode;
-                                                            //     // mapObj['trs_creator_email'] = tokenDecode?.email;
-                                                            //     mapObj['trs_sub_org_grp_code'] = SessionToken?.subOrgGrpCode;
-                                                            //     mapObj['trs_sub_org_code'] = SessionToken?.subOrgCode;  
-                                                            //     if(!mapObj?.['trs_product_code'])
-                                                            //         mapObj['trs_product_code'] = SessionToken?.psCode
-                                                            //     if(!mapObj?.['trs_tenant_id'])
-                                                            //         mapObj['trs_tenant_id'] = SessionToken?.tenantId   
-                                                            //     if(!mapObj?.['trs_app_code'])
-                                                            //         mapObj['trs_app_code'] = SessionToken?.app                                                             
-                                                            // }
-                                                            
+                                                        if (contentType == 'application/json' && mapObj && Object.keys(mapObj).length > 0) {                                                            
                                                             if([
                                                                 'post_scheduler_startAllScheduler','post_scheduler_startSpecificScheduler',
                                                                 'post_scheduler_stopAllScheduler','post_scheduler_stopSpecificScheduler'
@@ -4390,8 +4367,10 @@ export class DynamicFlowService {
                                 await this.redisService.setJsonData(processedKey + upId + ':rule',JSON.stringify(Array.isArray(datasetSchemaRes) && datasetSchemaRes?.length>0 ?datasetSchemaRes[0]:datasetSchemaRes),collectionName,nodeName);
                                 return { status: 200, targetStatus: targetStatus, data: datasetSchemaRes };
                             }
-                            else
+                            else{
+                                await this.redisService.setJsonData(processedKey + upId + ':NPV:' + poNode[j]?.nodeName + '.PRO', JSON.stringify(finalRes), collectionName, 'response');
                                 return { status: 200, targetStatus: targetStatus, data: inputparam };
+                            }
                         } else {
                             throw new CustomException(`Data Mapping not found for ${poNode[j].nodeName}`, 404);
                         }
@@ -6342,6 +6321,7 @@ export class DynamicFlowService {
                     let templateJson = JSON.parse(await this.redisService.getJsonData(templateKey,collectionName))
                       if(!templateJson) throw new CustomException('template value not found',404)
                     let content_info = templateJson?.content_info
+                    subject = templateJson?.contact_info?.subject
                         if(!content_info) throw new CustomException('template content not found',404)
                      let childInsertArr = []
                     if (internalEdges && internalEdges.hasOwnProperty(poNode[j]?.nodeId)) {
@@ -6371,11 +6351,11 @@ export class DynamicFlowService {
                                 const regex = new RegExp(`\\$\\$${key}`, 'g');
                                 const value = mapobj[key]//typeof mapobj[key] === 'string' ? `'${mapobj[key]}'` : mapobj[key];
                                 content_info = content_info.replace(regex, value);
+                                subject = subject.replace(regex, value);
                             });
                         }                                            
                         if(communicationType == 'email'){
-                         to = mapobj?.['to']                      
-                         subject = templateJson?.contact_info?.subject
+                         to = mapobj?.['to']
                          cc = mapobj?.['cc']
                          bcc = mapobj?.['bcc']
                         let provider = communicationConfig?.email?.value?.provider?.value                      
@@ -6950,7 +6930,7 @@ private getTransport(emailConfig) {
                 for (let r = 0; r < inputparam.length; r++) {
                     inputparam[r] = Object.assign(inputparam[r], { [nodeName]: data });
                 }
-            } else if (Object.keys(inputparam).length > 0) {
+            } else if (inputparam) {
                 Object.assign(inputparam, { [nodeName]: data });
             }
             return inputparam;
@@ -8466,6 +8446,8 @@ private getTransport(emailConfig) {
                 if (Object.keys(mapObj).length > 0) {                   
                     await this.assignDefaultColumns(mapObj, defaultValues, upId);
                     childInsertArr.push(mapObj);
+                }else if(childInsertArr?.length>0){
+                    await this.assignDefaultColumns(childInsertArr, defaultValues, upId);
                 }
             }
             }

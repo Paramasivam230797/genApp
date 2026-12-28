@@ -1,5 +1,5 @@
 let data:any ={
-  "bgDpd": {
+  "CCS_DPD": {
     "encryptionType": {
       "name": "encryptionType",
       "_type": "select",

@@ -1,5 +1,5 @@
 /* {
-  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT003:AFGK:BG:AFK:BG:AFVK:v1:bldc",
+  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT005:AFGK:GSS:AFK:CCS:AFVK:v1:bldc",
   "ufKey": "Logs Screen",
   "screenName": "logs",
   "screenLabel": "logs",
@@ -14,7 +14,7 @@
           "key": "Logs Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdpfs3dev.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
+          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
         },
         {
           "name": "user",
@@ -22,18 +22,18 @@
           "key": "User Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdpfs3dev.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
+          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
         }
       ],
       "items": [],
-      "icon": "https://tdpfs3dev.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
+      "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
     },
     {
-      "menuGroupLabel": "Customer Form",
+      "menuGroupLabel": "Transaction",
       "screenDetails": [
         {
-          "name": "customer form",
-          "key": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1",
+          "name": "transaction",
+          "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
         }
@@ -43,47 +43,39 @@
   ],
   "setupData": {
     "appInfo": {
-      "needAutoDbPush": true,
-      "name": "Bank Guarantee",
-      "code": "BG",
+      "needAutoDbPush": false,
+      "name": "CCS",
+      "code": "CCS",
       "appTenants": [],
-      "applicationUniqueId": "8291f326-206b-4e4e-89a6-01d9e96c6ca3",
-      "deploymentArtifactKey": "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:BG:AFGK:BG:AFK:bgDpd:AFVK:v1",
-      "appGrpName": "Bank Guarantee",
-      "appGrpCode": "BG",
-      "fusionAuthAppClientSecret": "gwSeq2xTYs-W7GmxpL9Gbr5vtZeto3RrkzR1S1TyIbU"
+      "applicationUniqueId": "ae093d5d-f44a-444b-afab-9476f31e7dca",
+      "appGrpName": "GSS",
+      "appGrpCode": "GSS",
+      "fusionAuthAppClientSecret": "AKE3Mkrdhezw9vln9mTV-Wnb8WVEivZ3BY0KTxqtmbc"
     },
-    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT003:AFK:PROFILE:AFVK:v1:appearance",
-    "selectedPresetKey": "1789190852729",
-    "group-bg-color": "#ffffff",
-    "fontSize": {
-      "preferredVw": "1",
-      "minPx": "6",
-      "maxPx": "12"
-    },
+    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT005:AFK:PROFILE:AFVK:v1:appearance",
+    "selectedPresetKey": "1770622856961",
+    "fontSize": "Small",
     "direction": "LTR",
-    "brandColor": "#635BFF",
-    "selectionColor": "#c2caff",
-    "hoverColor": "#cfd2e2",
-    "borderRadius": "s",
-    "topbarColor": "#ffffff",
-    "menubarColor": "#ffffff",
+    "brandColor": "#F44336",
+    "selectionColor": "#F44336",
+    "hoverColor": "#F44336",
+    "borderRadius": "xl",
     "sidebarStyle": "",
     "navigationStyles": "horizontal",
     "theme": "light",
-    "layoutMode": "fluid",
+    "layoutMode": "detached",
     "mobileAppearance": {
       "language": "English",
       "direction": "LTR",
       "theme": "light",
       "brandColors": {
-        "primary": "#062684",
-        "secondary": "#dad7d7",
-        "tertiary": "#000000"
+        "primary": "#4b39ef",
+        "secondary": "#39d2c0",
+        "tertiary": "#ee8b60"
       },
       "accentColors": {
-        "accentOne": "#fafafa",
-        "accentTwo": "#646464"
+        "accentOne": "#4c4b39ef",
+        "accentTwo": "#4d39d2c0"
       },
       "utilityColors": {
         "lightMode": {
@@ -120,23 +112,26 @@
       "navigationStyle": "Bottom Navigation",
       "drawerStyle": ""
     },
-    "page-bg-color": "#ffffff",
     "language": "English",
-    "name": "TAG",
-    "appBackgroundImage": "",
     "fontFamily": [
       {
-        "label": "Google Sans",
-        "fontUrl": "https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        "label": "Inter",
+        "fontUrl": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      },
+      {
+        "label": "Inter",
+        "fontUrl": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       }
     ],
-    "text-body-font": "Google Sans",
-    "text-header-font": "Google Sans",
-    "text-display-font": "Google Sans"
+    "text-body-font": "",
+    "text-header-font": "",
+    "text-display-font": "",
+    "name": "Preset 1",
+    "appBackgroundImage": "torus/9.1/CT005/resources/images/Soft Crimson Pink Gradient Waves.png"
   },
-  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT003:AFGK:BG:AFK:BG:AFVK:v1:appearance",
+  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT005:AFGK:GSS:AFK:CCS:AFVK:v1:appearance",
   "allKeys": [
-    "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
+    "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1"
   ],
   "loginDetails": {
     "loginId": "madhu",
@@ -165,7 +160,7 @@
         }
       }
     },
-    "lastActive": "2026-11-04T05:07:18.207Z",
+    "lastActive": "2026-12-03T18:41:19.020Z",
     "client": "CT001",
     "users": "madhuMadhu Bala",
     "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
@@ -178,47 +173,42 @@
       "deletedItems": [
         {
           "name": "logo",
-          "gridColumn": "1/3",
-          "gridSize": 24
+          "gridColumn": "1/2"
         },
         {
           "name": "app logo",
-          "gridColumn": "3/7",
-          "gridSize": 24
+          "gridColumn": "2/4"
         },
         {
           "name": "menu items",
-          "gridColumn": "7/17",
-          "gridRow": "1/11",
-          "gridSize": 24
+          "gridColumn": "4/9",
+          "gridRow": "1/6"
         },
         {
           "name": "opr matrix",
-          "gridColumn": "17/23",
-          "gridRow": "11/17",
-          "gridSize": 24
+          "gridColumn": "9/12",
+          "gridRow": "6/9"
         },
         {
           "name": "profile",
-          "gridColumn": "23/25",
-          "gridRow": "23/25",
-          "gridSize": 24
+          "gridColumn": "12/13",
+          "gridRow": "12/13"
         }
       ]
     },
-    "landingScreen": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
+    "landingScreen": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1"
   },
   "allKeyswithScreenNames": [
     {
-      "screenName": "customer form",
-      "screensName": "customer_form-v1",
-      "ufKey": "CK:CT003:FNGK:AF:FNK:UF-UFW:CATK:BG:AFGK:BG:AFK:bgCreateCusApp:AFVK:v1"
+      "screenName": "transaction",
+      "screensName": "transaction-v1",
+      "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1"
     }
   ],
-  "deploymentArtifactKey": "CK:CT003:FNGK:AF:FNK:CDF-DPD:CATK:BG:AFGK:BG:AFK:bgDpd:AFVK:v1",
-  "appGroupDesc": "Bank Guarantee",
+  "deploymentArtifactKey": "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:GSS:AFGK:CCS:AFK:CCS_DPD:AFVK:v1",
+  "appGroupDesc": "GSS",
   "logType": "dfs",
-  "appDesc": "Bank Guarantee",
+  "appDesc": "CCS",
   "isOld": true,
   "clientCode": "CT001"
 } */
@@ -236,8 +226,8 @@ import { COOKIE_PREFIX } from '@/lib/cookies';
 import { getServerPublicEnv } from '@/app/components/public-env';
 
 export const metadata: Metadata = {
-  title: 'Bank Guarantee',
-  description: 'Bank Guarantee Generated by Torus'
+  title: 'CCS',
+  description: 'CCS Generated by Torus'
 }
 
 export default async function RootLayout({

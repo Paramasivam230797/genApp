@@ -1,20 +1,20 @@
 apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
-  name: ct003-bg-df-generator-httproute
-  namespace: ct003-bg-df-v1
+  name: ct005-ccs-df-generator-httproute
+  namespace: ct005-ccs-df-v1
 spec:
   parentRefs:
-    - name: tdpchn-gw
+    - name: bsr3-gw
       namespace: kgateway-system
       sectionName: https  
   hostnames:
-    - "tgadev3.toruslowcode.com"
+    - "tgaprod1910.toruslowcode.com"
   rules:
     - matches:
         - path:
             type: PathPrefix
-            value: /ct003/bg/bg/v1/api/
+            value: /ct005/gss/ccs/v1/api/
       filters:
         - type: URLRewrite
           urlRewrite:
@@ -22,7 +22,7 @@ spec:
               type: ReplacePrefixMatch
               replacePrefixMatch: /
       backendRefs:
-        - name: ct003-bg-df-generator
+        - name: ct005-ccs-df-generator
           port: 443 
           
       timeouts:
@@ -30,7 +30,7 @@ spec:
     - matches:
         - path:
             type: Exact
-            value: /ct003/bg/bg/v1/api     
+            value: /ct005/gss/ccs/v1/api     
       filters:
         - type: URLRewrite
           urlRewrite:
@@ -38,7 +38,7 @@ spec:
               type: ReplaceFullPath
               replaceFullPath: /
       backendRefs:
-        - name: ct003-bg-df-generator
+        - name: ct005-ccs-df-generator
           port: 443
 
       timeouts:

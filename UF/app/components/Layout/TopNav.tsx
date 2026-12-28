@@ -12,7 +12,7 @@ import { BsThreeDots } from 'react-icons/bs'
 import { DropdownMenu } from '@/components/DropdownMenu'
 import { getCdnImage } from '../../utils/getAssets'
 import OPRTopNavSelector from './OPRTopNavSelector'
-import OPRTemplate from './OPRTemplate'
+import OPRTemplate, { OprPopup } from './OPRTemplate'
 import { twMerge } from 'tailwind-merge'
 import { useTheme } from '@/hooks/useTheme'
 import Popup from '@/components/Popup'
@@ -101,7 +101,12 @@ const TopNav = ({
   const [visibleItems, setVisibleItems] = useState<MenuItem[]>(navData || [])
   const [hiddenItems, setHiddenItems] = useState<MenuItem[]>([])
   const tp_ps = getCookie('tp_ps')
-  const [isPopoverOpen, setIsPopoverOpen] = useState(false)
+  //const [isPopoverOpen, setIsPopoverOpen] = useState(false)
+  const [activePopup, setActivePopup] = useState<OprPopup>(null)
+  const isPopoverOpen = activePopup === 'profile'
+  useEffect(() => {
+    setActivePopup(null)
+  }, [pathname])
   const popoverButtonElement = useRef(null)
   const brandTextColor = useMemo(() => {
     return isLightColor(brandColor)
@@ -194,7 +199,7 @@ const TopNav = ({
 
     // Re-check once fonts are loaded, as text width changes after that
     if (typeof document !== 'undefined' && (document as any).fonts?.ready) {
-      ;(document as any).fonts.ready.then(checkOverflow)
+      (document as any).fonts.ready.then(checkOverflow)
     }
 
     return () => {
@@ -738,6 +743,8 @@ const TopNav = ({
             fullView
             selectedAccessProfileForWallet={selectedAccessProfileForWallet}
             setSelectedAccessProfileForWallet={setSelectedAccessProfileForWallet}
+            activePopup={activePopup}
+            setActivePopup={setActivePopup}
           /> :
           <OPRTopNavSelector
             selectedAccessProfile={selectedAccessProfile}
@@ -754,7 +761,7 @@ const TopNav = ({
       style={{ ...getGridStyle('profile'), justifySelf: 'end' }}
     >
       <div
-        onClick={() => setIsPopoverOpen(prev => !prev)}
+        onClick={() => setActivePopup(prev => (prev === 'profile' ? null : 'profile'))}
         ref={popoverButtonElement}
         className='h-11 w-12 shrink-0 cursor-pointer rounded-full'
       >
@@ -769,7 +776,7 @@ const TopNav = ({
         <Popup
           anchorRef={popoverButtonElement}
           open={isPopoverOpen}
-          onClose={() => setIsPopoverOpen(false)}
+          onClose={() => setActivePopup(prev => (prev === 'profile' ? null : 'profile'))}
           placement='bottom'
           hasArrow={false}
         >

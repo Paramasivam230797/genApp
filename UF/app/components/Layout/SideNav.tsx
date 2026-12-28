@@ -27,7 +27,7 @@ import { Logo } from '../Logo'
 import { AxiosService } from '@/app/components/axiosService'
 import { useGlobal } from '@/context/GlobalContext'
 import { logout } from "@/app/components/utils";
-import OPRTemplate from './OPRTemplate'
+import OPRTemplate, { OprPopup } from './OPRTemplate'
 import { IoIosArrowDown } from 'react-icons/io'
 
 /*
@@ -116,9 +116,12 @@ const SideNav = ({
   const pathname = usePathname()
   const { isDark } = useTheme()
 
+  const [activePopup, setActivePopup] = useState<OprPopup>(null)
+
   // Close all nested groups when the page changes
   useEffect(() => {
     setOpenNested({})
+    setActivePopup(null)
   }, [pathname])
 
   // Compact sidebar is a narrow rail (about 5% width): everything must be centered and fit inside it
@@ -538,13 +541,17 @@ const SideNav = ({
     >
       {oprTemplate == 'wallet' ?
         <OPRTemplate
+            //closeSignal={oprResetKey}
             fullView={fullView && !isCompact}
             popupPlacement='bottom-start'
             className='flex-col justify-start content-start gap-2 pb-2 px-[unset] 2xl:px-4 [&>*]:h-auto [&>*]:flex-none'
             selectedAccessProfileForWallet={selectedAccessProfileForWallet}
             setSelectedAccessProfileForWallet={setSelectedAccessProfileForWallet}
+            activePopup={activePopup}
+            setActivePopup={setActivePopup}
         /> :
         <OPRTopNavSelector
+          //key={oprResetKey}
           selectedAccessProfile={selectedAccessProfile}
           className='flex-col justify-start content-start gap-2 pb-2 px-[unset] 2xl:px-4 [&>*]:h-auto [&>*]:flex-none'
           popupPlacement='right-end'
@@ -559,6 +566,7 @@ const SideNav = ({
     <div
       style={getGridStyle('profile')}
       className='flex col-span-full items-center justify-center'
+      //onClickCapture={closeOprPopup}
     >
       {fullView && !isCompact ? (
         <FullViewAvatar
@@ -569,6 +577,8 @@ const SideNav = ({
           userDetails={userDetails}
           selectedAccessProfile={selectedAccessProfile}
           oprTemplate={oprTemplate}
+          activePopup={activePopup}
+          setActivePopup={setActivePopup}
         />
       ) : (
         <PartialViewAvatar
@@ -578,6 +588,8 @@ const SideNav = ({
           fullView={fullView}
           userDetails={userDetails}
           oprTemplate={oprTemplate}
+          activePopup={activePopup}
+          setActivePopup={setActivePopup}
         />
       )}
     </div>
@@ -676,7 +688,9 @@ const FullViewAvatar = ({
   fullView,
   userDetails,
   selectedAccessProfile,
-  oprTemplate
+  oprTemplate,
+  activePopup,
+  setActivePopup
 }: {
   fullView: boolean
   logout: () => void
@@ -685,9 +699,14 @@ const FullViewAvatar = ({
   userDetails: any
   selectedAccessProfile: string
   oprTemplate: "standard" | "wallet"
+  activePopup: OprPopup
+  setActivePopup: React.Dispatch<React.SetStateAction<OprPopup>>
 }) => {
   const router = useRouter()
-  const [isPopoverOpen, setIsPopoverOpen] = useState(false)
+  //const [isPopoverOpen, setIsPopoverOpen] = useState(false)
+  const isPopoverOpen = activePopup === 'profile'
+  const closeProfilePopup = () =>
+    setActivePopup(prev => (prev === 'profile' ? null : prev))
   const popoverButtonElement = useRef<HTMLDivElement>(null)
   const popupContentRef = useRef<HTMLDivElement>(null)
 
@@ -699,7 +718,7 @@ const FullViewAvatar = ({
       const target = event.target as Node
       if (popoverButtonElement.current?.contains(target)) return
       if (popupContentRef.current?.contains(target)) return
-      setIsPopoverOpen(false)
+      closeProfilePopup()
     }
 
     document.addEventListener('mousedown', handleOutsideClick, true)
@@ -713,7 +732,7 @@ const FullViewAvatar = ({
   return (
     <>
       <div
-        onClick={() => setIsPopoverOpen(prev => !prev)}
+        onClick={() => setActivePopup(prev => (prev === 'profile' ? null : 'profile'))}
         ref={popoverButtonElement}
         className={twMerge(
           'flex items-center gap-2 rounded-lg border px-[0.8vw] py-[0.7vh]',
@@ -737,7 +756,7 @@ const FullViewAvatar = ({
         <Popup
           anchorRef={popoverButtonElement}
           open={isPopoverOpen}
-          onClose={() => setIsPopoverOpen(false)}
+          onClose={() => closeProfilePopup()}
           placement='right'
           hasArrow={false}
         >
@@ -877,7 +896,9 @@ const PartialViewAvatar = ({
   brandColor,
   fullView,
   userDetails,
-  oprTemplate
+  oprTemplate,
+  activePopup,
+  setActivePopup
 }: {
   fullView: boolean
   logout: () => void
@@ -885,6 +906,8 @@ const PartialViewAvatar = ({
   brandColor: string
   userDetails: any
   oprTemplate: "standard" | "wallet"
+  activePopup: OprPopup
+  setActivePopup: React.Dispatch<React.SetStateAction<OprPopup>>
 }) => {
   const router = useRouter()
   const tp_ps = getCookie('tp_ps')
