@@ -1,16 +1,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ct005-ccs-uf-generator
-  namespace: ct005-ccs-uf-v1
+  name: ct001-tgw002-uf-generator
+  namespace: ct001-tgw002-uf-v13
   labels:
-    app: ct005-ccs-uf-generator
+    app: ct001-tgw002-uf-generator
 spec:
   replicas: 1
   revisionHistoryLimit: 2
   selector:
     matchLabels:
-      app: ct005-ccs-uf-generator
+      app: ct001-tgw002-uf-generator
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -19,28 +19,28 @@ spec:
   template:
     metadata:
       labels:
-        app: ct005-ccs-uf-generator
+        app: ct001-tgw002-uf-generator
     spec:
       containers:
-      - name: ct005-ccs-uf-generator-frontend-container
-        image: 192.168.2.164:5000/ct005-ccs-uf-v1:docker_tag
+      - name: ct001-tgw002-uf-generator-frontend-container
+        image: 192.168.2.34:5000/ct001-tgw002-uf-v13:docker_tag
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
           containerPort: 3000
         env:
           - name: NEXT_PUBLIC_API_BASE_URL
-            value: "https://tgaprod1910.toruslowcode.com/ct005/gss/ccs/v1/api"
+            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v13/api"
           - name: NEXT_PUBLIC_TENANT_CODE
-            value: "CT005"
+            value: "CT001"
           - name: NEXT_PUBLIC_APPGROUPCODE
-            value: "GSS"
+            value: "TGW01"
           - name: NEXT_PUBLIC_APPCODE
-            value: "CCS"
+            value: "TGW002"
           - name: NEXT_PUBLIC_TORUS_API_URL
-            value: "https://tgaprod1910.toruslowcode.com/ct005/gss/ccs/v1/api/"
+            value: "http://192.168.2.94:3010/ct001/tgw01/tgw002/v13/api/"
           - name: REDIS_HOST
-            value: "192.168.2.192"
+            value: "192.168.2.27"
           - name: REDIS_PORT
             value: "32055"
           - name: ENCRYPTIONKEY
@@ -50,30 +50,30 @@ spec:
           - name: ENCRYPTIONMODE
             value: "aes-256-ctr"
           - name: NEXT_PUBLIC_FTP_OUTPUT_HOST
-            value: "https://tdps3api.toruslowcode.com"
+            value: "https://tfstests3.toruslowcode.com"
           - name: NEXT_PUBLIC_BASE_PATH
-            value: "/ct005/gss/ccs/v1"
+            value: "/ct001/tgw01/tgw002/v13"
           - name: NEXT_PUBLIC_DFS_BUCKETNAME
             value: "torus9x-mobile-app-test"
           - name: NEXT_PUBLIC_DFS_PATH
-            value: "ct005/gss/ccs/v1"
+            value: "ct001/tgw01/tgw002/v13"
           - name: AUTH_SECRET
-            value: "OT8MW6amxnKeBBzk4BwIhqQPuLCJlk2z8nnJpsUIx2bB"
+            value: "mKC7L15+ERz1u73tUBmihkllMtT1fLu+Xi5gphK8fC3V"
           - name: NEXT_PUBLIC_APP_URL
-            value: "https://tgaprod1910.toruslowcode.com"
+            value: "http://192.168.2.94:3010"
           - name: INTERNAL_SERVICE_KEY
             value: "torus_verified_server_credentials_call"
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: ct005-ccs-uf-generator
-  namespace: ct005-ccs-uf-v1
+  name: ct001-tgw002-uf-generator
+  namespace: ct001-tgw002-uf-v13
   labels:
-    app: ct005-ccs-uf-generator
+    app: ct001-tgw002-uf-generator
 spec:
   selector:
-    app: ct005-ccs-uf-generator
+    app: ct001-tgw002-uf-generator
   ports:
     - name: http
       protocol: TCP

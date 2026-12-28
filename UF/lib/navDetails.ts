@@ -12,7 +12,7 @@ export const navData: MenuItem[] = [
         "key": "Logs Screen",
         "restrictedAccessProfile": [],
         "static": true,
-        "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
+        "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
       },
       {
         "name": "user",
@@ -20,18 +20,30 @@ export const navData: MenuItem[] = [
         "key": "User Screen",
         "restrictedAccessProfile": [],
         "static": true,
-        "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
+        "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
       }
     ],
     "items": [],
-    "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
+    "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "Transaction",
+    "menuGroupLabel": "Menu",
     "screenDetails": [
       {
-        "name": "transaction",
-        "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1",
+        "name": "menu",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
+        "restrictedAccessProfile": [],
+        "static": false
+      }
+    ],
+    "items": []
+  },
+  {
+    "menuGroupLabel": "MobileNumberInput",
+    "screenDetails": [
+      {
+        "name": "mobilenumberinput",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }

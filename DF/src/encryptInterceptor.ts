@@ -22,7 +22,7 @@ export class EncryptInterceptor implements NestInterceptor {
         data.dpdKey,
         data.method,
         JSON.stringify(data),
-        'ct005_gss_ccs_v1',
+        'ct001_tgw01_tgw002_v13',
       );
 
       let authTag: any = '';

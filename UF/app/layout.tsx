@@ -1,5 +1,5 @@
 /* {
-  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT005:AFGK:GSS:AFK:CCS:AFVK:v1:bldc",
+  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v13:bldc",
   "ufKey": "Logs Screen",
   "screenName": "logs",
   "screenLabel": "logs",
@@ -14,7 +14,7 @@
           "key": "Logs Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
+          "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/document-add-svgrepo-com.svg"
         },
         {
           "name": "user",
@@ -22,18 +22,30 @@
           "key": "User Screen",
           "restrictedAccessProfile": [],
           "static": true,
-          "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
+          "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/user-plus-svgrepo-com.svg"
         }
       ],
       "items": [],
-      "icon": "https://tdps3api.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
+      "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
     },
     {
-      "menuGroupLabel": "Transaction",
+      "menuGroupLabel": "Menu",
       "screenDetails": [
         {
-          "name": "transaction",
-          "key": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1",
+          "name": "menu",
+          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
+          "restrictedAccessProfile": [],
+          "static": false
+        }
+      ],
+      "items": []
+    },
+    {
+      "menuGroupLabel": "MobileNumberInput",
+      "screenDetails": [
+        {
+          "name": "mobilenumberinput",
+          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
         }
@@ -43,95 +55,93 @@
   ],
   "setupData": {
     "appInfo": {
-      "needAutoDbPush": false,
-      "name": "CCS",
-      "code": "CCS",
-      "appTenants": [],
-      "applicationUniqueId": "ae093d5d-f44a-444b-afab-9476f31e7dca",
-      "appGrpName": "GSS",
-      "appGrpCode": "GSS",
-      "fusionAuthAppClientSecret": "AKE3Mkrdhezw9vln9mTV-Wnb8WVEivZ3BY0KTxqtmbc"
+      "name": "TGW2",
+      "code": "TGW002",
+      "encryption": {
+        "type": ""
+      },
+      "applicationUniqueId": "bf742146-7cc8-42c7-8bb4-f56a8b372bf1",
+      "deploymentArtifactKey": "CK:CT001:FNGK:AF:FNK:CDF-DPD:CATK:TGW01:AFGK:TGW002:AFK:tgw2_dpd:AFVK:v1",
+      "appGrpName": "TGW",
+      "appGrpCode": "TGW01",
+      "fusionAuthAppClientSecret": "QUl-w_71uzVZALrnLs30Ck3a4pkZUV62tRWlQ6MMD80"
     },
-    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT005:AFK:PROFILE:AFVK:v1:appearance",
-    "selectedPresetKey": "1770622856961",
-    "fontSize": "Small",
-    "direction": "LTR",
-    "brandColor": "#F44336",
-    "selectionColor": "#F44336",
-    "hoverColor": "#F44336",
-    "borderRadius": "xl",
-    "sidebarStyle": "",
-    "navigationStyles": "horizontal",
+    "tenantAppearancekey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:TENANT:AFGK:CT001:AFK:PROFILE:AFVK:v1:appearance",
+    "selectedPresetKey": "default",
+    "name": "default",
     "theme": "light",
+    "fontSize": {
+      "maxPx": "18",
+      "minPx": "5",
+      "preferredVw": "0.675"
+    },
+    "language": "English",
+    "direction": "LTR",
+    "brandColor": "#4b74f1",
+    "hoverColor": "#e1f1f4",
     "layoutMode": "detached",
+    "topbarColor": "#ffffff",
+    "borderRadius": "m",
+    "menubarColor": "#ffffff",
+    "sidebarStyle": "compact",
+    "page-bg-color": "#ffffff",
+    "group-bg-color": "#ffffff",
+    "selectionColor": "#41599f",
     "mobileAppearance": {
+      "theme": "light",
+      "fontSize": {
+        "bodyLarge": "16",
+        "bodySmall": "12",
+        "bodyMedium": "14",
+        "labelLarge": "16",
+        "labelSmall": "12",
+        "titleLarge": "20",
+        "titleSmall": "16",
+        "labelMedium": "14",
+        "titleMedium": "18",
+        "displayLarge": "64",
+        "displaySmall": "36",
+        "displayMedium": "44",
+        "headlineLarge": "32",
+        "headlineSmall": "24",
+        "headlineMedium": "28"
+      },
       "language": "English",
       "direction": "LTR",
-      "theme": "light",
+      "fontFamily": "Roboto",
       "brandColors": {
-        "primary": "#4b39ef",
-        "secondary": "#39d2c0",
-        "tertiary": "#ee8b60"
+        "primary": "#1b44e6",
+        "tertiary": "#f8f9fc",
+        "secondary": "#ffffff"
       },
       "accentColors": {
-        "accentOne": "#4c4b39ef",
-        "accentTwo": "#4d39d2c0"
+        "accentOne": "#000000",
+        "accentTwo": "#edeef1"
       },
       "utilityColors": {
-        "lightMode": {
-          "primaryText": "#14181b",
-          "secondaryText": "#57636c",
-          "primaryBackground": "#f1f4f8",
-          "secondaryBackground": "#ffffff"
-        },
         "darkMode": {
           "primaryText": "#ffffff",
           "secondaryText": "#95a1ac",
           "primaryBackground": "#1d2428",
           "secondaryBackground": "#14181b"
+        },
+        "lightMode": {
+          "primaryText": "#14181b",
+          "secondaryText": "#57636c",
+          "primaryBackground": "#f1f4f8",
+          "secondaryBackground": "#ffffff"
         }
       },
-      "fontSize": {
-        "displayLarge": "64",
-        "displayMedium": "44",
-        "displaySmall": "36",
-        "headlineLarge": "32",
-        "headlineMedium": "28",
-        "headlineSmall": "24",
-        "titleLarge": "20",
-        "titleMedium": "18",
-        "titleSmall": "16",
-        "labelLarge": "16",
-        "labelMedium": "14",
-        "labelSmall": "12",
-        "bodyLarge": "16",
-        "bodyMedium": "14",
-        "bodySmall": "12"
-      },
-      "fontFamily": "Roboto",
       "navigationStyle": "Bottom Navigation",
-      "drawerStyle": ""
+      "bottomNavigationStyle": "Fixed Default"
     },
-    "language": "English",
-    "fontFamily": [
-      {
-        "label": "Inter",
-        "fontUrl": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-      },
-      {
-        "label": "Inter",
-        "fontUrl": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-      }
-    ],
-    "text-body-font": "",
-    "text-header-font": "",
-    "text-display-font": "",
-    "name": "Preset 1",
-    "appBackgroundImage": "torus/9.1/CT005/resources/images/Soft Crimson Pink Gradient Waves.png"
+    "navigationStyles": "vertical",
+    "appBackgroundImage": ""
   },
-  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT005:AFGK:GSS:AFK:CCS:AFVK:v1:appearance",
+  "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v1:appearance",
   "allKeys": [
-    "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1"
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
   ],
   "loginDetails": {
     "loginId": "madhu",
@@ -148,7 +158,7 @@
     "accessExpires": "",
     "dateAdded": "2026-05-05T12:11:42.383Z",
     "isRestricted": false,
-    "userUniqueId": "beaa1b7f-62af-4af7-b0ed-1694b359483b",
+    "userUniqueId": "3fbf5f6b-5975-47f0-a29f-742c00b00905",
     "touring": {
       "isneedTouring": false,
       "touringData": {
@@ -160,7 +170,7 @@
         }
       }
     },
-    "lastActive": "2026-12-03T18:41:19.020Z",
+    "lastActive": "2026-12-28T05:12:07.008Z",
     "client": "CT001",
     "users": "madhuMadhu Bala",
     "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
@@ -181,34 +191,40 @@
         },
         {
           "name": "menu items",
-          "gridColumn": "4/9",
-          "gridRow": "1/6"
+          "gridRow": "1/6",
+          "gridColumn": "4/9"
         },
         {
           "name": "opr matrix",
-          "gridColumn": "9/12",
-          "gridRow": "6/9"
+          "gridRow": "6/9",
+          "gridColumn": "9/12"
         },
         {
           "name": "profile",
-          "gridColumn": "12/13",
-          "gridRow": "12/13"
+          "gridRow": "12/13",
+          "gridColumn": "12/13"
         }
       ]
     },
-    "landingScreen": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1"
+    "loadingImage": "/torus/9.1/CT001/resources/splashImage/progress-loading-bar-buffering-download-upload-and-loading-icon-vector.jpg",
+    "landingScreen": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
   },
   "allKeyswithScreenNames": [
     {
-      "screenName": "transaction",
-      "screensName": "transaction-v1",
-      "ufKey": "CK:CT005:FNGK:AF:FNK:UF-UFW:CATK:GSS:AFGK:CCS:AFK:transactionProduct:AFVK:v1"
+      "screenName": "menu",
+      "screensName": "menu-v1",
+      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+    },
+    {
+      "screenName": "mobilenumberinput",
+      "screensName": "mobilenumberinput-v1",
+      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
     }
   ],
-  "deploymentArtifactKey": "CK:CT005:FNGK:AF:FNK:CDF-DPD:CATK:GSS:AFGK:CCS:AFK:CCS_DPD:AFVK:v1",
-  "appGroupDesc": "GSS",
+  "deploymentArtifactKey": "CK:CT001:FNGK:AF:FNK:CDF-DPD:CATK:TGW01:AFGK:TGW002:AFK:tgw2_dpd:AFVK:v1",
+  "appGroupDesc": "TGW",
   "logType": "dfs",
-  "appDesc": "CCS",
+  "appDesc": "TGW2",
   "isOld": true,
   "clientCode": "CT001"
 } */
@@ -226,8 +242,8 @@ import { COOKIE_PREFIX } from '@/lib/cookies';
 import { getServerPublicEnv } from '@/app/components/public-env';
 
 export const metadata: Metadata = {
-  title: 'CCS',
-  description: 'CCS Generated by Torus'
+  title: 'TGW2',
+  description: 'TGW2 Generated by Torus'
 }
 
 export default async function RootLayout({

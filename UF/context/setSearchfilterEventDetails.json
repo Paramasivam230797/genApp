@@ -1,52 +1,7 @@
 
 {
-  "22571c749d1a41599018e5b102214cf0": [],
-  "adfbd0e12f5943d7d3e8ed0a64226ced": [
-    {
-      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:CCS:AFK:transaction_transactionProduct:AFVK:v1",
-      "90cc5b6f40344f6fbd9a4d6a6a21a8de": {
-        "properties.sm_uuid": "2451349df7ec49126e4bbcfef0b99c55",
-        "properties.trs_status": "2b01646ea3f229680a094c7af09b4c12"
-      }
-    }
-  ],
-  "4fdc222cf1af6b12da9601026d0f5757": [],
-  "1488accb65c54630ad1055230e0313d0": [],
-  "2a98d70b71d24d5699d6ff120057f5db": [],
-  "70172f572d37705be990937dfd128be5": [],
-  "a74c3132620c46179ad94121f1c23cf0": [],
-  "10b0e03649644f89afda1aeb9da5d893": [],
-  "f881cc5066b14e0bbfad44f9a6f34941": [],
-  "c595a92e39e94ec6a615b7971a47821f": [],
-  "14caf14edd08490c9ee468f11462ad9b": [],
-  "a9d2205904877db637ed41a26d2c8758": [
-    {
-      "key": "CK:CT005:FNGK:AF:FNK:DF-DFD:CATK:GSS:AFGK:CCS:AFK:beneficiaryListQuery:AFVK:v1",
-      "10dbf527a1e440d0ad7c472b480587b9": {
-        "properties.cr_name": "1857705588293691c163099d3f7f0394"
-      }
-    }
-  ],
-  "b5d14fd880c16ff5e91673eb88b690e6": [],
-  "d655d171a41388a55379730bb8032510": [],
-  "b1a5daed8234465eb2f6a09095db6bbc": [],
-  "d0bd02c0915a459f9a58df610f597503": [],
-  "a1b11703be8c438db6d853dde5683cd1": [],
-  "337df90aa7fc4de4a8cd447d0be42401": [],
-  "6462a99370fd49c88bf16a8f2861f480": [],
-  "1b2f79d99fe14ee5b27d1c94af52845b": [],
-  "e5f4cddc530addbc96c1673bca115d50": [],
-  "715c6cfee978034e8ab97ce0ece910d5": [],
-  "7e74554b2c8745a1b1575f8cccc6b574": [],
-  "b2c76b96a6323c6016f27f7ff55625b1": [],
-  "2d85c64f9c7147c981006d9884578aaf": [],
-  "68f09e6fd56382a5bb95c683a760be00": [],
-  "baef5e9b61850f72b454ac750c7a5f53": [],
-  "cc0a13567427421cbbfd9c4db2447b4b": [],
-  "017e3ec130804cb99cabedbda8a0372f": [],
-  "a5c121673d4840d897a8ceb21b30e22f": [],
-  "3770cf6c53614f169a709c915954f9c1": [],
-  "f209ddc8ef7fc48d2e118269b6363f5d": [],
-  "8f91b1b4003342199cbb67c7c617760e": [],
-  "8fa6b4ece6c1427f9c78ef1f67d5cbf0": []
+  "927830a109e14d0e934a69d0cfa6db17": [],
+  "6a9395a194124a1791ef84c94d3d0ff5": [],
+  "dba623b6ac7a445b8db15c417e66215c": [],
+  "404c04d866644f3ebb8f3945158e1893": []
 }

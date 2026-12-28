@@ -1,0 +1,88 @@
+
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+   schemas   = ["ct001_tgw2"]
+}
+
+generator client {
+provider = "prisma-client-js"
+}
+
+model mytable {
+name  String? 
+code  String? 
+type  String? 
+parentcode  String? 
+salaryflag  Boolean? 
+id  Int @default(autoincrement())
+request  Json? 
+response  Json? 
+trs_created_date  DateTime? 
+trs_created_by  String?  @db.VarChar(length: 64)
+trs_modified_date  DateTime? 
+trs_modified_by  String?  @db.VarChar(length: 64)
+trs_process_id  String?  @db.VarChar(length: 64)
+trs_access_profile  String?  @db.VarChar(length: 32)
+trs_org_grp_code  String?  @db.VarChar(length: 16)
+trs_org_code  String?  @db.VarChar(length: 16)
+trs_role_grp_code  String?  @db.VarChar(length: 64)
+trs_role_code  String?  @db.VarChar(length: 64)
+trs_ps_grp_code  String?  @db.VarChar(length: 64)
+trs_ps_code  String?  @db.VarChar(length: 64)
+trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
+trs_sub_org_code  String?  @db.VarChar(length: 16)
+trs_locked_by  String?  @db.VarChar(length: 64)
+trs_locked_time  DateTime? 
+trs_tenant_id  String?  @db.VarChar(length: 16)
+trs_app_code  String?  @db.VarChar(length: 16)
+trs_product_code  String?  @db.VarChar(length: 16)
+trs_event_process_status  String?  @db.VarChar(length: 64)
+trs_event_status  String?  @db.VarChar(length: 64)
+trs_token_id  String?  @db.VarChar(length: 32)
+trs_version  String?  @db.VarChar(length: 16)
+
+@@id([id])
+@@schema("ct001_tgw2")
+}
+
+
+model hierarchy_table {
+hierarchy_id  Int @default(autoincrement())
+parent_company  String? 
+company  String? 
+parent_company_process_flag  Boolean? 
+company_process_flag  Boolean? 
+branch_process_flag  Boolean? 
+branch  String? 
+type  String? 
+trs_created_date  DateTime? 
+trs_created_by  String?  @db.VarChar(length: 64)
+trs_modified_date  DateTime? 
+trs_modified_by  String?  @db.VarChar(length: 64)
+trs_process_id  String?  @db.VarChar(length: 64)
+trs_access_profile  String?  @db.VarChar(length: 32)
+trs_org_grp_code  String?  @db.VarChar(length: 16)
+trs_org_code  String?  @db.VarChar(length: 16)
+trs_role_grp_code  String?  @db.VarChar(length: 64)
+trs_role_code  String?  @db.VarChar(length: 64)
+trs_ps_grp_code  String?  @db.VarChar(length: 64)
+trs_ps_code  String?  @db.VarChar(length: 64)
+trs_sub_org_grp_code  String?  @db.VarChar(length: 16)
+trs_sub_org_code  String?  @db.VarChar(length: 16)
+trs_locked_by  String?  @db.VarChar(length: 64)
+trs_locked_time  DateTime? 
+trs_tenant_id  String?  @db.VarChar(length: 16)
+trs_app_code  String?  @db.VarChar(length: 16)
+trs_product_code  String?  @db.VarChar(length: 16)
+trs_event_process_status  String?  @db.VarChar(length: 64)
+trs_event_status  String?  @db.VarChar(length: 64)
+trs_token_id  String?  @db.VarChar(length: 32)
+trs_version  String?  @db.VarChar(length: 16)
+
+@@id([hierarchy_id])
+@@schema("ct001_tgw2")
+}
+
+
