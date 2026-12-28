@@ -148,7 +148,7 @@ async function bootstrap() {
     { type: 'http', scheme: 'bearer', bearerFormat: 'JWT' }, 
     'JWT-auth',
     )
-    .addServer('http://192.168.2.94:3010/ct001/tgw01/tgw002/v13/api','Production Server')
+    .addServer('http://192.168.2.94:3010','Production Server')
     .build();
   const document = SwaggerModule.createDocument(app, config);
   const appService = app.get(AppService);

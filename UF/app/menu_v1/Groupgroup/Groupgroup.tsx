@@ -26,6 +26,7 @@ import { useInfoMsg } from "@/app/components/infoMsgHandler";
 import { useGlobal } from '@/context/GlobalContext'
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
 import { useTheme } from '@/hooks/useTheme';
+import DocumentViewTrackingControl from './documentViewTracking';
 
 
 const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[],setTableData, setPrimaryTableData,checkToAdd,setCheckToAdd,refetch,setRefetch,encryptionFlagPageData, nodeData, setNodeData,paginationDetails,isFormOpen=false,setIsProcessing, groupData: groupDataProp={}, controlData: controlDataProp={}}:any)=> {
@@ -393,26 +394,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
           setprocessingtimeline_v1((pre:any)=>({...pre,_selectedGroup_:"group"}))
         }}
     >
-        {allowedComponent.includes("table")  &&<Grouptable  
-          lockedData={lockedData} 
-          setLockedData={setLockedData} 
-          tableData={tableData}
-          setTableData={setTableData}
-          primaryTableData={primaryTableData}
-          setPrimaryTableData={setPrimaryTableData}
-          checkToAdd={checkToAdd} 
-          setCheckToAdd={setCheckToAdd}  
-          refetch={refetch}
-          setRefetch={setRefetch}
-          encryptionFlagPageData={encryptionFlagPageData}
-          paginationDetails={paginationDetails}
-          setIsProcessing={setIsProcessing}
-          groupData={groupData}
-          controlData={controlData}        />}
-        {allowedControls.includes("newtimeline") ?<ProcessingTimeLinenewtimeline   /* 6db17 */ checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
-        {allowedControls.includes("name") ?<TextInputname   /* edd7d */ lockedData={lockedData} setLockedData={setLockedData} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />: <div></div>}
-        {        ((ruleData?.length>0 && "save" in ButtonGoRuleData)?ButtonGoRuleData["save"]:true) && 
-          allowedControls.includes("save")  ?            <Buttonsave tableData={tableData} setTableData={setTableData} lockedData={lockedData} setLockedData={setLockedData} primaryTableData={primaryTableData} setPrimaryTableData={setPrimaryTableData} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} controlData={controlData} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing}/>: <div></div>} 
+          <DocumentViewTrackingControl checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />
     </div>
  )
 }

@@ -111,7 +111,6 @@ export class DynamicFlowService {
     private readonly lockservice: LockService,
     private readonly envData:EnvData,   
       private readonly http : HttpService,
-    private readonly temporalService: TemporalService,
    ){}
     private getKafkaInstance(): Kafka {
         if (!this.kafka) {
@@ -133,13 +132,13 @@ export class DynamicFlowService {
         if (!runInline && afi?.temporalFlowEnabled) {
             // Connects to Temporal directly through the Temporal client (src/temporal/temporal.service.ts)
             let response
-            try {
-                this.logger.log(`${nodeType} sent to Temporal`)
-                response = await this.temporalService.runFlowNode(input)
-            } catch (error) {
-                // runFlowNode throws only when the workflow did not run (worker down / start failed), so running inline is safe
-                this.logger.warn(`Temporal not available (${error?.message}), running ${nodeType} inline`)
-            }
+            // try {
+            //     this.logger.log(`${nodeType} sent to Temporal`)
+            //     response = await this.temporalService.runFlowNode(input)
+            // } catch (error) {
+            //     // runFlowNode throws only when the workflow did not run (worker down / start failed), so running inline is safe
+            //     this.logger.warn(`Temporal not available (${error?.message}), running ${nodeType} inline`)
+            // }
             if (response) {
                 const { workflowId, result, error } = response
                 if (error) {
