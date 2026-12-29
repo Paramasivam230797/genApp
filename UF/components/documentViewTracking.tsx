@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import dynamic from 'next/dynamic'
 import dayjs from 'dayjs'
 import i18n from '@/app/components/i18n'
@@ -13,7 +13,6 @@ import {
 import { CommonHeaderAndTooltip } from './CommonHeaderAndTooltip'
 import type { FileItem } from './DocumentViewer'
 import { Modal } from './Modal'
-import type { FieldPath } from './ProcessingTimeLine'
 import { Text } from './Text'
 
 // The viewer pulls in the PDF, Word, Excel and TIFF renderers, so it is only
@@ -27,6 +26,8 @@ const DocViewer = dynamic(() => import('./DocumentViewer'), { ssr: false })
 /** A document exactly as received from the API. Only the paths named in
  *  `fieldMap` are read. */
 export type DocumentRecord = Record<string, unknown>
+
+export type FieldPath = string
 
 /** Where each document field lives in a record. Same idea as
  *  ProcessingTimeLine's `fieldMap`; values may be dot paths. */
@@ -200,7 +201,10 @@ const TrackedViewer = ({
   const rootRef = useRef<HTMLDivElement>(null)
   const files = useMemo(() => [file], [file])
 
-  useEffect(() => {
+  // A layout effect, so the listeners are attached before the browser can fire
+  // `load`. Once the viewer is downloaded its image mounts together with this
+  // component, and an image that loads at once would finish before a plain effect.
+  useLayoutEffect(() => {
     const root = rootRef.current
     if (!root) return
     let settled = false

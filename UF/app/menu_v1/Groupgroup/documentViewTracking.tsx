@@ -1,5 +1,5 @@
 'use client'
-import React, { useCallback, useContext, useEffect, useState } from 'react';
+import React, { useCallback, useContext, useEffect, useRef, useState } from 'react';
 import {
   DocumentFieldMap,
   DocumentRecord,
@@ -9,6 +9,7 @@ import {
 import { AxiosService } from '@/app/components/axiosService';
 import decodeToken from '@/app/components/decodeToken';
 import i18n from '@/app/components/i18n';
+import { useInfoMsg } from '@/app/components/infoMsgHandler';
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
 import { useGlobal } from '@/context/GlobalContext';
 import { api_paginationDto } from '@/app/interfaces/interfaces';
@@ -31,6 +32,25 @@ const FIELDMAP: Partial<DocumentFieldMap> = {
   description: 'doc_group',
 };
 
+// TODO: sample data for now. Set to false to load the real documents.
+const USE_SAMPLE_DOCUMENTS = true;
+
+/** A one-page picture with the document's name, so View works without real files. */
+const samplePage = (name: string) =>
+  `data:image/svg+xml;charset=utf-8,${encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800"><rect width="600" height="800" fill="#ffffff" stroke="#d1d5db"/><text x="300" y="380" font-family="sans-serif" font-size="32" text-anchor="middle" fill="#111827">${name}</text><text x="300" y="425" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#6b7280">Sample document</text></svg>`
+  )}`;
+
+// `docs` holds the name of the control the document belongs to.
+const SAMPLE_DOCUMENTS: DocumentRecord[] = [
+  { docs: 'documentviewtracking', attachment_id: '1', doc_name: 'PAN card', category: 'KYC', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('PAN card') },
+  { docs: 'documentviewtracking', attachment_id: '2', doc_name: 'Aadhaar card', category: 'KYC', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Aadhaar card') },
+  { docs: 'documentviewtracking', attachment_id: '3', doc_name: 'Application form', category: 'Auto-filled from iPad', doc_group: 'on-screen signature', doc_type: 'image/svg+xml', url: samplePage('Application form') },
+  { docs: 'documentviewtracking', attachment_id: '4', doc_name: 'Bank statement', category: 'Income', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Bank statement') },
+  { docs: 'documentviewtracking', attachment_id: '5', doc_name: 'Income proof', category: 'Income', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Income proof') },
+  { docs: 'documentviewtracking', attachment_id: '6', doc_name: 'Address proof', category: 'KYC', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Address proof') },
+];
+
 const onlyRecords = (records: any[]): DocumentRecord[] =>
   records.filter((record) => record && typeof record === 'object' && !Array.isArray(record));
 
@@ -43,7 +63,8 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
     decodedTokenObj?.loginId ||
     '';
   const keyset = i18n.keyset('language');
-  const { group793ca, group793caProps, validate, setValidate } = useContext(TotalContext) as TotalContextProps;
+  const toast = useInfoMsg();
+  const { group793ca, group793caProps, validate, setValidate, validateRefetch } = useContext(TotalContext) as TotalContextProps;
   const [documents, setDocuments] = useState<DocumentRecord[]>([]);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [errorMessage, setErrorMessage] = useState<string>('');
@@ -51,7 +72,7 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
   const [retryCount, setRetryCount] = useState<number>(0);
 
   // Documents already placed in the group state are used without an API call
-  const groupDocuments = group793ca?.documentviewtracking;
+  const groupDocuments = USE_SAMPLE_DOCUMENTS ? SAMPLE_DOCUMENTS : group793ca?.documentviewtracking;
   const referenceId = Array.isArray(group793ca?.id) ? undefined : group793ca?.id;
   const filterProps = group793caProps?.filterProps;
   const encryptionFlag: boolean = encryptionFlagCompData?.flag || false;
@@ -131,14 +152,14 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
     };
   }, [groupDocuments, referenceId, filterProps, controlData, token, retryCount]);
 
-  // validate.processingTimeLine_v1.documentviewtracking tells the save button that
-  // documents are still unviewed. Like the other controls' entries it is undefined when valid. It stays set while the documents
-  // are loading or failed to load, since they cannot have been viewed.
+  // Buttonsave stops the save when any entry of validate.processingTimeLine_v1 is
+  // 'invalid'. The entry stays 'invalid' while the documents are loading or failed
+  // to load, since they cannot have been viewed.
   // The total is compared because the reported status trails a new list by one render.
   const isInvalid =
     isLoading || !!errorMessage || !viewStatus?.allViewed || viewStatus.total !== documents.length;
   const currentFlag = validate?.processingTimeLine_v1?.documentviewtracking;
-  const setInvalidFlag = useCallback((flag: true | undefined) => {
+  const setInvalidFlag = useCallback((flag: 'invalid' | undefined) => {
     setValidate((pre: any) => ({
       ...pre,
       processingTimeLine_v1: { ...pre?.processingTimeLine_v1, documentviewtracking: flag }
@@ -147,14 +168,25 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
 
   // currentFlag is a dependency because Buttonsave wipes the screen's entries when it unmounts
   useEffect(() => {
-    const flag = isInvalid ? true : undefined;
+    const flag = isInvalid ? 'invalid' : undefined;
     if (currentFlag !== flag) setInvalidFlag(flag);
   }, [isInvalid, currentFlag, setInvalidFlag]);
 
   useEffect(() => () => setInvalidFlag(undefined), [setInvalidFlag]);
 
+  // Buttonsave toggles validateRefetch.value on every save, asking the controls to
+  // validate. Its own message is generic, so the reason is shown from here.
+  const lastValidateRequest = useRef(validateRefetch?.value);
+  useEffect(() => {
+    if (lastValidateRequest.current === validateRefetch?.value) return;
+    lastValidateRequest.current = validateRefetch?.value;
+    if (isInvalid) {
+      toast(keyset('Please view all the documents before submitting them to the checker.'), 'danger');
+    }
+  }, [validateRefetch?.value, isInvalid]);
+
   return (
-    <div className="" style={{gridColumn: `2 / 23`,gridRow: `345 / 525`, gap:``, height: `100%`, overflow: 'hidden'}} >
+    <div className="" style={{gridColumn: `2 / 23`,gridRow: `1 / 300`, gap:``, height: `100%`, overflow: 'hidden'}} >
       <DocumentViewTracking
         documents={documents}
         fieldMap={FIELDMAP}
