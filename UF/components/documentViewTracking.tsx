@@ -49,9 +49,18 @@ export interface DocumentViewStatus {
   allViewed: boolean
 }
 
+export interface LoadedDocument {
+  blob: Blob
+  /** Name of the stored file. Its extension helps when the record has no file type. */
+  fileName: string
+}
+
 interface DocumentViewTrackingProps {
   documents: DocumentRecord[]
   fieldMap?: Partial<DocumentFieldMap>
+  /** Fetches the file of the record with the given id. Called when the user opens a
+   *  document whose url is not one the browser can open by itself. */
+  loadDocument?: (recordId: string) => Promise<LoadedDocument>
   /** Shown in "Opened by …" once the current user has opened a document. */
   viewerName?: string
   /** Fired on mount and whenever the documents or their viewed statuses change. */
@@ -85,6 +94,8 @@ interface DocumentItem {
   details: string
   /** Null when the record carries no file to open. */
   file: FileItem | null
+  /** Id to fetch the file with, or empty when `file.url` can be opened directly. */
+  recordId: string
 }
 
 /* -------------------------------------------------------------------------- */
@@ -141,7 +152,8 @@ const extensionOf = (value: string) =>
 /** The viewer picks its renderer from a MIME type, while records may carry one,
  *  a bare extension ("PDF"), or a business type that says nothing about the file. */
 const resolveMime = (type: string, name: string, url: string) => {
-  if (type.includes('/')) return type.toLowerCase()
+  if (type.includes('/') && type.toLowerCase() !== 'application/octet-stream')
+    return type.toLowerCase()
   return (
     [type.replace(/^\./, '').toLowerCase(), extensionOf(name), extensionOf(url)]
       .map((extension) => EXTENSION_MIME[extension])
@@ -149,9 +161,10 @@ const resolveMime = (type: string, name: string, url: string) => {
   )
 }
 
+const isDirectUrl = (url: string) => /^(https?:|blob:|data:)/i.test(url)
+
 /** Absolute, blob and data URLs are used as they are; paths live on the CDN. */
-const resolveUrl = (url: string) =>
-  !url || /^(https?:|blob:|data:)/i.test(url) ? url : getCdnImage(url)
+const resolveUrl = (url: string) => (!url || isDirectUrl(url) ? url : getCdnImage(url))
 
 /* -------------------------------------------------------------------------- */
 /*                              Sub components                                */
@@ -282,6 +295,7 @@ const TrackedViewer = ({
 export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
   documents,
   fieldMap,
+  loadDocument,
   viewerName,
   onViewStatusChange,
   isLoading = false,
@@ -303,6 +317,9 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
   const isDark = theme === 'dark' || theme === 'dark-hc'
   const keyset = i18n.keyset('language')
 
+  // Only its presence matters to the list; callers rebuild the callback on every render.
+  const canLoadDocument = !!loadDocument
+
   const items = useMemo<DocumentItem[]>(() => {
     const fm: DocumentFieldMap = { ...DEFAULT_FIELD_MAP, ...(fieldMap || {}) }
     const seenKeys = new Set<string>()
@@ -310,10 +327,13 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
     return (Array.isArray(documents) ? documents : [])
       .filter(isPlainObject)
       .map((record, index) => {
-        const url = resolveUrl(readText(record, fm.url))
+        const id = readText(record, fm.id)
+        const recordUrl = readText(record, fm.url)
+        const recordId = canLoadDocument && !isDirectUrl(recordUrl) ? recordUrl : ''
+        const url = recordId ? '' : resolveUrl(recordUrl)
         const name = readText(record, fm.name)
 
-        let key = readText(record, fm.id) || url || `document-${index}`
+        let key = id || url || `document-${index}`
         if (seenKeys.has(key)) key = `${key}-${index}`
         seenKeys.add(key)
 
@@ -323,17 +343,18 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
           details: [readText(record, fm.category), readText(record, fm.description)]
             .filter(Boolean)
             .join(' · '),
-          file: url
+          file: url || recordId
             ? {
                 url,
                 fileName: name,
-                fileType: resolveMime(readText(record, fm.fileType), name, url),
+                fileType: resolveMime(readText(record, fm.fileType), name, recordUrl),
                 originalId: key
               }
-            : null
+            : null,
+          recordId
         }
       })
-  }, [documents, fieldMap])
+  }, [documents, fieldMap, canLoadDocument])
 
   /* ---------- view tracking ---------- */
   // Document key -> when it was first opened.
@@ -389,7 +410,47 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
   const openKeyRef = useRef<string | null>(null)
   const activeKey = activeFile?.originalId || ''
 
-  const openDocument = (file: FileItem) => {
+  // Changes whenever a document is opened or closed, so a file that arrives late is dropped.
+  const requestRef = useRef(0)
+  // Object URL of the fetched file on screen. Released once another document is opened,
+  // not on close, because the modal still shows it while it fades out.
+  const objectUrlRef = useRef('')
+  const releaseObjectUrl = () => {
+    if (objectUrlRef.current) URL.revokeObjectURL(objectUrlRef.current)
+    objectUrlRef.current = ''
+  }
+  useEffect(
+    () => () => {
+      requestRef.current++
+      releaseObjectUrl()
+    },
+    []
+  )
+
+  const fetchDocument = async (file: FileItem, recordId: string) => {
+    const request = requestRef.current
+    try {
+      const loaded = await loadDocument?.(recordId)
+      if (request !== requestRef.current) return
+      if (!loaded) throw new Error('No file was returned')
+      const url = URL.createObjectURL(loaded.blob)
+      objectUrlRef.current = url
+      setActiveFile({
+        ...file,
+        url,
+        fileName: file.fileName || loaded.fileName,
+        fileType: file.fileType || resolveMime(loaded.blob.type, loaded.fileName, '')
+      })
+    } catch (err) {
+      if (request !== requestRef.current) return
+      console.error(`Failed to fetch document ${recordId}`, err)
+      handleFailed(file)
+    }
+  }
+
+  const openDocument = (file: FileItem, recordId: string) => {
+    requestRef.current++
+    releaseObjectUrl()
     openKeyRef.current = file.originalId || null
     setFailedKeys((prev) => {
       const next = new Set(prev)
@@ -399,9 +460,11 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
     setActiveFile(file)
     setOpenCount((count) => count + 1)
     setIsOpen(true)
+    if (recordId) void fetchDocument(file, recordId)
   }
 
   const closeDocument = useCallback(() => {
+    requestRef.current++
     openKeyRef.current = null
     setIsOpen(false)
   }, [])
@@ -504,7 +567,7 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
             <button
               type='button'
               disabled={!item.file}
-              onClick={() => item.file && openDocument(item.file)}
+              onClick={() => item.file && openDocument(item.file, item.recordId)}
               aria-label={`${keyset('View')} ${item.name}`}
               className='shrink-0 rounded px-3 py-1 text-base font-semibold hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 disabled:cursor-not-allowed disabled:no-underline disabled:opacity-50'
               style={{ color: isDark ? '#93b4ff' : 'var(--brand-color, #2f5bd3)' }}
@@ -574,7 +637,16 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
             {keyset('This document could not be displayed. Close it and try again.')}
           </p>
         )}
-        {activeFile && (
+        {activeFile && !activeFile.url && !failedKeys.has(activeKey) && (
+          <div
+            className='flex h-[65vh] items-center justify-center'
+            role='status'
+            aria-label={keyset('Loading')}
+          >
+            <div className='h-6 w-6 animate-spin rounded-full border-2 border-gray-300 border-t-blue-500' />
+          </div>
+        )}
+        {activeFile?.url && (
           <TrackedViewer
             key={openCount}
             file={activeFile}

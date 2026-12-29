@@ -234,7 +234,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
+            "name",
             "button",
       ]
       }) 
@@ -666,7 +666,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
+            "name",
             "button",
       ]
       }) 

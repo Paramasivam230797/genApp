@@ -4,7 +4,8 @@ import {
   DocumentFieldMap,
   DocumentRecord,
   DocumentViewStatus,
-  DocumentViewTracking
+  DocumentViewTracking,
+  LoadedDocument
 } from '@/components/documentViewTracking';
 import { AxiosService } from '@/app/components/axiosService';
 import decodeToken from '@/app/components/decodeToken';
@@ -16,6 +17,7 @@ import { api_paginationDto } from '@/app/interfaces/interfaces';
 import filterdata from '@/context/filterdata.json';
 import { getControlOrchestrationData } from '@/app/utils/Orchestration';
 import getErrorMessage from '@/app/utils/errorMessage';
+import { getPublicEnv } from '@/app/components/public-env';
 
 const GROUP_ID = 'e1b3172d0b2e4876874ba1227fc8c320';
 // TODO: replace with the node id Torus assigns to this control.
@@ -24,7 +26,6 @@ const CONTROL_ID = '40ae21f797a94e2cb5be16c5e98d3f85';
 const REFERENCE_FIELD = 'reference_id';
 
 const FIELDMAP: Partial<DocumentFieldMap> = {
-  "id": "id",
   "name": "name",
   "category": "code",
   "url": "type",
@@ -63,7 +64,7 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
   const listIdRef = useRef<number>(0);
 
   // Documents already placed in the group state are used without an API call
-  const groupValue = group8c320?.id;
+  const groupValue = group8c320?.documentviewtracking;
   const groupDocuments = USE_SAMPLE_DOCUMENTS ? SAMPLE_DOCUMENTS : groupValue;
   const referenceId = Array.isArray(groupValue) ? undefined : groupValue;
   const filterProps = group8c320Props?.filterProps;
@@ -162,6 +163,34 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
     }
   };
 
+  // Same steps as DocumentViewer: the record id gives the stored url, which is then
+  // downloaded from DFS.
+  const loadDocument = async (recordId: string): Promise<LoadedDocument> => {
+    const headers = {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${token}`
+    };
+    const urlResponse: any = await AxiosService.post('/UF/getUrlByVgphstdmId', { id: recordId }, { headers });
+    const documentUrl: string = urlResponse?.data?.url || '';
+    const dfsPath = `${getPublicEnv('NEXT_PUBLIC_DFS_BUCKETNAME')}/${getPublicEnv('NEXT_PUBLIC_DFS_PATH')}`;
+    if (!documentUrl.includes(dfsPath)) {
+      throw new Error(`The url of document ${recordId} is not in DFS`);
+    }
+
+    const body: any = { id: documentUrl, context: 'documentviewtracking', enableEncryption: false };
+    if (encryptionFlagCompData?.flag) {
+      body.dpdKey = encryptionFlagCompData.dpd;
+      body.method = encryptionFlagCompData.method;
+    }
+    const fileResponse: any = await AxiosService.post('/UF/getDFS', body, { responseType: 'blob', headers });
+    return {
+      blob: new Blob([fileResponse.data], {
+        type: fileResponse.headers?.['content-type'] || fileResponse.data.type
+      }),
+      fileName: documentUrl.split('/').pop() || ''
+    };
+  };
+
   // Buttonsave stops the save when any entry of validate.processingTimeLine_v1 is
   // 'invalid'. The entry stays 'invalid' while the documents are loading or failed
   // to load, since they cannot have been viewed.
@@ -170,11 +199,11 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
   // The total is compared because the reported status trails a new list by one render.
   const isInvalid =
     isLoading || !!errorMessage || hasMore || !viewStatus?.allViewed || viewStatus.total !== documents.length;
-  const currentFlag = validate?.documentViewTracking_v1?.id;
+  const currentFlag = validate?.documentViewTracking_v1?.documentviewtracking;
   const setInvalidFlag = useCallback((flag: 'invalid' | undefined) => {
     setValidate((pre: any) => ({
       ...pre,
-      documentViewTracking_v1: { ...pre?.documentViewTracking_v1, id: flag }
+      documentViewTracking_v1: { ...pre?.documentViewTracking_v1, documentviewtracking: flag }
     }));
   }, [setValidate]);
 
@@ -202,6 +231,7 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
       <DocumentViewTracking
         documents={documents}
         fieldMap={FIELDMAP}
+        loadDocument={loadDocument}
         viewerName={viewerName}
         title={keyset('Document View Tracking')}
         className='h-full '
@@ -209,12 +239,12 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
         errorMessage={errorMessage}
         onRetry={() => setRetryCount((count) => count + 1)}
         onViewStatusChange={setViewStatus}
+        headerPosition='top'
+        headerText="Document Check"
         onLoadMore={loadMore}
         isLoadingMore={isLoadingMore}
         hasMore={hasMore}
         loadMoreError={loadMoreError}
-        headerPosition='top'
-        headerText="Document Check"
       />
     </div>
   );
