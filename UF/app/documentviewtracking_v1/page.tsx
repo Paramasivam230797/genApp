@@ -39,6 +39,9 @@ export default function PageDocumentviewtrackingV1({ onReady }: { onReady?: () =
   "group": {
     "documentviewtracking": {
       "show": false
+    },
+    "button": {
+      "show": false
     }
   }
 }

@@ -60,6 +60,15 @@ interface DocumentViewTrackingProps {
   /** Shown instead of the list when the documents could not be loaded. */
   errorMessage?: string
   onRetry?: () => void
+  /** Fired when the list is scrolled near its bottom, and while the loaded documents
+   *  do not fill the scroll area. Same contract as ProcessingTimeLine's. */
+  onLoadMore?: () => void
+  /** Shows a spinner at the end of the list and stops further `onLoadMore` calls. */
+  isLoadingMore?: boolean
+  /** `false` once every document has been loaded. Only read with `onLoadMore`. */
+  hasMore?: boolean
+  /** Shown at the end of the list, with a retry button, when the last `onLoadMore` failed. */
+  loadMoreError?: string
   title?: string
   /** dayjs format for the time a document was opened. */
   timeFormat?: string
@@ -278,6 +287,10 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
   isLoading = false,
   errorMessage,
   onRetry,
+  onLoadMore,
+  isLoadingMore = false,
+  hasMore = true,
+  loadMoreError,
   title,
   timeFormat = 'DD MMM · HH:mm',
   needTooltip = false,
@@ -339,6 +352,33 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
   useEffect(() => {
     onViewStatusChangeRef.current?.({ total, viewed, allViewed })
   }, [total, viewed, allViewed])
+
+  /* ---------- infinite scroll ---------- */
+  // Same approach as ProcessingTimeLine. The callback is read from a ref because
+  // callers rebuild it on every render, which would restart the timer below.
+  // After a failure only the retry button loads, or a short list would retry forever.
+  const scrollRef = useRef<HTMLUListElement>(null)
+  const onLoadMoreRef = useRef(onLoadMore)
+  useEffect(() => {
+    onLoadMoreRef.current = onLoadMore
+  }, [onLoadMore])
+  const canLoadMore = !!onLoadMore && hasMore && !isLoadingMore && !loadMoreError
+
+  const handleScroll = () => {
+    const el = scrollRef.current
+    if (!el || !canLoadMore) return
+    if (el.scrollTop + el.clientHeight >= el.scrollHeight - 50) onLoadMoreRef.current?.()
+  }
+
+  // A list that does not overflow cannot be scrolled, so it is topped up until it does.
+  useEffect(() => {
+    if (!canLoadMore) return
+    const timer = setTimeout(() => {
+      const el = scrollRef.current
+      if (el && el.scrollHeight <= el.clientHeight) onLoadMoreRef.current?.()
+    }, 100)
+    return () => clearTimeout(timer)
+  }, [items, canLoadMore])
 
   /* ---------- modal ---------- */
   // The file outlives `isOpen` so the modal keeps its content while it fades out.
@@ -432,7 +472,11 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
       return <p className={`text-center text-sm ${mutedText}`}>{keyset('No data available')}</p>
 
     return (
-      <ul className='flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto'>
+      <ul
+        ref={scrollRef}
+        onScroll={handleScroll}
+        className='flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto'
+      >
         {items.map((item) => (
           <li
             key={item.key}
@@ -469,6 +513,19 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
             </button>
           </li>
         ))}
+        {isLoadingMore && (
+          <li className='flex shrink-0 justify-center py-4' role='status' aria-label={keyset('Loading')}>
+            <div className='h-6 w-6 animate-spin rounded-full border-2 border-gray-300 border-t-blue-500' />
+          </li>
+        )}
+        {loadMoreError && !isLoadingMore && (
+          <li className='flex shrink-0 flex-col items-center gap-2 py-4' role='alert'>
+            <p className='text-center text-sm text-red-500'>{loadMoreError}</p>
+            <button type='button' onClick={onLoadMore} className={buttonClass}>
+              {keyset('Retry')}
+            </button>
+          </li>
+        )}
       </ul>
     )
   }
@@ -491,7 +548,8 @@ export const DocumentViewTracking: React.FC<DocumentViewTrackingProps> = ({
             {title && <h3 className={`text-lg font-semibold ${strongText}`}>{title}</h3>}
             {!isLoading && !errorMessage && total > 0 && (
               <span className={`text-sm ${mutedText}`} aria-live='polite'>
-                {viewed} {keyset('of')} {total} {keyset('opened')}
+                {viewed} {keyset('of')} {total}
+                {onLoadMore && hasMore ? '+' : ''} {keyset('opened')}
               </span>
             )}
           </div>

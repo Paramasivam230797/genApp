@@ -54,6 +54,13 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
   const [errorMessage, setErrorMessage] = useState<string>('');
   const [viewStatus, setViewStatus] = useState<DocumentViewStatus | null>(null);
   const [retryCount, setRetryCount] = useState<number>(0);
+  const [hasMore, setHasMore] = useState<boolean>(true);
+  const [isLoadingMore, setIsLoadingMore] = useState<boolean>(false);
+  const [loadMoreError, setLoadMoreError] = useState<string>('');
+  const currentPageRef = useRef<number>(1);
+  const loadingMoreRef = useRef<boolean>(false);
+  // Changes whenever the list is reloaded, so a page requested for the old list is dropped
+  const listIdRef = useRef<number>(0);
 
   // Documents already placed in the group state are used without an API call
   const groupValue = group8c320?.id;
@@ -61,9 +68,7 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
   const referenceId = Array.isArray(groupValue) ? undefined : groupValue;
   const filterProps = group8c320Props?.filterProps;
 
-  // Every page is loaded up front: Save has to account for all documents,
-  // not only the ones scrolled into view.
-  const fetchAllDocuments = async (isCancelled: () => boolean): Promise<DocumentRecord[]> => {
+  const fetchPage = async (page: number): Promise<{ records: DocumentRecord[]; hasMore: boolean }> => {
     const orchestrationData: any = getControlOrchestrationData(controlData, GROUP_ID, CONTROL_ID)?.data;
     const sourceKey: string | undefined = orchestrationData?.mapper?.[0]?.sourceKey?.[0]?.split('|')[0];
     if (orchestrationData?.error || !sourceKey) {
@@ -78,7 +83,7 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
         .replace(':AFC:', ':AFCP:')
         .replace(':AF:', ':AFP:')
         .replace(':DF-DFD:', ':DF-DST:'),
-      page: 1,
+      page,
       count,
       searchFilter: referenceId ? { [REFERENCE_FIELD]: referenceId } : {},
     };
@@ -90,56 +95,81 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
       body.method = encryptionFlagCompData.method;
     }
 
-    const records: DocumentRecord[] = [];
-    for (let page = 1; !isCancelled(); page++) {
-      const response: any = await AxiosService.post('/UF/pagination', { ...body, page }, {
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`
-        }
-      });
-      const pageRecords: DocumentRecord[] = response?.data?.records || [];
-      records.push(...pageRecords);
-      const totalRecords = response?.data?.totalRecords;
-      const isLastPage = typeof totalRecords === 'number'
-        ? page * count >= totalRecords
-        : pageRecords.length < count;
-      if (isLastPage) break;
-    }
-    return records;
+    const response: any = await AxiosService.post('/UF/pagination', body, {
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${token}`
+      }
+    });
+    const records: any[] = response?.data?.records || [];
+    // totalRecords is not used: without a total from the source, the API returns the page's own size
+    return { records: onlyRecords(records), hasMore: records.length >= count };
   };
 
   useEffect(() => {
-    let cancelled = false;
+    const listId = ++listIdRef.current;
+    currentPageRef.current = 1;
+    loadingMoreRef.current = false;
+    setIsLoadingMore(false);
+    setLoadMoreError('');
     setErrorMessage('');
     if (Array.isArray(groupDocuments)) {
       setDocuments(onlyRecords(groupDocuments));
+      setHasMore(false);
       setIsLoading(false);
       return;
     }
     setIsLoading(true);
+    setHasMore(true);
     setDocuments([]);
-    fetchAllDocuments(() => cancelled)
-      .then((records) => {
-        if (!cancelled) setDocuments(onlyRecords(records));
+    fetchPage(1)
+      .then((result) => {
+        if (listId !== listIdRef.current) return;
+        setDocuments(result.records);
+        setHasMore(result.hasMore);
       })
       .catch((err: any) => {
-        if (!cancelled) setErrorMessage(getErrorMessage(err));
+        if (listId === listIdRef.current) setErrorMessage(getErrorMessage(err));
       })
       .finally(() => {
-        if (!cancelled) setIsLoading(false);
+        if (listId === listIdRef.current) setIsLoading(false);
       });
     return () => {
-      cancelled = true;
+      listIdRef.current++;
     };
   }, [groupDocuments, referenceId, filterProps, controlData, token, retryCount]);
+
+  const loadMore = async () => {
+    if (!hasMore || isLoading || loadingMoreRef.current) return;
+    const listId = listIdRef.current;
+    const nextPage = currentPageRef.current + 1;
+    loadingMoreRef.current = true;
+    setIsLoadingMore(true);
+    setLoadMoreError('');
+    try {
+      const result = await fetchPage(nextPage);
+      if (listId !== listIdRef.current) return;
+      currentPageRef.current = nextPage;
+      setDocuments((prev) => [...prev, ...result.records]);
+      setHasMore(result.hasMore);
+    } catch (err: any) {
+      if (listId === listIdRef.current) setLoadMoreError(getErrorMessage(err));
+    } finally {
+      if (listId === listIdRef.current) {
+        loadingMoreRef.current = false;
+        setIsLoadingMore(false);
+      }
+    }
+  };
 
   // Buttonsave stops the save when any entry of validate.processingTimeLine_v1 is
   // 'invalid'. The entry stays 'invalid' while the documents are loading or failed
   // to load, since they cannot have been viewed.
+  // It also stays 'invalid' while there are more documents to load: the ones further
+  // down the list have not been viewed either.
   // The total is compared because the reported status trails a new list by one render.
   const isInvalid =
-    isLoading || !!errorMessage || !viewStatus?.allViewed || viewStatus.total !== documents.length;
+    isLoading || !!errorMessage || hasMore || !viewStatus?.allViewed || viewStatus.total !== documents.length;
   const currentFlag = validate?.documentViewTracking_v1?.id;
   const setInvalidFlag = useCallback((flag: 'invalid' | undefined) => {
     setValidate((pre: any) => ({
@@ -179,6 +209,10 @@ const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, cont
         errorMessage={errorMessage}
         onRetry={() => setRetryCount((count) => count + 1)}
         onViewStatusChange={setViewStatus}
+        onLoadMore={loadMore}
+        isLoadingMore={isLoadingMore}
+        hasMore={hasMore}
+        loadMoreError={loadMoreError}
         headerPosition='top'
         headerText="Document Check"
       />

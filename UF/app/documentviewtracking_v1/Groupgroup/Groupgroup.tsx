@@ -19,6 +19,7 @@ import evaluateDecisionTable,{ evaluateDecisionForDynamicActions,eventDecisionTa
 import decodeToken from '@/app/components/decodeToken';
 import uoMapperData from '@/context/dfdmapperContolnames.json';
 import DocumentViewTrackingdocumentviewtracking  from "./DocumentViewTrackingdocumentviewtracking";
+import Buttonbutton  from "./Buttonbutton";
 import { useInfoMsg } from "@/app/components/infoMsgHandler";
 import { useGlobal } from '@/context/GlobalContext'
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
@@ -59,7 +60,8 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   const securityData:any={
   "Template 2": {
     "allowedControls": [
-      "documentviewtracking"
+      "documentviewtracking",
+      "button"
     ],
     "allowedGroups": [
       "canvas",
@@ -70,7 +72,8 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   },
   "TGW2": {
     "allowedControls": [
-      "documentviewtracking"
+      "documentviewtracking",
+      "button"
     ],
     "allowedGroups": [
       "canvas",
@@ -99,6 +102,8 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   const {group8c320Props, setgroup8c320Props}= useContext(TotalContext) as TotalContextProps;
   const {documentviewtrackingd3f85, setdocumentviewtrackingd3f85}= useContext(TotalContext) as TotalContextProps;
   const {documentviewtrackingd3f85Props, setdocumentviewtrackingd3f85Props}= useContext(TotalContext) as TotalContextProps;
+  const {button58631, setbutton58631}= useContext(TotalContext) as TotalContextProps;
+  const {button58631Props, setbutton58631Props}= useContext(TotalContext) as TotalContextProps;
   //////////////
   const [ruleData,setRuleData]=useState<any>([])
   const [open, setOpen] = React.useState(false);
@@ -153,6 +158,16 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
         setdocumentviewtrackingd3f85((pre:any)=>({...pre,isDisabled:false}));
       }
     }
+    if(orchestrationData?.data?.readableControls.includes("button")){
+        setbutton58631((pre:any)=>({...pre,isDisabled:true}));
+
+    }else
+    {
+        if(button58631?.isDisabled==null)
+      {
+        setbutton58631((pre:any)=>({...pre,isDisabled:false}));
+      }
+    }
   //////////////
     if (code != '') {
       let codeStates: any = {};
@@ -164,6 +179,10 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
         codeStates['setdocumentviewtracking'] = setdocumentviewtrackingd3f85,
         codeStates['documentviewtrackingd3f85'] = documentviewtrackingd3f85Props,
         codeStates['setdocumentviewtrackingd3f85'] = setdocumentviewtrackingd3f85Props,
+        codeStates['button'] = button58631,
+        codeStates['setbutton'] = setbutton58631,
+        codeStates['button58631'] = button58631Props,
+        codeStates['setbutton58631'] = setbutton58631Props,
 
     codeExecution(code,codeStates);
     } 
@@ -176,6 +195,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   useEffect(() => {
     setgroup8c320Props((pre:any)=>({...pre, isDisabled:false, enableDisableTrigger:undefined}));
       // setdocumentviewtrackingd3f85((pre:any)=>({...pre,isDisabled:null}));
+      // setbutton58631((pre:any)=>({...pre,isDisabled:null}));
   }, []);
 
   //////////Disable/Enable controls based on Events
@@ -187,6 +207,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
 
   const disabled = group8c320Props?.isDisabled === true;
       setdocumentviewtrackingd3f85((pre:any)=>({...pre,isDisabled:disabled}));
+      setbutton58631((pre:any)=>({...pre,isDisabled:disabled}));
 },[group8c320Props?.isDisabled, group8c320Props?.enableDisableTrigger])
 
 
@@ -230,6 +251,10 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
         codeStates['setdocumentviewtracking'] = setdocumentviewtrackingd3f85,
         codeStates['documentviewtrackingd3f85'] = documentviewtrackingd3f85Props,
         codeStates['setdocumentviewtrackingd3f85'] = setdocumentviewtrackingd3f85Props,
+        codeStates['button'] = button58631,
+        codeStates['setbutton'] = setbutton58631,
+        codeStates['button58631'] = button58631Props,
+        codeStates['setbutton58631'] = setbutton58631Props,
       customCode = codeExecution(allCode,codeStates);
       return customCode;
     }
@@ -307,6 +332,8 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
         }}
     >
         {allowedControls.includes("documentviewtracking") ?<DocumentViewTrackingdocumentviewtracking   /* d3f85 */ encryptionFlagCompData={encryptionFlagCompData} controlData={controlData} />: <div></div>}
+        {        ((ruleData?.length>0 && "button" in ButtonGoRuleData)?ButtonGoRuleData["button"]:true) && 
+          allowedControls.includes("button")  ?            <Buttonbutton tableData={tableData} setTableData={setTableData} lockedData={lockedData} setLockedData={setLockedData} primaryTableData={primaryTableData} setPrimaryTableData={setPrimaryTableData} checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} controlData={controlData} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing}/>: <div></div>} 
     </div>
  )
 }

@@ -82,6 +82,10 @@ export interface TotalContextProps {
   setdocumentviewtrackingd3f85:React.Dispatch<React.SetStateAction<any>>
   documentviewtrackingd3f85Props: any 
   setdocumentviewtrackingd3f85Props: React.Dispatch<React.SetStateAction<any>>
+  button58631: any,
+  setbutton58631:React.Dispatch<React.SetStateAction<any>>
+  button58631Props: any 
+  setbutton58631Props: React.Dispatch<React.SetStateAction<any>>
 
 ////// screen states 
   processingtimeline_v1: any 
@@ -231,6 +235,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "id",
+            "button",
       ]
       }) 
    const [newtimeline6db17,setnewtimeline6db17] = React.useState<any>({
@@ -365,6 +370,17 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     totalFiles: 0
     }) 
    const [documentviewtrackingd3f85Props,setdocumentviewtrackingd3f85Props] = React.useState<any>({}) 
+   const [button58631,setbutton58631] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [button58631Props,setbutton58631Props] = React.useState<any>({}) 
     ///////////
     const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       processingtimelinenewtimeline6db17:false,
        textinputnameedd7d:false,
@@ -378,6 +394,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        textinputtextinput94d8e:false,
        textinputtextinput1ed6fb:false,
        documentviewtrackingdocumentviewtrackingd3f85:false,
+       buttonbutton58631:false,
        groupgroup793ca:false,
        tabletable5c0fd:false,
        groupsecondgroupf9177:false,
@@ -553,6 +570,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
+    setbutton58631(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
 
         setgroup793ca({}) 
     setgroup793caProps({
@@ -641,6 +667,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "id",
+            "button",
       ]
       }) 
   }
@@ -731,6 +758,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setdocumentviewtrackingd3f85, 
         documentviewtrackingd3f85Props,
         setdocumentviewtrackingd3f85Props,
+        button58631,
+        setbutton58631, 
+        button58631Props,
+        setbutton58631Props,
         ////// screen states 
           processingtimeline_v1,
           setprocessingtimeline_v1,
