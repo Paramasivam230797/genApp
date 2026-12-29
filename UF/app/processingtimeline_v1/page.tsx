@@ -19,7 +19,7 @@ import { getPublicEnv } from "@/app/components/public-env";
 const Groupgroup = dynamic(() => import("./Groupgroup/Groupgroup"), { ssr: false });
 const Groupsecondgroup = dynamic(() => import("./Groupsecondgroup/Groupsecondgroup"), { ssr: false });
 
-export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
+export default function PageProcessingtimelineV1({ onReady }: { onReady?: () => void } = {}) {
   const { isDark, isHighContrast, bgStyle, textStyle } : { isDark: boolean; isHighContrast: boolean; bgStyle: string; textStyle: string } = useTheme();
   const [initialLoad, setInitialLoad] = useState<boolean>(false);
   const [isProcessing, setIsProcessing] = useState(false);
@@ -67,7 +67,7 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
 }
   const { token } = useGlobal();
   const decodedTokenObj: DecodedToken = decodeToken(token);
-  const screenName:string = "menu";
+  const screenName:string = "processingtimeline";
   const user : string | undefined = decodedTokenObj?.selectedAccessProfile;
   const {memoryVariables, setMemoryVariables} = useContext(TotalContext) as TotalContextProps;
   const {refetch, setRefetch} = useContext(TotalContext) as TotalContextProps;
@@ -241,7 +241,7 @@ export default function PageMenuV1({ onReady }: { onReady?: () => void } = {}) {
       fetchBatchData(
         'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1',
         [user],
-        'pageMenuV1',
+        'pageProcessingtimelineV1',
         token,
         encryptionFlagPageData
       ),

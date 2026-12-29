@@ -153,5 +153,45 @@
   "secondgroup694a4": [
     "textinput",
     "textinput1"
+  ],
+  "40ae21f797a94e2cb5be16c5e98d3f85": {
+    "source": "id",
+    "target": "documentviewtracking",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.id"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|id"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|name"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|category"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.type"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|url"
+      },
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.parentcode"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|description"
+      }
+    ],
+    "controlName": "documentviewtracking"
+  },
+  "group8c320": [
+    "id"
   ]
 }

@@ -8,7 +8,6 @@ import { useRouter } from 'next/navigation';
 import { getFilterProps,getRouteScreenDetails } from '@/app/utils/assemblerKeys';
 import { useHandleGroupArrayCopyFormData } from '@/app/utils/commonfunctions'; 
 import { CommonHeaderAndTooltip } from '@/components/CommonHeaderAndTooltip';
-import Grouptable  from "../Grouptable/Grouptable";
 import { Button } from '@/components/Button';
 import { Text } from '@/components/Text';
 import { Icon } from '@/components/Icon';
@@ -19,14 +18,11 @@ import { useHandleDfdRefresh } from '@/context/dfdRefreshContext';
 import evaluateDecisionTable,{ evaluateDecisionForDynamicActions,eventDecisionTable } from '@/app/utils/evaluateDecisionTable';
 import decodeToken from '@/app/components/decodeToken';
 import uoMapperData from '@/context/dfdmapperContolnames.json';
-import ProcessingTimeLinenewtimeline  from "./ProcessingTimeLinenewtimeline";
-import TextInputname  from "./TextInputname";
-import Buttonsave  from "./Buttonsave";
+import DocumentViewTrackingdocumentviewtracking  from "./DocumentViewTrackingdocumentviewtracking";
 import { useInfoMsg } from "@/app/components/infoMsgHandler";
 import { useGlobal } from '@/context/GlobalContext'
 import { TotalContext, TotalContextProps } from '@/app/globalContext';
 import { useTheme } from '@/hooks/useTheme';
-import DocumentViewTrackingControl from './documentViewTracking';
 
 
 const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[],setTableData, setPrimaryTableData,checkToAdd,setCheckToAdd,refetch,setRefetch,encryptionFlagPageData, nodeData, setNodeData,paginationDetails,isFormOpen=false,setIsProcessing, groupData: groupDataProp={}, controlData: controlDataProp={}}:any)=> {
@@ -63,30 +59,22 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   const securityData:any={
   "Template 2": {
     "allowedControls": [
-      "newtimeline",
-      "name",
-      "save"
+      "documentviewtracking"
     ],
     "allowedGroups": [
       "canvas",
-      "group",
-      "table",
-      "secondgroup"
+      "group"
     ],
     "blockedControls": [],
     "readOnlyControls": []
   },
   "TGW2": {
     "allowedControls": [
-      "newtimeline",
-      "name",
-      "save"
+      "documentviewtracking"
     ],
     "allowedGroups": [
       "canvas",
-      "group",
-      "table",
-      "secondgroup"
+      "group"
     ],
     "blockedControls": [],
     "readOnlyControls": []
@@ -107,28 +95,20 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
  /////////////
    //another screen
-  const {group793ca, setgroup793ca}= useContext(TotalContext) as TotalContextProps;
-  const {group793caProps, setgroup793caProps}= useContext(TotalContext) as TotalContextProps;
-  const {newtimeline6db17, setnewtimeline6db17}= useContext(TotalContext) as TotalContextProps;
-  const {newtimeline6db17Props, setnewtimeline6db17Props}= useContext(TotalContext) as TotalContextProps;
-  const {nameedd7d, setnameedd7d}= useContext(TotalContext) as TotalContextProps;
-  const {nameedd7dProps, setnameedd7dProps}= useContext(TotalContext) as TotalContextProps;
-  const {saved0ff5, setsaved0ff5}= useContext(TotalContext) as TotalContextProps;
-  const {saved0ff5Props, setsaved0ff5Props}= useContext(TotalContext) as TotalContextProps;
-  const {table5c0fd, settable5c0fd}= useContext(TotalContext) as TotalContextProps;
-  const {table5c0fdProps, settable5c0fdProps}= useContext(TotalContext) as TotalContextProps;
-  const {secondgroupf9177, setsecondgroupf9177}= useContext(TotalContext) as TotalContextProps;
-  const {secondgroupf9177Props, setsecondgroupf9177Props}= useContext(TotalContext) as TotalContextProps;
+  const {group8c320, setgroup8c320}= useContext(TotalContext) as TotalContextProps;
+  const {group8c320Props, setgroup8c320Props}= useContext(TotalContext) as TotalContextProps;
+  const {documentviewtrackingd3f85, setdocumentviewtrackingd3f85}= useContext(TotalContext) as TotalContextProps;
+  const {documentviewtrackingd3f85Props, setdocumentviewtrackingd3f85Props}= useContext(TotalContext) as TotalContextProps;
   //////////////
   const [ruleData,setRuleData]=useState<any>([])
   const [open, setOpen] = React.useState(false);
-  const {processingtimeline_v1, setprocessingtimeline_v1} = useContext(TotalContext) as TotalContextProps;
+  const {documentviewtracking_v1, setdocumentviewtracking_v1} = useContext(TotalContext) as TotalContextProps;
   const checkOrchestrationData = async (): Promise<{ groupData: any; controlData: any }> => {
   if (Object.keys(groupData).length > 0) {
     return { groupData, controlData } 
   };
   const data: any = await fetchBatchData(
-    'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1',
+    'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1',
     [user],
     'GroupGroup',
     token
@@ -140,7 +120,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   };
   async function securityCheck() {
   const { groupData: currentGroupData } = await checkOrchestrationData();
-  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "fc40ffe4762649bca6f9a6a4047793ca");
+  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "e1b3172d0b2e4876874ba1227fc8c320");
   code = orchestrationData?.data?.code;
   setAllCode(code)
   const security:any[] = orchestrationData?.data?.security;
@@ -153,7 +133,7 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   setAllowedComponent(allowedGroups) 
   if(orchestrationData?.data?.rule?.nodes?.length > 0){
     setRuleData(orchestrationData?.data?.rule?.nodes)
-    setgroup793caProps((pre:any)=>({...pre,isHaveRule:true}))
+    setgroup8c320Props((pre:any)=>({...pre,isHaveRule:true}))
     let schemaFlag:any = evaluateDecisionTable(orchestrationData?.data?.rule.nodes,{},{...decodedTokenObj});
     if (schemaFlag.output) {
       setShowFlag(schemaFlag.output.toLowerCase());
@@ -163,108 +143,56 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   }
     
   /////////////
-    if(orchestrationData?.data?.readableControls.includes("newtimeline")){
-        setnewtimeline6db17((pre:any)=>({...pre,isDisabled:true}));
+    if(orchestrationData?.data?.readableControls.includes("documentviewtracking")){
+        setdocumentviewtrackingd3f85((pre:any)=>({...pre,isDisabled:true}));
 
     }else
     {
-        if(newtimeline6db17?.isDisabled==null)
+        if(documentviewtrackingd3f85?.isDisabled==null)
       {
-        setnewtimeline6db17((pre:any)=>({...pre,isDisabled:false}));
-      }
-    }
-    if(orchestrationData?.data?.readableControls.includes("name")){
-        setnameedd7d((pre:any)=>({...pre,isDisabled:true}));
-
-    }else
-    {
-        if(nameedd7d?.isDisabled==null)
-      {
-        setnameedd7d((pre:any)=>({...pre,isDisabled:false}));
-      }
-    }
-    if(orchestrationData?.data?.readableControls.includes("save")){
-        setsaved0ff5((pre:any)=>({...pre,isDisabled:true}));
-
-    }else
-    {
-        if(saved0ff5?.isDisabled==null)
-      {
-        setsaved0ff5((pre:any)=>({...pre,isDisabled:false}));
-      }
-    }
-    if(orchestrationData?.data?.readableControls.includes("table")){
-        settable5c0fdProps((pre:any)=>({...pre,...table5c0fd,isDisabled:true}));
-
-    }else
-    {
-      if(table5c0fd?.isDisabled==null)
-      {
-        settable5c0fdProps((pre:any)=>({...pre,isDisabled:false}));
+        setdocumentviewtrackingd3f85((pre:any)=>({...pre,isDisabled:false}));
       }
     }
   //////////////
     if (code != '') {
       let codeStates: any = {};
-        codeStates['group'] = group793ca,
-        codeStates['setgroup'] = setgroup793ca,
-        codeStates['group793ca'] = group793caProps,
-        codeStates['setgroup793ca'] = setgroup793caProps,
-        codeStates['newtimeline'] = newtimeline6db17,
-        codeStates['setnewtimeline'] = setnewtimeline6db17,
-        codeStates['newtimeline6db17'] = newtimeline6db17Props,
-        codeStates['setnewtimeline6db17'] = setnewtimeline6db17Props,
-        codeStates['name'] = nameedd7d,
-        codeStates['setname'] = setnameedd7d,
-        codeStates['nameedd7d'] = nameedd7dProps,
-        codeStates['setnameedd7d'] = setnameedd7dProps,
-        codeStates['save'] = saved0ff5,
-        codeStates['setsave'] = setsaved0ff5,
-        codeStates['saved0ff5'] = saved0ff5Props,
-        codeStates['setsaved0ff5'] = setsaved0ff5Props,
-        codeStates['table'] = table5c0fd,
-        codeStates['settable'] = settable5c0fd,
-        codeStates['table5c0fd'] = table5c0fdProps,
-        codeStates['settable5c0fd'] = settable5c0fdProps,
-        codeStates['secondgroup'] = secondgroupf9177,
-        codeStates['setsecondgroup'] = setsecondgroupf9177,
-        codeStates['secondgroupf9177'] = secondgroupf9177Props,
-        codeStates['setsecondgroupf9177'] = setsecondgroupf9177Props,
+        codeStates['group'] = group8c320,
+        codeStates['setgroup'] = setgroup8c320,
+        codeStates['group8c320'] = group8c320Props,
+        codeStates['setgroup8c320'] = setgroup8c320Props,
+        codeStates['documentviewtracking'] = documentviewtrackingd3f85,
+        codeStates['setdocumentviewtracking'] = setdocumentviewtrackingd3f85,
+        codeStates['documentviewtrackingd3f85'] = documentviewtrackingd3f85Props,
+        codeStates['setdocumentviewtrackingd3f85'] = setdocumentviewtrackingd3f85Props,
 
     codeExecution(code,codeStates);
     } 
   }
 
   // Trigger value left over from a previous visit; it must not be re-applied on mount
-  const stateEnableDisableTriggerRef = useRef(group793caProps?.enableDisableTrigger);
+  const stateEnableDisableTriggerRef = useRef(group8c320Props?.enableDisableTrigger);
 
   // Clear any enable/disable state left over from a previous visit (e.g. tab switch)
   useEffect(() => {
-    setgroup793caProps((pre:any)=>({...pre, isDisabled:false, enableDisableTrigger:undefined}));
-      // setnewtimeline6db17((pre:any)=>({...pre,isDisabled:null}));
-      // setnameedd7d((pre:any)=>({...pre,isDisabled:null}));
-      // setsaved0ff5((pre:any)=>({...pre,isDisabled:null}));
-       // settable5c0fdProps((pre:any)=>({...pre,isDisabled:null}));
+    setgroup8c320Props((pre:any)=>({...pre, isDisabled:false, enableDisableTrigger:undefined}));
+      // setdocumentviewtrackingd3f85((pre:any)=>({...pre,isDisabled:null}));
   }, []);
 
   //////////Disable/Enable controls based on Events
   useEffect(() => {
   // Skip when no enable or disable action has happened yet (keeps the security readOnly settings),
   // or when the trigger is the stale one from a previous visit (e.g. tab switch)
-  const trigger = group793caProps?.enableDisableTrigger;
+  const trigger = group8c320Props?.enableDisableTrigger;
   if (trigger == null || trigger === stateEnableDisableTriggerRef.current) return;
 
-  const disabled = group793caProps?.isDisabled === true;
-      setnewtimeline6db17((pre:any)=>({...pre,isDisabled:disabled}));
-      setnameedd7d((pre:any)=>({...pre,isDisabled:disabled}));
-      setsaved0ff5((pre:any)=>({...pre,isDisabled:disabled}));
-      settable5c0fdProps((pre:any)=>({...pre,isDisabled:disabled}));
-},[group793caProps?.isDisabled, group793caProps?.enableDisableTrigger])
+  const disabled = group8c320Props?.isDisabled === true;
+      setdocumentviewtrackingd3f85((pre:any)=>({...pre,isDisabled:disabled}));
+},[group8c320Props?.isDisabled, group8c320Props?.enableDisableTrigger])
 
 
   async function subscreenCheck() {
   const { groupData: currentGroupData } = await checkOrchestrationData();
-  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "fc40ffe4762649bca6f9a6a4047793ca");
+  let orchestrationData:any = getGroupOrchestrationData(currentGroupData, "e1b3172d0b2e4876874ba1227fc8c320");
   if(orchestrationData?.data?.error === true){
     toast(orchestrationData?.data?.errorDetails?.message, 'danger')
     return
@@ -294,30 +222,14 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
     let customCode:any=""
     if (allCode != '') {
       let codeStates: any = {};
-        codeStates['group'] = group793ca,
-        codeStates['setgroup'] = setgroup793ca,
-        codeStates['group793ca'] = group793caProps,
-        codeStates['setgroup793ca'] = setgroup793caProps,
-        codeStates['newtimeline'] = newtimeline6db17,
-        codeStates['setnewtimeline'] = setnewtimeline6db17,
-        codeStates['newtimeline6db17'] = newtimeline6db17Props,
-        codeStates['setnewtimeline6db17'] = setnewtimeline6db17Props,
-        codeStates['name'] = nameedd7d,
-        codeStates['setname'] = setnameedd7d,
-        codeStates['nameedd7d'] = nameedd7dProps,
-        codeStates['setnameedd7d'] = setnameedd7dProps,
-        codeStates['save'] = saved0ff5,
-        codeStates['setsave'] = setsaved0ff5,
-        codeStates['saved0ff5'] = saved0ff5Props,
-        codeStates['setsaved0ff5'] = setsaved0ff5Props,
-        codeStates['table'] = table5c0fd,
-        codeStates['settable'] = settable5c0fd,
-        codeStates['table5c0fd'] = table5c0fdProps,
-        codeStates['settable5c0fd'] = settable5c0fdProps,
-        codeStates['secondgroup'] = secondgroupf9177,
-        codeStates['setsecondgroup'] = setsecondgroupf9177,
-        codeStates['secondgroupf9177'] = secondgroupf9177Props,
-        codeStates['setsecondgroupf9177'] = setsecondgroupf9177Props,
+        codeStates['group'] = group8c320,
+        codeStates['setgroup'] = setgroup8c320,
+        codeStates['group8c320'] = group8c320Props,
+        codeStates['setgroup8c320'] = setgroup8c320Props,
+        codeStates['documentviewtracking'] = documentviewtrackingd3f85,
+        codeStates['setdocumentviewtracking'] = setdocumentviewtrackingd3f85,
+        codeStates['documentviewtrackingd3f85'] = documentviewtrackingd3f85Props,
+        codeStates['setdocumentviewtrackingd3f85'] = setdocumentviewtrackingd3f85Props,
       customCode = codeExecution(allCode,codeStates);
       return customCode;
     }
@@ -325,10 +237,10 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   }
 
 
-  const group793caRef = useRef<any>(null);
+  const group8c320Ref = useRef<any>(null);
   const handleClearSearch = () => {
-    group793caRef.current?.setSearchParams();
-    group793caRef.current?.handleSearch({});
+    group8c320Ref.current?.setSearchParams();
+    group8c320Ref.current?.handleSearch({});
   };
 
   useEffect(() => {
@@ -345,14 +257,14 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
     }
     if (prevRefreshRef.current) {
       if (
-        !Array.isArray(group793ca) &&
-        Object.keys(group793ca)?.length > 0
+        !Array.isArray(group8c320) &&
+        Object.keys(group8c320)?.length > 0
       ) {
-        setgroup793ca({})
-        setgroup793caProps((pre: any) => ({ ...pre, scanQueue: [], scanIndex: 0 }))
+        setgroup8c320({})
+        setgroup8c320Props((pre: any) => ({ ...pre, scanQueue: [], scanIndex: 0 }))
       }
     } else prevRefreshRef.current = true
-  }, [group793caProps?.refresh])
+  }, [group8c320Props?.refresh])
 
 
   useEffect(() => {
@@ -368,8 +280,8 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
   return (
     <div 
       style={{          
-        gridColumn: '1 / 25',
-        gridRow: '1 / 373',
+        gridColumn: '2 / 24',
+        gridRow: '14 / 297',
       
         //rowGap: '0px',
         display: 'grid',
@@ -391,10 +303,10 @@ const Groupgroup = ({lockedData={},setLockedData,primaryTableData={},tableData=[
       className={`flex flex-col overflow-auto rounded-md  ${isDark ? 'text-white' : 'text-black'}`}
        onClick={(e:any)=>{e.stopPropagation()
         handleOnClick({}, 0);
-          setprocessingtimeline_v1((pre:any)=>({...pre,_selectedGroup_:"group"}))
+          setdocumentviewtracking_v1((pre:any)=>({...pre,_selectedGroup_:"group"}))
         }}
     >
-          <DocumentViewTrackingControl checkToAdd={checkToAdd} setCheckToAdd={setCheckToAdd} refetch={refetch} setRefetch={setRefetch} encryptionFlagCompData={encryptionFlagCompData} setIsProcessing={setIsProcessing} controlData={controlData} />
+        {allowedControls.includes("documentviewtracking") ?<DocumentViewTrackingdocumentviewtracking   /* d3f85 */ encryptionFlagCompData={encryptionFlagCompData} controlData={controlData} />: <div></div>}
     </div>
  )
 }

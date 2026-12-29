@@ -148,6 +148,9 @@ export function useHandleDfdRefresh(){
             if("timeline975b0"==nodename){
                 dfdRefreshContext("CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1",setdfd_mytable_dfd_v1Props,page,count,dpdEncryption,toast,token);
             }
+            if("documentviewtrackingd3f85"==nodename){
+                dfdRefreshContext("CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1",setdfd_mytable_dfd_v1Props,page,count,dpdEncryption,toast,token);
+            }
     };
 }
 

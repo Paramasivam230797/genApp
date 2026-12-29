@@ -27,10 +27,10 @@ export const navData: MenuItem[] = [
     "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "Menu",
+    "menuGroupLabel": "ProcessingTimeline",
     "screenDetails": [
       {
-        "name": "menu",
+        "name": "processingtimeline",
         "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
@@ -44,6 +44,18 @@ export const navData: MenuItem[] = [
       {
         "name": "mobilenumberinput",
         "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+        "restrictedAccessProfile": [],
+        "static": false
+      }
+    ],
+    "items": []
+  },
+  {
+    "menuGroupLabel": "DocumentViewTracking",
+    "screenDetails": [
+      {
+        "name": "documentviewtracking",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }

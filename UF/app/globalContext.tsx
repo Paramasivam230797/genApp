@@ -30,6 +30,10 @@ export interface TotalContextProps {
   setsecondgroup694a4: React.Dispatch<React.SetStateAction<any>>
   secondgroup694a4Props: any 
   setsecondgroup694a4Props: React.Dispatch<React.SetStateAction<any>>
+  group8c320: any 
+  setgroup8c320: React.Dispatch<React.SetStateAction<any>>
+  group8c320Props: any 
+  setgroup8c320Props: React.Dispatch<React.SetStateAction<any>>
   newtimeline6db17: any,
   setnewtimeline6db17:React.Dispatch<React.SetStateAction<any>>
   newtimeline6db17Props: any 
@@ -74,6 +78,10 @@ export interface TotalContextProps {
   settextinput1ed6fb:React.Dispatch<React.SetStateAction<any>>
   textinput1ed6fbProps: any 
   settextinput1ed6fbProps: React.Dispatch<React.SetStateAction<any>>
+  documentviewtrackingd3f85: any,
+  setdocumentviewtrackingd3f85:React.Dispatch<React.SetStateAction<any>>
+  documentviewtrackingd3f85Props: any 
+  setdocumentviewtrackingd3f85Props: React.Dispatch<React.SetStateAction<any>>
 
 ////// screen states 
   processingtimeline_v1: any 
@@ -84,6 +92,10 @@ export interface TotalContextProps {
   setmobilenumberinput_v1: React.Dispatch<React.SetStateAction<any>>
   mobilenumberinput_v1Props: any 
   setmobilenumberinput_v1Props: React.Dispatch<React.SetStateAction<any>>
+  documentviewtracking_v1: any 
+  setdocumentviewtracking_v1: React.Dispatch<React.SetStateAction<any>>
+  documentviewtracking_v1Props: any 
+  setdocumentviewtracking_v1Props: React.Dispatch<React.SetStateAction<any>>
 
 ///////// dfd
   dfd_mytable_dfd_v1Props: any 
@@ -207,6 +219,20 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
             "textinput1",
       ]
       }) 
+        const [group8c320, setgroup8c320 ] = React.useState<any>({}) 
+    const [group8c320Props, setgroup8c320Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "id",
+      ]
+      }) 
    const [newtimeline6db17,setnewtimeline6db17] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
@@ -328,6 +354,17 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     totalFiles: 0
     }) 
    const [textinput1ed6fbProps,settextinput1ed6fbProps] = React.useState<any>({}) 
+   const [documentviewtrackingd3f85,setdocumentviewtrackingd3f85] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [documentviewtrackingd3f85Props,setdocumentviewtrackingd3f85Props] = React.useState<any>({}) 
     ///////////
     const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       processingtimelinenewtimeline6db17:false,
        textinputnameedd7d:false,
@@ -340,11 +377,13 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
        buttonbuttone1893:false,
        textinputtextinput94d8e:false,
        textinputtextinput1ed6fb:false,
+       documentviewtrackingdocumentviewtrackingd3f85:false,
        groupgroup793ca:false,
        tabletable5c0fd:false,
        groupsecondgroupf9177:false,
        groupgroupe1869:false,
        groupsecondgroup694a4:false,
+       groupgroup8c320:false,
       })
 
   ////// screen states 
@@ -366,6 +405,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __editIndex:0
     })
   const [mobilenumberinput_v1Props,setmobilenumberinput_v1Props] = React.useState<any>({})
+  const [documentviewtracking_v1,setdocumentviewtracking_v1] = React.useState<any>({
+    _selectedGroup_:"",
+    _selectionColor_:"!bg-blue-200",
+    __data:[],
+    __index:0,
+    __currentIndex:0,
+    __editIndex:0
+    })
+  const [documentviewtracking_v1Props,setdocumentviewtracking_v1Props] = React.useState<any>({})
 
 ///////// dfd
   const [dfd_mytable_dfd_v1Props,setdfd_mytable_dfd_v1Props] = React.useState<any>([])
@@ -496,6 +544,15 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
+    setdocumentviewtrackingd3f85(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
 
         setgroup793ca({}) 
     setgroup793caProps({
@@ -572,6 +629,20 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
             "textinput1",
       ]
       }) 
+        setgroup8c320({}) 
+    setgroup8c320Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "id",
+      ]
+      }) 
   }
   useEffect(() => {
     if (pathname?.includes('select-context')) {
@@ -608,6 +679,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setsecondgroup694a4,
         secondgroup694a4Props, 
         setsecondgroup694a4Props,
+        group8c320, 
+        setgroup8c320,
+        group8c320Props, 
+        setgroup8c320Props,
         newtimeline6db17,
         setnewtimeline6db17, 
         newtimeline6db17Props,
@@ -652,6 +727,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         settextinput1ed6fb, 
         textinput1ed6fbProps,
         settextinput1ed6fbProps,
+        documentviewtrackingd3f85,
+        setdocumentviewtrackingd3f85, 
+        documentviewtrackingd3f85Props,
+        setdocumentviewtrackingd3f85Props,
         ////// screen states 
           processingtimeline_v1,
           setprocessingtimeline_v1,
@@ -661,6 +740,10 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
           setmobilenumberinput_v1,
           mobilenumberinput_v1Props,
           setmobilenumberinput_v1Props,
+          documentviewtracking_v1,
+          setdocumentviewtracking_v1,
+          documentviewtracking_v1Props,
+          setdocumentviewtracking_v1Props,
         //////////
 
         ///////// dfd

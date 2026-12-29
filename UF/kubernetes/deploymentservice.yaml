@@ -58,7 +58,7 @@ spec:
           - name: NEXT_PUBLIC_DFS_PATH
             value: "ct001/tgw01/tgw002/v13"
           - name: AUTH_SECRET
-            value: "neiJU9oBY1y9WI2ZK3I5WOMOda1uoq8uKDOdI8U0TFv/"
+            value: "vRt/YHnlcCIviZ0iLYZ7MXIeI0IcUPQ+xNWA81T2gBD0"
           - name: NEXT_PUBLIC_APP_URL
             value: "http://192.168.2.94:3010"
           - name: INTERNAL_SERVICE_KEY

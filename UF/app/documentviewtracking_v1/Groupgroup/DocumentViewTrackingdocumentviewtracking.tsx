@@ -17,44 +17,28 @@ import filterdata from '@/context/filterdata.json';
 import { getControlOrchestrationData } from '@/app/utils/Orchestration';
 import getErrorMessage from '@/app/utils/errorMessage';
 
-const GROUP_ID = 'fc40ffe4762649bca6f9a6a4047793ca';
+const GROUP_ID = 'e1b3172d0b2e4876874ba1227fc8c320';
 // TODO: replace with the node id Torus assigns to this control.
-const CONTROL_ID = 'documentviewtracking';
+const CONTROL_ID = '40ae21f797a94e2cb5be16c5e98d3f85';
 // Document field that holds the id of the record selected in the group.
 const REFERENCE_FIELD = 'reference_id';
 
 const FIELDMAP: Partial<DocumentFieldMap> = {
-  id: 'attachment_id',
-  name: 'doc_name',
-  url: 'url',
-  fileType: 'doc_type',
-  category: 'category',
-  description: 'doc_group',
+  "id": "id",
+  "name": "name",
+  "category": "code",
+  "url": "type",
+  "description": "parentcode",
 };
 
-// TODO: sample data for now. Set to false to load the real documents.
-const USE_SAMPLE_DOCUMENTS = true;
+const USE_SAMPLE_DOCUMENTS = false;
 
-/** A one-page picture with the document's name, so View works without real files. */
-const samplePage = (name: string) =>
-  `data:image/svg+xml;charset=utf-8,${encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800"><rect width="600" height="800" fill="#ffffff" stroke="#d1d5db"/><text x="300" y="380" font-family="sans-serif" font-size="32" text-anchor="middle" fill="#111827">${name}</text><text x="300" y="425" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#6b7280">Sample document</text></svg>`
-  )}`;
-
-// `docs` holds the name of the control the document belongs to.
-const SAMPLE_DOCUMENTS: DocumentRecord[] = [
-  { docs: 'documentviewtracking', attachment_id: '1', doc_name: 'PAN card', category: 'KYC', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('PAN card') },
-  { docs: 'documentviewtracking', attachment_id: '2', doc_name: 'Aadhaar card', category: 'KYC', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Aadhaar card') },
-  { docs: 'documentviewtracking', attachment_id: '3', doc_name: 'Application form', category: 'Auto-filled from iPad', doc_group: 'on-screen signature', doc_type: 'image/svg+xml', url: samplePage('Application form') },
-  { docs: 'documentviewtracking', attachment_id: '4', doc_name: 'Bank statement', category: 'Income', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Bank statement') },
-  { docs: 'documentviewtracking', attachment_id: '5', doc_name: 'Income proof', category: 'Income', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Income proof') },
-  { docs: 'documentviewtracking', attachment_id: '6', doc_name: 'Address proof', category: 'KYC', doc_group: 'iPad camera', doc_type: 'image/svg+xml', url: samplePage('Address proof') },
-];
+const SAMPLE_DOCUMENTS: DocumentRecord[] = [];
 
 const onlyRecords = (records: any[]): DocumentRecord[] =>
   records.filter((record) => record && typeof record === 'object' && !Array.isArray(record));
 
-const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: any) => {
+const DocumentViewTrackingdocumentviewtracking = ({ encryptionFlagCompData, controlData }: any) => {
   const { token } = useGlobal();
   const decodedTokenObj: any = decodeToken(token);
   const viewerName: string =
@@ -62,9 +46,9 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
     decodedTokenObj?.users ||
     decodedTokenObj?.loginId ||
     '';
+  const { validate, setValidate, group8c320, group8c320Props,validateRefetch } = useContext(TotalContext) as TotalContextProps;
   const keyset = i18n.keyset('language');
   const toast = useInfoMsg();
-  const { group793ca, group793caProps, validate, setValidate, validateRefetch } = useContext(TotalContext) as TotalContextProps;
   const [documents, setDocuments] = useState<DocumentRecord[]>([]);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [errorMessage, setErrorMessage] = useState<string>('');
@@ -72,12 +56,10 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
   const [retryCount, setRetryCount] = useState<number>(0);
 
   // Documents already placed in the group state are used without an API call
-  const groupDocuments = USE_SAMPLE_DOCUMENTS ? SAMPLE_DOCUMENTS : group793ca?.documentviewtracking;
-  const referenceId = Array.isArray(group793ca?.id) ? undefined : group793ca?.id;
-  const filterProps = group793caProps?.filterProps;
-  const encryptionFlag: boolean = encryptionFlagCompData?.flag || false;
-  const encryptionDpd: string = encryptionFlagCompData?.dpd;
-  const encryptionMethod: string = encryptionFlagCompData?.method;
+  const groupValue = group8c320?.id;
+  const groupDocuments = USE_SAMPLE_DOCUMENTS ? SAMPLE_DOCUMENTS : groupValue;
+  const referenceId = Array.isArray(groupValue) ? undefined : groupValue;
+  const filterProps = group8c320Props?.filterProps;
 
   // Every page is loaded up front: Save has to account for all documents,
   // not only the ones scrolled into view.
@@ -100,12 +82,12 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
       count,
       searchFilter: referenceId ? { [REFERENCE_FIELD]: referenceId } : {},
     };
-    if (filterdata?.some((item: any) => item != null && Object.prototype.hasOwnProperty.call(item, 'group793ca'))) {
+    if (filterdata?.some((item: any) => item != null && Object.prototype.hasOwnProperty.call(item, 'group8c320'))) {
       body.filterData = filterProps || [];
     }
-    if (encryptionFlag) {
-      body['dpdKey'] = encryptionDpd;
-      body['method'] = encryptionMethod;
+    if (encryptionFlagCompData?.flag) {
+      body.dpdKey = encryptionFlagCompData.dpd;
+      body.method = encryptionFlagCompData.method;
     }
 
     const records: DocumentRecord[] = [];
@@ -158,11 +140,11 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
   // The total is compared because the reported status trails a new list by one render.
   const isInvalid =
     isLoading || !!errorMessage || !viewStatus?.allViewed || viewStatus.total !== documents.length;
-  const currentFlag = validate?.processingTimeLine_v1?.documentviewtracking;
+  const currentFlag = validate?.documentViewTracking_v1?.id;
   const setInvalidFlag = useCallback((flag: 'invalid' | undefined) => {
     setValidate((pre: any) => ({
       ...pre,
-      processingTimeLine_v1: { ...pre?.processingTimeLine_v1, documentviewtracking: flag }
+      documentViewTracking_v1: { ...pre?.documentViewTracking_v1, id: flag }
     }));
   }, [setValidate]);
 
@@ -186,20 +168,22 @@ const DocumentViewTrackingControl = ({ encryptionFlagCompData, controlData }: an
   }, [validateRefetch?.value, isInvalid]);
 
   return (
-    <div className="" style={{gridColumn: `2 / 23`,gridRow: `1 / 300`, gap:``, height: `100%`, overflow: 'hidden'}} >
+    <div className="" style={{ gridColumn: `3 / 23`, gridRow: `31 / 243`, gap: ``, height: `100%` }}>
       <DocumentViewTracking
         documents={documents}
         fieldMap={FIELDMAP}
         viewerName={viewerName}
-        title={keyset('Documents')}
-        className='h-full'
+        title={keyset('Document View Tracking')}
+        className='h-full '
         isLoading={isLoading}
         errorMessage={errorMessage}
         onRetry={() => setRetryCount((count) => count + 1)}
         onViewStatusChange={setViewStatus}
+        headerPosition='top'
+        headerText="Document Check"
       />
     </div>
   );
 };
 
-export default DocumentViewTrackingControl;
+export default DocumentViewTrackingdocumentviewtracking;

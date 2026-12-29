@@ -9,11 +9,24 @@ import { useInfoMsg } from "@/app/components/infoMsgHandler";
 
 type ContentAlign = "left" | "center" | "right";
 
+// How the calendar popup is painted. This is independent of the light/dark theme -
+// both variants render correctly in either one.
+//   "branded" - the whole panel is filled with the brand colour, everything reversed to white.
+//   "minimal" - a plain surface panel; the brand colour appears only on the selected day,
+//               the today ring and the Clear/Today links. Month and year become dropdowns.
+type CalendarTheme = "minimal" | "branded";
+
 // Exact stroke colors - single source of truth for every border state
 const STROKE = {
   light: "#E5E5E5",
   dark: "#484848",
   invalid: "#EF4444",
+} as const;
+
+// Surface colours for the "minimal" calendar panel, per light/dark theme
+const MINIMAL_SURFACE = {
+  light: { bg: "#FFFFFF", text: "#111827", muted: "#6B7280", control: "#FFFFFF" },
+  dark:  { bg: "#1F2937", text: "#F3F4F6", muted: "#9CA3AF", control: "#374151" },
 } as const;
 
 interface DatePickerProps {
@@ -36,6 +49,7 @@ interface DatePickerProps {
   fillContainer?: boolean;
   contentAlign?: ContentAlign;
   required?: boolean;
+  calendarTheme?: CalendarTheme;
 }
 
 export const DatePicker: React.FC<DatePickerProps> = ({
@@ -57,7 +71,8 @@ export const DatePicker: React.FC<DatePickerProps> = ({
   fillContainer = true,
   contentAlign = "center",
   required = false,
-  dateValidation
+  dateValidation,
+  calendarTheme
 }) => {
   const { theme, direction, branding, displayFormat } = useGlobal();
   const showToast = useInfoMsg();
@@ -349,8 +364,48 @@ export const DatePicker: React.FC<DatePickerProps> = ({
 
   const isDark = theme === "dark" || theme === "dark-hc";
 
+  // Element prop wins; otherwise the app-wide setting; otherwise the original branded look,
+  // so screens that never configure this keep rendering exactly as they did before.
+  const resolvedCalendarTheme: CalendarTheme =
+    calendarTheme || displayFormat?.datePickerProperty?.calendarTheme || "branded";
+  const isMinimal = resolvedCalendarTheme === "minimal";
+  const surface = isDark ? MINIMAL_SURFACE.dark : MINIMAL_SURFACE.light;
+
   const getBorderColor = () =>
     validationState === "invalid" ? STROKE.invalid : isDark ? STROKE.dark : STROKE.light;
+
+  // Panel chrome. In branded mode every colour is derived from the brand fill; in minimal
+  // mode the panel is a neutral surface and the brand colour is used only as an accent.
+  const popupStyle: React.CSSProperties = isMinimal
+    ? {
+        backgroundColor: surface.bg,
+        color: surface.text,
+        border: "1px solid " + (isDark ? STROKE.dark : STROKE.light),
+        maxHeight: "70vh",
+      }
+    : { backgroundColor: branding.brandColor, color: "#FFFFFF", maxHeight: "70vh" };
+
+  // The minimal calendar shows the date with slashes; branded keeps whatever separator the
+  // configured display format uses. This is display only - the value handed to onChange /
+  // onUpdate stays the ISO YYYY-MM-DD string, so nothing downstream sees the change.
+  const applyThemeSeparator = (text: string) => (isMinimal ? text.replace(/-/g, "/") : text);
+
+  const navIconColor = isMinimal ? surface.text : "#FFFFFF";
+  const dayNameColor = isMinimal ? surface.muted : "rgba(255,255,255,0.7)";
+  const linkColor = isMinimal ? branding.brandColor : "#FFFFFF";
+
+  const getDayButtonStyle = (isSelected: boolean, isToday: boolean): React.CSSProperties =>
+    isMinimal
+      ? {
+          backgroundColor: isSelected ? branding.brandColor : "transparent",
+          color: isSelected ? "#FFFFFF" : surface.text,
+          border: isToday && !isSelected ? "1px solid " + branding.brandColor : "none",
+        }
+      : {
+          backgroundColor: isSelected ? "rgba(255,255,255,0.3)" : "transparent",
+          color: "#FFFFFF",
+          border: isToday && !isSelected ? "1px solid rgba(255,255,255,0.5)" : "none",
+        };
 
   const buildCalendarDays = () => {
     const { year, month } = viewDate;
@@ -399,6 +454,28 @@ export const DatePicker: React.FC<DatePickerProps> = ({
     setViewMode(prev => (prev === "days" ? "years" : "days"));
   };
 
+  // Years offered by the "minimal" year dropdown. Clamped to whatever dateValidation allows,
+  // and always widened to include the year currently on screen so the dropdown can never
+  // show a value that is missing from its own option list.
+  const getSelectableYears = () => {
+    const currentYear = new Date().getFullYear();
+    let start = currentYear - 100;
+    let end = currentYear + 100;
+    const min = getMinDate();
+    const max = getMaxDate();
+    if (min) start = Math.max(start, parseInt(min.split("-")[0], 10));
+    if (max) end = Math.min(end, parseInt(max.split("-")[0], 10));
+    start = Math.min(start, viewDate.year);
+    end = Math.max(end, viewDate.year);
+    return Array.from({ length: end - start + 1 }, (_, i) => start + i);
+  };
+
+  const handleToday = () => {
+    const today = getTodayStr();
+    if (isDateDisabled(today)) return;
+    handleSelect(today);
+  };
+
   const MONTH_NAMES = [
     "January", "February", "March", "April", "May", "June",
     "July", "August", "September", "October", "November", "December"
@@ -408,6 +485,9 @@ export const DatePicker: React.FC<DatePickerProps> = ({
   const todayStr = getTodayStr();
   const calendarDays = buildCalendarDays();
   const isRtl = direction === "RTL";
+  const selectableYears = isMinimal ? getSelectableYears() : [];
+  // Minimal mode picks the year from a dropdown, so the year-grid view never applies to it
+  const showDaysView = isMinimal || viewMode === "days";
 
   const datePickerElement = (
     <div
@@ -457,7 +537,9 @@ export const DatePicker: React.FC<DatePickerProps> = ({
         }}
       >
         <span className={`pointer-events-none select-none flex-1 text-xs sm:text-sm truncate ${!dateValue ? (isDark ? "text-gray-500" : "text-gray-400") : ""}`}>
-          {dateValue ? formatDateDisplay(dateValue) : (displayFormat?.datePickerProperty?.dateDisplayFormat||"DD-MM-YYYY").toLowerCase()}
+          {dateValue
+            ? applyThemeSeparator(formatDateDisplay(dateValue))
+            : applyThemeSeparator((displayFormat?.datePickerProperty?.dateDisplayFormat||"DD-MM-YYYY").toLowerCase())}
         </span>
 
         <svg className="w-4 h-4 sm:w-5 sm:h-5 opacity-50 flex-shrink-0 ml-1 sm:ml-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -503,58 +585,87 @@ export const DatePicker: React.FC<DatePickerProps> = ({
           <div
             ref={modalRef}
             className="datepicker-popup fixed z-[1000] rounded-lg shadow-2xl overflow-hidden"
-            style={{
-              backgroundColor: branding.brandColor,
-              color: "#FFFFFF",
-              maxHeight: "70vh",
-            }}
+            style={popupStyle}
             onMouseDown={(e) => e.stopPropagation()}
             onTouchStart={(e) => e.stopPropagation()}
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between px-3 py-2 sm:px-4">
-              <span className="text-xs sm:text-sm font-semibold">Select Date</span>
-              <button onClick={handleClear} className="text-[11px] sm:text-xs underline hover:opacity-70 transition-opacity" style={{ color: "#FFFFFF" }}>
-                Clear
-              </button>
-            </div>
-            <div className="px-3 pb-3 sm:px-4">
-              <div className="flex items-center justify-between py-1">
+            {/* Branded mode carries its title and Clear in a bar at the top; minimal mode
+                puts Clear and Today in a footer instead, matching a native date field. */}
+            {!isMinimal && (
+              <div className="flex items-center justify-between px-3 py-2 sm:px-4">
+                <span className="text-xs sm:text-sm font-semibold">Select Date</span>
+                <button onClick={handleClear} className="text-[11px] sm:text-xs underline hover:opacity-70 transition-opacity" style={{ color: "#FFFFFF" }}>
+                  Clear
+                </button>
+              </div>
+            )}
+            <div className={`px-3 pb-3 sm:px-4 ${isMinimal ? "pt-3" : ""}`}>
+              <div className="flex items-center justify-between gap-1 py-1">
                 <button
-                  onClick={viewMode === "days" ? prevMonth : prevYearPage}
-                  aria-label={viewMode === "days" ? "Previous month" : "Previous years"}
-                  className="p-1.5 sm:p-1 hover:opacity-70 transition-opacity"
-                  style={{ color: "#FFFFFF" }}
+                  onClick={showDaysView ? prevMonth : prevYearPage}
+                  aria-label={showDaysView ? "Previous month" : "Previous years"}
+                  className="p-1.5 sm:p-1 hover:opacity-70 transition-opacity flex-shrink-0"
+                  style={{ color: navIconColor }}
                 >
                   <svg width="20" height="20" className="sm:w-[18px] sm:h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <polyline points={isRtl ? "9 18 15 12 9 6" : "15 18 9 12 15 6"} />
                   </svg>
                 </button>
+
+                {isMinimal ? (
+                  <div className="flex items-center gap-1 flex-1 min-w-0">
+                    <select
+                      value={viewDate.month}
+                      onChange={(e) => setViewDate(prev => ({ ...prev, month: parseInt(e.target.value, 10) }))}
+                      aria-label="Month"
+                      className="flex-1 min-w-0 text-[13px] sm:text-xs font-medium px-2 py-1 rounded border cursor-pointer focus:outline-none"
+                      style={{ backgroundColor: surface.control, color: surface.text, borderColor: isDark ? STROKE.dark : STROKE.light }}
+                    >
+                      {MONTH_NAMES.map((name, i) => (
+                        <option key={name} value={i}>{name}</option>
+                      ))}
+                    </select>
+                    <select
+                      value={viewDate.year}
+                      onChange={(e) => setViewDate(prev => ({ ...prev, year: parseInt(e.target.value, 10) }))}
+                      aria-label="Year"
+                      className="text-[13px] sm:text-xs font-medium px-2 py-1 rounded border cursor-pointer focus:outline-none"
+                      style={{ backgroundColor: surface.control, color: surface.text, borderColor: isDark ? STROKE.dark : STROKE.light }}
+                    >
+                      {selectableYears.map(year => (
+                        <option key={year} value={year}>{year}</option>
+                      ))}
+                    </select>
+                  </div>
+                ) : (
+                  <button
+                    onClick={toggleViewMode}
+                    className="font-semibold text-[13px] sm:text-xs hover:opacity-70 transition-opacity px-2 rounded"
+                    aria-label={viewMode === "days" ? "Choose year" : "Back to days"}
+                  >
+                    {viewMode === "days"
+                      ? `${MONTH_NAMES[viewDate.month]} ${viewDate.year}`
+                      : `${yearPageStart} - ${yearPageStart + YEARS_PER_PAGE - 1}`}
+                  </button>
+                )}
+
                 <button
-                  onClick={toggleViewMode}
-                  className="font-semibold text-[13px] sm:text-xs hover:opacity-70 transition-opacity px-2 rounded"
-                  aria-label={viewMode === "days" ? "Choose year" : "Back to days"}
-                >
-                  {viewMode === "days"
-                    ? `${MONTH_NAMES[viewDate.month]} ${viewDate.year}`
-                    : `${yearPageStart} - ${yearPageStart + YEARS_PER_PAGE - 1}`}
-                </button>
-                <button
-                  onClick={viewMode === "days" ? nextMonth : nextYearPage}
-                  aria-label={viewMode === "days" ? "Next month" : "Next years"}
-                  className="p-1.5 sm:p-1 hover:opacity-70 transition-opacity"
-                  style={{ color: "#FFFFFF" }}
+                  onClick={showDaysView ? nextMonth : nextYearPage}
+                  aria-label={showDaysView ? "Next month" : "Next years"}
+                  className="p-1.5 sm:p-1 hover:opacity-70 transition-opacity flex-shrink-0"
+                  style={{ color: navIconColor }}
                 >
                   <svg width="20" height="20" className="sm:w-[18px] sm:h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <polyline points={isRtl ? "15 18 9 12 15 6" : "9 18 15 12 9 6"} />
                   </svg>
                 </button>
               </div>
-              {viewMode === "days" ? (
+              {showDaysView ? (
                 <>
                   <div className="grid grid-cols-7 gap-x-0.5 sm:gap-x-1 pb-1">
                     {DAY_NAMES.map(name => (
-                      <div key={name} className="text-center text-[11px] sm:text-xs font-medium py-1" style={{ color: "rgba(255,255,255,0.7)" }}>
+                      <div key={name} className="text-center text-[11px] sm:text-xs font-medium py-1" style={{ color: dayNameColor }}>
                         {name}
                       </div>
                     ))}
@@ -571,12 +682,8 @@ export const DatePicker: React.FC<DatePickerProps> = ({
                           key={dateStr}
                           disabled={disabledDay}
                           onClick={() => handleSelect(dateStr)}
-                          className={`cal-btn rounded-full flex items-center justify-center mx-auto transition-all duration-150 touch-manipulation ${disabledDay ? "opacity-30 cursor-not-allowed" : "hover:opacity-80 active:opacity-60"} ${isSelected ? "font-bold" : ""}`}
-                          style={{
-                            backgroundColor: isSelected ? "rgba(255,255,255,0.3)" : "transparent",
-                            color: "#FFFFFF",
-                            border: isToday && !isSelected ? "1px solid rgba(255,255,255,0.5)" : "none",
-                          }}
+                          className={`cal-btn rounded-lg flex items-center justify-center mx-auto transition-all duration-150 touch-manipulation ${disabledDay ? "opacity-30 cursor-not-allowed" : "hover:opacity-80 active:opacity-60"} ${isSelected ? "font-bold" : ""}`}
+                          style={getDayButtonStyle(isSelected, isToday)}
                         >
                           {day}
                         </button>
@@ -593,13 +700,11 @@ export const DatePicker: React.FC<DatePickerProps> = ({
                       <button
                         key={year}
                         onClick={() => selectYear(year)}
-                        className={`cal-btn rounded-full flex items-center justify-center mx-auto px-2 transition-all duration-150 touch-manipulation hover:opacity-80 active:opacity-60 ${isSelectedYear ? "font-bold" : ""}`}
+                        className={`cal-btn rounded-lg flex items-center justify-center mx-auto px-2 transition-all duration-150 touch-manipulation hover:opacity-80 active:opacity-60 ${isSelectedYear ? "font-bold" : ""}`}
                         style={{
                           width: "auto",
                           minWidth: "3rem",
-                          backgroundColor: isSelectedYear ? "rgba(255,255,255,0.3)" : "transparent",
-                          color: "#FFFFFF",
-                          border: isCurrentYear && !isSelectedYear ? "1px solid rgba(255,255,255,0.5)" : "none",
+                          ...getDayButtonStyle(isSelectedYear, isCurrentYear),
                         }}
                       >
                         {year}
@@ -609,6 +714,25 @@ export const DatePicker: React.FC<DatePickerProps> = ({
                 </div>
               )}
             </div>
+            {isMinimal && (
+              <div className="flex items-center justify-between px-3 pb-3 sm:px-4">
+                <button
+                  onClick={handleClear}
+                  className="text-[13px] sm:text-xs font-medium hover:opacity-70 transition-opacity"
+                  style={{ color: linkColor }}
+                >
+                  Clear
+                </button>
+                <button
+                  onClick={handleToday}
+                  disabled={isDateDisabled(todayStr)}
+                  className={`text-[13px] sm:text-xs font-medium transition-opacity ${isDateDisabled(todayStr) ? "opacity-40 cursor-not-allowed" : "hover:opacity-70"}`}
+                  style={{ color: linkColor }}
+                >
+                  Today
+                </button>
+              </div>
+            )}
           </div>
         </>,
         document.body

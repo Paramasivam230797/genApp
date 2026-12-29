@@ -1827,13 +1827,10 @@ export class CommonService{
       if (!dpdkey) throw new CustomException('DPD key not found', 404);          
        
       await this.assertConnectorTenant(dpdkey, tenant);
-      let extdata:any = JSON.parse(await this.redisService.getJsonData(dpdkey + 'NDP', collectionName))
-      if(extdata) 
-      extdata = Object.values(extdata)[0]
-      else throw new CustomException(`${dpdkey} key value not found`,404)
-      
-      let dpdData:any = decrypt(extdata)         
-       
+      let extdata:any = await this.redisService.getJsonData(dpdkey + 'NDP', collectionName)
+      if(!extdata) throw new CustomException(`${dpdkey} key value not found`,404)
+      const extjson:any = Object.values(JSON.parse(extdata))[0]     
+      let dpdData:any = decrypt(extjson) 
       let dbUrl, schemaname, dbConfig, Querystr, dbtype;
       if (customConfig) {
         if (storageType?.toLowerCase() == 'external') {

@@ -29,10 +29,10 @@
       "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
     },
     {
-      "menuGroupLabel": "Menu",
+      "menuGroupLabel": "ProcessingTimeline",
       "screenDetails": [
         {
-          "name": "menu",
+          "name": "processingtimeline",
           "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
@@ -46,6 +46,18 @@
         {
           "name": "mobilenumberinput",
           "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+          "restrictedAccessProfile": [],
+          "static": false
+        }
+      ],
+      "items": []
+    },
+    {
+      "menuGroupLabel": "DocumentViewTracking",
+      "screenDetails": [
+        {
+          "name": "documentviewtracking",
+          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
         }
@@ -141,7 +153,8 @@
   "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v1:appearance",
   "allKeys": [
     "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
-    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1"
   ],
   "loginDetails": {
     "loginId": "madhu",
@@ -170,7 +183,7 @@
         }
       }
     },
-    "lastActive": "2026-12-28T10:23:48.581Z",
+    "lastActive": "2026-12-29T04:59:02.292Z",
     "client": "CT001",
     "users": "madhuMadhu Bala",
     "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
@@ -211,14 +224,19 @@
   },
   "allKeyswithScreenNames": [
     {
-      "screenName": "menu",
-      "screensName": "menu-v1",
+      "screenName": "processingtimeline",
+      "screensName": "processingtimeline-v1",
       "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
     },
     {
       "screenName": "mobilenumberinput",
       "screensName": "mobilenumberinput-v1",
       "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
+    },
+    {
+      "screenName": "documentviewtracking",
+      "screensName": "documentviewtracking-v1",
+      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1"
     }
   ],
   "deploymentArtifactKey": "CK:CT001:FNGK:AF:FNK:CDF-DPD:CATK:TGW01:AFGK:TGW002:AFK:tgw2_dpd:AFVK:v1",
