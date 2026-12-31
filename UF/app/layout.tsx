@@ -1,5 +1,5 @@
 /* {
-  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v13:bldc",
+  "aKey": "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v14:bldc",
   "ufKey": "Logs Screen",
   "screenName": "logs",
   "screenLabel": "logs",
@@ -29,11 +29,11 @@
       "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
     },
     {
-      "menuGroupLabel": "ProcessingTimeline",
+      "menuGroupLabel": "Menu",
       "screenDetails": [
         {
-          "name": "processingtimeline",
-          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
+          "name": "menu",
+          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
         }
@@ -41,11 +41,11 @@
       "items": []
     },
     {
-      "menuGroupLabel": "MobileNumberInput",
+      "menuGroupLabel": "avatar",
       "screenDetails": [
         {
-          "name": "mobilenumberinput",
-          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+          "name": "avatar",
+          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
         }
@@ -53,11 +53,11 @@
       "items": []
     },
     {
-      "menuGroupLabel": "DocumentViewTracking",
+      "menuGroupLabel": "customWidget",
       "screenDetails": [
         {
-          "name": "documentviewtracking",
-          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1",
+          "name": "customwidget",
+          "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:customwidget:AFVK:v1",
           "restrictedAccessProfile": [],
           "static": false
         }
@@ -152,9 +152,9 @@
   },
   "setupKey": "CK:TGA:FNGK:SETUP:FNK:SF:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v1:appearance",
   "allKeys": [
-    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
-    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
-    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1"
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1",
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1",
+    "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:customwidget:AFVK:v1"
   ],
   "loginDetails": {
     "loginId": "madhu",
@@ -183,7 +183,7 @@
         }
       }
     },
-    "lastActive": "2026-12-29T07:02:33.541Z",
+    "lastActive": "2026-12-31T05:42:55.629Z",
     "client": "CT001",
     "users": "madhuMadhu Bala",
     "profile": "torus/9.1/CT001/resources/images/madhu/download.webp",
@@ -196,47 +196,52 @@
       "deletedItems": [
         {
           "name": "logo",
-          "gridColumn": "1/2"
+          "gridColumn": "1/3",
+          "gridSize": 24
         },
         {
           "name": "app logo",
-          "gridColumn": "2/4"
+          "gridColumn": "3/7",
+          "gridSize": 24
         },
         {
           "name": "menu items",
-          "gridRow": "1/6",
-          "gridColumn": "4/9"
+          "gridColumn": "7/17",
+          "gridRow": "1/11",
+          "gridSize": 24
         },
         {
           "name": "opr matrix",
-          "gridRow": "6/9",
-          "gridColumn": "9/12"
+          "gridColumn": "17/23",
+          "gridRow": "11/17",
+          "gridSize": 24
         },
         {
           "name": "profile",
-          "gridRow": "12/13",
-          "gridColumn": "12/13"
+          "gridColumn": "23/25",
+          "gridRow": "23/25",
+          "gridSize": 24
         }
       ]
     },
     "loadingImage": "/torus/9.1/CT001/resources/splashImage/progress-loading-bar-buffering-download-upload-and-loading-icon-vector.jpg",
-    "landingScreen": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+    "landingScreen": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1"
   },
   "allKeyswithScreenNames": [
     {
-      "screenName": "processingtimeline",
-      "screensName": "processingtimeline-v1",
-      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+      "screenName": "menu",
+      "screensName": "menu-v1",
+      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1"
     },
     {
-      "screenName": "mobilenumberinput",
-      "screensName": "mobilenumberinput-v1",
-      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
+      "screenName": "avatar",
+      "screensName": "avatar-v1",
+      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1"
     },
     {
-      "screenName": "documentviewtracking",
-      "screensName": "documentviewtracking-v1",
-      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1"
+      "screenName": "customwidget",
+      "screensName": "customwidget-v1",
+      "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:customwidget:AFVK:v1"
     }
   ],
   "deploymentArtifactKey": "CK:CT001:FNGK:AF:FNK:CDF-DPD:CATK:TGW01:AFGK:TGW002:AFK:tgw2_dpd:AFVK:v1",

@@ -55,7 +55,7 @@ const LayoutDecider = ({
   const toast: Function = useInfoMsg()
   const [loading, setLoading] = useState<boolean>(true)
   const [updatedNavData, setUpdatedNavData] = useState<MenuItem[]>([])
-  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v13:bldc"
+  const aKey :string = "CK:TGA:FNGK:BLDC:FNK:DEV:CATK:CT001:AFGK:TGW01:AFK:TGW002:AFVK:v14:bldc"
   const [rawNavData, setRawNavData] = useState<MenuItem[] | null>(null);
   const navData: MenuItem[] = [
   {
@@ -83,11 +83,11 @@ const LayoutDecider = ({
     "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "ProcessingTimeline",
+    "menuGroupLabel": "Menu",
     "screenDetails": [
       {
-        "name": "processingtimeline",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
+        "name": "menu",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }
@@ -95,11 +95,11 @@ const LayoutDecider = ({
     "items": []
   },
   {
-    "menuGroupLabel": "MobileNumberInput",
+    "menuGroupLabel": "avatar",
     "screenDetails": [
       {
-        "name": "mobilenumberinput",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+        "name": "avatar",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }
@@ -107,11 +107,11 @@ const LayoutDecider = ({
     "items": []
   },
   {
-    "menuGroupLabel": "DocumentViewTracking",
+    "menuGroupLabel": "customWidget",
     "screenDetails": [
       {
-        "name": "documentviewtracking",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1",
+        "name": "customwidget",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:customwidget:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }

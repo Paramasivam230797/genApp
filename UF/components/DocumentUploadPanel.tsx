@@ -1,11 +1,12 @@
 'use client'
 import React, { useEffect, useRef, useState } from 'react'
-import { RxCross2, RxUpload } from 'react-icons/rx'
+import { RxCamera, RxCross2, RxUpload } from 'react-icons/rx'
 import * as MdIcons from 'react-icons/md'
 import { useGlobal } from '@/context/GlobalContext'
 import { useInfoMsg } from '@/app/components/infoMsgHandler'
 import { HeaderPosition, TooltipProps as TooltipPropsType } from '@/types/global'
 import { CommonHeaderAndTooltip } from './CommonHeaderAndTooltip'
+import CameraCapture from './CameraCapture'
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -22,6 +23,7 @@ type DocConfig = {
   icon: string
   accept: string[]
   multiple: boolean
+  enableCamera?: boolean // true = camera capture only, file upload is hidden
 }
 
 
@@ -174,6 +176,7 @@ const DocumentUploadPanel = ({
   validFileSize
 }: DocumentUploadPanelProps) => {
   const [uploadedFiles, setUploadedFiles] = useState<UploadedFiles>([])
+  const [cameraDoc, setCameraDoc] = useState<DocConfig | null>(null)
   const inputRefs = useRef<Record<string, HTMLInputElement | null>>({})
   const isMounted = useRef(false)
   const { theme } = useGlobal()
@@ -198,17 +201,22 @@ const DocumentUploadPanel = ({
 
   // ── Handlers ────────────────────────────────────────────────────────────────
 
-  const handleCardClick = (docId: string) => {
-    inputRefs.current[docId]?.click()
+  const handleCardClick = (doc: DocConfig) => {
+    if (doc.enableCamera) {
+      setCameraDoc(doc)
+      return
+    }
+    inputRefs.current[doc.id]?.click()
   }
 
-const handleFileChange = (
+// Shared by the file picker and the camera, so both get the same validation,
+// naming, storage metadata and docId association.
+const addFiles = (
   docId: string,
   multiple: boolean,
   accept: string[],
-  e: React.ChangeEvent<HTMLInputElement>
+  all: File[]
 ) => {
-  const all = Array.from(e.target.files || [])
   const typeValid = all.filter(f => isFileAccepted(f, accept))
   const rejected = all.filter(f => !isFileAccepted(f, accept))
 
@@ -226,11 +234,7 @@ const handleFileChange = (
     showToast(`File size must be less than or equal to ${validFileSize}MB`, 'danger')
   }
 
-  if (!selected.length) {
-    // Reset so picking the same file again still fires onChange.
-    e.target.value = ''
-    return
-  }
+  if (!selected.length) return
 
   const makeEntries = (file: File): UploadedFileItem => {
     const ext = file.name.split('.').pop() || ''
@@ -278,8 +282,29 @@ const handleFileChange = (
 
     return next
   })
+}
 
+const handleFileChange = (
+  docId: string,
+  multiple: boolean,
+  accept: string[],
+  e: React.ChangeEvent<HTMLInputElement>
+) => {
+  addFiles(docId, multiple, accept, Array.from(e.target.files || []))
+  // Reset so picking the same file again still fires onChange.
   e.target.value = ''
+}
+
+const handleCameraCapture = (doc: DocConfig, photo: Blob) => {
+  // addFiles appends a timestamp only for system generated names
+  const name =
+    fileNamingPreference === 'use_system_generated_name'
+      ? 'camera_photo.jpg'
+      : `camera_photo_${Date.now()}.jpg`
+  addFiles(doc.id, doc.multiple, doc.accept, [
+    new File([photo], name, { type: 'image/jpeg' })
+  ])
+  setCameraDoc(null)
 }
 
 const handleRemoveFile = (
@@ -385,17 +410,19 @@ const handleRemoveFile = (
 
           return (
             <div key={doc.id} className='h-full'>
-              {/* Hidden file input */}
-              <input
-                ref={el => {
-                  inputRefs.current[doc.id] = el
-                }}
-                type='file'
-                accept={normalizeAccept(doc.accept)}
-                multiple={doc.multiple}
-                className='hidden'
-                onChange={e => handleFileChange(doc.id, doc.multiple, doc.accept, e)}
-              />
+              {/* Hidden file input (not rendered for camera-only fields) */}
+              {!doc.enableCamera && (
+                <input
+                  ref={el => {
+                    inputRefs.current[doc.id] = el
+                  }}
+                  type='file'
+                  accept={normalizeAccept(doc.accept)}
+                  multiple={doc.multiple}
+                  className='hidden'
+                  onChange={e => handleFileChange(doc.id, doc.multiple, doc.accept, e)}
+                />
+              )}
 
               {/* Card */}
               <div
@@ -404,7 +431,7 @@ const handleRemoveFile = (
                   border-2 border-dashed transition-all duration-200
                   ${hasFiles ? cardFilled : cardIdle}
                 `}
-                onClick={() => !hasFiles && handleCardClick(doc.id)}
+                onClick={() => !hasFiles && handleCardClick(doc)}
               >
                 {!hasFiles ? (
                   /* ── Empty state ── */
@@ -426,14 +453,32 @@ const handleRemoveFile = (
                     >
                       {doc.label}
                     </span>
-                    <div
-                      className={`flex items-center gap-1 text-xs ${
-                        isDark ? 'text-gray-500' : 'text-gray-400'
-                      }`}
-                    >
-                      <RxUpload size={11} />
-                      <span>Click to upload</span>
-                    </div>
+                    {doc.enableCamera ? (
+                      <button
+                        type='button'
+                        className={`flex items-center gap-1 rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
+                          isDark
+                            ? 'border-gray-600 text-gray-300 hover:bg-gray-700'
+                            : 'border-gray-300 bg-white text-gray-600 hover:bg-gray-100'
+                        }`}
+                        onClick={e => {
+                          e.stopPropagation()
+                          handleCardClick(doc)
+                        }}
+                      >
+                        <RxCamera size={12} />
+                        <span>Take photo</span>
+                      </button>
+                    ) : (
+                      <div
+                        className={`flex items-center gap-1 text-xs ${
+                          isDark ? 'text-gray-500' : 'text-gray-400'
+                        }`}
+                      >
+                        <RxUpload size={11} />
+                        <span>Click to upload</span>
+                      </div>
+                    )}
                   </div>
                 ) : (
                   /* ── Filled state ── */
@@ -460,13 +505,20 @@ const handleRemoveFile = (
                       </div>
                       {doc.multiple && (
                         <button
-                          className='flex-shrink-0 whitespace-nowrap text-xs font-medium text-red-500 hover:text-red-600'
+                          className='flex flex-shrink-0 items-center gap-1 whitespace-nowrap text-xs font-medium text-red-500 hover:text-red-600'
                           onClick={e => {
                             e.stopPropagation()
-                            handleCardClick(doc.id)
+                            handleCardClick(doc)
                           }}
                         >
-                          + Add
+                          {doc.enableCamera ? (
+                            <>
+                              <RxCamera size={12} />
+                              Take photo
+                            </>
+                          ) : (
+                            '+ Add'
+                          )}
                         </button>
                       )}
                     </div>
@@ -521,6 +573,13 @@ const handleRemoveFile = (
         <span className='text-xs text-red-500'>{errorMessage}</span>
       )}
 
+      {cameraDoc && (
+        <CameraCapture
+          title={cameraDoc.label}
+          onCapture={photo => handleCameraCapture(cameraDoc, photo)}
+          onClose={() => setCameraDoc(null)}
+        />
+      )}
     </div>
   )
 

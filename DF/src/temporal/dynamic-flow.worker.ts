@@ -1,7 +1,7 @@
 import { Injectable, Logger, OnApplicationBootstrap, OnModuleDestroy } from '@nestjs/common';
 import { NativeConnection, Worker } from '@temporalio/worker';
-import { DynamicFlowService } from 'src/Torus/v13/te/dynamicFlow.service';
-import { TeService } from 'src/Torus/v13/te/te.service';
+import { DynamicFlowService } from 'src/Torus/v14/te/dynamicFlow.service';
+import { TeService } from 'src/Torus/v14/te/te.service';
 import { createDynamicFlowActivities } from './dynamic-flow.activities';
 import {
   DYNAMIC_FLOW_TASK_QUEUE,

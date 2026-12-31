@@ -1,72 +1,37 @@
 
 {
   "Canvasroot": [],
-  "927830a109e14d0e934a69d0cfa6db17": {
-    "source": "id",
-    "target": "newtimeline",
+  "544191db7e3e4dc19d51c56d86cf7214": {
+    "source": "name",
+    "target": "advancesearch",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
-        ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|name"
-      },
-      {
-        "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
-        ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|status"
-      },
-      {
-        "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
-        ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|code"
-      },
-      {
-        "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.type"
-        ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|summary"
-      },
-      {
-        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name",
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code",
           "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.trs_created_date"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|processedAt"
-      },
-      {
-        "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.id"
-        ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17|id"
-      },
-      {
-        "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.id"
-        ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|fc40ffe4762649bca6f9a6a4047793ca|927830a109e14d0e934a69d0cfa6db17"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|ac3b0b83f0a048c1956a361ba62b437a|544191db7e3e4dc19d51c56d86cf7214"
       }
     ],
-    "controlName": "newtimeline"
+    "controlName": "advancesearch"
   },
-  "cfa86ca1a2874e6b859670c1827edd7d": {
-    "source": "name",
-    "target": "name",
-    "controlName": "name"
+  "2995db05600d447ea3f2549f7c4a4496": {
+    "source": "textinput",
+    "target": "textinput",
+    "controlName": "textinput"
   },
-  "6a9395a194124a1791ef84c94d3d0ff5": {
-    "source": "save",
-    "target": "save",
-    "controlName": "save"
+  "844844f4da4049fe8d7243be2a3382c0": {
+    "source": "button",
+    "target": "button",
+    "controlName": "button"
   },
-  "group793ca": [
-    "id",
-    "id",
+  "groupb437a": [
     "name",
-    "save"
+    "textinput",
+    "button"
   ],
-  "e5300cf0c77646e19f98c3a3c6f4a3e9": {
+  "bd7b91b9ddaf4f3cbb7633a871fa6f0e": {
     "source": "name",
     "target": "name",
     "mapper": [
@@ -74,12 +39,12 @@
         "sourceKey": [
           "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|937fdcf25e324536ab99bd0d7225c0fd|e5300cf0c77646e19f98c3a3c6f4a3e9"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|1fdcf93ad7fd482494996084d4f51905|bd7b91b9ddaf4f3cbb7633a871fa6f0e"
       }
     ],
     "controlName": "name"
   },
-  "dd33eb36168e4f949f8b51bc4252e798": {
+  "ca46ccdc81a041609f09e4d231643d92": {
     "source": "code",
     "target": "code",
     "mapper": [
@@ -87,12 +52,12 @@
         "sourceKey": [
           "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|937fdcf25e324536ab99bd0d7225c0fd|dd33eb36168e4f949f8b51bc4252e798"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|1fdcf93ad7fd482494996084d4f51905|ca46ccdc81a041609f09e4d231643d92"
       }
     ],
     "controlName": "code"
   },
-  "9da0a29a60ca4113b257147fca8b3b1f": {
+  "99757a505d424287ac8e427f8f16e124": {
     "source": "trs_created_date",
     "target": "date",
     "mapper": [
@@ -100,98 +65,362 @@
         "sourceKey": [
           "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.trs_created_date"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|937fdcf25e324536ab99bd0d7225c0fd|9da0a29a60ca4113b257147fca8b3b1f"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|1fdcf93ad7fd482494996084d4f51905|99757a505d424287ac8e427f8f16e124"
       }
     ],
     "controlName": "date"
   },
-  "table5c0fd": [
+  "mytable51905": [
     "name",
     "code",
     "trs_created_date"
   ],
-  "b11c5d626a244afb9505bcb020c975b0": {
-    "source": "id",
-    "target": "timeline",
+  "22fb9776f631465fbb8fc34946542e8e": {
+    "source": "customwidget",
+    "target": "customwidget",
+    "controlName": "customwidget"
+  },
+  "62ad6acbd6224e65a9236ae34cdebe16": {
+    "source": "custombutton",
+    "target": "custombutton",
+    "controlName": "custombutton"
+  },
+  "c7b6b0d459e94f9599b5c9fc48697209": {
+    "source": "customradiobutton",
+    "target": "customradiobutton",
+    "controlName": "customradiobutton"
+  },
+  "cujstomgroup76a73": [
+    "customwidget",
+    "custombutton",
+    "customradiobutton"
+  ],
+  "aefcc978b0c2488598110b74b0a493fa": {
+    "source": "parent_company",
+    "target": "parent_company",
     "mapper": [
       {
         "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.id"
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:hierarchytable_DFD:AFVK:v1|2a6a58fcba7045dbb9402015b43e0cb6|responses.200.content.application/json.schema.items.properties.parent_company"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1|bd351069130d41dc8a72b308795f9177|b11c5d626a244afb9505bcb020c975b0"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|c1e4351a231c49f2a4d1676865d3b67e|aefcc978b0c2488598110b74b0a493fa"
       }
     ],
-    "controlName": "timeline"
+    "controlName": "parent_company"
   },
-  "secondgroupf9177": [
-    "id"
+  "9fbbaf878659428a8d4741b74c4a4c59": {
+    "source": "company",
+    "target": "company",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:hierarchytable_DFD:AFVK:v1|2a6a58fcba7045dbb9402015b43e0cb6|responses.200.content.application/json.schema.items.properties.company"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|c1e4351a231c49f2a4d1676865d3b67e|9fbbaf878659428a8d4741b74c4a4c59"
+      }
+    ],
+    "controlName": "company"
+  },
+  "95f4e602a8e04c0c8609cdd39875d866": {
+    "source": "parent_company_process_flag",
+    "target": "parent_company_process_flag",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:hierarchytable_DFD:AFVK:v1|2a6a58fcba7045dbb9402015b43e0cb6|responses.200.content.application/json.schema.items.properties.parent_company_process_flag"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|c1e4351a231c49f2a4d1676865d3b67e|95f4e602a8e04c0c8609cdd39875d866"
+      }
+    ],
+    "controlName": "parent_company_process_flag"
+  },
+  "5b79aafac92e486caa0dac824ab128f2": {
+    "source": "company_process_flag",
+    "target": "company_process_flag",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:hierarchytable_DFD:AFVK:v1|2a6a58fcba7045dbb9402015b43e0cb6|responses.200.content.application/json.schema.items.properties.company_process_flag"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1|c1e4351a231c49f2a4d1676865d3b67e|5b79aafac92e486caa0dac824ab128f2"
+      }
+    ],
+    "controlName": "company_process_flag"
+  },
+  "hierarchytable3b67e": [
+    "parent_company",
+    "company",
+    "parent_company_process_flag",
+    "company_process_flag"
   ],
-  "dba623b6ac7a445b8db15c417e66215c": {
-    "source": "mobilenumberinput",
-    "target": "mobilenumberinput",
-    "controlName": "mobilenumberinput"
-  },
-  "404c04d866644f3ebb8f3945158e1893": {
-    "source": "button",
-    "target": "button",
-    "controlName": "button"
-  },
-  "groupe1869": [
-    "mobilenumberinput",
-    "button"
-  ],
-  "09c8b901bb134e9683bb87ff33c94d8e": {
-    "source": "textinput",
-    "target": "textinput",
-    "controlName": "textinput"
-  },
-  "772c92b797f041bc91e62f72ea7ed6fb": {
-    "source": "textinput1",
-    "target": "textinput1",
-    "controlName": "textinput1"
-  },
-  "secondgroup694a4": [
-    "textinput",
-    "textinput1"
-  ],
-  "40ae21f797a94e2cb5be16c5e98d3f85": {
+  "9925dea4fb1a45e8aacfbf2b411a80ec": {
     "source": "name",
-    "target": "documentviewtracking",
+    "target": "name",
     "mapper": [
       {
         "sourceKey": [
           "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|name"
-      },
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|46c1cfcdcc2f49c098abc558f8b80218|9925dea4fb1a45e8aacfbf2b411a80ec"
+      }
+    ],
+    "controlName": "name"
+  },
+  "9e1e939d948a44498ed673f8fa41af1c": {
+    "source": "code",
+    "target": "code",
+    "mapper": [
       {
         "sourceKey": [
           "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|category"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|46c1cfcdcc2f49c098abc558f8b80218|9e1e939d948a44498ed673f8fa41af1c"
+      }
+    ],
+    "controlName": "code"
+  },
+  "c9c415f5bc6a4dbbb405c9f04d0ed693": {
+    "source": "trs_created_date",
+    "target": "trs_created_date",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|46c1cfcdcc2f49c098abc558f8b80218|c9c415f5bc6a4dbbb405c9f04d0ed693"
+      }
+    ],
+    "controlName": "trs_created_date"
+  },
+  "056dc4b2a8aa4bbc95fc3df6af2308d9": {
+    "source": "button",
+    "target": "button",
+    "controlName": "button"
+  },
+  "table80218": [
+    "name",
+    "code",
+    "trs_created_date",
+    "button"
+  ],
+  "1c89a7678fdd467e932ead9dc9ab31d4": {
+    "source": "name",
+    "target": "barchart",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name",
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|f884dc8b30c64897ba8f590e4aaa01df|1c89a7678fdd467e932ead9dc9ab31d4"
+      }
+    ],
+    "controlName": "barchart"
+  },
+  "c34fb4bac61b4b8da2d9bee22d0b0c36": {
+    "source": "datepicker",
+    "target": "datepicker",
+    "controlName": "datepicker"
+  },
+  "5a4e354c5b3145678564f991e396c757": {
+    "source": "textinput",
+    "target": "textinput",
+    "controlName": "textinput"
+  },
+  "ab9e9452a34e45d9b873df2f14120a21": {
+    "source": "documentuploadpanel",
+    "target": "documentuploadpanel",
+    "controlName": "documentuploadpanel"
+  },
+  "476fa960973c4324b7fcd6b674c60439": {
+    "source": "signature",
+    "target": "signature",
+    "controlName": "signature"
+  },
+  "95b30cdec7f44ac09069bfad21549b8c": {
+    "source": "code",
+    "target": "documentviewer",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|f884dc8b30c64897ba8f590e4aaa01df|95b30cdec7f44ac09069bfad21549b8c"
+      }
+    ],
+    "controlName": "documentviewer"
+  },
+  "50703801d88046319fdccd3f1a21ed85": {
+    "source": "combobox",
+    "target": "combobox",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.type"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|f884dc8b30c64897ba8f590e4aaa01df|50703801d88046319fdccd3f1a21ed85|text"
       },
       {
         "sourceKey": [
           "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.type"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|url"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|f884dc8b30c64897ba8f590e4aaa01df|50703801d88046319fdccd3f1a21ed85|value"
+      }
+    ],
+    "controlName": "combobox",
+    "text": "type",
+    "value": "type"
+  },
+  "1be484467f754326aa11cf16457de347": {
+    "source": "dropdown",
+    "target": "dropdown",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|f884dc8b30c64897ba8f590e4aaa01df|1be484467f754326aa11cf16457de347|text"
       },
       {
         "sourceKey": [
-          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.parentcode"
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
         ],
-        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1|e1b3172d0b2e4876874ba1227fc8c320|40ae21f797a94e2cb5be16c5e98d3f85|description"
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|f884dc8b30c64897ba8f590e4aaa01df|1be484467f754326aa11cf16457de347|value"
       }
     ],
-    "controlName": "documentviewtracking"
+    "controlName": "dropdown"
   },
-  "26bded0612814edfb76a740f99858631": {
+  "a174e357cb934191961bfe77a9824652": {
+    "source": "avatar",
+    "target": "avatar",
+    "controlName": "avatar"
+  },
+  "0428f7d45e59447599181f03e0c90e35": {
+    "source": "label",
+    "target": "label",
+    "controlName": "label"
+  },
+  "e8b6a10c4aa54d34bfcfae22112beb59": {
+    "source": "qrcode",
+    "target": "qrcode",
+    "controlName": "qrcode"
+  },
+  "c5bbc48afa7f46339753c45f8b5889d5": {
     "source": "button",
     "target": "button",
     "controlName": "button"
   },
-  "group8c320": [
+  "8cf309ec00ca4362a0a752c254fc1dc3": {
+    "source": "parentcode",
+    "target": "card",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.parentcode"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|f884dc8b30c64897ba8f590e4aaa01df|8cf309ec00ca4362a0a752c254fc1dc3"
+      }
+    ],
+    "controlName": "card"
+  },
+  "84ae65a4905d44f39b75666133073039": {
+    "source": "checkbox",
+    "target": "checkbox",
+    "controlName": "checkbox"
+  },
+  "ae7d2509ef154f388dbe64b7698f5e7d": {
+    "source": "mobilenumberinput",
+    "target": "mobilenumberinput",
+    "controlName": "mobilenumberinput"
+  },
+  "9c5d1395484a4b50a1e17aaa7d64251f": {
+    "source": "slider",
+    "target": "slider",
+    "controlName": "slider"
+  },
+  "groupa01df": [
     "name",
+    "datepicker",
+    "textinput",
+    "documentuploadpanel",
+    "signature",
+    "code",
+    "combobox",
+    "combobox",
+    "dropdown",
+    "dropdown",
+    "avatar",
+    "label",
+    "qrcode",
+    "button",
+    "parentcode",
+    "checkbox",
+    "mobilenumberinput",
+    "slider"
+  ],
+  "dhgdhf060b7": [],
+  "11c63bf3a5d441a59ef51b730e8639ff": {
+    "source": "name",
+    "target": "name",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.name"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|5ed84790f97f4ae58c6fe9a6cd3a3a10|11c63bf3a5d441a59ef51b730e8639ff"
+      }
+    ],
+    "controlName": "name"
+  },
+  "5853b532990a43ee840774fdeba53e47": {
+    "source": "code",
+    "target": "code",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.code"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|5ed84790f97f4ae58c6fe9a6cd3a3a10|5853b532990a43ee840774fdeba53e47"
+      }
+    ],
+    "controlName": "code"
+  },
+  "f182b9973bfa4963981e4bcc17df2e86": {
+    "source": "trs_created_date",
+    "target": "trs_created_date",
+    "mapper": [
+      {
+        "sourceKey": [
+          "CK:CT001:FNGK:AF:FNK:DF-DFD:CATK:TGW01:AFGK:TGW002:AFK:mytable_DFD:AFVK:v1|609531a082a0477781d8887e082b2dab|responses.200.content.application/json.schema.items.properties.trs_created_date"
+        ],
+        "targetKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1|5ed84790f97f4ae58c6fe9a6cd3a3a10|f182b9973bfa4963981e4bcc17df2e86"
+      }
+    ],
+    "controlName": "trs_created_date"
+  },
+  "mytablea3a10": [
+    "name",
+    "code",
+    "trs_created_date"
+  ],
+  "fe5202a7c7fc4181875bf0c149e710a5": {
+    "source": "customwidget",
+    "target": "customwidget",
+    "controlName": "customwidget"
+  },
+  "66f5a21cd3354d81a73ac23cec859e03": {
+    "source": "textinput",
+    "target": "textinput",
+    "controlName": "textinput"
+  },
+  "5dca02d1254c4756852dbf5ae5d7f40a": {
+    "source": "button",
+    "target": "button",
+    "controlName": "button"
+  },
+  "group28cce": [
+    "customwidget",
+    "textinput",
     "button"
   ]
 }

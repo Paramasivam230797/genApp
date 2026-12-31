@@ -27,11 +27,11 @@ export const navData: MenuItem[] = [
     "icon": "https://tfstests3.toruslowcode.com/torus/9.1/resources/icons/admin-svgrepo-com.svg"
   },
   {
-    "menuGroupLabel": "ProcessingTimeline",
+    "menuGroupLabel": "Menu",
     "screenDetails": [
       {
-        "name": "processingtimeline",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1",
+        "name": "menu",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }
@@ -39,11 +39,11 @@ export const navData: MenuItem[] = [
     "items": []
   },
   {
-    "menuGroupLabel": "MobileNumberInput",
+    "menuGroupLabel": "avatar",
     "screenDetails": [
       {
-        "name": "mobilenumberinput",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1",
+        "name": "avatar",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }
@@ -51,11 +51,11 @@ export const navData: MenuItem[] = [
     "items": []
   },
   {
-    "menuGroupLabel": "DocumentViewTracking",
+    "menuGroupLabel": "customWidget",
     "screenDetails": [
       {
-        "name": "documentviewtracking",
-        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1",
+        "name": "customwidget",
+        "key": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:customwidget:AFVK:v1",
         "restrictedAccessProfile": [],
         "static": false
       }

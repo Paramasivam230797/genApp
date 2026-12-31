@@ -140,7 +140,7 @@ async function bootstrap() {
   const config = new DocumentBuilder()
     .setTitle('Nest API')
     .setDescription('The Nestjs API documentation')
-    .setVersion('0.13')
+    .setVersion('0.14')
     .addTag('ERD API')
     .addTag('Torus API')
     .addTag('Scheduler API')

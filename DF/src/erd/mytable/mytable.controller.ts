@@ -27,7 +27,7 @@ import { mytableEntity } from './entity/mytable.entity';
 import { CreatemytableDto } from './dto/Createmytable.dto';
 import { UpdatemytableDto } from './dto/Updatemytable.dto';
 import { plainToInstance } from 'class-transformer';
-import { UfService } from 'src/Torus/v13/uf/uf.service';
+import { UfService } from 'src/Torus/v14/uf/uf.service';
 import { PrismaModelValidationPipe } from 'src/pipes/prisma-model-validation.pipe';
 import { JwtServices } from 'src/jwt.services';
 

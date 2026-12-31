@@ -8,7 +8,7 @@ pipeline {
     }
     environment {
         DOCKERHUB_USERNAME = "192.168.2.34:5000"
-        APP_NAME = "ct001-tgw002-uf-v13"
+        APP_NAME = "ct001-tgw002-uf-v14"
         IMAGE_NAME = "${DOCKERHUB_USERNAME}/${APP_NAME}"
         BUILD_NUMBER = "${BUILD_NUMBER}"
         GITHUB_CREDENTIALS = "GIT_HUB_PAT"
@@ -38,12 +38,12 @@ pipeline {
             steps {
                 script {
                     def diff = sh(script: "git diff --name-only HEAD~1 HEAD", returnStdout: true).trim()
-                    if (diff.split('\n').any { it.startsWith('apps/CT001/TGW01/TGW002/v13/Next-uf/') }) {
+                    if (diff.split('\n').any { it.startsWith('apps/CT001/TGW01/TGW002/v14/Next-uf/') }) {
                         env.NEXT_UF_CHANGED = "true"
-                        echo "Changes detected in apps/CT001/TGW01/TGW002/v13/Next-uf"
+                        echo "Changes detected in apps/CT001/TGW01/TGW002/v14/Next-uf"
                     } else {
                         env.NEXT_UF_CHANGED = "false"
-                        echo "No changes in apps/CT001/TGW01/TGW002/v13/Next-uf. Skipping build and deployment stages."
+                        echo "No changes in apps/CT001/TGW01/TGW002/v14/Next-uf. Skipping build and deployment stages."
                     }
                 }
             }
@@ -62,8 +62,8 @@ pipeline {
                     docker buildx build \
                         --build-arg BUILDKIT_INLINE_CACHE=1 \
                         --tag ${IMAGE_NAME}:${IMAGE_TAG} \
-                        --file apps/CT001/TGW01/TGW002/v13/Next-uf/Dockerfile \
-                        apps/CT001/TGW01/TGW002/v13/Next-uf \
+                        --file apps/CT001/TGW01/TGW002/v14/Next-uf/Dockerfile \
+                        apps/CT001/TGW01/TGW002/v14/Next-uf \
                         --push
   """
                 }
@@ -76,7 +76,7 @@ pipeline {
             }
             steps {
                 script {
-                    sh "sed -i 's/docker_tag/${IMAGE_TAG}/g' apps/CT001/TGW01/TGW002/v13/Next-uf/kubernetes/deploymentservice.yaml"
+                    sh "sed -i 's/docker_tag/${IMAGE_TAG}/g' apps/CT001/TGW01/TGW002/v14/Next-uf/kubernetes/deploymentservice.yaml"
                 }
             }
         }
@@ -88,9 +88,9 @@ pipeline {
             steps {
                 script {
                     withKubeConfig(credentialsId: 'kubernetes-32', serverUrl: 'https://lb.kubesphere.local:6443') {
-                        sh "kubectl get ns ct001-tgw002-uf-v13 || kubectl create ns ct001-tgw002-uf-v13"
-                        sh "kubectl apply -f apps/CT001/TGW01/TGW002/v13/Next-uf/kubernetes/deploymentservice.yaml"
-                        sh "kubectl apply -f apps/CT001/TGW01/TGW002/v13/Next-uf/kubernetes/gateway-uf-ingress.yaml"
+                        sh "kubectl get ns ct001-tgw002-uf-v14 || kubectl create ns ct001-tgw002-uf-v14"
+                        sh "kubectl apply -f apps/CT001/TGW01/TGW002/v14/Next-uf/kubernetes/deploymentservice.yaml"
+                        sh "kubectl apply -f apps/CT001/TGW01/TGW002/v14/Next-uf/kubernetes/gateway-uf-ingress.yaml"
                     }
                 }
             }

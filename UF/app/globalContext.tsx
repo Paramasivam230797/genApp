@@ -10,100 +10,218 @@ export interface TotalContextProps {
   setCurrentToken: React.Dispatch<React.SetStateAction<any>>
   matchedAccessProfileData: any;
   setMatchedAccessProfileData: React.Dispatch<React.SetStateAction<any>>
-  group793ca: any 
-  setgroup793ca: React.Dispatch<React.SetStateAction<any>>
-  group793caProps: any 
-  setgroup793caProps: React.Dispatch<React.SetStateAction<any>>
-  table5c0fd: any 
-  settable5c0fd: React.Dispatch<React.SetStateAction<any>>
-  table5c0fdProps: any 
-  settable5c0fdProps: React.Dispatch<React.SetStateAction<any>>
-  secondgroupf9177: any 
-  setsecondgroupf9177: React.Dispatch<React.SetStateAction<any>>
-  secondgroupf9177Props: any 
-  setsecondgroupf9177Props: React.Dispatch<React.SetStateAction<any>>
-  groupe1869: any 
-  setgroupe1869: React.Dispatch<React.SetStateAction<any>>
-  groupe1869Props: any 
-  setgroupe1869Props: React.Dispatch<React.SetStateAction<any>>
-  secondgroup694a4: any 
-  setsecondgroup694a4: React.Dispatch<React.SetStateAction<any>>
-  secondgroup694a4Props: any 
-  setsecondgroup694a4Props: React.Dispatch<React.SetStateAction<any>>
-  group8c320: any 
-  setgroup8c320: React.Dispatch<React.SetStateAction<any>>
-  group8c320Props: any 
-  setgroup8c320Props: React.Dispatch<React.SetStateAction<any>>
-  newtimeline6db17: any,
-  setnewtimeline6db17:React.Dispatch<React.SetStateAction<any>>
-  newtimeline6db17Props: any 
-  setnewtimeline6db17Props: React.Dispatch<React.SetStateAction<any>>
-  nameedd7d: any,
-  setnameedd7d:React.Dispatch<React.SetStateAction<any>>
-  nameedd7dProps: any 
-  setnameedd7dProps: React.Dispatch<React.SetStateAction<any>>
-  saved0ff5: any,
-  setsaved0ff5:React.Dispatch<React.SetStateAction<any>>
-  saved0ff5Props: any 
-  setsaved0ff5Props: React.Dispatch<React.SetStateAction<any>>
-  name4a3e9: any,
-  setname4a3e9:React.Dispatch<React.SetStateAction<any>>
-  name4a3e9Props: any 
-  setname4a3e9Props: React.Dispatch<React.SetStateAction<any>>
-  code2e798: any,
-  setcode2e798:React.Dispatch<React.SetStateAction<any>>
-  code2e798Props: any 
-  setcode2e798Props: React.Dispatch<React.SetStateAction<any>>
-  dateb3b1f: any,
-  setdateb3b1f:React.Dispatch<React.SetStateAction<any>>
-  dateb3b1fProps: any 
-  setdateb3b1fProps: React.Dispatch<React.SetStateAction<any>>
-  timeline975b0: any,
-  settimeline975b0:React.Dispatch<React.SetStateAction<any>>
-  timeline975b0Props: any 
-  settimeline975b0Props: React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput6215c: any,
-  setmobilenumberinput6215c:React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput6215cProps: any 
-  setmobilenumberinput6215cProps: React.Dispatch<React.SetStateAction<any>>
-  buttone1893: any,
-  setbuttone1893:React.Dispatch<React.SetStateAction<any>>
-  buttone1893Props: any 
-  setbuttone1893Props: React.Dispatch<React.SetStateAction<any>>
-  textinput94d8e: any,
-  settextinput94d8e:React.Dispatch<React.SetStateAction<any>>
-  textinput94d8eProps: any 
-  settextinput94d8eProps: React.Dispatch<React.SetStateAction<any>>
-  textinput1ed6fb: any,
-  settextinput1ed6fb:React.Dispatch<React.SetStateAction<any>>
-  textinput1ed6fbProps: any 
-  settextinput1ed6fbProps: React.Dispatch<React.SetStateAction<any>>
-  documentviewtrackingd3f85: any,
-  setdocumentviewtrackingd3f85:React.Dispatch<React.SetStateAction<any>>
-  documentviewtrackingd3f85Props: any 
-  setdocumentviewtrackingd3f85Props: React.Dispatch<React.SetStateAction<any>>
-  button58631: any,
-  setbutton58631:React.Dispatch<React.SetStateAction<any>>
-  button58631Props: any 
-  setbutton58631Props: React.Dispatch<React.SetStateAction<any>>
+  groupb437a: any 
+  setgroupb437a: React.Dispatch<React.SetStateAction<any>>
+  groupb437aProps: any 
+  setgroupb437aProps: React.Dispatch<React.SetStateAction<any>>
+  mytable51905: any 
+  setmytable51905: React.Dispatch<React.SetStateAction<any>>
+  mytable51905Props: any 
+  setmytable51905Props: React.Dispatch<React.SetStateAction<any>>
+  cujstomgroup76a73: any 
+  setcujstomgroup76a73: React.Dispatch<React.SetStateAction<any>>
+  cujstomgroup76a73Props: any 
+  setcujstomgroup76a73Props: React.Dispatch<React.SetStateAction<any>>
+  hierarchytable3b67e: any 
+  sethierarchytable3b67e: React.Dispatch<React.SetStateAction<any>>
+  hierarchytable3b67eProps: any 
+  sethierarchytable3b67eProps: React.Dispatch<React.SetStateAction<any>>
+  table80218: any 
+  settable80218: React.Dispatch<React.SetStateAction<any>>
+  table80218Props: any 
+  settable80218Props: React.Dispatch<React.SetStateAction<any>>
+  groupa01df: any 
+  setgroupa01df: React.Dispatch<React.SetStateAction<any>>
+  groupa01dfProps: any 
+  setgroupa01dfProps: React.Dispatch<React.SetStateAction<any>>
+  dhgdhf060b7: any 
+  setdhgdhf060b7: React.Dispatch<React.SetStateAction<any>>
+  dhgdhf060b7Props: any 
+  setdhgdhf060b7Props: React.Dispatch<React.SetStateAction<any>>
+  mytablea3a10: any 
+  setmytablea3a10: React.Dispatch<React.SetStateAction<any>>
+  mytablea3a10Props: any 
+  setmytablea3a10Props: React.Dispatch<React.SetStateAction<any>>
+  group28cce: any 
+  setgroup28cce: React.Dispatch<React.SetStateAction<any>>
+  group28cceProps: any 
+  setgroup28cceProps: React.Dispatch<React.SetStateAction<any>>
+  advancesearchf7214: any,
+  setadvancesearchf7214:React.Dispatch<React.SetStateAction<any>>
+  advancesearchf7214Props: any 
+  setadvancesearchf7214Props: React.Dispatch<React.SetStateAction<any>>
+  textinputa4496: any,
+  settextinputa4496:React.Dispatch<React.SetStateAction<any>>
+  textinputa4496Props: any 
+  settextinputa4496Props: React.Dispatch<React.SetStateAction<any>>
+  button382c0: any,
+  setbutton382c0:React.Dispatch<React.SetStateAction<any>>
+  button382c0Props: any 
+  setbutton382c0Props: React.Dispatch<React.SetStateAction<any>>
+  namea6f0e: any,
+  setnamea6f0e:React.Dispatch<React.SetStateAction<any>>
+  namea6f0eProps: any 
+  setnamea6f0eProps: React.Dispatch<React.SetStateAction<any>>
+  code43d92: any,
+  setcode43d92:React.Dispatch<React.SetStateAction<any>>
+  code43d92Props: any 
+  setcode43d92Props: React.Dispatch<React.SetStateAction<any>>
+  date6e124: any,
+  setdate6e124:React.Dispatch<React.SetStateAction<any>>
+  date6e124Props: any 
+  setdate6e124Props: React.Dispatch<React.SetStateAction<any>>
+  customwidget42e8e: any,
+  setcustomwidget42e8e:React.Dispatch<React.SetStateAction<any>>
+  customwidget42e8eProps: any 
+  setcustomwidget42e8eProps: React.Dispatch<React.SetStateAction<any>>
+  custombuttonebe16: any,
+  setcustombuttonebe16:React.Dispatch<React.SetStateAction<any>>
+  custombuttonebe16Props: any 
+  setcustombuttonebe16Props: React.Dispatch<React.SetStateAction<any>>
+  customradiobutton97209: any,
+  setcustomradiobutton97209:React.Dispatch<React.SetStateAction<any>>
+  customradiobutton97209Props: any 
+  setcustomradiobutton97209Props: React.Dispatch<React.SetStateAction<any>>
+  parent_company493fa: any,
+  setparent_company493fa:React.Dispatch<React.SetStateAction<any>>
+  parent_company493faProps: any 
+  setparent_company493faProps: React.Dispatch<React.SetStateAction<any>>
+  companya4c59: any,
+  setcompanya4c59:React.Dispatch<React.SetStateAction<any>>
+  companya4c59Props: any 
+  setcompanya4c59Props: React.Dispatch<React.SetStateAction<any>>
+  parent_company_process_flag5d866: any,
+  setparent_company_process_flag5d866:React.Dispatch<React.SetStateAction<any>>
+  parent_company_process_flag5d866Props: any 
+  setparent_company_process_flag5d866Props: React.Dispatch<React.SetStateAction<any>>
+  company_process_flag128f2: any,
+  setcompany_process_flag128f2:React.Dispatch<React.SetStateAction<any>>
+  company_process_flag128f2Props: any 
+  setcompany_process_flag128f2Props: React.Dispatch<React.SetStateAction<any>>
+  namea80ec: any,
+  setnamea80ec:React.Dispatch<React.SetStateAction<any>>
+  namea80ecProps: any 
+  setnamea80ecProps: React.Dispatch<React.SetStateAction<any>>
+  code1af1c: any,
+  setcode1af1c:React.Dispatch<React.SetStateAction<any>>
+  code1af1cProps: any 
+  setcode1af1cProps: React.Dispatch<React.SetStateAction<any>>
+  trs_created_dateed693: any,
+  settrs_created_dateed693:React.Dispatch<React.SetStateAction<any>>
+  trs_created_dateed693Props: any 
+  settrs_created_dateed693Props: React.Dispatch<React.SetStateAction<any>>
+  button308d9: any,
+  setbutton308d9:React.Dispatch<React.SetStateAction<any>>
+  button308d9Props: any 
+  setbutton308d9Props: React.Dispatch<React.SetStateAction<any>>
+  barchartb31d4: any,
+  setbarchartb31d4:React.Dispatch<React.SetStateAction<any>>
+  barchartb31d4Props: any 
+  setbarchartb31d4Props: React.Dispatch<React.SetStateAction<any>>
+  datepickerb0c36: any,
+  setdatepickerb0c36:React.Dispatch<React.SetStateAction<any>>
+  datepickerb0c36Props: any 
+  setdatepickerb0c36Props: React.Dispatch<React.SetStateAction<any>>
+  textinput6c757: any,
+  settextinput6c757:React.Dispatch<React.SetStateAction<any>>
+  textinput6c757Props: any 
+  settextinput6c757Props: React.Dispatch<React.SetStateAction<any>>
+  documentuploadpanel20a21: any,
+  setdocumentuploadpanel20a21:React.Dispatch<React.SetStateAction<any>>
+  documentuploadpanel20a21Props: any 
+  setdocumentuploadpanel20a21Props: React.Dispatch<React.SetStateAction<any>>
+  signature60439: any,
+  setsignature60439:React.Dispatch<React.SetStateAction<any>>
+  signature60439Props: any 
+  setsignature60439Props: React.Dispatch<React.SetStateAction<any>>
+  documentviewer49b8c: any,
+  setdocumentviewer49b8c:React.Dispatch<React.SetStateAction<any>>
+  documentviewer49b8cProps: any 
+  setdocumentviewer49b8cProps: React.Dispatch<React.SetStateAction<any>>
+  combobox1ed85: any,
+  setcombobox1ed85:React.Dispatch<React.SetStateAction<any>>
+  combobox1ed85Props: any 
+  setcombobox1ed85Props: React.Dispatch<React.SetStateAction<any>>
+  dropdownde347: any,
+  setdropdownde347:React.Dispatch<React.SetStateAction<any>>
+  dropdownde347Props: any 
+  setdropdownde347Props: React.Dispatch<React.SetStateAction<any>>
+  avatar24652: any,
+  setavatar24652:React.Dispatch<React.SetStateAction<any>>
+  avatar24652Props: any 
+  setavatar24652Props: React.Dispatch<React.SetStateAction<any>>
+  label90e35: any,
+  setlabel90e35:React.Dispatch<React.SetStateAction<any>>
+  label90e35Props: any 
+  setlabel90e35Props: React.Dispatch<React.SetStateAction<any>>
+  qrcodebeb59: any,
+  setqrcodebeb59:React.Dispatch<React.SetStateAction<any>>
+  qrcodebeb59Props: any 
+  setqrcodebeb59Props: React.Dispatch<React.SetStateAction<any>>
+  button889d5: any,
+  setbutton889d5:React.Dispatch<React.SetStateAction<any>>
+  button889d5Props: any 
+  setbutton889d5Props: React.Dispatch<React.SetStateAction<any>>
+  cardc1dc3: any,
+  setcardc1dc3:React.Dispatch<React.SetStateAction<any>>
+  cardc1dc3Props: any 
+  setcardc1dc3Props: React.Dispatch<React.SetStateAction<any>>
+  checkbox73039: any,
+  setcheckbox73039:React.Dispatch<React.SetStateAction<any>>
+  checkbox73039Props: any 
+  setcheckbox73039Props: React.Dispatch<React.SetStateAction<any>>
+  mobilenumberinputf5e7d: any,
+  setmobilenumberinputf5e7d:React.Dispatch<React.SetStateAction<any>>
+  mobilenumberinputf5e7dProps: any 
+  setmobilenumberinputf5e7dProps: React.Dispatch<React.SetStateAction<any>>
+  slider4251f: any,
+  setslider4251f:React.Dispatch<React.SetStateAction<any>>
+  slider4251fProps: any 
+  setslider4251fProps: React.Dispatch<React.SetStateAction<any>>
+  name639ff: any,
+  setname639ff:React.Dispatch<React.SetStateAction<any>>
+  name639ffProps: any 
+  setname639ffProps: React.Dispatch<React.SetStateAction<any>>
+  code53e47: any,
+  setcode53e47:React.Dispatch<React.SetStateAction<any>>
+  code53e47Props: any 
+  setcode53e47Props: React.Dispatch<React.SetStateAction<any>>
+  trs_created_datef2e86: any,
+  settrs_created_datef2e86:React.Dispatch<React.SetStateAction<any>>
+  trs_created_datef2e86Props: any 
+  settrs_created_datef2e86Props: React.Dispatch<React.SetStateAction<any>>
+  customwidget710a5: any,
+  setcustomwidget710a5:React.Dispatch<React.SetStateAction<any>>
+  customwidget710a5Props: any 
+  setcustomwidget710a5Props: React.Dispatch<React.SetStateAction<any>>
+  textinput59e03: any,
+  settextinput59e03:React.Dispatch<React.SetStateAction<any>>
+  textinput59e03Props: any 
+  settextinput59e03Props: React.Dispatch<React.SetStateAction<any>>
+  button7f40a: any,
+  setbutton7f40a:React.Dispatch<React.SetStateAction<any>>
+  button7f40aProps: any 
+  setbutton7f40aProps: React.Dispatch<React.SetStateAction<any>>
 
 ////// screen states 
-  processingtimeline_v1: any 
-  setprocessingtimeline_v1: React.Dispatch<React.SetStateAction<any>>
-  processingtimeline_v1Props: any 
-  setprocessingtimeline_v1Props: React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput_v1: any 
-  setmobilenumberinput_v1: React.Dispatch<React.SetStateAction<any>>
-  mobilenumberinput_v1Props: any 
-  setmobilenumberinput_v1Props: React.Dispatch<React.SetStateAction<any>>
-  documentviewtracking_v1: any 
-  setdocumentviewtracking_v1: React.Dispatch<React.SetStateAction<any>>
-  documentviewtracking_v1Props: any 
-  setdocumentviewtracking_v1Props: React.Dispatch<React.SetStateAction<any>>
+  advancesearch_v1: any 
+  setadvancesearch_v1: React.Dispatch<React.SetStateAction<any>>
+  advancesearch_v1Props: any 
+  setadvancesearch_v1Props: React.Dispatch<React.SetStateAction<any>>
+  avatar_barchart_button_v1: any 
+  setavatar_barchart_button_v1: React.Dispatch<React.SetStateAction<any>>
+  avatar_barchart_button_v1Props: any 
+  setavatar_barchart_button_v1Props: React.Dispatch<React.SetStateAction<any>>
+  customwidget_v1: any 
+  setcustomwidget_v1: React.Dispatch<React.SetStateAction<any>>
+  customwidget_v1Props: any 
+  setcustomwidget_v1Props: React.Dispatch<React.SetStateAction<any>>
 
 ///////// dfd
   dfd_mytable_dfd_v1Props: any 
   setdfd_mytable_dfd_v1Props: React.Dispatch<React.SetStateAction<any>>
+  dfd_hierarchytable_dfd_v1Props: any 
+  setdfd_hierarchytable_dfd_v1Props: React.Dispatch<React.SetStateAction<any>>
 
   refetch: any,
   setRefetch: React.Dispatch<React.SetStateAction<any>>
@@ -149,8 +267,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     const [matchedAccessProfileData, setMatchedAccessProfileData] = React.useState<any>({})
     const pathname = usePathname()
       //////////
-        const [group793ca, setgroup793ca ] = React.useState<any>({}) 
-    const [group793caProps, setgroup793caProps ] = React.useState<any>({
+        const [groupb437a, setgroupb437a ] = React.useState<any>({}) 
+    const [groupb437aProps, setgroupb437aProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -160,15 +278,14 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
-            "id",
             "name",
-            "save",
+            "textinput",
+            "button",
       ]
       }) 
     
-    const [table5c0fd, settable5c0fd ] = React.useState<any>([]) 
-    const [table5c0fdProps, settable5c0fdProps ] = React.useState<any>({
+    const [mytable51905, setmytable51905 ] = React.useState<any>([]) 
+    const [mytable51905Props, setmytable51905Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -179,8 +296,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       refresh:false,
       filterInitalLoad: false,
       }) 
-        const [secondgroupf9177, setsecondgroupf9177 ] = React.useState<any>({}) 
-    const [secondgroupf9177Props, setsecondgroupf9177Props ] = React.useState<any>({
+        const [cujstomgroup76a73, setcujstomgroup76a73 ] = React.useState<any>({}) 
+    const [cujstomgroup76a73Props, setcujstomgroup76a73Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -190,41 +307,39 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
+            "customwidget",
+            "custombutton",
+            "customradiobutton",
       ]
       }) 
-        const [groupe1869, setgroupe1869 ] = React.useState<any>({}) 
-    const [groupe1869Props, setgroupe1869Props ] = React.useState<any>({
+    
+    const [hierarchytable3b67e, sethierarchytable3b67e ] = React.useState<any>([]) 
+    const [hierarchytable3b67eProps, sethierarchytable3b67eProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
       isDisabled: false,
       presetValues: '',
       isHidden: false,
       selectedIds:[],
-      controls:[
-            "mobilenumberinput",
-            "button",
-      ]
+      refresh:false,
+      filterInitalLoad: false,
       }) 
-        const [secondgroup694a4, setsecondgroup694a4 ] = React.useState<any>({}) 
-    const [secondgroup694a4Props, setsecondgroup694a4Props ] = React.useState<any>({
+    
+    const [table80218, settable80218 ] = React.useState<any>([]) 
+    const [table80218Props, settable80218Props ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
-      refresh:false, // if change this value to true group array refresh will not work
       isDisabled: false,
       presetValues: '',
       isHidden: false,
       selectedIds:[],
-      controls:[
-            "textinput",
-            "textinput1",
-      ]
+      refresh:false,
+      filterInitalLoad: false,
       }) 
-        const [group8c320, setgroup8c320 ] = React.useState<any>({}) 
-    const [group8c320Props, setgroup8c320Props ] = React.useState<any>({
+        const [groupa01df, setgroupa01df ] = React.useState<any>({}) 
+    const [groupa01dfProps, setgroupa01dfProps ] = React.useState<any>({
       validation:false,
       required:false,
       refetch:false,
@@ -235,10 +350,68 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "name",
+            "datepicker",
+            "textinput",
+            "documentuploadpanel",
+            "signature",
+            "code",
+            "combobox",
+            "combobox",
+            "dropdown",
+            "dropdown",
+            "avatar",
+            "label",
+            "qrcode",
+            "button",
+            "parentcode",
+            "checkbox",
+            "mobilenumberinput",
+            "slider",
+      ]
+      }) 
+        const [dhgdhf060b7, setdhgdhf060b7 ] = React.useState<any>({}) 
+    const [dhgdhf060b7Props, setdhgdhf060b7Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    const [mytablea3a10, setmytablea3a10 ] = React.useState<any>([]) 
+    const [mytablea3a10Props, setmytablea3a10Props ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        const [group28cce, setgroup28cce ] = React.useState<any>({}) 
+    const [group28cceProps, setgroup28cceProps ] = React.useState<any>({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false, // if change this value to true group array refresh will not work
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "customwidget",
+            "textinput",
             "button",
       ]
       }) 
-   const [newtimeline6db17,setnewtimeline6db17] = React.useState<any>({
+   const [advancesearchf7214,setadvancesearchf7214] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -248,8 +421,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [newtimeline6db17Props,setnewtimeline6db17Props] = React.useState<any>({}) 
-   const [nameedd7d,setnameedd7d] = React.useState<any>({
+   const [advancesearchf7214Props,setadvancesearchf7214Props] = React.useState<any>({}) 
+   const [textinputa4496,settextinputa4496] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -259,8 +432,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [nameedd7dProps,setnameedd7dProps] = React.useState<any>({}) 
-   const [saved0ff5,setsaved0ff5] = React.useState<any>({
+   const [textinputa4496Props,settextinputa4496Props] = React.useState<any>({}) 
+   const [button382c0,setbutton382c0] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -270,8 +443,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [saved0ff5Props,setsaved0ff5Props] = React.useState<any>({}) 
-   const [name4a3e9,setname4a3e9] = React.useState<any>({
+   const [button382c0Props,setbutton382c0Props] = React.useState<any>({}) 
+   const [namea6f0e,setnamea6f0e] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -281,8 +454,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [name4a3e9Props,setname4a3e9Props] = React.useState<any>({}) 
-   const [code2e798,setcode2e798] = React.useState<any>({
+   const [namea6f0eProps,setnamea6f0eProps] = React.useState<any>({}) 
+   const [code43d92,setcode43d92] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -292,8 +465,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [code2e798Props,setcode2e798Props] = React.useState<any>({}) 
-   const [dateb3b1f,setdateb3b1f] = React.useState<any>({
+   const [code43d92Props,setcode43d92Props] = React.useState<any>({}) 
+   const [date6e124,setdate6e124] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -303,8 +476,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [dateb3b1fProps,setdateb3b1fProps] = React.useState<any>({}) 
-   const [timeline975b0,settimeline975b0] = React.useState<any>({
+   const [date6e124Props,setdate6e124Props] = React.useState<any>({}) 
+   const [customwidget42e8e,setcustomwidget42e8e] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -314,8 +487,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [timeline975b0Props,settimeline975b0Props] = React.useState<any>({}) 
-   const [mobilenumberinput6215c,setmobilenumberinput6215c] = React.useState<any>({
+   const [customwidget42e8eProps,setcustomwidget42e8eProps] = React.useState<any>({}) 
+   const [custombuttonebe16,setcustombuttonebe16] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -325,8 +498,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [mobilenumberinput6215cProps,setmobilenumberinput6215cProps] = React.useState<any>({}) 
-   const [buttone1893,setbuttone1893] = React.useState<any>({
+   const [custombuttonebe16Props,setcustombuttonebe16Props] = React.useState<any>({}) 
+   const [customradiobutton97209,setcustomradiobutton97209] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -336,8 +509,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [buttone1893Props,setbuttone1893Props] = React.useState<any>({}) 
-   const [textinput94d8e,settextinput94d8e] = React.useState<any>({
+   const [customradiobutton97209Props,setcustomradiobutton97209Props] = React.useState<any>({}) 
+   const [parent_company493fa,setparent_company493fa] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -347,8 +520,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [textinput94d8eProps,settextinput94d8eProps] = React.useState<any>({}) 
-   const [textinput1ed6fb,settextinput1ed6fb] = React.useState<any>({
+   const [parent_company493faProps,setparent_company493faProps] = React.useState<any>({}) 
+   const [companya4c59,setcompanya4c59] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -358,8 +531,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [textinput1ed6fbProps,settextinput1ed6fbProps] = React.useState<any>({}) 
-   const [documentviewtrackingd3f85,setdocumentviewtrackingd3f85] = React.useState<any>({
+   const [companya4c59Props,setcompanya4c59Props] = React.useState<any>({}) 
+   const [parent_company_process_flag5d866,setparent_company_process_flag5d866] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -369,8 +542,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [documentviewtrackingd3f85Props,setdocumentviewtrackingd3f85Props] = React.useState<any>({}) 
-   const [button58631,setbutton58631] = React.useState<any>({
+   const [parent_company_process_flag5d866Props,setparent_company_process_flag5d866Props] = React.useState<any>({}) 
+   const [company_process_flag128f2,setcompany_process_flag128f2] = React.useState<any>({
     isDisabled: null,
     presetValues: '',
     isHidden: false,
@@ -380,31 +553,346 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     currentIndex: 0,
     totalFiles: 0
     }) 
-   const [button58631Props,setbutton58631Props] = React.useState<any>({}) 
+   const [company_process_flag128f2Props,setcompany_process_flag128f2Props] = React.useState<any>({}) 
+   const [namea80ec,setnamea80ec] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [namea80ecProps,setnamea80ecProps] = React.useState<any>({}) 
+   const [code1af1c,setcode1af1c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [code1af1cProps,setcode1af1cProps] = React.useState<any>({}) 
+   const [trs_created_dateed693,settrs_created_dateed693] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [trs_created_dateed693Props,settrs_created_dateed693Props] = React.useState<any>({}) 
+   const [button308d9,setbutton308d9] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [button308d9Props,setbutton308d9Props] = React.useState<any>({}) 
+   const [barchartb31d4,setbarchartb31d4] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [barchartb31d4Props,setbarchartb31d4Props] = React.useState<any>({}) 
+   const [datepickerb0c36,setdatepickerb0c36] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [datepickerb0c36Props,setdatepickerb0c36Props] = React.useState<any>({}) 
+   const [textinput6c757,settextinput6c757] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [textinput6c757Props,settextinput6c757Props] = React.useState<any>({}) 
+   const [documentuploadpanel20a21,setdocumentuploadpanel20a21] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [documentuploadpanel20a21Props,setdocumentuploadpanel20a21Props] = React.useState<any>({}) 
+   const [signature60439,setsignature60439] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [signature60439Props,setsignature60439Props] = React.useState<any>({}) 
+   const [documentviewer49b8c,setdocumentviewer49b8c] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [documentviewer49b8cProps,setdocumentviewer49b8cProps] = React.useState<any>({}) 
+   const [combobox1ed85,setcombobox1ed85] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [combobox1ed85Props,setcombobox1ed85Props] = React.useState<any>({}) 
+   const [dropdownde347,setdropdownde347] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [dropdownde347Props,setdropdownde347Props] = React.useState<any>({}) 
+   const [avatar24652,setavatar24652] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [avatar24652Props,setavatar24652Props] = React.useState<any>({}) 
+   const [label90e35,setlabel90e35] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [label90e35Props,setlabel90e35Props] = React.useState<any>({}) 
+   const [qrcodebeb59,setqrcodebeb59] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [qrcodebeb59Props,setqrcodebeb59Props] = React.useState<any>({}) 
+   const [button889d5,setbutton889d5] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [button889d5Props,setbutton889d5Props] = React.useState<any>({}) 
+   const [cardc1dc3,setcardc1dc3] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [cardc1dc3Props,setcardc1dc3Props] = React.useState<any>({}) 
+   const [checkbox73039,setcheckbox73039] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [checkbox73039Props,setcheckbox73039Props] = React.useState<any>({}) 
+   const [mobilenumberinputf5e7d,setmobilenumberinputf5e7d] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [mobilenumberinputf5e7dProps,setmobilenumberinputf5e7dProps] = React.useState<any>({}) 
+   const [slider4251f,setslider4251f] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [slider4251fProps,setslider4251fProps] = React.useState<any>({}) 
+   const [name639ff,setname639ff] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [name639ffProps,setname639ffProps] = React.useState<any>({}) 
+   const [code53e47,setcode53e47] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [code53e47Props,setcode53e47Props] = React.useState<any>({}) 
+   const [trs_created_datef2e86,settrs_created_datef2e86] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [trs_created_datef2e86Props,settrs_created_datef2e86Props] = React.useState<any>({}) 
+   const [customwidget710a5,setcustomwidget710a5] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [customwidget710a5Props,setcustomwidget710a5Props] = React.useState<any>({}) 
+   const [textinput59e03,settextinput59e03] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [textinput59e03Props,settextinput59e03Props] = React.useState<any>({}) 
+   const [button7f40a,setbutton7f40a] = React.useState<any>({
+    isDisabled: null,
+    presetValues: '',
+    isHidden: false,
+    refetch:false,
+    refresh:false,
+    trigger: null,
+    currentIndex: 0,
+    totalFiles: 0
+    }) 
+   const [button7f40aProps,setbutton7f40aProps] = React.useState<any>({}) 
     ///////////
-    const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       processingtimelinenewtimeline6db17:false,
-       textinputnameedd7d:false,
-       buttonsaved0ff5:false,
-       columnname4a3e9:false,
-       columncode2e798:false,
-       columndateb3b1f:false,
-       timelinetimeline975b0:false,
-       mobilenumberinputmobilenumberinput6215c:false,
-       buttonbuttone1893:false,
-       textinputtextinput94d8e:false,
-       textinputtextinput1ed6fb:false,
-       documentviewtrackingdocumentviewtrackingd3f85:false,
-       buttonbutton58631:false,
-       groupgroup793ca:false,
-       tabletable5c0fd:false,
-       groupsecondgroupf9177:false,
-       groupgroupe1869:false,
-       groupsecondgroup694a4:false,
-       groupgroup8c320:false,
+    const [refresh, setRefresh] = React.useState<Record<string, boolean>>({       advancesearchadvancesearchf7214:false,
+       textinputtextinputa4496:false,
+       buttonbutton382c0:false,
+       columnnamea6f0e:false,
+       columncode43d92:false,
+       columndate6e124:false,
+       customwidgetcustomwidget42e8e:false,
+       buttoncustombuttonebe16:false,
+       radiobuttoncustomradiobutton97209:false,
+       columnparent_company493fa:false,
+       columncompanya4c59:false,
+       columnparent_company_process_flag5d866:false,
+       columncompany_process_flag128f2:false,
+       columnnamea80ec:false,
+       columncode1af1c:false,
+       columntrs_created_dateed693:false,
+       buttonbutton308d9:false,
+       barchartbarchartb31d4:false,
+       datepickerdatepickerb0c36:false,
+       textinputtextinput6c757:false,
+       documentuploadpaneldocumentuploadpanel20a21:false,
+       signaturesignature60439:false,
+       textdocumentviewer49b8c:false,
+       comboboxcombobox1ed85:false,
+       dropdowndropdownde347:false,
+       avataravatar24652:false,
+       labellabel90e35:false,
+       qrcodeqrcodebeb59:false,
+       buttonbutton889d5:false,
+       cardcardc1dc3:false,
+       checkboxcheckbox73039:false,
+       mobilenumberinputmobilenumberinputf5e7d:false,
+       sliderslider4251f:false,
+       columnname639ff:false,
+       columncode53e47:false,
+       columntrs_created_datef2e86:false,
+       customwidgetcustomwidget710a5:false,
+       textinputtextinput59e03:false,
+       buttonbutton7f40a:false,
+       groupgroupb437a:false,
+       tablemytable51905:false,
+       groupcujstomgroup76a73:false,
+       tablehierarchytable3b67e:false,
+       tabletable80218:false,
+       groupgroupa01df:false,
+       groupdhgdhf060b7:false,
+       tablemytablea3a10:false,
+       groupgroup28cce:false,
       })
 
   ////// screen states 
-  const [processingtimeline_v1,setprocessingtimeline_v1] = React.useState<any>({
+  const [advancesearch_v1,setadvancesearch_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -412,8 +900,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [processingtimeline_v1Props,setprocessingtimeline_v1Props] = React.useState<any>({})
-  const [mobilenumberinput_v1,setmobilenumberinput_v1] = React.useState<any>({
+  const [advancesearch_v1Props,setadvancesearch_v1Props] = React.useState<any>({})
+  const [avatar_barchart_button_v1,setavatar_barchart_button_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -421,8 +909,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [mobilenumberinput_v1Props,setmobilenumberinput_v1Props] = React.useState<any>({})
-  const [documentviewtracking_v1,setdocumentviewtracking_v1] = React.useState<any>({
+  const [avatar_barchart_button_v1Props,setavatar_barchart_button_v1Props] = React.useState<any>({})
+  const [customwidget_v1,setcustomwidget_v1] = React.useState<any>({
     _selectedGroup_:"",
     _selectionColor_:"!bg-blue-200",
     __data:[],
@@ -430,10 +918,11 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
     __currentIndex:0,
     __editIndex:0
     })
-  const [documentviewtracking_v1Props,setdocumentviewtracking_v1Props] = React.useState<any>({})
+  const [customwidget_v1Props,setcustomwidget_v1Props] = React.useState<any>({})
 
 ///////// dfd
   const [dfd_mytable_dfd_v1Props,setdfd_mytable_dfd_v1Props] = React.useState<any>([])
+  const [dfd_hierarchytable_dfd_v1Props,setdfd_hierarchytable_dfd_v1Props] = React.useState<any>([])
     const [searchParam , setSearchParam] = React.useState<string>("")
     const [disableParam , setDisableParam] = React.useState<Record<string, boolean>>({})
     const [globalState , setGlobalState] = React.useState<Record<string, any>>({})
@@ -462,7 +951,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       init:0
     })
     setValidate({})
-    setnewtimeline6db17(
+    setadvancesearchf7214(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -471,7 +960,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setnameedd7d(
+    settextinputa4496(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -480,7 +969,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setsaved0ff5(
+    setbutton382c0(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -489,7 +978,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setname4a3e9(
+    setnamea6f0e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -498,7 +987,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setcode2e798(
+    setcode43d92(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -507,7 +996,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdateb3b1f(
+    setdate6e124(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -516,7 +1005,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    settimeline975b0(
+    setcustomwidget42e8e(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -525,7 +1014,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setmobilenumberinput6215c(
+    setcustombuttonebe16(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -534,7 +1023,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbuttone1893(
+    setcustomradiobutton97209(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -543,7 +1032,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    settextinput94d8e(
+    setparent_company493fa(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -552,7 +1041,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    settextinput1ed6fb(
+    setcompanya4c59(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -561,7 +1050,7 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setdocumentviewtrackingd3f85(
+    setparent_company_process_flag5d866(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -570,7 +1059,241 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             refresh:false,
                             trigger: false
                           }) 
-    setbutton58631(
+    setcompany_process_flag128f2(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setnamea80ec(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcode1af1c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settrs_created_dateed693(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbutton308d9(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbarchartb31d4(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdatepickerb0c36(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settextinput6c757(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdocumentuploadpanel20a21(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setsignature60439(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdocumentviewer49b8c(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcombobox1ed85(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setdropdownde347(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setavatar24652(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setlabel90e35(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setqrcodebeb59(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbutton889d5(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcardc1dc3(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcheckbox73039(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setmobilenumberinputf5e7d(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setslider4251f(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setname639ff(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcode53e47(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settrs_created_datef2e86(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setcustomwidget710a5(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    settextinput59e03(
+                          {
+                            isDisabled: null,
+                            presetValues: '',
+                            isHidden: false,
+                            refetch:false,
+                            refresh:false,
+                            trigger: false
+                          }) 
+    setbutton7f40a(
                           {
                             isDisabled: null,
                             presetValues: '',
@@ -580,8 +1303,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
                             trigger: false
                           }) 
 
-        setgroup793ca({}) 
-    setgroup793caProps({
+        setgroupb437a({}) 
+    setgroupb437aProps({
       validation:false,
       required:false,
       refetch:false,
@@ -591,15 +1314,14 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
-            "id",
             "name",
-            "save",
+            "textinput",
+            "button",
       ]
       }) 
     
-    settable5c0fd([]) 
-    settable5c0fdProps({
+    setmytable51905([]) 
+    setmytable51905Props({
       validation:false,
       required:false,
       refetch:false,
@@ -611,8 +1333,8 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       refresh:false,
       filterInitalLoad: false,
       }) 
-        setsecondgroupf9177({}) 
-    setsecondgroupf9177Props({
+        setcujstomgroup76a73({}) 
+    setcujstomgroup76a73Props({
       validation:false,
       required:false,
       refetch:false,
@@ -622,41 +1344,41 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       isHidden: false,
       selectedIds:[],
       controls:[
-            "id",
+            "customwidget",
+            "custombutton",
+            "customradiobutton",
       ]
       }) 
-        setgroupe1869({}) 
-    setgroupe1869Props({
+    
+    sethierarchytable3b67e([]) 
+    sethierarchytable3b67eProps({
       validation:false,
       required:false,
       refetch:false,
-      refresh:false,
       isDisabled: false,
       presetValues: '',
       isHidden: false,
       selectedIds:[],
-      controls:[
-            "mobilenumberinput",
-            "button",
-      ]
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
       }) 
-        setsecondgroup694a4({}) 
-    setsecondgroup694a4Props({
+    
+    settable80218([]) 
+    settable80218Props({
       validation:false,
       required:false,
       refetch:false,
-      refresh:false,
       isDisabled: false,
       presetValues: '',
       isHidden: false,
       selectedIds:[],
-      controls:[
-            "textinput",
-            "textinput1",
-      ]
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
       }) 
-        setgroup8c320({}) 
-    setgroup8c320Props({
+        setgroupa01df({}) 
+    setgroupa01dfProps({
       validation:false,
       required:false,
       refetch:false,
@@ -667,6 +1389,65 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
       selectedIds:[],
       controls:[
             "name",
+            "datepicker",
+            "textinput",
+            "documentuploadpanel",
+            "signature",
+            "code",
+            "combobox",
+            "combobox",
+            "dropdown",
+            "dropdown",
+            "avatar",
+            "label",
+            "qrcode",
+            "button",
+            "parentcode",
+            "checkbox",
+            "mobilenumberinput",
+            "slider",
+      ]
+      }) 
+        setdhgdhf060b7({}) 
+    setdhgdhf060b7Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+      ]
+      }) 
+    
+    setmytablea3a10([]) 
+    setmytablea3a10Props({
+      validation:false,
+      required:false,
+      refetch:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      primaryColunm: '',
+      refresh:false,
+      filterInitalLoad: false,
+      }) 
+        setgroup28cce({}) 
+    setgroup28cceProps({
+      validation:false,
+      required:false,
+      refetch:false,
+      refresh:false,
+      isDisabled: false,
+      presetValues: '',
+      isHidden: false,
+      selectedIds:[],
+      controls:[
+            "customwidget",
+            "textinput",
             "button",
       ]
       }) 
@@ -686,100 +1467,218 @@ const GlobalContext = ({children} : {children: React.ReactNode}) => {
         setCurrentToken,
         matchedAccessProfileData,
         setMatchedAccessProfileData,
-        group793ca, 
-        setgroup793ca,
-        group793caProps, 
-        setgroup793caProps,
-        table5c0fd, 
-        settable5c0fd,
-        table5c0fdProps, 
-        settable5c0fdProps,
-        secondgroupf9177, 
-        setsecondgroupf9177,
-        secondgroupf9177Props, 
-        setsecondgroupf9177Props,
-        groupe1869, 
-        setgroupe1869,
-        groupe1869Props, 
-        setgroupe1869Props,
-        secondgroup694a4, 
-        setsecondgroup694a4,
-        secondgroup694a4Props, 
-        setsecondgroup694a4Props,
-        group8c320, 
-        setgroup8c320,
-        group8c320Props, 
-        setgroup8c320Props,
-        newtimeline6db17,
-        setnewtimeline6db17, 
-        newtimeline6db17Props,
-        setnewtimeline6db17Props,
-        nameedd7d,
-        setnameedd7d, 
-        nameedd7dProps,
-        setnameedd7dProps,
-        saved0ff5,
-        setsaved0ff5, 
-        saved0ff5Props,
-        setsaved0ff5Props,
-        name4a3e9,
-        setname4a3e9, 
-        name4a3e9Props,
-        setname4a3e9Props,
-        code2e798,
-        setcode2e798, 
-        code2e798Props,
-        setcode2e798Props,
-        dateb3b1f,
-        setdateb3b1f, 
-        dateb3b1fProps,
-        setdateb3b1fProps,
-        timeline975b0,
-        settimeline975b0, 
-        timeline975b0Props,
-        settimeline975b0Props,
-        mobilenumberinput6215c,
-        setmobilenumberinput6215c, 
-        mobilenumberinput6215cProps,
-        setmobilenumberinput6215cProps,
-        buttone1893,
-        setbuttone1893, 
-        buttone1893Props,
-        setbuttone1893Props,
-        textinput94d8e,
-        settextinput94d8e, 
-        textinput94d8eProps,
-        settextinput94d8eProps,
-        textinput1ed6fb,
-        settextinput1ed6fb, 
-        textinput1ed6fbProps,
-        settextinput1ed6fbProps,
-        documentviewtrackingd3f85,
-        setdocumentviewtrackingd3f85, 
-        documentviewtrackingd3f85Props,
-        setdocumentviewtrackingd3f85Props,
-        button58631,
-        setbutton58631, 
-        button58631Props,
-        setbutton58631Props,
+        groupb437a, 
+        setgroupb437a,
+        groupb437aProps, 
+        setgroupb437aProps,
+        mytable51905, 
+        setmytable51905,
+        mytable51905Props, 
+        setmytable51905Props,
+        cujstomgroup76a73, 
+        setcujstomgroup76a73,
+        cujstomgroup76a73Props, 
+        setcujstomgroup76a73Props,
+        hierarchytable3b67e, 
+        sethierarchytable3b67e,
+        hierarchytable3b67eProps, 
+        sethierarchytable3b67eProps,
+        table80218, 
+        settable80218,
+        table80218Props, 
+        settable80218Props,
+        groupa01df, 
+        setgroupa01df,
+        groupa01dfProps, 
+        setgroupa01dfProps,
+        dhgdhf060b7, 
+        setdhgdhf060b7,
+        dhgdhf060b7Props, 
+        setdhgdhf060b7Props,
+        mytablea3a10, 
+        setmytablea3a10,
+        mytablea3a10Props, 
+        setmytablea3a10Props,
+        group28cce, 
+        setgroup28cce,
+        group28cceProps, 
+        setgroup28cceProps,
+        advancesearchf7214,
+        setadvancesearchf7214, 
+        advancesearchf7214Props,
+        setadvancesearchf7214Props,
+        textinputa4496,
+        settextinputa4496, 
+        textinputa4496Props,
+        settextinputa4496Props,
+        button382c0,
+        setbutton382c0, 
+        button382c0Props,
+        setbutton382c0Props,
+        namea6f0e,
+        setnamea6f0e, 
+        namea6f0eProps,
+        setnamea6f0eProps,
+        code43d92,
+        setcode43d92, 
+        code43d92Props,
+        setcode43d92Props,
+        date6e124,
+        setdate6e124, 
+        date6e124Props,
+        setdate6e124Props,
+        customwidget42e8e,
+        setcustomwidget42e8e, 
+        customwidget42e8eProps,
+        setcustomwidget42e8eProps,
+        custombuttonebe16,
+        setcustombuttonebe16, 
+        custombuttonebe16Props,
+        setcustombuttonebe16Props,
+        customradiobutton97209,
+        setcustomradiobutton97209, 
+        customradiobutton97209Props,
+        setcustomradiobutton97209Props,
+        parent_company493fa,
+        setparent_company493fa, 
+        parent_company493faProps,
+        setparent_company493faProps,
+        companya4c59,
+        setcompanya4c59, 
+        companya4c59Props,
+        setcompanya4c59Props,
+        parent_company_process_flag5d866,
+        setparent_company_process_flag5d866, 
+        parent_company_process_flag5d866Props,
+        setparent_company_process_flag5d866Props,
+        company_process_flag128f2,
+        setcompany_process_flag128f2, 
+        company_process_flag128f2Props,
+        setcompany_process_flag128f2Props,
+        namea80ec,
+        setnamea80ec, 
+        namea80ecProps,
+        setnamea80ecProps,
+        code1af1c,
+        setcode1af1c, 
+        code1af1cProps,
+        setcode1af1cProps,
+        trs_created_dateed693,
+        settrs_created_dateed693, 
+        trs_created_dateed693Props,
+        settrs_created_dateed693Props,
+        button308d9,
+        setbutton308d9, 
+        button308d9Props,
+        setbutton308d9Props,
+        barchartb31d4,
+        setbarchartb31d4, 
+        barchartb31d4Props,
+        setbarchartb31d4Props,
+        datepickerb0c36,
+        setdatepickerb0c36, 
+        datepickerb0c36Props,
+        setdatepickerb0c36Props,
+        textinput6c757,
+        settextinput6c757, 
+        textinput6c757Props,
+        settextinput6c757Props,
+        documentuploadpanel20a21,
+        setdocumentuploadpanel20a21, 
+        documentuploadpanel20a21Props,
+        setdocumentuploadpanel20a21Props,
+        signature60439,
+        setsignature60439, 
+        signature60439Props,
+        setsignature60439Props,
+        documentviewer49b8c,
+        setdocumentviewer49b8c, 
+        documentviewer49b8cProps,
+        setdocumentviewer49b8cProps,
+        combobox1ed85,
+        setcombobox1ed85, 
+        combobox1ed85Props,
+        setcombobox1ed85Props,
+        dropdownde347,
+        setdropdownde347, 
+        dropdownde347Props,
+        setdropdownde347Props,
+        avatar24652,
+        setavatar24652, 
+        avatar24652Props,
+        setavatar24652Props,
+        label90e35,
+        setlabel90e35, 
+        label90e35Props,
+        setlabel90e35Props,
+        qrcodebeb59,
+        setqrcodebeb59, 
+        qrcodebeb59Props,
+        setqrcodebeb59Props,
+        button889d5,
+        setbutton889d5, 
+        button889d5Props,
+        setbutton889d5Props,
+        cardc1dc3,
+        setcardc1dc3, 
+        cardc1dc3Props,
+        setcardc1dc3Props,
+        checkbox73039,
+        setcheckbox73039, 
+        checkbox73039Props,
+        setcheckbox73039Props,
+        mobilenumberinputf5e7d,
+        setmobilenumberinputf5e7d, 
+        mobilenumberinputf5e7dProps,
+        setmobilenumberinputf5e7dProps,
+        slider4251f,
+        setslider4251f, 
+        slider4251fProps,
+        setslider4251fProps,
+        name639ff,
+        setname639ff, 
+        name639ffProps,
+        setname639ffProps,
+        code53e47,
+        setcode53e47, 
+        code53e47Props,
+        setcode53e47Props,
+        trs_created_datef2e86,
+        settrs_created_datef2e86, 
+        trs_created_datef2e86Props,
+        settrs_created_datef2e86Props,
+        customwidget710a5,
+        setcustomwidget710a5, 
+        customwidget710a5Props,
+        setcustomwidget710a5Props,
+        textinput59e03,
+        settextinput59e03, 
+        textinput59e03Props,
+        settextinput59e03Props,
+        button7f40a,
+        setbutton7f40a, 
+        button7f40aProps,
+        setbutton7f40aProps,
         ////// screen states 
-          processingtimeline_v1,
-          setprocessingtimeline_v1,
-          processingtimeline_v1Props,
-          setprocessingtimeline_v1Props,
-          mobilenumberinput_v1,
-          setmobilenumberinput_v1,
-          mobilenumberinput_v1Props,
-          setmobilenumberinput_v1Props,
-          documentviewtracking_v1,
-          setdocumentviewtracking_v1,
-          documentviewtracking_v1Props,
-          setdocumentviewtracking_v1Props,
+          advancesearch_v1,
+          setadvancesearch_v1,
+          advancesearch_v1Props,
+          setadvancesearch_v1Props,
+          avatar_barchart_button_v1,
+          setavatar_barchart_button_v1,
+          avatar_barchart_button_v1Props,
+          setavatar_barchart_button_v1Props,
+          customwidget_v1,
+          setcustomwidget_v1,
+          customwidget_v1Props,
+          setcustomwidget_v1Props,
         //////////
 
         ///////// dfd
         dfd_mytable_dfd_v1Props,
         setdfd_mytable_dfd_v1Props,
+        dfd_hierarchytable_dfd_v1Props,
+        setdfd_hierarchytable_dfd_v1Props,
         refetch,
         setRefetch,
         searchParam,

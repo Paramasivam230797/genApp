@@ -107,23 +107,23 @@ export async function GET(request: NextRequest) {
     //landing screen assigned from accessProfile is restricted or not  
     const processMenuItems = findScreenByKey(navData, routeScreen?.webScreen)
 
-    let screenName:string = 'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1';
+    let screenName:string = 'CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1';
     let screenDetails: any = {
         keys:[
   {
-    "screenName": "processingtimeline",
-    "screensName": "processingtimeline-v1",
-    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:processingTimeLine:AFVK:v1"
+    "screenName": "menu",
+    "screensName": "menu-v1",
+    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:advanceSearch:AFVK:v1"
   },
   {
-    "screenName": "mobilenumberinput",
-    "screensName": "mobilenumberinput-v1",
-    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:MobileNumberInput:AFVK:v1"
+    "screenName": "avatar",
+    "screensName": "avatar-v1",
+    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:avatar_barChart_button:AFVK:v1"
   },
   {
-    "screenName": "documentviewtracking",
-    "screensName": "documentviewtracking-v1",
-    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:documentViewTracking:AFVK:v1"
+    "screenName": "customwidget",
+    "screensName": "customwidget-v1",
+    "ufKey": "CK:CT001:FNGK:AF:FNK:UF-UFW:CATK:TGW01:AFGK:TGW002:AFK:customwidget:AFVK:v1"
   }
 ]
     }

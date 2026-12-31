@@ -75,6 +75,9 @@ interface TableProps {
   getRowId?: (row: any, index: number) => string;
   edgePadding?: boolean;
   wordWrap?: boolean;
+  // Transposes the table: each column becomes a row (field name on the left) and each
+  // record becomes a column. Off by default, so the table stays horizontal.
+  verticalView?: boolean;
   loading?: boolean;
   isRowclick?: boolean;
   disable?: boolean;
@@ -118,6 +121,7 @@ export const Table: React.FC<TableProps> = ({
   getRowId,
   edgePadding = true,
   wordWrap = false,
+  verticalView = false,
   loading = false,
   disable = false,
   pagination,
@@ -137,6 +141,9 @@ export const Table: React.FC<TableProps> = ({
   const [sortColumn, setSortColumn] = useState<string | null>(null);
   const [sortDirection, setSortDirection] = useState<"asc" | "desc">("asc");
   const [showColumnModal, setShowColumnModal] = useState(false);
+  // Vertical view highlights a whole record column, whose cells are spread across several
+  // <tr> elements - so hover is tracked in state rather than on a single row element.
+  const [hoveredRecordIndex, setHoveredRecordIndex] = useState<number | null>(null);
   const keyset:any=i18n.keyset("language"); 
 
   // Normalize columns to handle both string[] and object[] formats
@@ -354,6 +361,243 @@ export const Table: React.FC<TableProps> = ({
     return 'text-left';
   };
 
+  // ---------------------------------------------------------------------------
+  // Vertical view
+  //
+  // The same data, transposed: one body row per column (field name in the leftmost
+  // cell) and one table column per record. Row selection, row click, row actions,
+  // sorting and the settings gear all still work - they just change axis. Sorting
+  // still reports through onSort with the same column id, so the caller is unaffected.
+  // ---------------------------------------------------------------------------
+  const hasActionColumn = visibleColumns.some((cols: any) => cols?.type === '__ActionDetails__');
+  const verticalColumnCount = displayData.length + 1;
+
+  // Heading shown above each record column. The primary key is the only value
+  // guaranteed to identify a record, so fall back to its position when it is absent.
+  const getRecordLabel = (row: any, index: number) => {
+    const key = primaryKey && row ? row[primaryKey] : undefined;
+    return key === undefined || key === null || key === "" ? `${index + 1}` : String(key);
+  };
+
+  const getRecordCellStyle = (isSelected: boolean, index: number): React.CSSProperties => ({
+    backgroundColor: isSelected
+      ? branding.selectionColor
+      : hoveredRecordIndex === index
+        ? branding.hoverColor
+        : 'transparent',
+  });
+
+  const renderRecordCells = (
+    render: (row: any, index: number) => React.ReactNode,
+    stopClick = false,
+  ) =>
+    displayData.map((row, index) => {
+      const rowId = getRowIdHelper(row, index);
+      const isSelected = primaryKey in row ? selectedIds?.includes(row[primaryKey]) : false;
+      return (
+        <td
+          key={index}
+          onClick={(e) => {
+            if (stopClick) {
+              e.stopPropagation();
+              return;
+            }
+            if (isRowclick) {
+              onRowClick?.(row, rowId);
+              handleRowSelection(row, index);
+            }
+          }}
+          onMouseEnter={() => setHoveredRecordIndex(index)}
+          onMouseLeave={() => setHoveredRecordIndex(null)}
+          className={`
+            px-4 py-3
+            ${isDark ? "text-gray-300" : "text-gray-700"}
+            ${isHyperLink ? "text-blue-500 underline" : ""}
+            ${wordWrap ? "break-words" : "whitespace-nowrap"}
+            ${isRowclick && !stopClick ? "cursor-pointer" : ""}
+            transition-all duration-200
+          `}
+          style={getRecordCellStyle(isSelected, index)}
+        >
+          {render(row, index)}
+        </td>
+      );
+    });
+
+  // Leftmost cell of every body row: the field name, pinned so it stays readable
+  // when a wide set of records is scrolled sideways.
+  const verticalFieldHeadClasses = `
+    px-4 py-3 text-left font-semibold whitespace-nowrap
+    sticky left-0 z-10
+    ${isDark ? "text-gray-200 bg-gray-700" : "text-gray-700 bg-gray-100"}
+  `;
+
+  const verticalTableElement = (
+    <table
+      className={`
+        w-full
+        ${getBorderRadiusClass(branding.borderRadius)}
+        ${isDark ? "bg-gray-800" : "bg-white"}
+        ${disable ? "opacity-50 pointer-events-none" : ""}
+      `}
+    >
+      <thead
+        className={`sticky top-0 z-20 ${isDark ? "bg-gray-700" : "bg-gray-100"}`}
+        style={{
+          boxShadow: isDark ? "0 2px 4px rgba(0,0,0,0.3)" : "0 2px 4px rgba(0,0,0,0.1)",
+        }}
+      >
+        <tr>
+          <th className={`${verticalFieldHeadClasses} z-30`}>
+            <div className="flex items-center gap-2">
+              {tableSelection && displayData.length > 0 && (
+                <input
+                  type="checkbox"
+                  checked={isAllRowsSelected}
+                  ref={(input) => {
+                    if (input) {
+                      input.indeterminate = isSomeRowsSelected;
+                    }
+                  }}
+                  onChange={handleSelectAllRows}
+                  className={twMerge("accent-[var(--selection-color)] hover:accent-[var(--hover-color)] ", ``)}
+                />
+              )}
+              {tableSettings && (
+                <button
+                  onClick={() => setShowColumnModal(!showColumnModal)}
+                  className={`
+                    ${getBorderRadiusClass(branding.borderRadius)}
+                    flex items-center gap-1
+                    transition-colors
+                    ${isDark ? "bg-gray-600 text-white hover:bg-gray-500" : "bg-gray-200 text-gray-700 hover:bg-gray-300"}
+                  `}
+                  style={{
+                    backgroundColor: showColumnModal ? branding.brandColor : undefined,
+                    color: showColumnModal ? 'white' : undefined,
+                  }}
+                >
+                  <Icon data="FaRegSun" size={16} />
+                </button>
+              )}
+            </div>
+          </th>
+          {displayData.map((row, index) => {
+            const isSelected = primaryKey in row ? selectedIds?.includes(row[primaryKey]) : false;
+            return (
+              <th
+                key={index}
+                onMouseEnter={() => setHoveredRecordIndex(index)}
+                onMouseLeave={() => setHoveredRecordIndex(null)}
+                className={`
+                  px-4 py-3 text-left font-semibold whitespace-nowrap
+                  ${isDark ? "text-gray-200" : "text-gray-700"}
+                `}
+              >
+                <div className="component-header-text flex items-center gap-2">
+                  {tableSelection && (
+                    <input
+                      type="checkbox"
+                      checked={isSelected}
+                      onChange={() => handleRowSelection(row, index)}
+                      onClick={(e) => e.stopPropagation()}
+                      className={twMerge("accent-[var(--selection-color)] hover:accent-[var(--hover-color)] ", ``)}
+                    />
+                  )}
+                  {getRecordLabel(row, index)}
+                </div>
+              </th>
+            );
+          })}
+        </tr>
+      </thead>
+      <tbody>
+        {(loading && displayData.length !== 0) ? (
+          <tr>
+            <td colSpan={verticalColumnCount} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
+              <div className="flex flex-col items-center justify-center space-y-3 min-h-[200px]">
+                <div className="animate-spin flex items-center justify-center">
+                  <Icon data="FaSpinner" size={32} />
+                </div>
+                <span className=" font-medium">Loading...</span>
+              </div>
+            </td>
+          </tr>
+        ) : displayData.length === 0 ? (
+          <tr>
+            <td colSpan={verticalColumnCount} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
+              <div className="flex flex-col items-center justify-center space-y-2">
+                <span className="font-medium">{emptyMessage}</span>
+              </div>
+            </td>
+          </tr>
+        ) : (
+          <>
+            {/* Single shared actions row, matching the single Actions column of the
+                horizontal table when tableActions is on */}
+            {hasActionColumn && tableActions === true && renderRowActions && (
+              <tr className={`border-t ${isDark ? "border-gray-700" : "border-gray-200"}`}>
+                <th scope="row" className={verticalFieldHeadClasses}>Actions</th>
+                {renderRecordCells(
+                  (row, index) => (
+                    <RowActionCell renderFn={renderRowActions} props={{ item: row, index, nodeName: "ss" }} />
+                  ),
+                  true,
+                )}
+              </tr>
+            )}
+            {visibleColumns.map((column) => {
+              // Already covered by the shared actions row above
+              if (column?.type === '__ActionDetails__' && tableActions === true) return null;
+
+              if (column?.type === '__ActionDetails__') {
+                if (!renderRowActions) return null;
+                return (
+                  <tr key={column.id} className={`border-t ${isDark ? "border-gray-700" : "border-gray-200"}`}>
+                    <th scope="row" className={verticalFieldHeadClasses}>{column.name}</th>
+                    {renderRecordCells(
+                      (row, index) => (
+                        <RowActionCell
+                          renderFn={renderRowActions}
+                          props={{ item: row, index, nodeName: `${column?.controlType + column?.id}` }}
+                        />
+                      ),
+                      true,
+                    )}
+                  </tr>
+                );
+              }
+
+              return (
+                <tr key={column.id} className={`border-t ${isDark ? "border-gray-700" : "border-gray-200"}`}>
+                  <th
+                    scope="row"
+                    onClick={() => handleSort(column.id)}
+                    className={`
+                      ${verticalFieldHeadClasses}
+                      ${tableSorting ? "cursor-pointer hover:bg-opacity-80" : ""}
+                      ${column?.className}
+                    `}
+                  >
+                    <div className="component-header-text flex items-center gap-2">
+                      {column.name}
+                      {tableSorting && (
+                        sortColumn === column.id
+                          ? (sortDirection === "asc" ? <BiSortUp size={14} /> : <BiSortDown size={14} />)
+                          : <BiSort size={14} className="opacity-40" />
+                      )}
+                    </div>
+                  </th>
+                  {renderRecordCells((row) => convertToformat(row[column.id]))}
+                </tr>
+              );
+            })}
+          </>
+        )}
+      </tbody>
+    </table>
+  );
+
   const tableElement = (
      <div className={`w-full h-full flex flex-col ${edgePadding ? "" : ""} ${className}`}>
       {/* Column Visibility Modal */}
@@ -481,6 +725,7 @@ export const Table: React.FC<TableProps> = ({
 
       <div className={twMerge("border rounded-lg flex flex-col overflow-hidden flex-1 min-h-0", borderColor)}>
         <div className="overflow-auto flex-1 min-h-0">
+          {verticalView ? verticalTableElement : (
           <table
             className={`
               w-full
@@ -488,7 +733,7 @@ export const Table: React.FC<TableProps> = ({
               ${isDark ? "bg-gray-800" : "bg-white"}
               ${disable ? "opacity-50 pointer-events-none" : ""}
             `}
-       
+
           >
             <thead
               className={`
@@ -734,6 +979,7 @@ export const Table: React.FC<TableProps> = ({
             }))}
           </tbody>
         </table>
+          )}
         </div>
         {/* Pagination */}
         {showPagination && pagination && pagination.total > 0 && (

@@ -10,7 +10,7 @@ export class EnvData {
   private readonly TENANT_NAME: string = 'ct001';
   private readonly APP_GROUP_NAME: string = 'tgw01';
   private readonly APP_NAME: string = 'tgw002';
-  private readonly VERSION: string = 'v13';
+  private readonly VERSION: string = 'v14';
 
   constructor() {
     if (EnvData.staticLoaded && EnvData.staticConfig) {
